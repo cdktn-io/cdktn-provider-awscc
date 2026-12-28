@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudwatchDomainForOrganization <a name="DataAwsccCloudwatchDomainForOrganization" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganization"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organization awscc_cloudwatch_domain_for_organization}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organization | awscc_cloudwatch_domain_for_organization}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganization.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCloudwatchDomainF
 
 The id of the existing DataAwsccCloudwatchDomainForOrganization that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organization#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organization#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -907,7 +909,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organization#id DataAwsccCloudwatchDomainForOrganization#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organization#id | DataAwsccCloudwatchDomainForOrganization#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -956,6 +958,8 @@ new DataAwsccCloudwatchDomainForOrganizationTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationIdentityCenterConfigurationOutputReference <a name="DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationIdentityCenterConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationIdentityCenterConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationIdentityCenterConfigurationOutputReference.Initializer"></a>
 
@@ -1217,6 +1221,8 @@ public DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationIden
 
 ### DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationOutputReference <a name="DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -1477,6 +1483,8 @@ public DataAwsccCloudwatchDomainForOrganizationIdentityProviderConfiguration Int
 
 ### DataAwsccCloudwatchDomainForOrganizationTagsList <a name="DataAwsccCloudwatchDomainForOrganizationTagsList" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationTagsList.Initializer"></a>
 
 ```csharp
@@ -1625,6 +1633,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccCloudwatchDomainForOrganizationTagsOutputReference <a name="DataAwsccCloudwatchDomainForOrganizationTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganization.DataAwsccCloudwatchDomainForOrganizationTagsOutputReference.Initializer"></a>
 

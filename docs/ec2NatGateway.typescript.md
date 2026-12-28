@@ -4,7 +4,9 @@
 
 ### Ec2NatGateway <a name="Ec2NatGateway" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway awscc_ec2_nat_gateway}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway | awscc_ec2_nat_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGateway.Initializer"></a>
 
@@ -634,7 +636,7 @@ The construct id used in the generated config for the Ec2NatGateway to import.
 
 The id of the existing Ec2NatGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1189,7 +1191,7 @@ public readonly allocationIds: string[];
 
 The allocation IDs of the Elastic IP addresses (EIPs) to be used for handling outbound NAT traffic in this specific Availability Zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#allocation_ids Ec2NatGateway#allocation_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#allocation_ids | Ec2NatGateway#allocation_ids}
 
 ---
 
@@ -1206,7 +1208,7 @@ For regional NAT gateways only: The Availability Zone where this specific NAT ga
 Each AZ in a regional NAT gateway has its own configuration to handle outbound NAT traffic from that AZ. 
  A regional NAT gateway is a single NAT Gateway that works across multiple availability zones (AZs) in your VPC, providing redundancy, scalability and availability across all the AZs in a Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_zone Ec2NatGateway#availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_zone | Ec2NatGateway#availability_zone}
 
 ---
 
@@ -1223,7 +1225,7 @@ For regional NAT gateways only: The ID of the Availability Zone where this speci
 Each AZ in a regional NAT gateway has its own configuration to handle outbound NAT traffic from that AZ. Use this instead of AvailabilityZone for consistent identification of AZs across AWS Regions. 
  A regional NAT gateway is a single NAT Gateway that works across multiple availability zones (AZs) in your VPC, providing redundancy, scalability and availability across all the AZs in a Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_zone_id Ec2NatGateway#availability_zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_zone_id | Ec2NatGateway#availability_zone_id}
 
 ---
 
@@ -1345,7 +1347,7 @@ public readonly allocationId: string;
 
 This property is required for a public NAT gateway and cannot be specified with a private NAT gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#allocation_id Ec2NatGateway#allocation_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#allocation_id | Ec2NatGateway#allocation_id}
 
 ---
 
@@ -1362,7 +1364,7 @@ Indicates whether this is a zonal (single-AZ) or regional (multi-AZ) NAT gateway
 A zonal NAT gateway is a NAT Gateway that provides redundancy and scalability within a single availability zone. A regional NAT gateway is a single NAT Gateway that works across multiple availability zones (AZs) in your VPC, providing redundancy, scalability and availability across all the AZs in a Region.
  For more information, see [Regional NAT gateways for automatic multi-AZ expansion](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.html) in the *Amazon VPC User Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_mode Ec2NatGateway#availability_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_mode | Ec2NatGateway#availability_mode}
 
 ---
 
@@ -1380,7 +1382,7 @@ The regional NAT gateway uses these EIPs to handle outbound NAT traffic from the
  A regional NAT gateway is a single NAT Gateway that works across multiple availability zones (AZs) in your VPC, providing redundancy, scalability and availability across all the AZs in a Region.
  For more information, see [Regional NAT gateways for automatic multi-AZ expansion](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.html) in the *Amazon VPC User Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_zone_addresses Ec2NatGateway#availability_zone_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#availability_zone_addresses | Ec2NatGateway#availability_zone_addresses}
 
 ---
 
@@ -1394,7 +1396,7 @@ public readonly connectivityType: string;
 
 Indicates whether the NAT gateway supports public or private connectivity. The default is public connectivity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#connectivity_type Ec2NatGateway#connectivity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#connectivity_type | Ec2NatGateway#connectivity_type}
 
 ---
 
@@ -1410,7 +1412,7 @@ The maximum amount of time to wait (in seconds) before forcibly releasing the IP
 
 Default value is 350 seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#max_drain_duration_seconds Ec2NatGateway#max_drain_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#max_drain_duration_seconds | Ec2NatGateway#max_drain_duration_seconds}
 
 ---
 
@@ -1426,7 +1428,7 @@ The private IPv4 address to assign to the NAT gateway.
 
 If you don't provide an address, a private IPv4 address will be automatically assigned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#private_ip_address Ec2NatGateway#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#private_ip_address | Ec2NatGateway#private_ip_address}
 
 ---
 
@@ -1440,7 +1442,7 @@ public readonly secondaryAllocationIds: string[];
 
 Secondary EIP allocation IDs. For more information, see [Create a NAT gateway](https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-working-with.html) in the *Amazon VPC User Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#secondary_allocation_ids Ec2NatGateway#secondary_allocation_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#secondary_allocation_ids | Ec2NatGateway#secondary_allocation_ids}
 
 ---
 
@@ -1457,7 +1459,7 @@ public readonly secondaryPrivateIpAddressCount: number;
 For more information about secondary addresses, see [Create a NAT gateway](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html#nat-gateway-creating) in the *Amazon Virtual Private Cloud User Guide*.
  ``SecondaryPrivateIpAddressCount`` and ``SecondaryPrivateIpAddresses`` cannot be set at the same time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#secondary_private_ip_address_count Ec2NatGateway#secondary_private_ip_address_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#secondary_private_ip_address_count | Ec2NatGateway#secondary_private_ip_address_count}
 
 ---
 
@@ -1474,7 +1476,7 @@ Secondary private IPv4 addresses.
 For more information about secondary addresses, see [Create a NAT gateway](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html#nat-gateway-creating) in the *Amazon Virtual Private Cloud User Guide*.
  ``SecondaryPrivateIpAddressCount`` and ``SecondaryPrivateIpAddresses`` cannot be set at the same time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#secondary_private_ip_addresses Ec2NatGateway#secondary_private_ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#secondary_private_ip_addresses | Ec2NatGateway#secondary_private_ip_addresses}
 
 ---
 
@@ -1488,7 +1490,7 @@ public readonly subnetId: string;
 
 The ID of the subnet in which the NAT gateway is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#subnet_id Ec2NatGateway#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#subnet_id | Ec2NatGateway#subnet_id}
 
 ---
 
@@ -1502,7 +1504,7 @@ public readonly tags: IResolvable | Ec2NatGatewayTags[];
 
 The tags for the NAT gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#tags Ec2NatGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#tags | Ec2NatGateway#tags}
 
 ---
 
@@ -1516,7 +1518,7 @@ public readonly vpcId: string;
 
 The ID of the VPC in which the NAT gateway is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#vpc_id Ec2NatGateway#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#vpc_id | Ec2NatGateway#vpc_id}
 
 ---
 
@@ -1549,7 +1551,7 @@ public readonly key: string;
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#key Ec2NatGateway#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#key | Ec2NatGateway#key}
 
 ---
 
@@ -1563,13 +1565,15 @@ public readonly value: string;
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#value Ec2NatGateway#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_nat_gateway#value | Ec2NatGateway#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2NatGatewayAvailabilityZoneAddressesList <a name="Ec2NatGatewayAvailabilityZoneAddressesList" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayAvailabilityZoneAddressesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayAvailabilityZoneAddressesList.Initializer"></a>
 
@@ -1730,6 +1734,8 @@ public readonly internalValue: IResolvable | Ec2NatGatewayAvailabilityZoneAddres
 
 
 ### Ec2NatGatewayAvailabilityZoneAddressesOutputReference <a name="Ec2NatGatewayAvailabilityZoneAddressesOutputReference" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayAvailabilityZoneAddressesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayAvailabilityZoneAddressesOutputReference.Initializer"></a>
 
@@ -2085,6 +2091,8 @@ public readonly internalValue: IResolvable | Ec2NatGatewayAvailabilityZoneAddres
 
 ### Ec2NatGatewayTagsList <a name="Ec2NatGatewayTagsList" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayTagsList.Initializer"></a>
 
 ```typescript
@@ -2244,6 +2252,8 @@ public readonly internalValue: IResolvable | Ec2NatGatewayTags[];
 
 
 ### Ec2NatGatewayTagsOutputReference <a name="Ec2NatGatewayTagsOutputReference" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2NatGateway.Ec2NatGatewayTagsOutputReference.Initializer"></a>
 

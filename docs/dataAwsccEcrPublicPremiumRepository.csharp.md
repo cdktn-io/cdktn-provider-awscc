@@ -4,7 +4,9 @@
 
 ### DataAwsccEcrPublicPremiumRepository <a name="DataAwsccEcrPublicPremiumRepository" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepository"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_public_premium_repository awscc_ecr_public_premium_repository}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_public_premium_repository | awscc_ecr_public_premium_repository}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepository.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEcrPublicPremiumR
 
 The id of the existing DataAwsccEcrPublicPremiumRepository that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_public_premium_repository#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_public_premium_repository#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -819,7 +821,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_public_premium_repository#id DataAwsccEcrPublicPremiumRepository#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_public_premium_repository#id | DataAwsccEcrPublicPremiumRepository#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -855,6 +857,8 @@ new DataAwsccEcrPublicPremiumRepositoryTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEcrPublicPremiumRepositoryRepositoryCatalogDataOutputReference <a name="DataAwsccEcrPublicPremiumRepositoryRepositoryCatalogDataOutputReference" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepositoryRepositoryCatalogDataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepositoryRepositoryCatalogDataOutputReference.Initializer"></a>
 
@@ -1171,6 +1175,8 @@ public DataAwsccEcrPublicPremiumRepositoryRepositoryCatalogData InternalValue { 
 
 ### DataAwsccEcrPublicPremiumRepositoryTagsList <a name="DataAwsccEcrPublicPremiumRepositoryTagsList" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepositoryTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepositoryTagsList.Initializer"></a>
 
 ```csharp
@@ -1319,6 +1325,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEcrPublicPremiumRepositoryTagsOutputReference <a name="DataAwsccEcrPublicPremiumRepositoryTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepositoryTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrPublicPremiumRepository.DataAwsccEcrPublicPremiumRepositoryTagsOutputReference.Initializer"></a>
 

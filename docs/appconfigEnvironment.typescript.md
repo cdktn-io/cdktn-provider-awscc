@@ -4,7 +4,9 @@
 
 ### AppconfigEnvironment <a name="AppconfigEnvironment" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment awscc_appconfig_environment}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment | awscc_appconfig_environment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironment.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the AppconfigEnvironment to im
 
 The id of the existing AppconfigEnvironment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1037,7 +1039,7 @@ public readonly applicationId: string;
 
 The application ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#application_id AppconfigEnvironment#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#application_id | AppconfigEnvironment#application_id}
 
 ---
 
@@ -1051,7 +1053,7 @@ public readonly name: string;
 
 A name for the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#name AppconfigEnvironment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#name | AppconfigEnvironment#name}
 
 ---
 
@@ -1067,7 +1069,7 @@ On resource deletion this controls whether the Deletion Protection check should 
 
 See https://docs.aws.amazon.com/appconfig/latest/userguide/deletion-protection.html
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#deletion_protection_check AppconfigEnvironment#deletion_protection_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#deletion_protection_check | AppconfigEnvironment#deletion_protection_check}
 
 ---
 
@@ -1081,7 +1083,7 @@ public readonly description: string;
 
 A description of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#description AppconfigEnvironment#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#description | AppconfigEnvironment#description}
 
 ---
 
@@ -1095,7 +1097,7 @@ public readonly monitors: IResolvable | AppconfigEnvironmentMonitors[];
 
 Amazon CloudWatch alarms to monitor during the deployment process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#monitors AppconfigEnvironment#monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#monitors | AppconfigEnvironment#monitors}
 
 ---
 
@@ -1111,7 +1113,7 @@ Metadata to assign to the environment.
 
 Tags help organize and categorize your AWS AppConfig resources. Each tag consists of a key and an optional value, both of which you define.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#tags AppconfigEnvironment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#tags | AppconfigEnvironment#tags}
 
 ---
 
@@ -1144,7 +1146,7 @@ public readonly alarmArn: string;
 
 Amazon Resource Name (ARN) of the Amazon CloudWatch alarm.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#alarm_arn AppconfigEnvironment#alarm_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#alarm_arn | AppconfigEnvironment#alarm_arn}
 
 ---
 
@@ -1158,7 +1160,7 @@ public readonly alarmRoleArn: string;
 
 ARN of an AWS Identity and Access Management (IAM) role for AWS AppConfig to monitor AlarmArn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#alarm_role_arn AppconfigEnvironment#alarm_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#alarm_role_arn | AppconfigEnvironment#alarm_role_arn}
 
 ---
 
@@ -1193,7 +1195,7 @@ The key-value string map.
 
 The valid character set is [a-zA-Z1-9+-=._:/]. The tag key can be up to 128 characters and must not start with aws:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#key AppconfigEnvironment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#key | AppconfigEnvironment#key}
 
 ---
 
@@ -1207,13 +1209,15 @@ public readonly value: string;
 
 The tag value can be up to 256 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#value AppconfigEnvironment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_environment#value | AppconfigEnvironment#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppconfigEnvironmentMonitorsList <a name="AppconfigEnvironmentMonitorsList" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentMonitorsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentMonitorsList.Initializer"></a>
 
@@ -1374,6 +1378,8 @@ public readonly internalValue: IResolvable | AppconfigEnvironmentMonitors[];
 
 
 ### AppconfigEnvironmentMonitorsOutputReference <a name="AppconfigEnvironmentMonitorsOutputReference" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentMonitorsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentMonitorsOutputReference.Initializer"></a>
 
@@ -1700,6 +1706,8 @@ public readonly internalValue: IResolvable | AppconfigEnvironmentMonitors;
 
 ### AppconfigEnvironmentTagsList <a name="AppconfigEnvironmentTagsList" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentTagsList.Initializer"></a>
 
 ```typescript
@@ -1859,6 +1867,8 @@ public readonly internalValue: IResolvable | AppconfigEnvironmentTags[];
 
 
 ### AppconfigEnvironmentTagsOutputReference <a name="AppconfigEnvironmentTagsOutputReference" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigEnvironment.AppconfigEnvironmentTagsOutputReference.Initializer"></a>
 

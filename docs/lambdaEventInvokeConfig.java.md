@@ -4,7 +4,9 @@
 
 ### LambdaEventInvokeConfig <a name="LambdaEventInvokeConfig" id="@cdktn/provider-awscc.lambdaEventInvokeConfig.LambdaEventInvokeConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config awscc_lambda_event_invoke_config}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config | awscc_lambda_event_invoke_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventInvokeConfig.LambdaEventInvokeConfig.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the Lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#function_name LambdaEventInvokeConfig#function_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#function_name | LambdaEventInvokeConfig#function_name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier of a version or alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#qualifier LambdaEventInvokeConfig#qualifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#qualifier | LambdaEventInvokeConfig#qualifier}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A destination for events after they have been sent to a function for processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination_config LambdaEventInvokeConfig#destination_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination_config | LambdaEventInvokeConfig#destination_config}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The maximum age of a request that Lambda sends to a function for processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_event_age_in_seconds LambdaEventInvokeConfig#maximum_event_age_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_event_age_in_seconds | LambdaEventInvokeConfig#maximum_event_age_in_seconds}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The maximum number of times to retry when the function returns an error.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_retry_attempts LambdaEventInvokeConfig#maximum_retry_attempts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_retry_attempts | LambdaEventInvokeConfig#maximum_retry_attempts}
 
 ---
 
@@ -670,7 +672,7 @@ The construct id used in the generated config for the LambdaEventInvokeConfig to
 
 The id of the existing LambdaEventInvokeConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1108,7 +1110,7 @@ public java.lang.String getFunctionName();
 
 The name of the Lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#function_name LambdaEventInvokeConfig#function_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#function_name | LambdaEventInvokeConfig#function_name}
 
 ---
 
@@ -1122,7 +1124,7 @@ public java.lang.String getQualifier();
 
 The identifier of a version or alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#qualifier LambdaEventInvokeConfig#qualifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#qualifier | LambdaEventInvokeConfig#qualifier}
 
 ---
 
@@ -1136,7 +1138,7 @@ public LambdaEventInvokeConfigDestinationConfig getDestinationConfig();
 
 A destination for events after they have been sent to a function for processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination_config LambdaEventInvokeConfig#destination_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination_config | LambdaEventInvokeConfig#destination_config}
 
 ---
 
@@ -1150,7 +1152,7 @@ public java.lang.Number getMaximumEventAgeInSeconds();
 
 The maximum age of a request that Lambda sends to a function for processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_event_age_in_seconds LambdaEventInvokeConfig#maximum_event_age_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_event_age_in_seconds | LambdaEventInvokeConfig#maximum_event_age_in_seconds}
 
 ---
 
@@ -1164,7 +1166,7 @@ public java.lang.Number getMaximumRetryAttempts();
 
 The maximum number of times to retry when the function returns an error.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_retry_attempts LambdaEventInvokeConfig#maximum_retry_attempts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#maximum_retry_attempts | LambdaEventInvokeConfig#maximum_retry_attempts}
 
 ---
 
@@ -1200,7 +1202,7 @@ public LambdaEventInvokeConfigDestinationConfigOnFailure getOnFailure();
 
 The destination configuration for failed invocations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#on_failure LambdaEventInvokeConfig#on_failure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#on_failure | LambdaEventInvokeConfig#on_failure}
 
 ---
 
@@ -1214,7 +1216,7 @@ public LambdaEventInvokeConfigDestinationConfigOnSuccess getOnSuccess();
 
 The destination configuration for successful invocations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#on_success LambdaEventInvokeConfig#on_success}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#on_success | LambdaEventInvokeConfig#on_success}
 
 ---
 
@@ -1248,7 +1250,7 @@ public java.lang.String getDestination();
 
 The Amazon Resource Name (ARN) of the destination resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination LambdaEventInvokeConfig#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination | LambdaEventInvokeConfig#destination}
 
 ---
 
@@ -1282,13 +1284,15 @@ public java.lang.String getDestination();
 
 The Amazon Resource Name (ARN) of the destination resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination LambdaEventInvokeConfig#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_invoke_config#destination | LambdaEventInvokeConfig#destination}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LambdaEventInvokeConfigDestinationConfigOnFailureOutputReference <a name="LambdaEventInvokeConfigDestinationConfigOnFailureOutputReference" id="@cdktn/provider-awscc.lambdaEventInvokeConfig.LambdaEventInvokeConfigDestinationConfigOnFailureOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventInvokeConfig.LambdaEventInvokeConfigDestinationConfigOnFailureOutputReference.Initializer"></a>
 
@@ -1567,6 +1571,8 @@ public IResolvable|LambdaEventInvokeConfigDestinationConfigOnFailure getInternal
 
 
 ### LambdaEventInvokeConfigDestinationConfigOutputReference <a name="LambdaEventInvokeConfigDestinationConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventInvokeConfig.LambdaEventInvokeConfigDestinationConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventInvokeConfig.LambdaEventInvokeConfigDestinationConfigOutputReference.Initializer"></a>
 

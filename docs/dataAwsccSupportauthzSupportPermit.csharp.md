@@ -4,7 +4,9 @@
 
 ### DataAwsccSupportauthzSupportPermit <a name="DataAwsccSupportauthzSupportPermit" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/supportauthz_support_permit awscc_supportauthz_support_permit}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/supportauthz_support_permit | awscc_supportauthz_support_permit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermit.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSupportauthzSuppo
 
 The id of the existing DataAwsccSupportauthzSupportPermit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/supportauthz_support_permit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/supportauthz_support_permit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -841,7 +843,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/supportauthz_support_permit#id DataAwsccSupportauthzSupportPermit#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/supportauthz_support_permit#id | DataAwsccSupportauthzSupportPermit#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -929,6 +931,8 @@ new DataAwsccSupportauthzSupportPermitTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSupportauthzSupportPermitPermitActionsOutputReference <a name="DataAwsccSupportauthzSupportPermitPermitActionsOutputReference" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitActionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitActionsOutputReference.Initializer"></a>
 
@@ -1201,6 +1205,8 @@ public DataAwsccSupportauthzSupportPermitPermitActions InternalValue { get; }
 
 ### DataAwsccSupportauthzSupportPermitPermitConditionsList <a name="DataAwsccSupportauthzSupportPermitPermitConditionsList" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitConditionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitConditionsList.Initializer"></a>
 
 ```csharp
@@ -1349,6 +1355,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccSupportauthzSupportPermitPermitConditionsOutputReference <a name="DataAwsccSupportauthzSupportPermitPermitConditionsOutputReference" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitConditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitConditionsOutputReference.Initializer"></a>
 
@@ -1639,6 +1647,8 @@ public DataAwsccSupportauthzSupportPermitPermitConditions InternalValue { get; }
 
 ### DataAwsccSupportauthzSupportPermitPermitOutputReference <a name="DataAwsccSupportauthzSupportPermitPermitOutputReference" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitOutputReference.Initializer"></a>
 
 ```csharp
@@ -1921,6 +1931,8 @@ public DataAwsccSupportauthzSupportPermitPermit InternalValue { get; }
 
 ### DataAwsccSupportauthzSupportPermitPermitResourcesOutputReference <a name="DataAwsccSupportauthzSupportPermitPermitResourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitResourcesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitPermitResourcesOutputReference.Initializer"></a>
 
 ```csharp
@@ -2192,6 +2204,8 @@ public DataAwsccSupportauthzSupportPermitPermitResources InternalValue { get; }
 
 ### DataAwsccSupportauthzSupportPermitSigningKeyInfoOutputReference <a name="DataAwsccSupportauthzSupportPermitSigningKeyInfoOutputReference" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitSigningKeyInfoOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitSigningKeyInfoOutputReference.Initializer"></a>
 
 ```csharp
@@ -2452,6 +2466,8 @@ public DataAwsccSupportauthzSupportPermitSigningKeyInfo InternalValue { get; }
 
 ### DataAwsccSupportauthzSupportPermitTagsList <a name="DataAwsccSupportauthzSupportPermitTagsList" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitTagsList.Initializer"></a>
 
 ```csharp
@@ -2600,6 +2616,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccSupportauthzSupportPermitTagsOutputReference <a name="DataAwsccSupportauthzSupportPermitTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSupportauthzSupportPermit.DataAwsccSupportauthzSupportPermitTagsOutputReference.Initializer"></a>
 

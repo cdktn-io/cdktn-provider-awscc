@@ -4,7 +4,9 @@
 
 ### DataAwsccSqsQueue <a name="DataAwsccSqsQueue" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue awscc_sqs_queue}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue | awscc_sqs_queue}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueue.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue#id DataAwsccSqsQueue#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue#id | DataAwsccSqsQueue#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccSqsQueue to impor
 
 The id of the existing DataAwsccSqsQueue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1038,7 +1040,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue#id DataAwsccSqsQueue#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sqs_queue#id | DataAwsccSqsQueue#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1059,6 +1061,8 @@ dataAwsccSqsQueue.DataAwsccSqsQueueTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSqsQueueTagsList <a name="DataAwsccSqsQueueTagsList" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueTagsList.Initializer"></a>
 
@@ -1218,6 +1222,8 @@ fqn: str
 
 
 ### DataAwsccSqsQueueTagsOutputReference <a name="DataAwsccSqsQueueTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSqsQueue.DataAwsccSqsQueueTagsOutputReference.Initializer"></a>
 

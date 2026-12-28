@@ -4,7 +4,9 @@
 
 ### IotsitewiseApplication <a name="IotsitewiseApplication" id="@cdktn/provider-awscc.iotsitewiseApplication.IotsitewiseApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application awscc_iotsitewise_application}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application | awscc_iotsitewise_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseApplication.IotsitewiseApplication.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#name IotsitewiseApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#name | IotsitewiseApplication#name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the workspace that the application belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#workspace_name IotsitewiseApplication#workspace_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#workspace_name | IotsitewiseApplication#workspace_name}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#description IotsitewiseApplication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#description | IotsitewiseApplication#description}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the IAM Identity Center instance used to create the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#idc_instance_arn IotsitewiseApplication#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#idc_instance_arn | IotsitewiseApplication#idc_instance_arn}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#tags IotsitewiseApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#tags | IotsitewiseApplication#tags}
 
 ---
 
@@ -670,7 +672,7 @@ The construct id used in the generated config for the IotsitewiseApplication to 
 
 The id of the existing IotsitewiseApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1185,7 +1187,7 @@ public java.lang.String getName();
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#name IotsitewiseApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#name | IotsitewiseApplication#name}
 
 ---
 
@@ -1199,7 +1201,7 @@ public java.lang.String getWorkspaceName();
 
 The name of the workspace that the application belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#workspace_name IotsitewiseApplication#workspace_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#workspace_name | IotsitewiseApplication#workspace_name}
 
 ---
 
@@ -1213,7 +1215,7 @@ public java.lang.String getDescription();
 
 A description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#description IotsitewiseApplication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#description | IotsitewiseApplication#description}
 
 ---
 
@@ -1227,7 +1229,7 @@ public java.lang.String getIdcInstanceArn();
 
 The ARN of the IAM Identity Center instance used to create the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#idc_instance_arn IotsitewiseApplication#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#idc_instance_arn | IotsitewiseApplication#idc_instance_arn}
 
 ---
 
@@ -1241,7 +1243,7 @@ public IResolvable|java.util.List<IotsitewiseApplicationTags> getTags();
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#tags IotsitewiseApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#tags | IotsitewiseApplication#tags}
 
 ---
 
@@ -1277,7 +1279,7 @@ public java.lang.String getKey();
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#key IotsitewiseApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#key | IotsitewiseApplication#key}
 
 ---
 
@@ -1291,13 +1293,15 @@ public java.lang.String getValue();
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#value IotsitewiseApplication#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsitewise_application#value | IotsitewiseApplication#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotsitewiseApplicationTagsList <a name="IotsitewiseApplicationTagsList" id="@cdktn/provider-awscc.iotsitewiseApplication.IotsitewiseApplicationTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseApplication.IotsitewiseApplicationTagsList.Initializer"></a>
 
@@ -1458,6 +1462,8 @@ public IResolvable|java.util.List<IotsitewiseApplicationTags> getInternalValue()
 
 
 ### IotsitewiseApplicationTagsOutputReference <a name="IotsitewiseApplicationTagsOutputReference" id="@cdktn/provider-awscc.iotsitewiseApplication.IotsitewiseApplicationTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsitewiseApplication.IotsitewiseApplicationTagsOutputReference.Initializer"></a>
 

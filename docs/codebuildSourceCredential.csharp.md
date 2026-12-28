@@ -4,7 +4,9 @@
 
 ### CodebuildSourceCredential <a name="CodebuildSourceCredential" id="@cdktn/provider-awscc.codebuildSourceCredential.CodebuildSourceCredential"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential awscc_codebuild_source_credential}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential | awscc_codebuild_source_credential}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codebuildSourceCredential.CodebuildSourceCredential.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the CodebuildSourceCredential 
 
 The id of the existing CodebuildSourceCredential that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -956,7 +958,7 @@ public string AuthType { get; set; }
 
 The type of authentication used by the credentials. Valid options are OAUTH, BASIC_AUTH, PERSONAL_ACCESS_TOKEN, CODECONNECTIONS, or SECRETS_MANAGER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#auth_type CodebuildSourceCredential#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#auth_type | CodebuildSourceCredential#auth_type}
 
 ---
 
@@ -970,7 +972,7 @@ public string ServerType { get; set; }
 
 The type of source provider. The valid options are GITHUB, GITHUB_ENTERPRISE, GITLAB, GITLAB_SELF_MANAGED, or BITBUCKET.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#server_type CodebuildSourceCredential#server_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#server_type | CodebuildSourceCredential#server_type}
 
 ---
 
@@ -986,7 +988,7 @@ For GitHub or GitHub Enterprise, this is the personal access token.
 
 For Bitbucket, this is either the access token or the app password. For the authType CODECONNECTIONS, this is the connectionArn. For the authType SECRETS_MANAGER, this is the secretArn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#token CodebuildSourceCredential#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#token | CodebuildSourceCredential#token}
 
 ---
 
@@ -1002,7 +1004,7 @@ The Bitbucket username when the authType is BASIC_AUTH.
 
 This parameter is not valid for other types of source providers or connections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#username CodebuildSourceCredential#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codebuild_source_credential#username | CodebuildSourceCredential#username}
 
 ---
 

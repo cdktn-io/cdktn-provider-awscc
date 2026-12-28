@@ -4,7 +4,9 @@
 
 ### Route53Dnssec <a name="Route53Dnssec" id="@cdktn/provider-awscc.route53Dnssec.Route53Dnssec"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec awscc_route53_dnssec}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec | awscc_route53_dnssec}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53Dnssec.Route53Dnssec.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 The unique string (ID) used to identify a hosted zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec#hosted_zone_id Route53Dnssec#hosted_zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec#hosted_zone_id | Route53Dnssec#hosted_zone_id}
 
 ---
 
@@ -588,7 +590,7 @@ The construct id used in the generated config for the Route53Dnssec to import.
 
 The id of the existing Route53Dnssec that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -930,7 +932,7 @@ public java.lang.String getHostedZoneId();
 
 The unique string (ID) used to identify a hosted zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec#hosted_zone_id Route53Dnssec#hosted_zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_dnssec#hosted_zone_id | Route53Dnssec#hosted_zone_id}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccWellarchitectedAgentOrganizationalProfile <a name="DataAwsccWellarchitectedAgentOrganizationalProfile" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfile.DataAwsccWellarchitectedAgentOrganizationalProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_agent_organizational_profile awscc_wellarchitected_agent_organizational_profile}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_agent_organizational_profile | awscc_wellarchitected_agent_organizational_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfile.DataAwsccWellarchitectedAgentOrganizationalProfile.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccWellarchitectedAg
 
 The id of the existing DataAwsccWellarchitectedAgentOrganizationalProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_agent_organizational_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_agent_organizational_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -863,7 +865,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_agent_organizational_profile#id DataAwsccWellarchitectedAgentOrganizationalProfile#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_agent_organizational_profile#id | DataAwsccWellarchitectedAgentOrganizationalProfile#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -886,6 +888,8 @@ new DataAwsccWellarchitectedAgentOrganizationalProfileTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccWellarchitectedAgentOrganizationalProfileTagsList <a name="DataAwsccWellarchitectedAgentOrganizationalProfileTagsList" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfile.DataAwsccWellarchitectedAgentOrganizationalProfileTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfile.DataAwsccWellarchitectedAgentOrganizationalProfileTagsList.Initializer"></a>
 
@@ -1035,6 +1039,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccWellarchitectedAgentOrganizationalProfileTagsOutputReference <a name="DataAwsccWellarchitectedAgentOrganizationalProfileTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfile.DataAwsccWellarchitectedAgentOrganizationalProfileTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedAgentOrganizationalProfile.DataAwsccWellarchitectedAgentOrganizationalProfileTagsOutputReference.Initializer"></a>
 

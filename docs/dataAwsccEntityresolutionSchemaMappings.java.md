@@ -4,7 +4,9 @@
 
 ### DataAwsccEntityresolutionSchemaMappings <a name="DataAwsccEntityresolutionSchemaMappings" id="@cdktn/provider-awscc.dataAwsccEntityresolutionSchemaMappings.DataAwsccEntityresolutionSchemaMappings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/entityresolution_schema_mappings awscc_entityresolution_schema_mappings}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/entityresolution_schema_mappings | awscc_entityresolution_schema_mappings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEntityresolutionSchemaMappings.DataAwsccEntityresolutionSchemaMappings.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccEntityresolutionS
 
 The id of the existing DataAwsccEntityresolutionSchemaMappings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/entityresolution_schema_mappings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/entityresolution_schema_mappings#import | import section} in the documentation of this resource for the id to use
 
 ---
 

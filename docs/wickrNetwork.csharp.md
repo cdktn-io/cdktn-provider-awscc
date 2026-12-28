@@ -4,7 +4,9 @@
 
 ### WickrNetwork <a name="WickrNetwork" id="@cdktn/provider-awscc.wickrNetwork.WickrNetwork"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network awscc_wickr_network}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network | awscc_wickr_network}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wickrNetwork.WickrNetwork.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the WickrNetwork to import.
 
 The id of the existing WickrNetwork that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -945,7 +947,7 @@ public string AccessLevel { get; set; }
 
 The access level of the network, which determines available features and capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network#access_level WickrNetwork#access_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network#access_level | WickrNetwork#access_level}
 
 ---
 
@@ -959,7 +961,7 @@ public string NetworkName { get; set; }
 
 The name of the network. Must be between 1 and 20 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network#network_name WickrNetwork#network_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wickr_network#network_name | WickrNetwork#network_name}
 
 ---
 

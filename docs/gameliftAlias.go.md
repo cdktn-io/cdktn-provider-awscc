@@ -4,7 +4,9 @@
 
 ### GameliftAlias <a name="GameliftAlias" id="@cdktn/provider-awscc.gameliftAlias.GameliftAlias"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias awscc_gamelift_alias}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias | awscc_gamelift_alias}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftAlias.GameliftAlias.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the GameliftAlias to import.
 
 The id of the existing GameliftAlias that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1000,7 +1002,7 @@ Name *string
 
 A descriptive label that is associated with an alias. Alias names do not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#name GameliftAlias#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#name | GameliftAlias#name}
 
 ---
 
@@ -1014,7 +1016,7 @@ RoutingStrategy GameliftAliasRoutingStrategy
 
 A routing configuration that specifies where traffic is directed for this alias, such as to a fleet or to a message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#routing_strategy GameliftAlias#routing_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#routing_strategy | GameliftAlias#routing_strategy}
 
 ---
 
@@ -1028,7 +1030,7 @@ Description *string
 
 A human-readable description of the alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#description GameliftAlias#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#description | GameliftAlias#description}
 
 ---
 
@@ -1042,7 +1044,7 @@ Tags interface{}
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#tags GameliftAlias#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#tags | GameliftAlias#tags}
 
 ---
 
@@ -1080,7 +1082,7 @@ Type *string
 
 Simple routing strategy. The alias resolves to one specific fleet. Use this type when routing to active fleets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#type GameliftAlias#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#type | GameliftAlias#type}
 
 ---
 
@@ -1096,7 +1098,7 @@ A unique identifier for a fleet that the alias points to.
 
 If you specify SIMPLE for the Type property, you must specify this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#fleet_id GameliftAlias#fleet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#fleet_id | GameliftAlias#fleet_id}
 
 ---
 
@@ -1112,7 +1114,7 @@ The message text to be used with a terminal routing strategy.
 
 If you specify TERMINAL for the Type property, you must specify this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#message GameliftAlias#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#message | GameliftAlias#message}
 
 ---
 
@@ -1150,7 +1152,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#key GameliftAlias#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#key | GameliftAlias#key}
 
 ---
 
@@ -1164,13 +1166,15 @@ Value *string
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#value GameliftAlias#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_alias#value | GameliftAlias#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GameliftAliasRoutingStrategyOutputReference <a name="GameliftAliasRoutingStrategyOutputReference" id="@cdktn/provider-awscc.gameliftAlias.GameliftAliasRoutingStrategyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftAlias.GameliftAliasRoutingStrategyOutputReference.Initializer"></a>
 
@@ -1501,6 +1505,8 @@ func InternalValue() interface{}
 
 ### GameliftAliasTagsList <a name="GameliftAliasTagsList" id="@cdktn/provider-awscc.gameliftAlias.GameliftAliasTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftAlias.GameliftAliasTagsList.Initializer"></a>
 
 ```go
@@ -1660,6 +1666,8 @@ func InternalValue() interface{}
 
 
 ### GameliftAliasTagsOutputReference <a name="GameliftAliasTagsOutputReference" id="@cdktn/provider-awscc.gameliftAlias.GameliftAliasTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftAlias.GameliftAliasTagsOutputReference.Initializer"></a>
 

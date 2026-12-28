@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudfrontKeyGroups <a name="DataAwsccCloudfrontKeyGroups" id="@cdktn/provider-awscc.dataAwsccCloudfrontKeyGroups.DataAwsccCloudfrontKeyGroups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_key_groups awscc_cloudfront_key_groups}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_key_groups | awscc_cloudfront_key_groups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontKeyGroups.DataAwsccCloudfrontKeyGroups.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccCloudfrontKeyGrou
 
 The id of the existing DataAwsccCloudfrontKeyGroups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_key_groups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_key_groups#import | import section} in the documentation of this resource for the id to use
 
 ---
 

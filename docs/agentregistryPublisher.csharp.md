@@ -4,7 +4,9 @@
 
 ### AgentregistryPublisher <a name="AgentregistryPublisher" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisher"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher awscc_agentregistry_publisher}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher | awscc_agentregistry_publisher}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisher.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the AgentregistryPublisher to 
 
 The id of the existing AgentregistryPublisher that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -967,7 +969,7 @@ public AgentregistryPublisherValue Value { get; set; }
 
 The identifier that this Publisher proves ownership of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#value AgentregistryPublisher#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#value | AgentregistryPublisher#value}
 
 ---
 
@@ -981,7 +983,7 @@ public IResolvable|AgentregistryPublisherTags[] Tags { get; set; }
 
 Tags to assign to the Publisher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#tags AgentregistryPublisher#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#tags | AgentregistryPublisher#tags}
 
 ---
 
@@ -1017,7 +1019,7 @@ public string Key { get; set; }
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#key AgentregistryPublisher#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#key | AgentregistryPublisher#key}
 
 ---
 
@@ -1031,7 +1033,7 @@ public string Value { get; set; }
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#value AgentregistryPublisher#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#value | AgentregistryPublisher#value}
 
 ---
 
@@ -1067,13 +1069,15 @@ The fully qualified domain name (RFC 1035/1123) with at least two labels, in low
 
 The service stores domain names in lowercase, so specify the value in lowercase to avoid drift.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#domain AgentregistryPublisher#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#domain | AgentregistryPublisher#domain}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AgentregistryPublisherTagsList <a name="AgentregistryPublisherTagsList" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisherTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisherTagsList.Initializer"></a>
 
@@ -1234,6 +1238,8 @@ public IResolvable|AgentregistryPublisherTags[] InternalValue { get; }
 
 
 ### AgentregistryPublisherTagsOutputReference <a name="AgentregistryPublisherTagsOutputReference" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisherTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisherTagsOutputReference.Initializer"></a>
 
@@ -1559,6 +1565,8 @@ public IResolvable|AgentregistryPublisherTags InternalValue { get; }
 
 
 ### AgentregistryPublisherValueOutputReference <a name="AgentregistryPublisherValueOutputReference" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisherValueOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisherValueOutputReference.Initializer"></a>
 

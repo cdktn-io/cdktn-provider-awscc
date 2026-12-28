@@ -4,7 +4,9 @@
 
 ### CodestarconnectionsConnection <a name="CodestarconnectionsConnection" id="@cdktn/provider-awscc.codestarconnectionsConnection.CodestarconnectionsConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection awscc_codestarconnections_connection}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection | awscc_codestarconnections_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codestarconnectionsConnection.CodestarconnectionsConnection.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the CodestarconnectionsConnect
 
 The id of the existing CodestarconnectionsConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -993,7 +995,7 @@ public readonly connectionName: string;
 
 The name of the connection. Connection names must be unique in an AWS user account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#connection_name CodestarconnectionsConnection#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#connection_name | CodestarconnectionsConnection#connection_name}
 
 ---
 
@@ -1009,7 +1011,7 @@ The host arn configured to represent the infrastructure where your third-party p
 
 You must specify either a ProviderType or a HostArn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#host_arn CodestarconnectionsConnection#host_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#host_arn | CodestarconnectionsConnection#host_arn}
 
 ---
 
@@ -1025,7 +1027,7 @@ The name of the external provider where your third-party code repository is conf
 
 You must specify either a ProviderType or a HostArn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#provider_type CodestarconnectionsConnection#provider_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#provider_type | CodestarconnectionsConnection#provider_type}
 
 ---
 
@@ -1039,7 +1041,7 @@ public readonly tags: IResolvable | CodestarconnectionsConnectionTags[];
 
 Specifies the tags applied to a connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#tags CodestarconnectionsConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#tags | CodestarconnectionsConnection#tags}
 
 ---
 
@@ -1074,7 +1076,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#key CodestarconnectionsConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#key | CodestarconnectionsConnection#key}
 
 ---
 
@@ -1090,13 +1092,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#value CodestarconnectionsConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codestarconnections_connection#value | CodestarconnectionsConnection#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CodestarconnectionsConnectionTagsList <a name="CodestarconnectionsConnectionTagsList" id="@cdktn/provider-awscc.codestarconnectionsConnection.CodestarconnectionsConnectionTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codestarconnectionsConnection.CodestarconnectionsConnectionTagsList.Initializer"></a>
 
@@ -1257,6 +1261,8 @@ public readonly internalValue: IResolvable | CodestarconnectionsConnectionTags[]
 
 
 ### CodestarconnectionsConnectionTagsOutputReference <a name="CodestarconnectionsConnectionTagsOutputReference" id="@cdktn/provider-awscc.codestarconnectionsConnection.CodestarconnectionsConnectionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codestarconnectionsConnection.CodestarconnectionsConnectionTagsOutputReference.Initializer"></a>
 

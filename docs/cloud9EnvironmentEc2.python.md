@@ -4,7 +4,9 @@
 
 ### Cloud9EnvironmentEc2 <a name="Cloud9EnvironmentEc2" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2 awscc_cloud9_environment_ec2}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2 | awscc_cloud9_environment_ec2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2.Initializer"></a>
 
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 The number of minutes until the running instance is shut down after the environment was last used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#automatic_stop_time_minutes Cloud9EnvironmentEc2#automatic_stop_time_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#automatic_stop_time_minutes | Cloud9EnvironmentEc2#automatic_stop_time_minutes}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The connection type used for connecting to an Amazon EC2 environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#connection_type Cloud9EnvironmentEc2#connection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#connection_type | Cloud9EnvironmentEc2#connection_type}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#description Cloud9EnvironmentEc2#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#description | Cloud9EnvironmentEc2#description}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier for the Amazon Machine Image (AMI) that's used to create the EC2 instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#image_id Cloud9EnvironmentEc2#image_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#image_id | Cloud9EnvironmentEc2#image_id}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of instance to connect to the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#instance_type Cloud9EnvironmentEc2#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#instance_type | Cloud9EnvironmentEc2#instance_type}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#name Cloud9EnvironmentEc2#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#name | Cloud9EnvironmentEc2#name}
 
 ---
 
@@ -184,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of the environment owner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#owner_arn Cloud9EnvironmentEc2#owner_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#owner_arn | Cloud9EnvironmentEc2#owner_arn}
 
 ---
 
@@ -194,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Any AWS CodeCommit source code repositories to be cloned into the development environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#repositories Cloud9EnvironmentEc2#repositories}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#repositories | Cloud9EnvironmentEc2#repositories}
 
 ---
 
@@ -204,7 +206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the subnet in Amazon VPC that AWS Cloud9 will use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#subnet_id Cloud9EnvironmentEc2#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#subnet_id | Cloud9EnvironmentEc2#subnet_id}
 
 ---
 
@@ -214,7 +216,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs that will be associated with the new AWS Cloud9 development environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#tags Cloud9EnvironmentEc2#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#tags | Cloud9EnvironmentEc2#tags}
 
 ---
 
@@ -850,7 +852,7 @@ The construct id used in the generated config for the Cloud9EnvironmentEc2 to im
 
 The id of the existing Cloud9EnvironmentEc2 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1430,7 +1432,7 @@ automatic_stop_time_minutes: typing.Union[int, float]
 
 The number of minutes until the running instance is shut down after the environment was last used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#automatic_stop_time_minutes Cloud9EnvironmentEc2#automatic_stop_time_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#automatic_stop_time_minutes | Cloud9EnvironmentEc2#automatic_stop_time_minutes}
 
 ---
 
@@ -1444,7 +1446,7 @@ connection_type: str
 
 The connection type used for connecting to an Amazon EC2 environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#connection_type Cloud9EnvironmentEc2#connection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#connection_type | Cloud9EnvironmentEc2#connection_type}
 
 ---
 
@@ -1458,7 +1460,7 @@ description: str
 
 The description of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#description Cloud9EnvironmentEc2#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#description | Cloud9EnvironmentEc2#description}
 
 ---
 
@@ -1472,7 +1474,7 @@ image_id: str
 
 The identifier for the Amazon Machine Image (AMI) that's used to create the EC2 instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#image_id Cloud9EnvironmentEc2#image_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#image_id | Cloud9EnvironmentEc2#image_id}
 
 ---
 
@@ -1486,7 +1488,7 @@ instance_type: str
 
 The type of instance to connect to the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#instance_type Cloud9EnvironmentEc2#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#instance_type | Cloud9EnvironmentEc2#instance_type}
 
 ---
 
@@ -1500,7 +1502,7 @@ name: str
 
 The name of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#name Cloud9EnvironmentEc2#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#name | Cloud9EnvironmentEc2#name}
 
 ---
 
@@ -1514,7 +1516,7 @@ owner_arn: str
 
 The Amazon Resource Name (ARN) of the environment owner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#owner_arn Cloud9EnvironmentEc2#owner_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#owner_arn | Cloud9EnvironmentEc2#owner_arn}
 
 ---
 
@@ -1528,7 +1530,7 @@ repositories: IResolvable | typing.List[Cloud9EnvironmentEc2Repositories]
 
 Any AWS CodeCommit source code repositories to be cloned into the development environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#repositories Cloud9EnvironmentEc2#repositories}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#repositories | Cloud9EnvironmentEc2#repositories}
 
 ---
 
@@ -1542,7 +1544,7 @@ subnet_id: str
 
 The ID of the subnet in Amazon VPC that AWS Cloud9 will use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#subnet_id Cloud9EnvironmentEc2#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#subnet_id | Cloud9EnvironmentEc2#subnet_id}
 
 ---
 
@@ -1556,7 +1558,7 @@ tags: IResolvable | typing.List[Cloud9EnvironmentEc2Tags]
 
 An array of key-value pairs that will be associated with the new AWS Cloud9 development environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#tags Cloud9EnvironmentEc2#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#tags | Cloud9EnvironmentEc2#tags}
 
 ---
 
@@ -1592,7 +1594,7 @@ path_component: str
 
 The path within the development environment's default file system location to clone the AWS CodeCommit repository into.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#path_component Cloud9EnvironmentEc2#path_component}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#path_component | Cloud9EnvironmentEc2#path_component}
 
 ---
 
@@ -1606,7 +1608,7 @@ repository_url: str
 
 The clone URL of the AWS CodeCommit repository to be cloned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#repository_url Cloud9EnvironmentEc2#repository_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#repository_url | Cloud9EnvironmentEc2#repository_url}
 
 ---
 
@@ -1627,8 +1629,8 @@ cloud9EnvironmentEc2.Cloud9EnvironmentEc2Tags(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2Tags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#key Cloud9EnvironmentEc2#key}. |
-| <code><a href="#@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2Tags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#value Cloud9EnvironmentEc2#value}. |
+| <code><a href="#@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2Tags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#key \| Cloud9EnvironmentEc2#key}. |
+| <code><a href="#@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2Tags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#value \| Cloud9EnvironmentEc2#value}. |
 
 ---
 
@@ -1640,7 +1642,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#key Cloud9EnvironmentEc2#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#key | Cloud9EnvironmentEc2#key}.
 
 ---
 
@@ -1652,13 +1654,15 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#value Cloud9EnvironmentEc2#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloud9_environment_ec2#value | Cloud9EnvironmentEc2#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Cloud9EnvironmentEc2RepositoriesList <a name="Cloud9EnvironmentEc2RepositoriesList" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2RepositoriesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2RepositoriesList.Initializer"></a>
 
@@ -1829,6 +1833,8 @@ internal_value: IResolvable | typing.List[Cloud9EnvironmentEc2Repositories]
 
 
 ### Cloud9EnvironmentEc2RepositoriesOutputReference <a name="Cloud9EnvironmentEc2RepositoriesOutputReference" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2RepositoriesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2RepositoriesOutputReference.Initializer"></a>
 
@@ -2182,6 +2188,8 @@ internal_value: IResolvable | Cloud9EnvironmentEc2Repositories
 
 ### Cloud9EnvironmentEc2TagsList <a name="Cloud9EnvironmentEc2TagsList" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2TagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2TagsList.Initializer"></a>
 
 ```python
@@ -2351,6 +2359,8 @@ internal_value: IResolvable | typing.List[Cloud9EnvironmentEc2Tags]
 
 
 ### Cloud9EnvironmentEc2TagsOutputReference <a name="Cloud9EnvironmentEc2TagsOutputReference" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2TagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloud9EnvironmentEc2.Cloud9EnvironmentEc2TagsOutputReference.Initializer"></a>
 

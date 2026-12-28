@@ -4,7 +4,9 @@
 
 ### ConfigDeliveryChannel <a name="ConfigDeliveryChannel" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel awscc_config_delivery_channel}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel | awscc_config_delivery_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannel.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the Amazon S3 bucket to which AWS Config delivers configuration snapshots and configuration history files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_bucket_name ConfigDeliveryChannel#s3_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_bucket_name | ConfigDeliveryChannel#s3_bucket_name}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The options for how often AWS Config delivers configuration snapshots to the Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#config_snapshot_delivery_properties ConfigDeliveryChannel#config_snapshot_delivery_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#config_snapshot_delivery_properties | ConfigDeliveryChannel#config_snapshot_delivery_properties}
 
 ---
 
@@ -138,7 +140,7 @@ The name of the delivery channel.
 
 By default, AWS Config assigns the name "default" when creating the delivery channel. To change the delivery channel name, you must use the DeleteDeliveryChannel action to delete your current delivery channel, and then you must use the PutDeliveryChannel command to create a delivery channel that has the desired name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#name ConfigDeliveryChannel#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#name | ConfigDeliveryChannel#name}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The prefix for the specified Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_key_prefix ConfigDeliveryChannel#s3_key_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_key_prefix | ConfigDeliveryChannel#s3_key_prefix}
 
 ---
 
@@ -160,7 +162,7 @@ The Amazon Resource Name (ARN) of the AWS Key Management Service (AWS KMS ) AWS 
 
 Must belong to the same Region as the destination S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_kms_key_arn ConfigDeliveryChannel#s3_kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_kms_key_arn | ConfigDeliveryChannel#s3_kms_key_arn}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of the Amazon SNS topic to which AWS Config sends notifications about configuration changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#sns_topic_arn ConfigDeliveryChannel#sns_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#sns_topic_arn | ConfigDeliveryChannel#sns_topic_arn}
 
 ---
 
@@ -612,7 +614,7 @@ def put_config_snapshot_delivery_properties(
 
 The frequency with which AWS Config delivers configuration snapshots.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#delivery_frequency ConfigDeliveryChannel#delivery_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#delivery_frequency | ConfigDeliveryChannel#delivery_frequency}
 
 ---
 
@@ -760,7 +762,7 @@ The construct id used in the generated config for the ConfigDeliveryChannel to i
 
 The id of the existing ConfigDeliveryChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1222,7 +1224,7 @@ s3_bucket_name: str
 
 The name of the Amazon S3 bucket to which AWS Config delivers configuration snapshots and configuration history files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_bucket_name ConfigDeliveryChannel#s3_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_bucket_name | ConfigDeliveryChannel#s3_bucket_name}
 
 ---
 
@@ -1236,7 +1238,7 @@ config_snapshot_delivery_properties: ConfigDeliveryChannelConfigSnapshotDelivery
 
 The options for how often AWS Config delivers configuration snapshots to the Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#config_snapshot_delivery_properties ConfigDeliveryChannel#config_snapshot_delivery_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#config_snapshot_delivery_properties | ConfigDeliveryChannel#config_snapshot_delivery_properties}
 
 ---
 
@@ -1252,7 +1254,7 @@ The name of the delivery channel.
 
 By default, AWS Config assigns the name "default" when creating the delivery channel. To change the delivery channel name, you must use the DeleteDeliveryChannel action to delete your current delivery channel, and then you must use the PutDeliveryChannel command to create a delivery channel that has the desired name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#name ConfigDeliveryChannel#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#name | ConfigDeliveryChannel#name}
 
 ---
 
@@ -1266,7 +1268,7 @@ s3_key_prefix: str
 
 The prefix for the specified Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_key_prefix ConfigDeliveryChannel#s3_key_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_key_prefix | ConfigDeliveryChannel#s3_key_prefix}
 
 ---
 
@@ -1282,7 +1284,7 @@ The Amazon Resource Name (ARN) of the AWS Key Management Service (AWS KMS ) AWS 
 
 Must belong to the same Region as the destination S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_kms_key_arn ConfigDeliveryChannel#s3_kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#s3_kms_key_arn | ConfigDeliveryChannel#s3_kms_key_arn}
 
 ---
 
@@ -1296,7 +1298,7 @@ sns_topic_arn: str
 
 The Amazon Resource Name (ARN) of the Amazon SNS topic to which AWS Config sends notifications about configuration changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#sns_topic_arn ConfigDeliveryChannel#sns_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#sns_topic_arn | ConfigDeliveryChannel#sns_topic_arn}
 
 ---
 
@@ -1330,13 +1332,15 @@ delivery_frequency: str
 
 The frequency with which AWS Config delivers configuration snapshots.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#delivery_frequency ConfigDeliveryChannel#delivery_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_delivery_channel#delivery_frequency | ConfigDeliveryChannel#delivery_frequency}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConfigDeliveryChannelConfigSnapshotDeliveryPropertiesOutputReference <a name="ConfigDeliveryChannelConfigSnapshotDeliveryPropertiesOutputReference" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannelConfigSnapshotDeliveryPropertiesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configDeliveryChannel.ConfigDeliveryChannelConfigSnapshotDeliveryPropertiesOutputReference.Initializer"></a>
 

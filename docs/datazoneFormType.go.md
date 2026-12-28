@@ -4,7 +4,9 @@
 
 ### DatazoneFormType <a name="DatazoneFormType" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type awscc_datazone_form_type}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type | awscc_datazone_form_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormType.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the DatazoneFormType to import
 
 The id of the existing DatazoneFormType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1079,7 +1081,7 @@ DomainIdentifier *string
 
 The ID of the Amazon DataZone domain in which this metadata form type is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#domain_identifier DatazoneFormType#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#domain_identifier | DatazoneFormType#domain_identifier}
 
 ---
 
@@ -1093,7 +1095,7 @@ Model DatazoneFormTypeModel
 
 The model of this Amazon DataZone metadata form type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#model DatazoneFormType#model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#model | DatazoneFormType#model}
 
 ---
 
@@ -1107,7 +1109,7 @@ Name *string
 
 The name of this Amazon DataZone metadata form type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#name DatazoneFormType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#name | DatazoneFormType#name}
 
 ---
 
@@ -1121,7 +1123,7 @@ OwningProjectIdentifier *string
 
 The ID of the Amazon DataZone project that owns this metadata form type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#owning_project_identifier DatazoneFormType#owning_project_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#owning_project_identifier | DatazoneFormType#owning_project_identifier}
 
 ---
 
@@ -1135,7 +1137,7 @@ Description *string
 
 The description of this Amazon DataZone metadata form type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#description DatazoneFormType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#description | DatazoneFormType#description}
 
 ---
 
@@ -1149,7 +1151,7 @@ Status *string
 
 The status of this Amazon DataZone metadata form type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#status DatazoneFormType#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#status | DatazoneFormType#status}
 
 ---
 
@@ -1169,7 +1171,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/datazone/v3/datazoneformtype
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.datazoneFormType.DatazoneFormTypeModel.property.smithy">Smithy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#smithy DatazoneFormType#smithy}. |
+| <code><a href="#@cdktn/provider-awscc.datazoneFormType.DatazoneFormTypeModel.property.smithy">Smithy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#smithy \| DatazoneFormType#smithy}. |
 
 ---
 
@@ -1181,13 +1183,15 @@ Smithy *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#smithy DatazoneFormType#smithy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_form_type#smithy | DatazoneFormType#smithy}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatazoneFormTypeModelOutputReference <a name="DatazoneFormTypeModelOutputReference" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormTypeModelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneFormType.DatazoneFormTypeModelOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccFrauddetectorLabels <a name="DataAwsccFrauddetectorLabels" id="@cdktn/provider-awscc.dataAwsccFrauddetectorLabels.DataAwsccFrauddetectorLabels"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_labels awscc_frauddetector_labels}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_labels | awscc_frauddetector_labels}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFrauddetectorLabels.DataAwsccFrauddetectorLabels.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccFrauddetectorLabe
 
 The id of the existing DataAwsccFrauddetectorLabels that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_labels#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_labels#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### ApiportalManagedApi <a name="ApiportalManagedApi" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApi"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api awscc_apiportal_managed_api}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api | awscc_apiportal_managed_api}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApi.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the ApiportalManagedApi to imp
 
 The id of the existing ApiportalManagedApi that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -889,7 +891,7 @@ public string Hostname { get; set; }
 
 The front-door hostname of the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#hostname ApiportalManagedApi#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#hostname | ApiportalManagedApi#hostname}
 
 ---
 
@@ -903,7 +905,7 @@ public string Method { get; set; }
 
 The HTTP method of the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#method ApiportalManagedApi#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#method | ApiportalManagedApi#method}
 
 ---
 
@@ -917,7 +919,7 @@ public string Path { get; set; }
 
 The route path of the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#path ApiportalManagedApi#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#path | ApiportalManagedApi#path}
 
 ---
 
@@ -931,7 +933,7 @@ public double Port { get; set; }
 
 The port the API is served on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#port ApiportalManagedApi#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#port | ApiportalManagedApi#port}
 
 ---
 
@@ -945,7 +947,7 @@ public string ResourceArn { get; set; }
 
 ARN of the source-service resource (API Gateway stage, load balancer, or CloudFront distribution).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#resource_arn ApiportalManagedApi#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#resource_arn | ApiportalManagedApi#resource_arn}
 
 ---
 
@@ -1065,7 +1067,7 @@ public ApiportalManagedApiApiSignature ApiSignature { get; set; }
 
 Identifies a discovered API by its source resource, method, hostname, port, and path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#api_signature ApiportalManagedApi#api_signature}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#api_signature | ApiportalManagedApi#api_signature}
 
 ---
 
@@ -1079,7 +1081,7 @@ public IResolvable|ApiportalManagedApiTags[] Tags { get; set; }
 
 The tags associated with the managed API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#tags ApiportalManagedApi#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#tags | ApiportalManagedApi#tags}
 
 ---
 
@@ -1100,8 +1102,8 @@ new ApiportalManagedApiTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#key ApiportalManagedApi#key}. |
-| <code><a href="#@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#value ApiportalManagedApi#value}. |
+| <code><a href="#@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#key \| ApiportalManagedApi#key}. |
+| <code><a href="#@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#value \| ApiportalManagedApi#value}. |
 
 ---
 
@@ -1113,7 +1115,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#key ApiportalManagedApi#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#key | ApiportalManagedApi#key}.
 
 ---
 
@@ -1125,13 +1127,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#value ApiportalManagedApi#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_managed_api#value | ApiportalManagedApi#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiportalManagedApiApiSignatureOutputReference <a name="ApiportalManagedApiApiSignatureOutputReference" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiApiSignatureOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiApiSignatureOutputReference.Initializer"></a>
 
@@ -1492,6 +1496,8 @@ public IResolvable|ApiportalManagedApiApiSignature InternalValue { get; }
 
 ### ApiportalManagedApiTagsList <a name="ApiportalManagedApiTagsList" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTagsList.Initializer"></a>
 
 ```csharp
@@ -1651,6 +1657,8 @@ public IResolvable|ApiportalManagedApiTags[] InternalValue { get; }
 
 
 ### ApiportalManagedApiTagsOutputReference <a name="ApiportalManagedApiTagsOutputReference" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalManagedApi.ApiportalManagedApiTagsOutputReference.Initializer"></a>
 

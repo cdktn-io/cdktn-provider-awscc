@@ -4,7 +4,9 @@
 
 ### KendraQuerySuggestionsBlockList <a name="KendraQuerySuggestionsBlockList" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list awscc_kendra_query_suggestions_block_list}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list | awscc_kendra_query_suggestions_block_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockList.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the KendraQuerySuggestionsBloc
 
 The id of the existing KendraQuerySuggestionsBlockList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1048,7 +1050,7 @@ public string IndexId { get; set; }
 
 The identifier of the index for the block list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#index_id KendraQuerySuggestionsBlockList#index_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#index_id | KendraQuerySuggestionsBlockList#index_id}
 
 ---
 
@@ -1062,7 +1064,7 @@ public string Name { get; set; }
 
 The name of the block list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#name KendraQuerySuggestionsBlockList#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#name | KendraQuerySuggestionsBlockList#name}
 
 ---
 
@@ -1076,7 +1078,7 @@ public string RoleArn { get; set; }
 
 The Amazon Resource Name (ARN) of an IAM role with permission to access the S3 bucket that contains the block list text file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#role_arn KendraQuerySuggestionsBlockList#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#role_arn | KendraQuerySuggestionsBlockList#role_arn}
 
 ---
 
@@ -1090,7 +1092,7 @@ public KendraQuerySuggestionsBlockListSourceS3Path SourceS3Path { get; set; }
 
 Information required to find a specific file in an Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#source_s3_path KendraQuerySuggestionsBlockList#source_s3_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#source_s3_path | KendraQuerySuggestionsBlockList#source_s3_path}
 
 ---
 
@@ -1104,7 +1106,7 @@ public string Description { get; set; }
 
 A description for the block list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#description KendraQuerySuggestionsBlockList#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#description | KendraQuerySuggestionsBlockList#description}
 
 ---
 
@@ -1118,7 +1120,7 @@ public IResolvable|KendraQuerySuggestionsBlockListTags[] Tags { get; set; }
 
 A list of key-value pairs that identify or categorize the block list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#tags KendraQuerySuggestionsBlockList#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#tags | KendraQuerySuggestionsBlockList#tags}
 
 ---
 
@@ -1154,7 +1156,7 @@ public string Bucket { get; set; }
 
 The name of the S3 bucket that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#bucket KendraQuerySuggestionsBlockList#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#bucket | KendraQuerySuggestionsBlockList#bucket}
 
 ---
 
@@ -1168,7 +1170,7 @@ public string Key { get; set; }
 
 The name of the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#key KendraQuerySuggestionsBlockList#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#key | KendraQuerySuggestionsBlockList#key}
 
 ---
 
@@ -1204,7 +1206,7 @@ public string Key { get; set; }
 
 The key for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#key KendraQuerySuggestionsBlockList#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#key | KendraQuerySuggestionsBlockList#key}
 
 ---
 
@@ -1218,13 +1220,15 @@ public string Value { get; set; }
 
 The value associated with the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#value KendraQuerySuggestionsBlockList#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_query_suggestions_block_list#value | KendraQuerySuggestionsBlockList#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KendraQuerySuggestionsBlockListSourceS3PathOutputReference <a name="KendraQuerySuggestionsBlockListSourceS3PathOutputReference" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockListSourceS3PathOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockListSourceS3PathOutputReference.Initializer"></a>
 
@@ -1519,6 +1523,8 @@ public IResolvable|KendraQuerySuggestionsBlockListSourceS3Path InternalValue { g
 
 ### KendraQuerySuggestionsBlockListTagsList <a name="KendraQuerySuggestionsBlockListTagsList" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockListTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockListTagsList.Initializer"></a>
 
 ```csharp
@@ -1678,6 +1684,8 @@ public IResolvable|KendraQuerySuggestionsBlockListTags[] InternalValue { get; }
 
 
 ### KendraQuerySuggestionsBlockListTagsOutputReference <a name="KendraQuerySuggestionsBlockListTagsOutputReference" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockListTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraQuerySuggestionsBlockList.KendraQuerySuggestionsBlockListTagsOutputReference.Initializer"></a>
 

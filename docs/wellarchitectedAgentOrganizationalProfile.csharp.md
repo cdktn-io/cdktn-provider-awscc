@@ -4,7 +4,9 @@
 
 ### WellarchitectedAgentOrganizationalProfile <a name="WellarchitectedAgentOrganizationalProfile" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile awscc_wellarchitected_agent_organizational_profile}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile | awscc_wellarchitected_agent_organizational_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the WellarchitectedAgentOrgani
 
 The id of the existing WellarchitectedAgentOrganizationalProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1113,7 +1115,7 @@ public string Name { get; set; }
 
 The name of the organizational profile. Unique within the account and used as the last component of the ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#name WellarchitectedAgentOrganizationalProfile#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#name | WellarchitectedAgentOrganizationalProfile#name}
 
 ---
 
@@ -1127,7 +1129,7 @@ public string[] Pillars { get; set; }
 
 The list of Well-Architected pillars to focus on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#pillars WellarchitectedAgentOrganizationalProfile#pillars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#pillars | WellarchitectedAgentOrganizationalProfile#pillars}
 
 ---
 
@@ -1141,7 +1143,7 @@ public string BusinessOverview { get; set; }
 
 A business overview for the organizational profile used to improve recommendation quality.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#business_overview WellarchitectedAgentOrganizationalProfile#business_overview}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#business_overview | WellarchitectedAgentOrganizationalProfile#business_overview}
 
 ---
 
@@ -1157,7 +1159,7 @@ Whether deletion protection is enabled for the organizational profile.
 
 When enabled, the profile cannot be deleted until deletion protection is disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#deletion_protection WellarchitectedAgentOrganizationalProfile#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#deletion_protection | WellarchitectedAgentOrganizationalProfile#deletion_protection}
 
 ---
 
@@ -1171,7 +1173,7 @@ public string Description { get; set; }
 
 A description of the organizational profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#description WellarchitectedAgentOrganizationalProfile#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#description | WellarchitectedAgentOrganizationalProfile#description}
 
 ---
 
@@ -1185,7 +1187,7 @@ public string DisplayName { get; set; }
 
 The human-readable display name of the organizational profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#display_name WellarchitectedAgentOrganizationalProfile#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#display_name | WellarchitectedAgentOrganizationalProfile#display_name}
 
 ---
 
@@ -1199,7 +1201,7 @@ public IResolvable|WellarchitectedAgentOrganizationalProfileTags[] Tags { get; s
 
 Key-value pairs to associate with the Agent Organizational Profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#tags WellarchitectedAgentOrganizationalProfile#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#tags | WellarchitectedAgentOrganizationalProfile#tags}
 
 ---
 
@@ -1235,7 +1237,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#key WellarchitectedAgentOrganizationalProfile#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#key | WellarchitectedAgentOrganizationalProfile#key}
 
 ---
 
@@ -1249,13 +1251,15 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#value WellarchitectedAgentOrganizationalProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#value | WellarchitectedAgentOrganizationalProfile#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WellarchitectedAgentOrganizationalProfileTagsList <a name="WellarchitectedAgentOrganizationalProfileTagsList" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfileTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfileTagsList.Initializer"></a>
 
@@ -1416,6 +1420,8 @@ public IResolvable|WellarchitectedAgentOrganizationalProfileTags[] InternalValue
 
 
 ### WellarchitectedAgentOrganizationalProfileTagsOutputReference <a name="WellarchitectedAgentOrganizationalProfileTagsOutputReference" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfileTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfileTagsOutputReference.Initializer"></a>
 

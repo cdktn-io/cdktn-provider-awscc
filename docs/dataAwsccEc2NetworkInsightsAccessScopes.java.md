@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2NetworkInsightsAccessScopes <a name="DataAwsccEc2NetworkInsightsAccessScopes" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopes.DataAwsccEc2NetworkInsightsAccessScopes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_insights_access_scopes awscc_ec2_network_insights_access_scopes}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_insights_access_scopes | awscc_ec2_network_insights_access_scopes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInsightsAccessScopes.DataAwsccEc2NetworkInsightsAccessScopes.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccEc2NetworkInsight
 
 The id of the existing DataAwsccEc2NetworkInsightsAccessScopes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_insights_access_scopes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_insights_access_scopes#import | import section} in the documentation of this resource for the id to use
 
 ---
 

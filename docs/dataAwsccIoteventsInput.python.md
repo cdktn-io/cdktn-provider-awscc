@@ -4,7 +4,9 @@
 
 ### DataAwsccIoteventsInput <a name="DataAwsccIoteventsInput" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInput"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input awscc_iotevents_input}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input | awscc_iotevents_input}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInput.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input#id DataAwsccIoteventsInput#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input#id | DataAwsccIoteventsInput#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccIoteventsInput to
 
 The id of the existing DataAwsccIoteventsInput that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input#id DataAwsccIoteventsInput#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotevents_input#id | DataAwsccIoteventsInput#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -927,6 +929,8 @@ dataAwsccIoteventsInput.DataAwsccIoteventsInputTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccIoteventsInputInputDefinitionAttributesList <a name="DataAwsccIoteventsInputInputDefinitionAttributesList" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionAttributesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionAttributesList.Initializer"></a>
 
@@ -1086,6 +1090,8 @@ fqn: str
 
 
 ### DataAwsccIoteventsInputInputDefinitionAttributesOutputReference <a name="DataAwsccIoteventsInputInputDefinitionAttributesOutputReference" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionAttributesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionAttributesOutputReference.Initializer"></a>
 
@@ -1392,6 +1398,8 @@ internal_value: DataAwsccIoteventsInputInputDefinitionAttributes
 
 ### DataAwsccIoteventsInputInputDefinitionOutputReference <a name="DataAwsccIoteventsInputInputDefinitionOutputReference" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputInputDefinitionOutputReference.Initializer"></a>
 
 ```python
@@ -1677,6 +1685,8 @@ internal_value: DataAwsccIoteventsInputInputDefinition
 
 ### DataAwsccIoteventsInputTagsList <a name="DataAwsccIoteventsInputTagsList" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputTagsList.Initializer"></a>
 
 ```python
@@ -1835,6 +1845,8 @@ fqn: str
 
 
 ### DataAwsccIoteventsInputTagsOutputReference <a name="DataAwsccIoteventsInputTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIoteventsInput.DataAwsccIoteventsInputTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### KendraFeaturedResultsSet <a name="KendraFeaturedResultsSet" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set awscc_kendra_featured_results_set}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set | awscc_kendra_featured_results_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSet.Initializer"></a>
 
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 A name for the set of featured results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_results_set_name KendraFeaturedResultsSet#featured_results_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_results_set_name | KendraFeaturedResultsSet#featured_results_set_name}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier of the index that you want to use for featuring results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#index_id KendraFeaturedResultsSet#index_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#index_id | KendraFeaturedResultsSet#index_id}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description for the set of featured results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#description KendraFeaturedResultsSet#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#description | KendraFeaturedResultsSet#description}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of document IDs for the documents you want to feature at the top of the search results page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_documents KendraFeaturedResultsSet#featured_documents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_documents | KendraFeaturedResultsSet#featured_documents}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of queries for featuring results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#query_texts KendraFeaturedResultsSet#query_texts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#query_texts | KendraFeaturedResultsSet#query_texts}
 
 ---
 
@@ -170,7 +172,7 @@ The current status of the set of featured results.
 
 When the value is ACTIVE, featured results are ready for use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#status KendraFeaturedResultsSet#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#status | KendraFeaturedResultsSet#status}
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of key-value pairs that identify or categorize the featured results set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#tags KendraFeaturedResultsSet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#tags | KendraFeaturedResultsSet#tags}
 
 ---
 
@@ -781,7 +783,7 @@ The construct id used in the generated config for the KendraFeaturedResultsSet t
 
 The id of the existing KendraFeaturedResultsSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1289,7 +1291,7 @@ featured_results_set_name: str
 
 A name for the set of featured results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_results_set_name KendraFeaturedResultsSet#featured_results_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_results_set_name | KendraFeaturedResultsSet#featured_results_set_name}
 
 ---
 
@@ -1303,7 +1305,7 @@ index_id: str
 
 The identifier of the index that you want to use for featuring results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#index_id KendraFeaturedResultsSet#index_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#index_id | KendraFeaturedResultsSet#index_id}
 
 ---
 
@@ -1317,7 +1319,7 @@ description: str
 
 A description for the set of featured results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#description KendraFeaturedResultsSet#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#description | KendraFeaturedResultsSet#description}
 
 ---
 
@@ -1331,7 +1333,7 @@ featured_documents: IResolvable | typing.List[KendraFeaturedResultsSetFeaturedDo
 
 A list of document IDs for the documents you want to feature at the top of the search results page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_documents KendraFeaturedResultsSet#featured_documents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#featured_documents | KendraFeaturedResultsSet#featured_documents}
 
 ---
 
@@ -1345,7 +1347,7 @@ query_texts: typing.List[str]
 
 A list of queries for featuring results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#query_texts KendraFeaturedResultsSet#query_texts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#query_texts | KendraFeaturedResultsSet#query_texts}
 
 ---
 
@@ -1361,7 +1363,7 @@ The current status of the set of featured results.
 
 When the value is ACTIVE, featured results are ready for use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#status KendraFeaturedResultsSet#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#status | KendraFeaturedResultsSet#status}
 
 ---
 
@@ -1375,7 +1377,7 @@ tags: IResolvable | typing.List[KendraFeaturedResultsSetTags]
 
 A list of key-value pairs that identify or categorize the featured results set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#tags KendraFeaturedResultsSet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#tags | KendraFeaturedResultsSet#tags}
 
 ---
 
@@ -1409,7 +1411,7 @@ id: str
 
 The identifier of the document to feature in the search results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#id KendraFeaturedResultsSet#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#id | KendraFeaturedResultsSet#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1448,7 +1450,7 @@ key: str
 
 The key for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#key KendraFeaturedResultsSet#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#key | KendraFeaturedResultsSet#key}
 
 ---
 
@@ -1462,13 +1464,15 @@ value: str
 
 The value associated with the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#value KendraFeaturedResultsSet#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_featured_results_set#value | KendraFeaturedResultsSet#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KendraFeaturedResultsSetFeaturedDocumentsList <a name="KendraFeaturedResultsSetFeaturedDocumentsList" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetFeaturedDocumentsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetFeaturedDocumentsList.Initializer"></a>
 
@@ -1639,6 +1643,8 @@ internal_value: IResolvable | typing.List[KendraFeaturedResultsSetFeaturedDocume
 
 
 ### KendraFeaturedResultsSetFeaturedDocumentsOutputReference <a name="KendraFeaturedResultsSetFeaturedDocumentsOutputReference" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetFeaturedDocumentsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetFeaturedDocumentsOutputReference.Initializer"></a>
 
@@ -1963,6 +1969,8 @@ internal_value: IResolvable | KendraFeaturedResultsSetFeaturedDocuments
 
 ### KendraFeaturedResultsSetTagsList <a name="KendraFeaturedResultsSetTagsList" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetTagsList.Initializer"></a>
 
 ```python
@@ -2132,6 +2140,8 @@ internal_value: IResolvable | typing.List[KendraFeaturedResultsSetTags]
 
 
 ### KendraFeaturedResultsSetTagsOutputReference <a name="KendraFeaturedResultsSetTagsOutputReference" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraFeaturedResultsSet.KendraFeaturedResultsSetTagsOutputReference.Initializer"></a>
 

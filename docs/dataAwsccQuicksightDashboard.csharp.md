@@ -4,7 +4,9 @@
 
 ### DataAwsccQuicksightDashboard <a name="DataAwsccQuicksightDashboard" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboard"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_dashboard awscc_quicksight_dashboard}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_dashboard | awscc_quicksight_dashboard}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboard.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccQuicksightDashboa
 
 The id of the existing DataAwsccQuicksightDashboard that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_dashboard#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_dashboard#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -896,7 +898,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_dashboard#id DataAwsccQuicksightDashboard#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_dashboard#id | DataAwsccQuicksightDashboard#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1127,6 +1129,8 @@ new DataAwsccQuicksightDashboardVersionSheets {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference <a name="DataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference.Initializer"></a>
 
@@ -1387,6 +1391,8 @@ public DataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOption Inte
 
 
 ### DataAwsccQuicksightDashboardDashboardPublishOptionsOutputReference <a name="DataAwsccQuicksightDashboardDashboardPublishOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardDashboardPublishOptionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardDashboardPublishOptionsOutputReference.Initializer"></a>
 
@@ -1670,6 +1676,8 @@ public DataAwsccQuicksightDashboardDashboardPublishOptions InternalValue { get; 
 
 ### DataAwsccQuicksightDashboardDashboardPublishOptionsSheetControlsOptionOutputReference <a name="DataAwsccQuicksightDashboardDashboardPublishOptionsSheetControlsOptionOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardDashboardPublishOptionsSheetControlsOptionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardDashboardPublishOptionsSheetControlsOptionOutputReference.Initializer"></a>
 
 ```csharp
@@ -1930,6 +1938,8 @@ public DataAwsccQuicksightDashboardDashboardPublishOptionsSheetControlsOption In
 
 ### DataAwsccQuicksightDashboardParametersDecimalParametersList <a name="DataAwsccQuicksightDashboardParametersDecimalParametersList" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersDecimalParametersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersDecimalParametersList.Initializer"></a>
 
 ```csharp
@@ -2078,6 +2088,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightDashboardParametersDecimalParametersOutputReference <a name="DataAwsccQuicksightDashboardParametersDecimalParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersDecimalParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersDecimalParametersOutputReference.Initializer"></a>
 
@@ -2367,6 +2379,8 @@ public DataAwsccQuicksightDashboardParametersDecimalParameters InternalValue { g
 
 
 ### DataAwsccQuicksightDashboardParametersOutputReference <a name="DataAwsccQuicksightDashboardParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersOutputReference.Initializer"></a>
 
@@ -2661,6 +2675,8 @@ public DataAwsccQuicksightDashboardParameters InternalValue { get; }
 
 ### DataAwsccQuicksightDashboardParametersStringParametersList <a name="DataAwsccQuicksightDashboardParametersStringParametersList" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersStringParametersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersStringParametersList.Initializer"></a>
 
 ```csharp
@@ -2809,6 +2825,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightDashboardParametersStringParametersOutputReference <a name="DataAwsccQuicksightDashboardParametersStringParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersStringParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardParametersStringParametersOutputReference.Initializer"></a>
 
@@ -3099,6 +3117,8 @@ public DataAwsccQuicksightDashboardParametersStringParameters InternalValue { ge
 
 ### DataAwsccQuicksightDashboardPermissionsList <a name="DataAwsccQuicksightDashboardPermissionsList" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardPermissionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardPermissionsList.Initializer"></a>
 
 ```csharp
@@ -3247,6 +3267,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightDashboardPermissionsOutputReference <a name="DataAwsccQuicksightDashboardPermissionsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardPermissionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardPermissionsOutputReference.Initializer"></a>
 
@@ -3537,6 +3559,8 @@ public DataAwsccQuicksightDashboardPermissions InternalValue { get; }
 
 ### DataAwsccQuicksightDashboardSourceEntityOutputReference <a name="DataAwsccQuicksightDashboardSourceEntityOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntityOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntityOutputReference.Initializer"></a>
 
 ```csharp
@@ -3797,6 +3821,8 @@ public DataAwsccQuicksightDashboardSourceEntity InternalValue { get; }
 
 ### DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesList <a name="DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesList" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesList.Initializer"></a>
 
 ```csharp
@@ -3945,6 +3971,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesOutputReference <a name="DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferencesOutputReference.Initializer"></a>
 
@@ -4235,6 +4263,8 @@ public DataAwsccQuicksightDashboardSourceEntitySourceTemplateDataSetReferences I
 
 ### DataAwsccQuicksightDashboardSourceEntitySourceTemplateOutputReference <a name="DataAwsccQuicksightDashboardSourceEntitySourceTemplateOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntitySourceTemplateOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardSourceEntitySourceTemplateOutputReference.Initializer"></a>
 
 ```csharp
@@ -4506,6 +4536,8 @@ public DataAwsccQuicksightDashboardSourceEntitySourceTemplate InternalValue { ge
 
 ### DataAwsccQuicksightDashboardTagsList <a name="DataAwsccQuicksightDashboardTagsList" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardTagsList.Initializer"></a>
 
 ```csharp
@@ -4654,6 +4686,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightDashboardTagsOutputReference <a name="DataAwsccQuicksightDashboardTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardTagsOutputReference.Initializer"></a>
 
@@ -4944,6 +4978,8 @@ public DataAwsccQuicksightDashboardTags InternalValue { get; }
 
 ### DataAwsccQuicksightDashboardVersionErrorsList <a name="DataAwsccQuicksightDashboardVersionErrorsList" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionErrorsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionErrorsList.Initializer"></a>
 
 ```csharp
@@ -5092,6 +5128,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightDashboardVersionErrorsOutputReference <a name="DataAwsccQuicksightDashboardVersionErrorsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionErrorsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionErrorsOutputReference.Initializer"></a>
 
@@ -5381,6 +5419,8 @@ public DataAwsccQuicksightDashboardVersionErrors InternalValue { get; }
 
 
 ### DataAwsccQuicksightDashboardVersionOutputReference <a name="DataAwsccQuicksightDashboardVersionOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionOutputReference.Initializer"></a>
 
@@ -5741,6 +5781,8 @@ public DataAwsccQuicksightDashboardVersion InternalValue { get; }
 
 ### DataAwsccQuicksightDashboardVersionSheetsList <a name="DataAwsccQuicksightDashboardVersionSheetsList" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionSheetsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionSheetsList.Initializer"></a>
 
 ```csharp
@@ -5889,6 +5931,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightDashboardVersionSheetsOutputReference <a name="DataAwsccQuicksightDashboardVersionSheetsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionSheetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightDashboard.DataAwsccQuicksightDashboardVersionSheetsOutputReference.Initializer"></a>
 

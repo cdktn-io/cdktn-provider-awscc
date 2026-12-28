@@ -4,7 +4,9 @@
 
 ### DataAwsccApiportalProductSharingPolicy <a name="DataAwsccApiportalProductSharingPolicy" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy awscc_apiportal_product_sharing_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy | awscc_apiportal_product_sharing_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicy.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy#id DataAwsccApiportalProductSharingPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy#id | DataAwsccApiportalProductSharingPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccApiportalProductS
 
 The id of the existing DataAwsccApiportalProductSharingPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -873,7 +875,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy#id DataAwsccApiportalProductSharingPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policy#id | DataAwsccApiportalProductSharingPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -894,6 +896,8 @@ dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTag
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccApiportalProductSharingPolicyTagsList <a name="DataAwsccApiportalProductSharingPolicyTagsList" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTagsList.Initializer"></a>
 
@@ -1053,6 +1057,8 @@ fqn: str
 
 
 ### DataAwsccApiportalProductSharingPolicyTagsOutputReference <a name="DataAwsccApiportalProductSharingPolicyTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicy.DataAwsccApiportalProductSharingPolicyTagsOutputReference.Initializer"></a>
 

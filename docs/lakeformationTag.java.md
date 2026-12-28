@@ -4,7 +4,9 @@
 
 ### LakeformationTag <a name="LakeformationTag" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTag"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag awscc_lakeformation_tag}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag | awscc_lakeformation_tag}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lakeformationTag.LakeformationTag.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The key-name for the LF-tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_key LakeformationTag#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_key | LakeformationTag#tag_key}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of possible values an attribute can take.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_values LakeformationTag#tag_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_values | LakeformationTag#tag_values}
 
 ---
 
@@ -130,7 +132,7 @@ The identifier for the Data Catalog.
 
 By default, the account ID. The Data Catalog is the persistent metadata store. It contains database definitions, table definitions, and other control information to manage your Lake Formation environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#catalog_id LakeformationTag#catalog_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#catalog_id | LakeformationTag#catalog_id}
 
 ---
 
@@ -621,7 +623,7 @@ The construct id used in the generated config for the LakeformationTag to import
 
 The id of the existing LakeformationTag that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1011,7 +1013,7 @@ public java.lang.String getTagKey();
 
 The key-name for the LF-tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_key LakeformationTag#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_key | LakeformationTag#tag_key}
 
 ---
 
@@ -1025,7 +1027,7 @@ public java.util.List<java.lang.String> getTagValues();
 
 A list of possible values an attribute can take.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_values LakeformationTag#tag_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#tag_values | LakeformationTag#tag_values}
 
 ---
 
@@ -1041,7 +1043,7 @@ The identifier for the Data Catalog.
 
 By default, the account ID. The Data Catalog is the persistent metadata store. It contains database definitions, table definitions, and other control information to manage your Lake Formation environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#catalog_id LakeformationTag#catalog_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lakeformation_tag#catalog_id | LakeformationTag#catalog_id}
 
 ---
 

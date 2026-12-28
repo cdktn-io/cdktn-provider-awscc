@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2IPv4Pool <a name="DataAwsccEc2IPv4Pool" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4Pool"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_i_pv_4_pool awscc_ec2_i_pv_4_pool}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_i_pv_4_pool | awscc_ec2_i_pv_4_pool}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4Pool.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2IPv4Pool to im
 
 The id of the existing DataAwsccEc2IPv4Pool that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_i_pv_4_pool#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_i_pv_4_pool#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -799,7 +801,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_i_pv_4_pool#id DataAwsccEc2IPv4Pool#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_i_pv_4_pool#id | DataAwsccEc2IPv4Pool#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -820,6 +822,8 @@ const dataAwsccEc2IPv4PoolTags: dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTags = 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEc2IPv4PoolTagsList <a name="DataAwsccEc2IPv4PoolTagsList" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTagsList.Initializer"></a>
 
@@ -969,6 +973,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccEc2IPv4PoolTagsOutputReference <a name="DataAwsccEc2IPv4PoolTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IPv4Pool.DataAwsccEc2IPv4PoolTagsOutputReference.Initializer"></a>
 

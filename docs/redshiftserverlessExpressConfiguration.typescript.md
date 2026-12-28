@@ -4,7 +4,9 @@
 
 ### RedshiftserverlessExpressConfiguration <a name="RedshiftserverlessExpressConfiguration" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration awscc_redshiftserverless_express_configuration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration | awscc_redshiftserverless_express_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfiguration.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the RedshiftserverlessExpressC
 
 The id of the existing RedshiftserverlessExpressConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,7 +998,7 @@ An array of parameters to set for advanced control over a database.
 
 The options are auto_mv, datestyle, enable_case_sensitive_identifier, enable_large_strings_opt_in, enable_user_activity_logging, query_group, search_path, use_fips_ssl, and the query monitoring metrics max_io_skew, max_join_row_count, max_nested_loop_join_row_count, max_query_blocks_read, max_query_execution_time, max_query_queue_time, max_query_temp_blocks_to_disk, max_return_row_count, and max_scan_row_count. Parameters you haven't set are returned with their default values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#config_parameters RedshiftserverlessExpressConfiguration#config_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#config_parameters | RedshiftserverlessExpressConfiguration#config_parameters}
 
 ---
 
@@ -1010,7 +1012,7 @@ public readonly loggingConfiguration: RedshiftserverlessExpressConfigurationLogg
 
 The logging configuration for the express configuration, including Amazon S3 Tables system-table log publishing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#logging_configuration RedshiftserverlessExpressConfiguration#logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#logging_configuration | RedshiftserverlessExpressConfiguration#logging_configuration}
 
 ---
 
@@ -1026,7 +1028,7 @@ The maximum data-warehouse capacity Amazon Redshift Serverless uses to serve que
 
 To remove a previously set maximum capacity, specify -1. Not returned when no maximum capacity is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#max_capacity RedshiftserverlessExpressConfiguration#max_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#max_capacity | RedshiftserverlessExpressConfiguration#max_capacity}
 
 ---
 
@@ -1044,8 +1046,8 @@ const redshiftserverlessExpressConfigurationConfigParameters: redshiftserverless
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParameters.property.parameterKey">parameterKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_key RedshiftserverlessExpressConfiguration#parameter_key}. |
-| <code><a href="#@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParameters.property.parameterValue">parameterValue</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_value RedshiftserverlessExpressConfiguration#parameter_value}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParameters.property.parameterKey">parameterKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_key \| RedshiftserverlessExpressConfiguration#parameter_key}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParameters.property.parameterValue">parameterValue</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_value \| RedshiftserverlessExpressConfiguration#parameter_value}. |
 
 ---
 
@@ -1057,7 +1059,7 @@ public readonly parameterKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_key RedshiftserverlessExpressConfiguration#parameter_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_key | RedshiftserverlessExpressConfiguration#parameter_key}.
 
 ---
 
@@ -1069,7 +1071,7 @@ public readonly parameterValue: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_value RedshiftserverlessExpressConfiguration#parameter_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#parameter_value | RedshiftserverlessExpressConfiguration#parameter_value}.
 
 ---
 
@@ -1117,7 +1119,7 @@ public readonly logDestinationType: string;
 
 The destination type for log publishing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#log_destination_type RedshiftserverlessExpressConfiguration#log_destination_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#log_destination_type | RedshiftserverlessExpressConfiguration#log_destination_type}
 
 ---
 
@@ -1131,7 +1133,7 @@ public readonly logExports: string[];
 
 The types of logs exported to Amazon CloudWatch for the workgroup. An empty list means no logs are exported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#log_exports RedshiftserverlessExpressConfiguration#log_exports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#log_exports | RedshiftserverlessExpressConfiguration#log_exports}
 
 ---
 
@@ -1145,7 +1147,7 @@ public readonly s3TableAction: string;
 
 Whether to enable or disable S3 Tables log publishing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_action RedshiftserverlessExpressConfiguration#s3_table_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_action | RedshiftserverlessExpressConfiguration#s3_table_action}
 
 ---
 
@@ -1159,7 +1161,7 @@ public readonly s3TableGranularity: string;
 
 The scope for S3 Tables publishing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_granularity RedshiftserverlessExpressConfiguration#s3_table_granularity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_granularity | RedshiftserverlessExpressConfiguration#s3_table_granularity}
 
 ---
 
@@ -1173,7 +1175,7 @@ public readonly s3TableKmsKeyId: string;
 
 The KMS key used to encrypt the published S3 Tables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_kms_key_id RedshiftserverlessExpressConfiguration#s3_table_kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_kms_key_id | RedshiftserverlessExpressConfiguration#s3_table_kms_key_id}
 
 ---
 
@@ -1187,7 +1189,7 @@ public readonly s3TableNames: string[];
 
 The system tables (or "all") to publish to S3 Tables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_names RedshiftserverlessExpressConfiguration#s3_table_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshiftserverless_express_configuration#s3_table_names | RedshiftserverlessExpressConfiguration#s3_table_names}
 
 ---
 
@@ -1205,6 +1207,8 @@ const redshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishSt
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RedshiftserverlessExpressConfigurationConfigParametersList <a name="RedshiftserverlessExpressConfigurationConfigParametersList" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParametersList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParametersList.Initializer"></a>
 
@@ -1365,6 +1369,8 @@ public readonly internalValue: IResolvable | RedshiftserverlessExpressConfigurat
 
 
 ### RedshiftserverlessExpressConfigurationConfigParametersOutputReference <a name="RedshiftserverlessExpressConfigurationConfigParametersOutputReference" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationConfigParametersOutputReference.Initializer"></a>
 
@@ -1691,6 +1697,8 @@ public readonly internalValue: IResolvable | RedshiftserverlessExpressConfigurat
 
 ### RedshiftserverlessExpressConfigurationEndpointOutputReference <a name="RedshiftserverlessExpressConfigurationEndpointOutputReference" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationEndpointOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationEndpointOutputReference.Initializer"></a>
 
 ```typescript
@@ -1961,6 +1969,8 @@ public readonly internalValue: RedshiftserverlessExpressConfigurationEndpoint;
 
 
 ### RedshiftserverlessExpressConfigurationLoggingConfigurationOutputReference <a name="RedshiftserverlessExpressConfigurationLoggingConfigurationOutputReference" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationLoggingConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationLoggingConfigurationOutputReference.Initializer"></a>
 
@@ -2395,6 +2405,8 @@ public readonly internalValue: IResolvable | RedshiftserverlessExpressConfigurat
 
 
 ### RedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatusOutputReference <a name="RedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatusOutputReference" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatusOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftserverlessExpressConfiguration.RedshiftserverlessExpressConfigurationLoggingConfigurationS3TablePublishStatusOutputReference.Initializer"></a>
 

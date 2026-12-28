@@ -4,7 +4,9 @@
 
 ### ScnDataset <a name="ScnDataset" id="@cdktn/provider-awscc.scnDataset.ScnDataset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset awscc_scn_dataset}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset | awscc_scn_dataset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDataset.Initializer"></a>
 
@@ -591,7 +593,7 @@ The construct id used in the generated config for the ScnDataset to import.
 
 The id of the existing ScnDataset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1095,7 +1097,7 @@ public readonly instanceId: string;
 
 The Amazon Web Services Supply Chain instance identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#instance_id ScnDataset#instance_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#instance_id | ScnDataset#instance_id}
 
 ---
 
@@ -1109,7 +1111,7 @@ public readonly name: string;
 
 The name of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name ScnDataset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name | ScnDataset#name}
 
 ---
 
@@ -1123,7 +1125,7 @@ public readonly namespace: string;
 
 The namespace of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#namespace ScnDataset#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#namespace | ScnDataset#namespace}
 
 ---
 
@@ -1137,7 +1139,7 @@ public readonly description: string;
 
 The description of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#description ScnDataset#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#description | ScnDataset#description}
 
 ---
 
@@ -1151,7 +1153,7 @@ public readonly partitionSpec: ScnDatasetPartitionSpec;
 
 The partition specification of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#partition_spec ScnDataset#partition_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#partition_spec | ScnDataset#partition_spec}
 
 ---
 
@@ -1165,7 +1167,7 @@ public readonly schema: ScnDatasetSchema;
 
 The schema of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#schema ScnDataset#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#schema | ScnDataset#schema}
 
 ---
 
@@ -1179,7 +1181,7 @@ public readonly tags: IResolvable | ScnDatasetTags[];
 
 The tags for the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#tags ScnDataset#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#tags | ScnDataset#tags}
 
 ---
 
@@ -1211,7 +1213,7 @@ public readonly fields: IResolvable | ScnDatasetPartitionSpecFields[];
 
 The partition fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#fields ScnDataset#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#fields | ScnDataset#fields}
 
 ---
 
@@ -1244,7 +1246,7 @@ public readonly name: string;
 
 The name of the partition field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name ScnDataset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name | ScnDataset#name}
 
 ---
 
@@ -1258,7 +1260,7 @@ public readonly transform: ScnDatasetPartitionSpecFieldsTransform;
 
 The transformation of the partition field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#transform ScnDataset#transform}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#transform | ScnDataset#transform}
 
 ---
 
@@ -1290,7 +1292,7 @@ public readonly type: string;
 
 The type of partitioning transformation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#type ScnDataset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#type | ScnDataset#type}
 
 ---
 
@@ -1324,7 +1326,7 @@ public readonly fields: IResolvable | ScnDatasetSchemaFields[];
 
 The list of field details of the dataset schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#fields ScnDataset#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#fields | ScnDataset#fields}
 
 ---
 
@@ -1338,7 +1340,7 @@ public readonly name: string;
 
 The name of the dataset schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name ScnDataset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name | ScnDataset#name}
 
 ---
 
@@ -1352,7 +1354,7 @@ public readonly primaryKeys: IResolvable | ScnDatasetSchemaPrimaryKeys[];
 
 The list of primary key fields for the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#primary_keys ScnDataset#primary_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#primary_keys | ScnDataset#primary_keys}
 
 ---
 
@@ -1386,7 +1388,7 @@ public readonly isRequired: boolean | IResolvable;
 
 Indicate if the field is required or not.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#is_required ScnDataset#is_required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#is_required | ScnDataset#is_required}
 
 ---
 
@@ -1400,7 +1402,7 @@ public readonly name: string;
 
 The dataset field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name ScnDataset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name | ScnDataset#name}
 
 ---
 
@@ -1414,7 +1416,7 @@ public readonly type: string;
 
 The dataset field type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#type ScnDataset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#type | ScnDataset#type}
 
 ---
 
@@ -1446,7 +1448,7 @@ public readonly name: string;
 
 The name of the primary key field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name ScnDataset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#name | ScnDataset#name}
 
 ---
 
@@ -1479,7 +1481,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#key ScnDataset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#key | ScnDataset#key}
 
 ---
 
@@ -1493,13 +1495,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#value ScnDataset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/scn_dataset#value | ScnDataset#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ScnDatasetPartitionSpecFieldsList <a name="ScnDatasetPartitionSpecFieldsList" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsList.Initializer"></a>
 
@@ -1660,6 +1664,8 @@ public readonly internalValue: IResolvable | ScnDatasetPartitionSpecFields[];
 
 
 ### ScnDatasetPartitionSpecFieldsOutputReference <a name="ScnDatasetPartitionSpecFieldsOutputReference" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsOutputReference.Initializer"></a>
 
@@ -1999,6 +2005,8 @@ public readonly internalValue: IResolvable | ScnDatasetPartitionSpecFields;
 
 ### ScnDatasetPartitionSpecFieldsTransformOutputReference <a name="ScnDatasetPartitionSpecFieldsTransformOutputReference" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsTransformOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecFieldsTransformOutputReference.Initializer"></a>
 
 ```typescript
@@ -2276,6 +2284,8 @@ public readonly internalValue: IResolvable | ScnDatasetPartitionSpecFieldsTransf
 
 
 ### ScnDatasetPartitionSpecOutputReference <a name="ScnDatasetPartitionSpecOutputReference" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetPartitionSpecOutputReference.Initializer"></a>
 
@@ -2568,6 +2578,8 @@ public readonly internalValue: IResolvable | ScnDatasetPartitionSpec;
 
 ### ScnDatasetSchemaFieldsList <a name="ScnDatasetSchemaFieldsList" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaFieldsList.Initializer"></a>
 
 ```typescript
@@ -2727,6 +2739,8 @@ public readonly internalValue: IResolvable | ScnDatasetSchemaFields[];
 
 
 ### ScnDatasetSchemaFieldsOutputReference <a name="ScnDatasetSchemaFieldsOutputReference" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaFieldsOutputReference.Initializer"></a>
 
@@ -3081,6 +3095,8 @@ public readonly internalValue: IResolvable | ScnDatasetSchemaFields;
 
 
 ### ScnDatasetSchemaOutputReference <a name="ScnDatasetSchemaOutputReference" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaOutputReference.Initializer"></a>
 
@@ -3444,6 +3460,8 @@ public readonly internalValue: IResolvable | ScnDatasetSchema;
 
 ### ScnDatasetSchemaPrimaryKeysList <a name="ScnDatasetSchemaPrimaryKeysList" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaPrimaryKeysList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaPrimaryKeysList.Initializer"></a>
 
 ```typescript
@@ -3603,6 +3621,8 @@ public readonly internalValue: IResolvable | ScnDatasetSchemaPrimaryKeys[];
 
 
 ### ScnDatasetSchemaPrimaryKeysOutputReference <a name="ScnDatasetSchemaPrimaryKeysOutputReference" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaPrimaryKeysOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetSchemaPrimaryKeysOutputReference.Initializer"></a>
 
@@ -3900,6 +3920,8 @@ public readonly internalValue: IResolvable | ScnDatasetSchemaPrimaryKeys;
 
 ### ScnDatasetTagsList <a name="ScnDatasetTagsList" id="@cdktn/provider-awscc.scnDataset.ScnDatasetTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetTagsList.Initializer"></a>
 
 ```typescript
@@ -4059,6 +4081,8 @@ public readonly internalValue: IResolvable | ScnDatasetTags[];
 
 
 ### ScnDatasetTagsOutputReference <a name="ScnDatasetTagsOutputReference" id="@cdktn/provider-awscc.scnDataset.ScnDatasetTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.scnDataset.ScnDatasetTagsOutputReference.Initializer"></a>
 

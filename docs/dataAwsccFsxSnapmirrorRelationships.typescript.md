@@ -4,7 +4,9 @@
 
 ### DataAwsccFsxSnapmirrorRelationships <a name="DataAwsccFsxSnapmirrorRelationships" id="@cdktn/provider-awscc.dataAwsccFsxSnapmirrorRelationships.DataAwsccFsxSnapmirrorRelationships"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_snapmirror_relationships awscc_fsx_snapmirror_relationships}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_snapmirror_relationships | awscc_fsx_snapmirror_relationships}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxSnapmirrorRelationships.DataAwsccFsxSnapmirrorRelationships.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccFsxSnapmirrorRela
 
 The id of the existing DataAwsccFsxSnapmirrorRelationships that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_snapmirror_relationships#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_snapmirror_relationships#import | import section} in the documentation of this resource for the id to use
 
 ---
 

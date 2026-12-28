@@ -4,7 +4,9 @@
 
 ### DataAwsccBatchJobDefinition <a name="DataAwsccBatchJobDefinition" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_job_definition awscc_batch_job_definition}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_job_definition | awscc_batch_job_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinition.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccBatchJobDefinitio
 
 The id of the existing DataAwsccBatchJobDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_job_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_job_definition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -907,7 +909,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_job_definition#id DataAwsccBatchJobDefinition#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_job_definition#id | DataAwsccBatchJobDefinition#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2803,6 +2805,8 @@ new DataAwsccBatchJobDefinitionTimeout {
 
 ### DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructList <a name="DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructList.Initializer"></a>
 
 ```csharp
@@ -2951,6 +2955,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructOutputReference <a name="DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResourceListStructOutputReference.Initializer"></a>
 
@@ -3241,6 +3247,8 @@ public DataAwsccBatchJobDefinitionConsumableResourcePropertiesConsumableResource
 
 ### DataAwsccBatchJobDefinitionConsumableResourcePropertiesOutputReference <a name="DataAwsccBatchJobDefinitionConsumableResourcePropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionConsumableResourcePropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionConsumableResourcePropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -3501,6 +3509,8 @@ public DataAwsccBatchJobDefinitionConsumableResourceProperties InternalValue { g
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentList <a name="DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentList.Initializer"></a>
 
 ```csharp
@@ -3649,6 +3659,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesEnvironmentOutputReference.Initializer"></a>
 
@@ -3939,6 +3951,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesEnvironment InternalValue {
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesEphemeralStorageOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesEphemeralStorageOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesEphemeralStorageOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesEphemeralStorageOutputReference.Initializer"></a>
 
 ```csharp
@@ -4198,6 +4212,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesEphemeralStorage InternalVa
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesFargatePlatformConfigurationOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesFargatePlatformConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesFargatePlatformConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesFargatePlatformConfigurationOutputReference.Initializer"></a>
 
@@ -4459,6 +4475,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesFargatePlatformConfiguratio
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesList <a name="DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesList.Initializer"></a>
 
 ```csharp
@@ -4607,6 +4625,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevicesOutputReference.Initializer"></a>
 
@@ -4907,6 +4927,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersDevices Inte
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersOutputReference.Initializer"></a>
 
@@ -5223,6 +5245,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesLinuxParameters InternalVal
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsList <a name="DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsList.Initializer"></a>
 
 ```csharp
@@ -5371,6 +5395,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfsOutputReference.Initializer"></a>
 
@@ -5672,6 +5698,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesLinuxParametersTmpfs Intern
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesLogConfigurationOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesLogConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLogConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesLogConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -5954,6 +5982,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesLogConfiguration InternalVa
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesMountPointsList <a name="DataAwsccBatchJobDefinitionContainerPropertiesMountPointsList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesMountPointsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesMountPointsList.Initializer"></a>
 
 ```csharp
@@ -6102,6 +6132,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesMountPointsOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesMountPointsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesMountPointsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesMountPointsOutputReference.Initializer"></a>
 
@@ -6403,6 +6435,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesMountPoints InternalValue {
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesNetworkConfigurationOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesNetworkConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesNetworkConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -6662,6 +6696,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesNetworkConfiguration Intern
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesOutputReference.Initializer"></a>
 
@@ -7165,6 +7201,8 @@ public DataAwsccBatchJobDefinitionContainerProperties InternalValue { get; }
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesRepositoryCredentialsOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesRepositoryCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesRepositoryCredentialsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesRepositoryCredentialsOutputReference.Initializer"></a>
 
 ```csharp
@@ -7425,6 +7463,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesRepositoryCredentials Inter
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsList <a name="DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsList.Initializer"></a>
 
 ```csharp
@@ -7573,6 +7613,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirementsOutputReference.Initializer"></a>
 
@@ -7863,6 +7905,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesResourceRequirements Intern
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesRuntimePlatformOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesRuntimePlatformOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesRuntimePlatformOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesRuntimePlatformOutputReference.Initializer"></a>
 
 ```csharp
@@ -8134,6 +8178,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesRuntimePlatform InternalVal
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesSecretsList <a name="DataAwsccBatchJobDefinitionContainerPropertiesSecretsList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesSecretsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesSecretsList.Initializer"></a>
 
 ```csharp
@@ -8282,6 +8328,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesSecretsOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesSecretsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesSecretsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesSecretsOutputReference.Initializer"></a>
 
@@ -8572,6 +8620,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesSecrets InternalValue { get
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesUlimitsList <a name="DataAwsccBatchJobDefinitionContainerPropertiesUlimitsList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesUlimitsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesUlimitsList.Initializer"></a>
 
 ```csharp
@@ -8720,6 +8770,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesUlimitsOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesUlimitsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesUlimitsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesUlimitsOutputReference.Initializer"></a>
 
@@ -9021,6 +9073,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesUlimits InternalValue { get
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationAuthorizationConfigOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationAuthorizationConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationAuthorizationConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationAuthorizationConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -9291,6 +9345,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurati
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurationOutputReference.Initializer"></a>
 
@@ -9596,6 +9652,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesVolumesEfsVolumeConfigurati
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesVolumesHostOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesVolumesHostOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesHostOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesHostOutputReference.Initializer"></a>
 
 ```csharp
@@ -9856,6 +9914,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesVolumesHost InternalValue {
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesVolumesList <a name="DataAwsccBatchJobDefinitionContainerPropertiesVolumesList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesList.Initializer"></a>
 
 ```csharp
@@ -10004,6 +10064,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesVolumesOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesVolumesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesOutputReference.Initializer"></a>
 
@@ -10316,6 +10378,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesVolumes InternalValue { get
 
 ### DataAwsccBatchJobDefinitionContainerPropertiesVolumesS3FilesVolumeConfigurationOutputReference <a name="DataAwsccBatchJobDefinitionContainerPropertiesVolumesS3FilesVolumeConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesS3FilesVolumeConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionContainerPropertiesVolumesS3FilesVolumeConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -10609,6 +10673,8 @@ public DataAwsccBatchJobDefinitionContainerPropertiesVolumesS3FilesVolumeConfigu
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesOutputReference <a name="DataAwsccBatchJobDefinitionEcsPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -10869,6 +10935,8 @@ public DataAwsccBatchJobDefinitionEcsProperties InternalValue { get; }
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnList <a name="DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnList.Initializer"></a>
 
 ```csharp
@@ -11017,6 +11085,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnOutputReference <a name="DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOnOutputReference.Initializer"></a>
 
@@ -11307,6 +11377,8 @@ public DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersDependsOn
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersFirelensConfigurationOutputReference <a name="DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersFirelensConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersFirelensConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersFirelensConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -11578,6 +11650,8 @@ public DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersFirelensC
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersList <a name="DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersList.Initializer"></a>
 
 ```csharp
@@ -11726,6 +11800,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersOutputReference <a name="DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainersOutputReference.Initializer"></a>
 
@@ -12203,6 +12279,8 @@ public DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesContainers Internal
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesList <a name="DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesList.Initializer"></a>
 
 ```csharp
@@ -12351,6 +12429,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesOutputReference <a name="DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEcsPropertiesTaskPropertiesOutputReference.Initializer"></a>
 
@@ -12751,6 +12831,8 @@ public DataAwsccBatchJobDefinitionEcsPropertiesTaskProperties InternalValue { ge
 
 ### DataAwsccBatchJobDefinitionEksPropertiesOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -13011,6 +13093,8 @@ public DataAwsccBatchJobDefinitionEksProperties InternalValue { get; }
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersList <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersList.Initializer"></a>
 
 ```csharp
@@ -13159,6 +13243,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersOutputReference.Initializer"></a>
 
@@ -13526,6 +13612,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainers InternalV
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersResourcesOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersResourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersResourcesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersResourcesOutputReference.Initializer"></a>
 
 ```csharp
@@ -13797,6 +13885,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersResources 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextCapabilitiesOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -14067,6 +14157,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityCo
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityContextOutputReference.Initializer"></a>
 
@@ -14405,6 +14497,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersSecurityCo
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsList <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsList.Initializer"></a>
 
 ```csharp
@@ -14553,6 +14647,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMountsOutputReference.Initializer"></a>
 
@@ -14865,6 +14961,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesContainersVolumeMoun
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsList <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsList.Initializer"></a>
 
 ```csharp
@@ -15013,6 +15111,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecretsOutputReference.Initializer"></a>
 
@@ -15291,6 +15391,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesImagePullSecrets Int
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesMetadataOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesMetadataOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesMetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesMetadataOutputReference.Initializer"></a>
 
@@ -15573,6 +15675,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesMetadata InternalVal
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesOutputReference.Initializer"></a>
 
@@ -15933,6 +16037,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodProperties InternalValue { get
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextOutputReference.Initializer"></a>
 
 ```csharp
@@ -16237,6 +16343,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContext Inte
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextSeccompProfileOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```csharp
@@ -16507,6 +16615,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesSecurityContextSecco
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesEmptyDirOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesEmptyDirOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesEmptyDirOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesEmptyDirOutputReference.Initializer"></a>
 
@@ -16779,6 +16889,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesEmptyDir Inte
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesHostPathOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesHostPathOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesHostPathOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesHostPathOutputReference.Initializer"></a>
 
 ```csharp
@@ -17039,6 +17151,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesHostPath Inte
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesList <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesList.Initializer"></a>
 
 ```csharp
@@ -17187,6 +17301,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesOutputReference.Initializer"></a>
 
@@ -17510,6 +17626,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumes InternalValu
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesPersistentVolumeClaimOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesPersistentVolumeClaimOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesPersistentVolumeClaimOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesPersistentVolumeClaimOutputReference.Initializer"></a>
 
 ```csharp
@@ -17781,6 +17899,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesPersistentVol
 
 ### DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesSecretOutputReference <a name="DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesSecretOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesSecretOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesSecretOutputReference.Initializer"></a>
 
 ```csharp
@@ -18051,6 +18171,8 @@ public DataAwsccBatchJobDefinitionEksPropertiesPodPropertiesVolumesSecret Intern
 
 
 ### DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesContainerOutputReference <a name="DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesContainerOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesContainerOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesContainerOutputReference.Initializer"></a>
 
@@ -18543,6 +18665,8 @@ public DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesContainer Int
 
 ### DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesOutputReference <a name="DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -18803,6 +18927,8 @@ public DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsProperties
 
 ### DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesList <a name="DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesList.Initializer"></a>
 
 ```csharp
@@ -18951,6 +19077,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesOutputReference <a name="DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsPropertiesTaskPropertiesOutputReference.Initializer"></a>
 
@@ -19296,6 +19424,8 @@ public DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesEcsProperties
 
 ### DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesList <a name="DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesList.Initializer"></a>
 
 ```csharp
@@ -19444,6 +19574,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesOutputReference <a name="DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesNodeRangePropertiesOutputReference.Initializer"></a>
 
@@ -19778,6 +19910,8 @@ public DataAwsccBatchJobDefinitionNodePropertiesNodeRangeProperties InternalValu
 
 ### DataAwsccBatchJobDefinitionNodePropertiesOutputReference <a name="DataAwsccBatchJobDefinitionNodePropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionNodePropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -20060,6 +20194,8 @@ public DataAwsccBatchJobDefinitionNodeProperties InternalValue { get; }
 
 ### DataAwsccBatchJobDefinitionResourceRetentionPolicyOutputReference <a name="DataAwsccBatchJobDefinitionResourceRetentionPolicyOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionResourceRetentionPolicyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionResourceRetentionPolicyOutputReference.Initializer"></a>
 
 ```csharp
@@ -20320,6 +20456,8 @@ public DataAwsccBatchJobDefinitionResourceRetentionPolicy InternalValue { get; }
 
 ### DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitList <a name="DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitList" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitList.Initializer"></a>
 
 ```csharp
@@ -20468,6 +20606,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitOutputReference <a name="DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExitOutputReference.Initializer"></a>
 
@@ -20780,6 +20920,8 @@ public DataAwsccBatchJobDefinitionRetryStrategyEvaluateOnExit InternalValue { ge
 
 ### DataAwsccBatchJobDefinitionRetryStrategyOutputReference <a name="DataAwsccBatchJobDefinitionRetryStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionRetryStrategyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionRetryStrategyOutputReference.Initializer"></a>
 
 ```csharp
@@ -21050,6 +21192,8 @@ public DataAwsccBatchJobDefinitionRetryStrategy InternalValue { get; }
 
 
 ### DataAwsccBatchJobDefinitionTimeoutOutputReference <a name="DataAwsccBatchJobDefinitionTimeoutOutputReference" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionTimeoutOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchJobDefinition.DataAwsccBatchJobDefinitionTimeoutOutputReference.Initializer"></a>
 

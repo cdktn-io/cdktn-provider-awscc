@@ -4,7 +4,9 @@
 
 ### TranslateTerminology <a name="TranslateTerminology" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminology"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology awscc_translate_terminology}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology | awscc_translate_terminology}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminology.Initializer"></a>
 
@@ -598,7 +600,7 @@ The construct id used in the generated config for the TranslateTerminology to im
 
 The id of the existing TranslateTerminology that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1159,7 +1161,7 @@ public string Name { get; set; }
 
 The name of the custom terminology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#name TranslateTerminology#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#name | TranslateTerminology#name}
 
 ---
 
@@ -1173,7 +1175,7 @@ public string Description { get; set; }
 
 The description of the custom terminology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#description TranslateTerminology#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#description | TranslateTerminology#description}
 
 ---
 
@@ -1187,7 +1189,7 @@ public TranslateTerminologyEncryptionKey EncryptionKey { get; set; }
 
 The encryption key for the custom terminology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#encryption_key TranslateTerminology#encryption_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#encryption_key | TranslateTerminology#encryption_key}
 
 ---
 
@@ -1201,7 +1203,7 @@ public string MergeStrategy { get; set; }
 
 The merge strategy for the custom terminology. Currently only OVERWRITE is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#merge_strategy TranslateTerminology#merge_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#merge_strategy | TranslateTerminology#merge_strategy}
 
 ---
 
@@ -1215,7 +1217,7 @@ public IResolvable|TranslateTerminologyTags[] Tags { get; set; }
 
 Tags associated with the terminology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#tags TranslateTerminology#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#tags | TranslateTerminology#tags}
 
 ---
 
@@ -1229,7 +1231,7 @@ public TranslateTerminologyTerminologyData TerminologyData { get; set; }
 
 The terminology data for the custom terminology being imported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#terminology_data TranslateTerminology#terminology_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#terminology_data | TranslateTerminology#terminology_data}
 
 ---
 
@@ -1265,7 +1267,7 @@ public string Id { get; set; }
 
 The Amazon Resource Name (ARN) of the encryption key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#id TranslateTerminology#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#id | TranslateTerminology#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1282,7 +1284,7 @@ public string Type { get; set; }
 
 The type of encryption key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#type TranslateTerminology#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#type | TranslateTerminology#type}
 
 ---
 
@@ -1318,7 +1320,7 @@ public string Key { get; set; }
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#key TranslateTerminology#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#key | TranslateTerminology#key}
 
 ---
 
@@ -1332,7 +1334,7 @@ public string Value { get; set; }
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#value TranslateTerminology#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#value | TranslateTerminology#value}
 
 ---
 
@@ -1370,7 +1372,7 @@ public string Directionality { get; set; }
 
 The directionality of the terminology resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#directionality TranslateTerminology#directionality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#directionality | TranslateTerminology#directionality}
 
 ---
 
@@ -1384,7 +1386,7 @@ public string File { get; set; }
 
 The file containing the custom terminology data, base64-encoded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#file TranslateTerminology#file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#file | TranslateTerminology#file}
 
 ---
 
@@ -1398,13 +1400,15 @@ public string Format { get; set; }
 
 The data format of the custom terminology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#format TranslateTerminology#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/translate_terminology#format | TranslateTerminology#format}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TranslateTerminologyEncryptionKeyOutputReference <a name="TranslateTerminologyEncryptionKeyOutputReference" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyEncryptionKeyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyEncryptionKeyOutputReference.Initializer"></a>
 
@@ -1713,6 +1717,8 @@ public IResolvable|TranslateTerminologyEncryptionKey InternalValue { get; }
 
 ### TranslateTerminologyTagsList <a name="TranslateTerminologyTagsList" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTagsList.Initializer"></a>
 
 ```csharp
@@ -1872,6 +1878,8 @@ public IResolvable|TranslateTerminologyTags[] InternalValue { get; }
 
 
 ### TranslateTerminologyTagsOutputReference <a name="TranslateTerminologyTagsOutputReference" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTagsOutputReference.Initializer"></a>
 
@@ -2197,6 +2205,8 @@ public IResolvable|TranslateTerminologyTags InternalValue { get; }
 
 
 ### TranslateTerminologyTerminologyDataOutputReference <a name="TranslateTerminologyTerminologyDataOutputReference" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTerminologyDataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.translateTerminology.TranslateTerminologyTerminologyDataOutputReference.Initializer"></a>
 

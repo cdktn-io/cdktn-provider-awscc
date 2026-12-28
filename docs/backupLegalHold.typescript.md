@@ -4,7 +4,9 @@
 
 ### BackupLegalHold <a name="BackupLegalHold" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHold"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold awscc_backup_legal_hold}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold | awscc_backup_legal_hold}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHold.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the BackupLegalHold to import.
 
 The id of the existing BackupLegalHold that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1003,7 +1005,7 @@ public readonly description: string;
 
 The description of the legal hold.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#description BackupLegalHold#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#description | BackupLegalHold#description}
 
 ---
 
@@ -1017,7 +1019,7 @@ public readonly recoveryPointSelection: BackupLegalHoldRecoveryPointSelection;
 
 The criteria to assign a set of resources, such as resource types or backup vaults.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#recovery_point_selection BackupLegalHold#recovery_point_selection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#recovery_point_selection | BackupLegalHold#recovery_point_selection}
 
 ---
 
@@ -1031,7 +1033,7 @@ public readonly title: string;
 
 The title of the legal hold.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#title BackupLegalHold#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#title | BackupLegalHold#title}
 
 ---
 
@@ -1045,7 +1047,7 @@ public readonly tags: IResolvable | BackupLegalHoldTags[];
 
 Optional tags to include.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#tags BackupLegalHold#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#tags | BackupLegalHold#tags}
 
 ---
 
@@ -1079,7 +1081,7 @@ public readonly dateRange: BackupLegalHoldRecoveryPointSelectionDateRange;
 
 A date range for filtering recovery points.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#date_range BackupLegalHold#date_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#date_range | BackupLegalHold#date_range}
 
 ---
 
@@ -1093,7 +1095,7 @@ public readonly resourceIdentifiers: string[];
 
 The resources included in the resource selection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#resource_identifiers BackupLegalHold#resource_identifiers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#resource_identifiers | BackupLegalHold#resource_identifiers}
 
 ---
 
@@ -1107,7 +1109,7 @@ public readonly vaultNames: string[];
 
 The names of the vaults in which the selected recovery points are contained.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#vault_names BackupLegalHold#vault_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#vault_names | BackupLegalHold#vault_names}
 
 ---
 
@@ -1140,7 +1142,7 @@ public readonly fromDate: string;
 
 The beginning date, inclusive. ISO 8601 date-time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#from_date BackupLegalHold#from_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#from_date | BackupLegalHold#from_date}
 
 ---
 
@@ -1154,7 +1156,7 @@ public readonly toDate: string;
 
 The end date, inclusive. ISO 8601 date-time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#to_date BackupLegalHold#to_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#to_date | BackupLegalHold#to_date}
 
 ---
 
@@ -1187,7 +1189,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#key BackupLegalHold#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#key | BackupLegalHold#key}
 
 ---
 
@@ -1201,13 +1203,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#value BackupLegalHold#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/backup_legal_hold#value | BackupLegalHold#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BackupLegalHoldRecoveryPointSelectionDateRangeOutputReference <a name="BackupLegalHoldRecoveryPointSelectionDateRangeOutputReference" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelectionDateRangeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelectionDateRangeOutputReference.Initializer"></a>
 
@@ -1515,6 +1519,8 @@ public readonly internalValue: IResolvable | BackupLegalHoldRecoveryPointSelecti
 
 
 ### BackupLegalHoldRecoveryPointSelectionOutputReference <a name="BackupLegalHoldRecoveryPointSelectionOutputReference" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelectionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldRecoveryPointSelectionOutputReference.Initializer"></a>
 
@@ -1865,6 +1871,8 @@ public readonly internalValue: IResolvable | BackupLegalHoldRecoveryPointSelecti
 
 ### BackupLegalHoldTagsList <a name="BackupLegalHoldTagsList" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldTagsList.Initializer"></a>
 
 ```typescript
@@ -2024,6 +2032,8 @@ public readonly internalValue: IResolvable | BackupLegalHoldTags[];
 
 
 ### BackupLegalHoldTagsOutputReference <a name="BackupLegalHoldTagsOutputReference" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.backupLegalHold.BackupLegalHoldTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### ElasticbeanstalkEnvironment <a name="ElasticbeanstalkEnvironment" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment awscc_elasticbeanstalk_environment}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment | awscc_elasticbeanstalk_environment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironment.Initializer"></a>
 
@@ -640,7 +642,7 @@ The construct id used in the generated config for the ElasticbeanstalkEnvironmen
 
 The id of the existing ElasticbeanstalkEnvironment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1237,7 +1239,7 @@ public readonly applicationName: string;
 
 The name of the application that is associated with this environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#application_name ElasticbeanstalkEnvironment#application_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#application_name | ElasticbeanstalkEnvironment#application_name}
 
 ---
 
@@ -1253,7 +1255,7 @@ If specified, the environment attempts to use this value as the prefix for the C
 
 If not specified, the CNAME is generated automatically by appending a random alphanumeric string to the environment name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#cname_prefix ElasticbeanstalkEnvironment#cname_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#cname_prefix | ElasticbeanstalkEnvironment#cname_prefix}
 
 ---
 
@@ -1267,7 +1269,7 @@ public readonly description: string;
 
 Your description for this environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#description ElasticbeanstalkEnvironment#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#description | ElasticbeanstalkEnvironment#description}
 
 ---
 
@@ -1281,7 +1283,7 @@ public readonly environmentName: string;
 
 A unique name for the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#environment_name ElasticbeanstalkEnvironment#environment_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#environment_name | ElasticbeanstalkEnvironment#environment_name}
 
 ---
 
@@ -1295,7 +1297,7 @@ public readonly operationsRole: string;
 
 The Amazon Resource Name (ARN) of an existing IAM role to be used as the environment's operations role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#operations_role ElasticbeanstalkEnvironment#operations_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#operations_role | ElasticbeanstalkEnvironment#operations_role}
 
 ---
 
@@ -1309,7 +1311,7 @@ public readonly optionSettings: IResolvable | ElasticbeanstalkEnvironmentOptionS
 
 Key-value pairs defining configuration options for this environment, such as the instance type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#option_settings ElasticbeanstalkEnvironment#option_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#option_settings | ElasticbeanstalkEnvironment#option_settings}
 
 ---
 
@@ -1323,7 +1325,7 @@ public readonly platformArn: string;
 
 The Amazon Resource Name (ARN) of the custom platform to use with the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#platform_arn ElasticbeanstalkEnvironment#platform_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#platform_arn | ElasticbeanstalkEnvironment#platform_arn}
 
 ---
 
@@ -1337,7 +1339,7 @@ public readonly solutionStackName: string;
 
 The name of an Elastic Beanstalk solution stack (platform version) to use with the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#solution_stack_name ElasticbeanstalkEnvironment#solution_stack_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#solution_stack_name | ElasticbeanstalkEnvironment#solution_stack_name}
 
 ---
 
@@ -1351,7 +1353,7 @@ public readonly tags: IResolvable | ElasticbeanstalkEnvironmentTags[];
 
 Specifies the tags applied to resources in the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#tags ElasticbeanstalkEnvironment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#tags | ElasticbeanstalkEnvironment#tags}
 
 ---
 
@@ -1365,7 +1367,7 @@ public readonly templateName: string;
 
 The name of the Elastic Beanstalk configuration template to use with the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#template_name ElasticbeanstalkEnvironment#template_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#template_name | ElasticbeanstalkEnvironment#template_name}
 
 ---
 
@@ -1381,7 +1383,7 @@ Specifies the tier to use in creating this environment.
 
 The environment tier that you choose determines whether Elastic Beanstalk provisions resources to support a web application that handles HTTP(S) requests or a web application that handles background-processing tasks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#tier ElasticbeanstalkEnvironment#tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#tier | ElasticbeanstalkEnvironment#tier}
 
 ---
 
@@ -1395,7 +1397,7 @@ public readonly versionLabel: string;
 
 The name of the application version to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#version_label ElasticbeanstalkEnvironment#version_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#version_label | ElasticbeanstalkEnvironment#version_label}
 
 ---
 
@@ -1430,7 +1432,7 @@ public readonly namespace: string;
 
 A unique namespace that identifies the option's associated AWS resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#namespace ElasticbeanstalkEnvironment#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#namespace | ElasticbeanstalkEnvironment#namespace}
 
 ---
 
@@ -1444,7 +1446,7 @@ public readonly optionName: string;
 
 The name of the configuration option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#option_name ElasticbeanstalkEnvironment#option_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#option_name | ElasticbeanstalkEnvironment#option_name}
 
 ---
 
@@ -1458,7 +1460,7 @@ public readonly resourceName: string;
 
 A unique resource name for the option setting. Use it for a time–based scaling configuration option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#resource_name ElasticbeanstalkEnvironment#resource_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#resource_name | ElasticbeanstalkEnvironment#resource_name}
 
 ---
 
@@ -1472,7 +1474,7 @@ public readonly value: string;
 
 The current value for the configuration option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#value ElasticbeanstalkEnvironment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#value | ElasticbeanstalkEnvironment#value}
 
 ---
 
@@ -1505,7 +1507,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#key ElasticbeanstalkEnvironment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#key | ElasticbeanstalkEnvironment#key}
 
 ---
 
@@ -1519,7 +1521,7 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#value ElasticbeanstalkEnvironment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#value | ElasticbeanstalkEnvironment#value}
 
 ---
 
@@ -1553,7 +1555,7 @@ public readonly name: string;
 
 The name of this environment tier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#name ElasticbeanstalkEnvironment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#name | ElasticbeanstalkEnvironment#name}
 
 ---
 
@@ -1567,7 +1569,7 @@ public readonly type: string;
 
 The type of this environment tier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#type ElasticbeanstalkEnvironment#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#type | ElasticbeanstalkEnvironment#type}
 
 ---
 
@@ -1583,13 +1585,15 @@ The version of this environment tier.
 
 When you don't set a value to it, Elastic Beanstalk uses the latest compatible worker tier version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#version ElasticbeanstalkEnvironment#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_environment#version | ElasticbeanstalkEnvironment#version}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ElasticbeanstalkEnvironmentOptionSettingsList <a name="ElasticbeanstalkEnvironmentOptionSettingsList" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentOptionSettingsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentOptionSettingsList.Initializer"></a>
 
@@ -1750,6 +1754,8 @@ public readonly internalValue: IResolvable | ElasticbeanstalkEnvironmentOptionSe
 
 
 ### ElasticbeanstalkEnvironmentOptionSettingsOutputReference <a name="ElasticbeanstalkEnvironmentOptionSettingsOutputReference" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentOptionSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentOptionSettingsOutputReference.Initializer"></a>
 
@@ -2134,6 +2140,8 @@ public readonly internalValue: IResolvable | ElasticbeanstalkEnvironmentOptionSe
 
 ### ElasticbeanstalkEnvironmentTagsList <a name="ElasticbeanstalkEnvironmentTagsList" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTagsList.Initializer"></a>
 
 ```typescript
@@ -2293,6 +2301,8 @@ public readonly internalValue: IResolvable | ElasticbeanstalkEnvironmentTags[];
 
 
 ### ElasticbeanstalkEnvironmentTagsOutputReference <a name="ElasticbeanstalkEnvironmentTagsOutputReference" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTagsOutputReference.Initializer"></a>
 
@@ -2618,6 +2628,8 @@ public readonly internalValue: IResolvable | ElasticbeanstalkEnvironmentTags;
 
 
 ### ElasticbeanstalkEnvironmentTierOutputReference <a name="ElasticbeanstalkEnvironmentTierOutputReference" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTierOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkEnvironment.ElasticbeanstalkEnvironmentTierOutputReference.Initializer"></a>
 

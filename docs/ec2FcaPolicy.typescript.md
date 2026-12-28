@@ -4,7 +4,9 @@
 
 ### Ec2FcaPolicy <a name="Ec2FcaPolicy" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy awscc_ec2_fca_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy | awscc_ec2_fca_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicy.Initializer"></a>
 
@@ -618,7 +620,7 @@ The construct id used in the generated config for the Ec2FcaPolicy to import.
 
 The id of the existing Ec2FcaPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1155,7 +1157,7 @@ public readonly networkResourceType: string;
 
 The type of network resource the FCA policy applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#network_resource_type Ec2FcaPolicy#network_resource_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#network_resource_type | Ec2FcaPolicy#network_resource_type}
 
 ---
 
@@ -1169,7 +1171,7 @@ public readonly description: string;
 
 The description of the FCA policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#description Ec2FcaPolicy#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#description | Ec2FcaPolicy#description}
 
 ---
 
@@ -1183,7 +1185,7 @@ public readonly instanceFcaPolicyDocument: Ec2FcaPolicyInstanceFcaPolicyDocument
 
 The FCA policy document for EC2 instance cost allocation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#instance_fca_policy_document Ec2FcaPolicy#instance_fca_policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#instance_fca_policy_document | Ec2FcaPolicy#instance_fca_policy_document}
 
 ---
 
@@ -1197,7 +1199,7 @@ public readonly natFcaPolicyDocument: Ec2FcaPolicyNatFcaPolicyDocument;
 
 The FCA policy document for NAT gateway cost allocation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#nat_fca_policy_document Ec2FcaPolicy#nat_fca_policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#nat_fca_policy_document | Ec2FcaPolicy#nat_fca_policy_document}
 
 ---
 
@@ -1211,7 +1213,7 @@ public readonly pcxFcaPolicyDocument: Ec2FcaPolicyPcxFcaPolicyDocument;
 
 The FCA policy document for VPC peering connection cost allocation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#pcx_fca_policy_document Ec2FcaPolicy#pcx_fca_policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#pcx_fca_policy_document | Ec2FcaPolicy#pcx_fca_policy_document}
 
 ---
 
@@ -1225,7 +1227,7 @@ public readonly showBackEnabled: boolean | IResolvable;
 
 Indicates whether show-back reporting is enabled for the FCA policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#show_back_enabled Ec2FcaPolicy#show_back_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#show_back_enabled | Ec2FcaPolicy#show_back_enabled}
 
 ---
 
@@ -1239,7 +1241,7 @@ public readonly tags: IResolvable | Ec2FcaPolicyTags[];
 
 The tags for the FCA policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#tags Ec2FcaPolicy#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#tags | Ec2FcaPolicy#tags}
 
 ---
 
@@ -1273,7 +1275,7 @@ public readonly cidrRangeSpecifications: Ec2FcaPolicyInstanceFcaPolicyDocumentCi
 
 CIDR range specifications, used when the reporting granularity is 'cidr'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range_specifications Ec2FcaPolicy#cidr_range_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range_specifications | Ec2FcaPolicy#cidr_range_specifications}
 
 ---
 
@@ -1287,7 +1289,7 @@ public readonly dimensions: string[];
 
 The cost dimensions to allocate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#dimensions Ec2FcaPolicy#dimensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#dimensions | Ec2FcaPolicy#dimensions}
 
 ---
 
@@ -1301,7 +1303,7 @@ public readonly reportingGranularity: string[];
 
 The granularity at which costs are reported. Contains exactly one value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#reporting_granularity Ec2FcaPolicy#reporting_granularity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#reporting_granularity | Ec2FcaPolicy#reporting_granularity}
 
 ---
 
@@ -1334,7 +1336,7 @@ public readonly prefixes: IResolvable | Ec2FcaPolicyInstanceFcaPolicyDocumentCid
 
 The CIDR range to label mappings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes Ec2FcaPolicy#prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes | Ec2FcaPolicy#prefixes}
 
 ---
 
@@ -1348,7 +1350,7 @@ public readonly prefixesType: string;
 
 The type of prefixes the mappings apply to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes_type Ec2FcaPolicy#prefixes_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes_type | Ec2FcaPolicy#prefixes_type}
 
 ---
 
@@ -1381,7 +1383,7 @@ public readonly cidrLabel: string;
 
 The label for the CIDR range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_label Ec2FcaPolicy#cidr_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_label | Ec2FcaPolicy#cidr_label}
 
 ---
 
@@ -1395,7 +1397,7 @@ public readonly cidrRange: string;
 
 The CIDR range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range Ec2FcaPolicy#cidr_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range | Ec2FcaPolicy#cidr_range}
 
 ---
 
@@ -1429,7 +1431,7 @@ public readonly cidrRangeSpecifications: Ec2FcaPolicyNatFcaPolicyDocumentCidrRan
 
 CIDR range specifications, used when the reporting granularity is 'cidr'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range_specifications Ec2FcaPolicy#cidr_range_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range_specifications | Ec2FcaPolicy#cidr_range_specifications}
 
 ---
 
@@ -1443,7 +1445,7 @@ public readonly dimensions: string[];
 
 The cost dimensions to allocate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#dimensions Ec2FcaPolicy#dimensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#dimensions | Ec2FcaPolicy#dimensions}
 
 ---
 
@@ -1457,7 +1459,7 @@ public readonly reportingGranularity: string[];
 
 The granularity at which costs are reported. Contains exactly one value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#reporting_granularity Ec2FcaPolicy#reporting_granularity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#reporting_granularity | Ec2FcaPolicy#reporting_granularity}
 
 ---
 
@@ -1490,7 +1492,7 @@ public readonly prefixes: IResolvable | Ec2FcaPolicyNatFcaPolicyDocumentCidrRang
 
 The CIDR range to label mappings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes Ec2FcaPolicy#prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes | Ec2FcaPolicy#prefixes}
 
 ---
 
@@ -1504,7 +1506,7 @@ public readonly prefixesType: string;
 
 The type of prefixes the mappings apply to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes_type Ec2FcaPolicy#prefixes_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes_type | Ec2FcaPolicy#prefixes_type}
 
 ---
 
@@ -1537,7 +1539,7 @@ public readonly cidrLabel: string;
 
 The label for the CIDR range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_label Ec2FcaPolicy#cidr_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_label | Ec2FcaPolicy#cidr_label}
 
 ---
 
@@ -1551,7 +1553,7 @@ public readonly cidrRange: string;
 
 The CIDR range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range Ec2FcaPolicy#cidr_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range | Ec2FcaPolicy#cidr_range}
 
 ---
 
@@ -1585,7 +1587,7 @@ public readonly cidrRangeSpecifications: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRan
 
 CIDR range specifications, used when the reporting granularity is 'cidr'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range_specifications Ec2FcaPolicy#cidr_range_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range_specifications | Ec2FcaPolicy#cidr_range_specifications}
 
 ---
 
@@ -1599,7 +1601,7 @@ public readonly dimensions: string[];
 
 The cost dimensions to allocate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#dimensions Ec2FcaPolicy#dimensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#dimensions | Ec2FcaPolicy#dimensions}
 
 ---
 
@@ -1613,7 +1615,7 @@ public readonly reportingGranularity: string[];
 
 The granularity at which costs are reported. Contains exactly one value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#reporting_granularity Ec2FcaPolicy#reporting_granularity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#reporting_granularity | Ec2FcaPolicy#reporting_granularity}
 
 ---
 
@@ -1646,7 +1648,7 @@ public readonly prefixes: IResolvable | Ec2FcaPolicyPcxFcaPolicyDocumentCidrRang
 
 The CIDR range to label mappings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes Ec2FcaPolicy#prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes | Ec2FcaPolicy#prefixes}
 
 ---
 
@@ -1660,7 +1662,7 @@ public readonly prefixesType: string;
 
 The type of prefixes the mappings apply to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes_type Ec2FcaPolicy#prefixes_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#prefixes_type | Ec2FcaPolicy#prefixes_type}
 
 ---
 
@@ -1693,7 +1695,7 @@ public readonly cidrLabel: string;
 
 The label for the CIDR range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_label Ec2FcaPolicy#cidr_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_label | Ec2FcaPolicy#cidr_label}
 
 ---
 
@@ -1707,7 +1709,7 @@ public readonly cidrRange: string;
 
 The CIDR range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range Ec2FcaPolicy#cidr_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#cidr_range | Ec2FcaPolicy#cidr_range}
 
 ---
 
@@ -1725,8 +1727,8 @@ const ec2FcaPolicyTags: ec2FcaPolicy.Ec2FcaPolicyTags = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#key Ec2FcaPolicy#key}. |
-| <code><a href="#@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#value Ec2FcaPolicy#value}. |
+| <code><a href="#@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#key \| Ec2FcaPolicy#key}. |
+| <code><a href="#@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#value \| Ec2FcaPolicy#value}. |
 
 ---
 
@@ -1738,7 +1740,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#key Ec2FcaPolicy#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#key | Ec2FcaPolicy#key}.
 
 ---
 
@@ -1750,13 +1752,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#value Ec2FcaPolicy#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fca_policy#value | Ec2FcaPolicy#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsOutputReference <a name="Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsOutputReference" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsOutputReference.Initializer"></a>
 
@@ -2078,6 +2082,8 @@ public readonly internalValue: IResolvable | Ec2FcaPolicyNatFcaPolicyDocumentCid
 
 ### Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesList <a name="Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesList" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesList.Initializer"></a>
 
 ```typescript
@@ -2237,6 +2243,8 @@ public readonly internalValue: IResolvable | Ec2FcaPolicyNatFcaPolicyDocumentCid
 
 
 ### Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference <a name="Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference.Initializer"></a>
 
@@ -2562,6 +2570,8 @@ public readonly internalValue: IResolvable | Ec2FcaPolicyNatFcaPolicyDocumentCid
 
 
 ### Ec2FcaPolicyNatFcaPolicyDocumentOutputReference <a name="Ec2FcaPolicyNatFcaPolicyDocumentOutputReference" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyNatFcaPolicyDocumentOutputReference.Initializer"></a>
 
@@ -2912,6 +2922,8 @@ public readonly internalValue: IResolvable | Ec2FcaPolicyNatFcaPolicyDocument;
 
 ### Ec2FcaPolicyTagsList <a name="Ec2FcaPolicyTagsList" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTagsList.Initializer"></a>
 
 ```typescript
@@ -3071,6 +3083,8 @@ public readonly internalValue: IResolvable | Ec2FcaPolicyTags[];
 
 
 ### Ec2FcaPolicyTagsOutputReference <a name="Ec2FcaPolicyTagsOutputReference" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FcaPolicy.Ec2FcaPolicyTagsOutputReference.Initializer"></a>
 

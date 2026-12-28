@@ -4,7 +4,9 @@
 
 ### Ec2TransitGatewayAttachmentNatConfiguration <a name="Ec2TransitGatewayAttachmentNatConfiguration" id="@cdktn/provider-awscc.ec2TransitGatewayAttachmentNatConfiguration.Ec2TransitGatewayAttachmentNatConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration awscc_ec2_transit_gateway_attachment_nat_configuration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration | awscc_ec2_transit_gateway_attachment_nat_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayAttachmentNatConfiguration.Ec2TransitGatewayAttachmentNatConfiguration.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the Ec2TransitGatewayAttachmen
 
 The id of the existing Ec2TransitGatewayAttachmentNatConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -959,7 +961,7 @@ The complete set of NAT rules for the attachment.
 
 Updating this property replaces the entire rule set: rules omitted from the new value are removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_gateway_rules Ec2TransitGatewayAttachmentNatConfiguration#nat_gateway_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_gateway_rules | Ec2TransitGatewayAttachmentNatConfiguration#nat_gateway_rules}
 
 ---
 
@@ -975,7 +977,7 @@ Whether NAT gateway support is enabled on the attachment.
 
 Set to disable to stage NAT rules without activating them; the rules are retained and become active when this is later set to enable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_gateway_support Ec2TransitGatewayAttachmentNatConfiguration#nat_gateway_support}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_gateway_support | Ec2TransitGatewayAttachmentNatConfiguration#nat_gateway_support}
 
 ---
 
@@ -989,7 +991,7 @@ public readonly transitGatewayAttachmentId: string;
 
 The ID of the transit gateway attachment to configure NAT on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#transit_gateway_attachment_id Ec2TransitGatewayAttachmentNatConfiguration#transit_gateway_attachment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#transit_gateway_attachment_id | Ec2TransitGatewayAttachmentNatConfiguration#transit_gateway_attachment_id}
 
 ---
 
@@ -1005,7 +1007,7 @@ Whether routes for the NAT CIDRs are installed into the transit gateway route ta
 
 Whether this is configurable depends on the attachment; where the value is forced, supplying the opposite value is rejected. Omitting this property leaves the setting to the service: on a new configuration the service applies the attachment's default, but on an attachment where the value is configurable it keeps the value already in effect rather than reverting to that default. Removing this property from a template, or deleting this resource, therefore leaves the setting at its last value rather than restoring the default, and a resource later created on the same attachment without this property inherits that value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_system_route_support Ec2TransitGatewayAttachmentNatConfiguration#nat_system_route_support}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_system_route_support | Ec2TransitGatewayAttachmentNatConfiguration#nat_system_route_support}
 
 ---
 
@@ -1039,7 +1041,7 @@ public readonly matchSourceCidr: string;
 
 The source CIDR that the rule matches on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#match_source_cidr Ec2TransitGatewayAttachmentNatConfiguration#match_source_cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#match_source_cidr | Ec2TransitGatewayAttachmentNatConfiguration#match_source_cidr}
 
 ---
 
@@ -1053,7 +1055,7 @@ public readonly natCidr: string;
 
 The CIDR that the matched source addresses are translated to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_cidr Ec2TransitGatewayAttachmentNatConfiguration#nat_cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#nat_cidr | Ec2TransitGatewayAttachmentNatConfiguration#nat_cidr}
 
 ---
 
@@ -1067,13 +1069,15 @@ public readonly ruleNumber: number;
 
 The rule number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#rule_number Ec2TransitGatewayAttachmentNatConfiguration#rule_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_attachment_nat_configuration#rule_number | Ec2TransitGatewayAttachmentNatConfiguration#rule_number}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesList <a name="Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesList" id="@cdktn/provider-awscc.ec2TransitGatewayAttachmentNatConfiguration.Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayAttachmentNatConfiguration.Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesList.Initializer"></a>
 
@@ -1234,6 +1238,8 @@ public readonly internalValue: IResolvable | Ec2TransitGatewayAttachmentNatConfi
 
 
 ### Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesOutputReference <a name="Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesOutputReference" id="@cdktn/provider-awscc.ec2TransitGatewayAttachmentNatConfiguration.Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayAttachmentNatConfiguration.Ec2TransitGatewayAttachmentNatConfigurationNatGatewayRulesOutputReference.Initializer"></a>
 

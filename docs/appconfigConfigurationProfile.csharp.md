@@ -4,7 +4,9 @@
 
 ### AppconfigConfigurationProfile <a name="AppconfigConfigurationProfile" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile awscc_appconfig_configuration_profile}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile | awscc_appconfig_configuration_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfile.Initializer"></a>
 
@@ -599,7 +601,7 @@ The construct id used in the generated config for the AppconfigConfigurationProf
 
 The id of the existing AppconfigConfigurationProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1179,7 +1181,7 @@ public string ApplicationId { get; set; }
 
 The application ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#application_id AppconfigConfigurationProfile#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#application_id | AppconfigConfigurationProfile#application_id}
 
 ---
 
@@ -1195,7 +1197,7 @@ A URI to locate the configuration.
 
 You can specify the AWS AppConfig hosted configuration store, Systems Manager (SSM) document, an SSM Parameter Store parameter, or an Amazon S3 object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#location_uri AppconfigConfigurationProfile#location_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#location_uri | AppconfigConfigurationProfile#location_uri}
 
 ---
 
@@ -1209,7 +1211,7 @@ public string Name { get; set; }
 
 A name for the configuration profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#name AppconfigConfigurationProfile#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#name | AppconfigConfigurationProfile#name}
 
 ---
 
@@ -1225,7 +1227,7 @@ On resource deletion this controls whether the Deletion Protection check should 
 
 See https://docs.aws.amazon.com/appconfig/latest/userguide/deletion-protection.html
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#deletion_protection_check AppconfigConfigurationProfile#deletion_protection_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#deletion_protection_check | AppconfigConfigurationProfile#deletion_protection_check}
 
 ---
 
@@ -1239,7 +1241,7 @@ public string Description { get; set; }
 
 A description of the configuration profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#description AppconfigConfigurationProfile#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#description | AppconfigConfigurationProfile#description}
 
 ---
 
@@ -1253,7 +1255,7 @@ public string KmsKeyIdentifier { get; set; }
 
 The AWS Key Management Service key identifier (key ID, key alias, or key ARN) provided when the resource was created or updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#kms_key_identifier AppconfigConfigurationProfile#kms_key_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#kms_key_identifier | AppconfigConfigurationProfile#kms_key_identifier}
 
 ---
 
@@ -1267,7 +1269,7 @@ public string RetrievalRoleArn { get; set; }
 
 The ARN of an IAM role with permission to access the configuration at the specified LocationUri.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#retrieval_role_arn AppconfigConfigurationProfile#retrieval_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#retrieval_role_arn | AppconfigConfigurationProfile#retrieval_role_arn}
 
 ---
 
@@ -1283,7 +1285,7 @@ Metadata to assign to the configuration profile.
 
 Tags help organize and categorize your AWS AppConfig resources. Each tag consists of a key and an optional value, both of which you define.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#tags AppconfigConfigurationProfile#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#tags | AppconfigConfigurationProfile#tags}
 
 ---
 
@@ -1299,7 +1301,7 @@ The type of configurations contained in the profile.
 
 When calling this API, enter one of the following values for Type: AWS.AppConfig.FeatureFlags, AWS.Freeform
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#type AppconfigConfigurationProfile#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#type | AppconfigConfigurationProfile#type}
 
 ---
 
@@ -1313,7 +1315,7 @@ public IResolvable|AppconfigConfigurationProfileValidators[] Validators { get; s
 
 A list of methods for validating the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#validators AppconfigConfigurationProfile#validators}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#validators | AppconfigConfigurationProfile#validators}
 
 ---
 
@@ -1349,7 +1351,7 @@ public string Key { get; set; }
 
 The key-value string map. The tag key can be up to 128 characters and must not start with aws:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#key AppconfigConfigurationProfile#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#key | AppconfigConfigurationProfile#key}
 
 ---
 
@@ -1363,7 +1365,7 @@ public string Value { get; set; }
 
 The tag value can be up to 256 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#value AppconfigConfigurationProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#value | AppconfigConfigurationProfile#value}
 
 ---
 
@@ -1399,7 +1401,7 @@ public string Content { get; set; }
 
 Either the JSON Schema content or the Amazon Resource Name (ARN) of an Lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#content AppconfigConfigurationProfile#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#content | AppconfigConfigurationProfile#content}
 
 ---
 
@@ -1413,13 +1415,15 @@ public string Type { get; set; }
 
 AWS AppConfig supports validators of type JSON_SCHEMA and LAMBDA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#type AppconfigConfigurationProfile#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appconfig_configuration_profile#type | AppconfigConfigurationProfile#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppconfigConfigurationProfileTagsList <a name="AppconfigConfigurationProfileTagsList" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileTagsList.Initializer"></a>
 
@@ -1580,6 +1584,8 @@ public IResolvable|AppconfigConfigurationProfileTags[] InternalValue { get; }
 
 
 ### AppconfigConfigurationProfileTagsOutputReference <a name="AppconfigConfigurationProfileTagsOutputReference" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileTagsOutputReference.Initializer"></a>
 
@@ -1906,6 +1912,8 @@ public IResolvable|AppconfigConfigurationProfileTags InternalValue { get; }
 
 ### AppconfigConfigurationProfileValidatorsList <a name="AppconfigConfigurationProfileValidatorsList" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileValidatorsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileValidatorsList.Initializer"></a>
 
 ```csharp
@@ -2065,6 +2073,8 @@ public IResolvable|AppconfigConfigurationProfileValidators[] InternalValue { get
 
 
 ### AppconfigConfigurationProfileValidatorsOutputReference <a name="AppconfigConfigurationProfileValidatorsOutputReference" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileValidatorsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appconfigConfigurationProfile.AppconfigConfigurationProfileValidatorsOutputReference.Initializer"></a>
 

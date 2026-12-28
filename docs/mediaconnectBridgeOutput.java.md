@@ -4,7 +4,9 @@
 
 ### MediaconnectBridgeOutput <a name="MediaconnectBridgeOutput" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutput"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output awscc_mediaconnect_bridge_output}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output | awscc_mediaconnect_bridge_output}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutput.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Number (ARN) of the bridge.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#bridge_arn MediaconnectBridgeOutput#bridge_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#bridge_arn | MediaconnectBridgeOutput#bridge_arn}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The network output name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#name MediaconnectBridgeOutput#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#name | MediaconnectBridgeOutput#name}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The output of the bridge.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#network_output MediaconnectBridgeOutput#network_output}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#network_output | MediaconnectBridgeOutput#network_output}
 
 ---
 
@@ -625,7 +627,7 @@ The construct id used in the generated config for the MediaconnectBridgeOutput t
 
 The id of the existing MediaconnectBridgeOutput that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1015,7 +1017,7 @@ public java.lang.String getBridgeArn();
 
 The Amazon Resource Number (ARN) of the bridge.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#bridge_arn MediaconnectBridgeOutput#bridge_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#bridge_arn | MediaconnectBridgeOutput#bridge_arn}
 
 ---
 
@@ -1029,7 +1031,7 @@ public java.lang.String getName();
 
 The network output name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#name MediaconnectBridgeOutput#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#name | MediaconnectBridgeOutput#name}
 
 ---
 
@@ -1043,7 +1045,7 @@ public MediaconnectBridgeOutputNetworkOutput getNetworkOutput();
 
 The output of the bridge.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#network_output MediaconnectBridgeOutput#network_output}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#network_output | MediaconnectBridgeOutput#network_output}
 
 ---
 
@@ -1085,7 +1087,7 @@ public java.lang.String getIpAddress();
 
 The network output IP Address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#ip_address MediaconnectBridgeOutput#ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#ip_address | MediaconnectBridgeOutput#ip_address}
 
 ---
 
@@ -1099,7 +1101,7 @@ public java.lang.String getNetworkName();
 
 The network output's gateway network name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#network_name MediaconnectBridgeOutput#network_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#network_name | MediaconnectBridgeOutput#network_name}
 
 ---
 
@@ -1113,7 +1115,7 @@ public java.lang.Number getPort();
 
 The network output port.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#port MediaconnectBridgeOutput#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#port | MediaconnectBridgeOutput#port}
 
 ---
 
@@ -1127,7 +1129,7 @@ public java.lang.String getProtocol();
 
 The network output protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#protocol MediaconnectBridgeOutput#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#protocol | MediaconnectBridgeOutput#protocol}
 
 ---
 
@@ -1141,13 +1143,15 @@ public java.lang.Number getTtl();
 
 The network output TTL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#ttl MediaconnectBridgeOutput#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconnect_bridge_output#ttl | MediaconnectBridgeOutput#ttl}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MediaconnectBridgeOutputNetworkOutputOutputReference <a name="MediaconnectBridgeOutputNetworkOutputOutputReference" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutputNetworkOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconnectBridgeOutput.MediaconnectBridgeOutputNetworkOutputOutputReference.Initializer"></a>
 

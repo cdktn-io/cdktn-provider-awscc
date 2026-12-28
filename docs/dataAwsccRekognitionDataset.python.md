@@ -4,7 +4,9 @@
 
 ### DataAwsccRekognitionDataset <a name="DataAwsccRekognitionDataset" id="@cdktn/provider-awscc.dataAwsccRekognitionDataset.DataAwsccRekognitionDataset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset awscc_rekognition_dataset}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset | awscc_rekognition_dataset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRekognitionDataset.DataAwsccRekognitionDataset.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset#id DataAwsccRekognitionDataset#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset#id | DataAwsccRekognitionDataset#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccRekognitionDatase
 
 The id of the existing DataAwsccRekognitionDataset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset#id DataAwsccRekognitionDataset#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rekognition_dataset#id | DataAwsccRekognitionDataset#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -905,6 +907,8 @@ dataAwsccRekognitionDataset.DataAwsccRekognitionDatasetTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccRekognitionDatasetTagsList <a name="DataAwsccRekognitionDatasetTagsList" id="@cdktn/provider-awscc.dataAwsccRekognitionDataset.DataAwsccRekognitionDatasetTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRekognitionDataset.DataAwsccRekognitionDatasetTagsList.Initializer"></a>
 
@@ -1064,6 +1068,8 @@ fqn: str
 
 
 ### DataAwsccRekognitionDatasetTagsOutputReference <a name="DataAwsccRekognitionDatasetTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccRekognitionDataset.DataAwsccRekognitionDatasetTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRekognitionDataset.DataAwsccRekognitionDatasetTagsOutputReference.Initializer"></a>
 

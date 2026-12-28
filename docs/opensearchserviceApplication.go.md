@@ -4,7 +4,9 @@
 
 ### OpensearchserviceApplication <a name="OpensearchserviceApplication" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application awscc_opensearchservice_application}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application | awscc_opensearchservice_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplication.Initializer"></a>
 
@@ -618,7 +620,7 @@ The construct id used in the generated config for the OpensearchserviceApplicati
 
 The id of the existing OpensearchserviceApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1032,7 +1034,7 @@ Key *string
 
 The configuration key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#key OpensearchserviceApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#key | OpensearchserviceApplication#key}
 
 ---
 
@@ -1046,7 +1048,7 @@ Value *string
 
 The configuration value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#value OpensearchserviceApplication#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#value | OpensearchserviceApplication#value}
 
 ---
 
@@ -1176,7 +1178,7 @@ Name *string
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#name OpensearchserviceApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#name | OpensearchserviceApplication#name}
 
 ---
 
@@ -1190,7 +1192,7 @@ AppConfigs interface{}
 
 List of application configurations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#app_configs OpensearchserviceApplication#app_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#app_configs | OpensearchserviceApplication#app_configs}
 
 ---
 
@@ -1204,7 +1206,7 @@ DataSources interface{}
 
 List of data sources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#data_sources OpensearchserviceApplication#data_sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#data_sources | OpensearchserviceApplication#data_sources}
 
 ---
 
@@ -1218,7 +1220,7 @@ Endpoint *string
 
 The endpoint for the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#endpoint OpensearchserviceApplication#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#endpoint | OpensearchserviceApplication#endpoint}
 
 ---
 
@@ -1232,7 +1234,7 @@ IamIdentityCenterOptions OpensearchserviceApplicationIamIdentityCenterOptions
 
 Options for configuring IAM Identity Center.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#iam_identity_center_options OpensearchserviceApplication#iam_identity_center_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#iam_identity_center_options | OpensearchserviceApplication#iam_identity_center_options}
 
 ---
 
@@ -1246,7 +1248,7 @@ KmsKeyArn *string
 
 The ARN of the KMS key used to encrypt the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#kms_key_arn OpensearchserviceApplication#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#kms_key_arn | OpensearchserviceApplication#kms_key_arn}
 
 ---
 
@@ -1260,7 +1262,7 @@ Tags interface{}
 
 An arbitrary set of tags (key-value pairs) for this application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#tags OpensearchserviceApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#tags | OpensearchserviceApplication#tags}
 
 ---
 
@@ -1296,7 +1298,7 @@ DataSourceArn *string
 
 The ARN of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#data_source_arn OpensearchserviceApplication#data_source_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#data_source_arn | OpensearchserviceApplication#data_source_arn}
 
 ---
 
@@ -1310,7 +1312,7 @@ DataSourceDescription *string
 
 Description of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#data_source_description OpensearchserviceApplication#data_source_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#data_source_description | OpensearchserviceApplication#data_source_description}
 
 ---
 
@@ -1348,7 +1350,7 @@ Enabled interface{}
 
 Whether IAM Identity Center is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#enabled OpensearchserviceApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#enabled | OpensearchserviceApplication#enabled}
 
 ---
 
@@ -1362,7 +1364,7 @@ IamIdentityCenterInstanceArn *string
 
 The ARN of the IAM Identity Center instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#iam_identity_center_instance_arn OpensearchserviceApplication#iam_identity_center_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#iam_identity_center_instance_arn | OpensearchserviceApplication#iam_identity_center_instance_arn}
 
 ---
 
@@ -1376,7 +1378,7 @@ IamRoleForIdentityCenterApplicationArn *string
 
 The ARN of the IAM role for Identity Center application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#iam_role_for_identity_center_application_arn OpensearchserviceApplication#iam_role_for_identity_center_application_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#iam_role_for_identity_center_application_arn | OpensearchserviceApplication#iam_role_for_identity_center_application_arn}
 
 ---
 
@@ -1412,7 +1414,7 @@ Key *string
 
 The key in the key-value pair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#key OpensearchserviceApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#key | OpensearchserviceApplication#key}
 
 ---
 
@@ -1426,13 +1428,15 @@ Value *string
 
 The value in the key-value pair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#value OpensearchserviceApplication#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_application#value | OpensearchserviceApplication#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OpensearchserviceApplicationDataSourcesList <a name="OpensearchserviceApplicationDataSourcesList" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationDataSourcesList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationDataSourcesList.Initializer"></a>
 
@@ -1593,6 +1597,8 @@ func InternalValue() interface{}
 
 
 ### OpensearchserviceApplicationDataSourcesOutputReference <a name="OpensearchserviceApplicationDataSourcesOutputReference" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationDataSourcesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationDataSourcesOutputReference.Initializer"></a>
 
@@ -1918,6 +1924,8 @@ func InternalValue() interface{}
 
 
 ### OpensearchserviceApplicationIamIdentityCenterOptionsOutputReference <a name="OpensearchserviceApplicationIamIdentityCenterOptionsOutputReference" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationIamIdentityCenterOptionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationIamIdentityCenterOptionsOutputReference.Initializer"></a>
 
@@ -2255,6 +2263,8 @@ func InternalValue() interface{}
 
 ### OpensearchserviceApplicationTagsList <a name="OpensearchserviceApplicationTagsList" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationTagsList.Initializer"></a>
 
 ```go
@@ -2414,6 +2424,8 @@ func InternalValue() interface{}
 
 
 ### OpensearchserviceApplicationTagsOutputReference <a name="OpensearchserviceApplicationTagsOutputReference" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserviceApplication.OpensearchserviceApplicationTagsOutputReference.Initializer"></a>
 

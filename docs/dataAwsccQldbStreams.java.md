@@ -4,7 +4,9 @@
 
 ### DataAwsccQldbStreams <a name="DataAwsccQldbStreams" id="@cdktn/provider-awscc.dataAwsccQldbStreams.DataAwsccQldbStreams"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/qldb_streams awscc_qldb_streams}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/qldb_streams | awscc_qldb_streams}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQldbStreams.DataAwsccQldbStreams.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccQldbStreams to im
 
 The id of the existing DataAwsccQldbStreams that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/qldb_streams#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/qldb_streams#import | import section} in the documentation of this resource for the id to use
 
 ---
 

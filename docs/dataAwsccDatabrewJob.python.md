@@ -4,7 +4,9 @@
 
 ### DataAwsccDatabrewJob <a name="DataAwsccDatabrewJob" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJob"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job awscc_databrew_job}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job | awscc_databrew_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJob.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job#id DataAwsccDatabrewJob#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job#id | DataAwsccDatabrewJob#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccDatabrewJob to im
 
 The id of the existing DataAwsccDatabrewJob that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1060,7 +1062,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job#id DataAwsccDatabrewJob#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/databrew_job#id | DataAwsccDatabrewJob#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1368,6 +1370,8 @@ dataAwsccDatabrewJob.DataAwsccDatabrewJobValidationConfigurations()
 
 ### DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsOutputReference <a name="DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsOutputReference.Initializer"></a>
 
 ```python
@@ -1664,6 +1668,8 @@ internal_value: DataAwsccDatabrewJobDatabaseOutputsDatabaseOptions
 
 ### DataAwsccDatabrewJobDatabaseOutputsList <a name="DataAwsccDatabrewJobDatabaseOutputsList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDatabaseOutputsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDatabaseOutputsList.Initializer"></a>
 
 ```python
@@ -1822,6 +1828,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobDatabaseOutputsOutputReference <a name="DataAwsccDatabrewJobDatabaseOutputsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDatabaseOutputsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDatabaseOutputsOutputReference.Initializer"></a>
 
@@ -2150,6 +2158,8 @@ internal_value: DataAwsccDatabrewJobDatabaseOutputs
 
 ### DataAwsccDatabrewJobDataCatalogOutputsList <a name="DataAwsccDatabrewJobDataCatalogOutputsList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDataCatalogOutputsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDataCatalogOutputsList.Initializer"></a>
 
 ```python
@@ -2308,6 +2318,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobDataCatalogOutputsOutputReference <a name="DataAwsccDatabrewJobDataCatalogOutputsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDataCatalogOutputsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDataCatalogOutputsOutputReference.Initializer"></a>
 
@@ -2669,6 +2681,8 @@ internal_value: DataAwsccDatabrewJobDataCatalogOutputs
 
 ### DataAwsccDatabrewJobDataCatalogOutputsS3OptionsOutputReference <a name="DataAwsccDatabrewJobDataCatalogOutputsS3OptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDataCatalogOutputsS3OptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobDataCatalogOutputsS3OptionsOutputReference.Initializer"></a>
 
 ```python
@@ -2953,6 +2967,8 @@ internal_value: DataAwsccDatabrewJobDataCatalogOutputsS3Options
 
 
 ### DataAwsccDatabrewJobJobSampleOutputReference <a name="DataAwsccDatabrewJobJobSampleOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobJobSampleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobJobSampleOutputReference.Initializer"></a>
 
@@ -3249,6 +3265,8 @@ internal_value: DataAwsccDatabrewJobJobSample
 
 
 ### DataAwsccDatabrewJobOutputLocationOutputReference <a name="DataAwsccDatabrewJobOutputLocationOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputLocationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputLocationOutputReference.Initializer"></a>
 
@@ -3557,6 +3575,8 @@ internal_value: DataAwsccDatabrewJobOutputLocation
 
 ### DataAwsccDatabrewJobOutputsFormatOptionsCsvOutputReference <a name="DataAwsccDatabrewJobOutputsFormatOptionsCsvOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsFormatOptionsCsvOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsFormatOptionsCsvOutputReference.Initializer"></a>
 
 ```python
@@ -3841,6 +3861,8 @@ internal_value: DataAwsccDatabrewJobOutputsFormatOptionsCsv
 
 
 ### DataAwsccDatabrewJobOutputsFormatOptionsOutputReference <a name="DataAwsccDatabrewJobOutputsFormatOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsFormatOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsFormatOptionsOutputReference.Initializer"></a>
 
@@ -4127,6 +4149,8 @@ internal_value: DataAwsccDatabrewJobOutputsFormatOptions
 
 ### DataAwsccDatabrewJobOutputsList <a name="DataAwsccDatabrewJobOutputsList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsList.Initializer"></a>
 
 ```python
@@ -4285,6 +4309,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobOutputsOutputReference <a name="DataAwsccDatabrewJobOutputsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobOutputsOutputReference.Initializer"></a>
 
@@ -4657,6 +4683,8 @@ internal_value: DataAwsccDatabrewJobOutputs
 
 ### DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsList <a name="DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsList.Initializer"></a>
 
 ```python
@@ -4815,6 +4843,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsOutputReference <a name="DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsOutputReference.Initializer"></a>
 
@@ -5132,6 +5162,8 @@ internal_value: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigur
 
 ### DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOutputReference <a name="DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -5428,6 +5460,8 @@ internal_value: DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigu
 
 ### DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesList <a name="DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesList.Initializer"></a>
 
 ```python
@@ -5586,6 +5620,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesOutputReference <a name="DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesOutputReference.Initializer"></a>
 
@@ -5903,6 +5939,8 @@ internal_value: DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigu
 
 ### DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationAllowedStatisticsOutputReference <a name="DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationAllowedStatisticsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationAllowedStatisticsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationAllowedStatisticsOutputReference.Initializer"></a>
 
 ```python
@@ -6187,6 +6225,8 @@ internal_value: DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurat
 
 
 ### DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationOutputReference <a name="DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurationOutputReference.Initializer"></a>
 
@@ -6483,6 +6523,8 @@ internal_value: DataAwsccDatabrewJobProfileConfigurationEntityDetectorConfigurat
 
 
 ### DataAwsccDatabrewJobProfileConfigurationOutputReference <a name="DataAwsccDatabrewJobProfileConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationOutputReference.Initializer"></a>
 
@@ -6802,6 +6844,8 @@ internal_value: DataAwsccDatabrewJobProfileConfiguration
 
 ### DataAwsccDatabrewJobProfileConfigurationProfileColumnsList <a name="DataAwsccDatabrewJobProfileConfigurationProfileColumnsList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationProfileColumnsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationProfileColumnsList.Initializer"></a>
 
 ```python
@@ -6960,6 +7004,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobProfileConfigurationProfileColumnsOutputReference <a name="DataAwsccDatabrewJobProfileConfigurationProfileColumnsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationProfileColumnsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobProfileConfigurationProfileColumnsOutputReference.Initializer"></a>
 
@@ -7277,6 +7323,8 @@ internal_value: DataAwsccDatabrewJobProfileConfigurationProfileColumns
 
 ### DataAwsccDatabrewJobRecipeOutputReference <a name="DataAwsccDatabrewJobRecipeOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobRecipeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobRecipeOutputReference.Initializer"></a>
 
 ```python
@@ -7573,6 +7621,8 @@ internal_value: DataAwsccDatabrewJobRecipe
 
 ### DataAwsccDatabrewJobTagsList <a name="DataAwsccDatabrewJobTagsList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobTagsList.Initializer"></a>
 
 ```python
@@ -7731,6 +7781,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobTagsOutputReference <a name="DataAwsccDatabrewJobTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobTagsOutputReference.Initializer"></a>
 
@@ -8048,6 +8100,8 @@ internal_value: DataAwsccDatabrewJobTags
 
 ### DataAwsccDatabrewJobValidationConfigurationsList <a name="DataAwsccDatabrewJobValidationConfigurationsList" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobValidationConfigurationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobValidationConfigurationsList.Initializer"></a>
 
 ```python
@@ -8206,6 +8260,8 @@ fqn: str
 
 
 ### DataAwsccDatabrewJobValidationConfigurationsOutputReference <a name="DataAwsccDatabrewJobValidationConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobValidationConfigurationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatabrewJob.DataAwsccDatabrewJobValidationConfigurationsOutputReference.Initializer"></a>
 

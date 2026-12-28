@@ -4,7 +4,9 @@
 
 ### EfsAccessPoint <a name="EfsAccessPoint" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point awscc_efs_access_point}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point | awscc_efs_access_point}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPoint.Initializer"></a>
 
@@ -116,7 +118,7 @@ The ID of the EFS file system that the access point applies to.
 
 Accepts only the ID format for input when specifying a file system, for example `fs-0123456789abcedf2`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#file_system_id EfsAccessPoint#file_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#file_system_id | EfsAccessPoint#file_system_id}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.  For more information, see [Tag](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resource-tags.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#access_point_tags EfsAccessPoint#access_point_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#access_point_tags | EfsAccessPoint#access_point_tags}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The opaque string specified in the request to ensure idempotent creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#client_token EfsAccessPoint#client_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#client_token | EfsAccessPoint#client_token}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The full POSIX identity, including the user ID, group ID, and secondary group IDs on the access point that is used for all file operations by NFS clients using the access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#posix_user EfsAccessPoint#posix_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#posix_user | EfsAccessPoint#posix_user}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The directory on the EFS file system that the access point exposes as the root directory to NFS clients using the access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#root_directory EfsAccessPoint#root_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#root_directory | EfsAccessPoint#root_directory}
 
 ---
 
@@ -615,7 +617,7 @@ def put_posix_user(
 
 The POSIX group ID used for all file system operations using this access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#gid EfsAccessPoint#gid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#gid | EfsAccessPoint#gid}
 
 ---
 
@@ -625,7 +627,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Secondary POSIX group IDs used for all file system operations using this access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#secondary_gids EfsAccessPoint#secondary_gids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#secondary_gids | EfsAccessPoint#secondary_gids}
 
 ---
 
@@ -635,7 +637,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The POSIX user ID used for all file system operations using this access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#uid EfsAccessPoint#uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#uid | EfsAccessPoint#uid}
 
 ---
 
@@ -657,7 +659,7 @@ def put_root_directory(
 If the `RootDirectory` > `Path` specified does not exist, EFS creates the root directory using the `CreationInfo` settings when a client connects to an access point. When specifying the `CreationInfo`, you must provide values for all properties.
 If you do not provide `CreationInfo` and the specified `RootDirectory` > `Path` does not exist, attempts to mount the file system using the access point will fail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#creation_info EfsAccessPoint#creation_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#creation_info | EfsAccessPoint#creation_info}
 
 ---
 
@@ -669,7 +671,7 @@ Specifies the path on the EFS file system to expose as the root directory to NFS
 
 A path can have up to four subdirectories. If the specified path does not exist, you are required to provide the `CreationInfo`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#path EfsAccessPoint#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#path | EfsAccessPoint#path}
 
 ---
 
@@ -811,7 +813,7 @@ The construct id used in the generated config for the EfsAccessPoint to import.
 
 The id of the existing EfsAccessPoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1181,7 +1183,7 @@ key: str
 
 The tag key (String). The key can't start with ``aws:``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#key EfsAccessPoint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#key | EfsAccessPoint#key}
 
 ---
 
@@ -1195,7 +1197,7 @@ value: str
 
 The value of the tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#value EfsAccessPoint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#value | EfsAccessPoint#value}
 
 ---
 
@@ -1323,7 +1325,7 @@ The ID of the EFS file system that the access point applies to.
 
 Accepts only the ID format for input when specifying a file system, for example `fs-0123456789abcedf2`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#file_system_id EfsAccessPoint#file_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#file_system_id | EfsAccessPoint#file_system_id}
 
 ---
 
@@ -1337,7 +1339,7 @@ access_point_tags: IResolvable | typing.List[EfsAccessPointAccessPointTags]
 
 An array of key-value pairs to apply to this resource.  For more information, see [Tag](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resource-tags.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#access_point_tags EfsAccessPoint#access_point_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#access_point_tags | EfsAccessPoint#access_point_tags}
 
 ---
 
@@ -1351,7 +1353,7 @@ client_token: str
 
 The opaque string specified in the request to ensure idempotent creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#client_token EfsAccessPoint#client_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#client_token | EfsAccessPoint#client_token}
 
 ---
 
@@ -1365,7 +1367,7 @@ posix_user: EfsAccessPointPosixUser
 
 The full POSIX identity, including the user ID, group ID, and secondary group IDs on the access point that is used for all file operations by NFS clients using the access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#posix_user EfsAccessPoint#posix_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#posix_user | EfsAccessPoint#posix_user}
 
 ---
 
@@ -1379,7 +1381,7 @@ root_directory: EfsAccessPointRootDirectory
 
 The directory on the EFS file system that the access point exposes as the root directory to NFS clients using the access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#root_directory EfsAccessPoint#root_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#root_directory | EfsAccessPoint#root_directory}
 
 ---
 
@@ -1417,7 +1419,7 @@ gid: str
 
 The POSIX group ID used for all file system operations using this access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#gid EfsAccessPoint#gid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#gid | EfsAccessPoint#gid}
 
 ---
 
@@ -1431,7 +1433,7 @@ secondary_gids: typing.List[str]
 
 Secondary POSIX group IDs used for all file system operations using this access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#secondary_gids EfsAccessPoint#secondary_gids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#secondary_gids | EfsAccessPoint#secondary_gids}
 
 ---
 
@@ -1445,7 +1447,7 @@ uid: str
 
 The POSIX user ID used for all file system operations using this access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#uid EfsAccessPoint#uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#uid | EfsAccessPoint#uid}
 
 ---
 
@@ -1484,7 +1486,7 @@ creation_info: EfsAccessPointRootDirectoryCreationInfo
 If the `RootDirectory` > `Path` specified does not exist, EFS creates the root directory using the `CreationInfo` settings when a client connects to an access point. When specifying the `CreationInfo`, you must provide values for all properties.
 If you do not provide `CreationInfo` and the specified `RootDirectory` > `Path` does not exist, attempts to mount the file system using the access point will fail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#creation_info EfsAccessPoint#creation_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#creation_info | EfsAccessPoint#creation_info}
 
 ---
 
@@ -1500,7 +1502,7 @@ Specifies the path on the EFS file system to expose as the root directory to NFS
 
 A path can have up to four subdirectories. If the specified path does not exist, you are required to provide the `CreationInfo`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#path EfsAccessPoint#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#path | EfsAccessPoint#path}
 
 ---
 
@@ -1538,7 +1540,7 @@ owner_gid: str
 
 Specifies the POSIX group ID to apply to the ``RootDirectory``. Accepts values from 0 to 2^32 (4294967295).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_gid EfsAccessPoint#owner_gid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_gid | EfsAccessPoint#owner_gid}
 
 ---
 
@@ -1552,7 +1554,7 @@ owner_uid: str
 
 Specifies the POSIX user ID to apply to the ``RootDirectory``. Accepts values from 0 to 2^32 (4294967295).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_uid EfsAccessPoint#owner_uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_uid | EfsAccessPoint#owner_uid}
 
 ---
 
@@ -1566,13 +1568,15 @@ permissions: str
 
 Specifies the POSIX permissions to apply to the ``RootDirectory``, in the format of an octal number representing the file's mode bits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#permissions EfsAccessPoint#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#permissions | EfsAccessPoint#permissions}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EfsAccessPointAccessPointTagsList <a name="EfsAccessPointAccessPointTagsList" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointAccessPointTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointAccessPointTagsList.Initializer"></a>
 
@@ -1743,6 +1747,8 @@ internal_value: IResolvable | typing.List[EfsAccessPointAccessPointTags]
 
 
 ### EfsAccessPointAccessPointTagsOutputReference <a name="EfsAccessPointAccessPointTagsOutputReference" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointAccessPointTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointAccessPointTagsOutputReference.Initializer"></a>
 
@@ -2095,6 +2101,8 @@ internal_value: IResolvable | EfsAccessPointAccessPointTags
 
 
 ### EfsAccessPointPosixUserOutputReference <a name="EfsAccessPointPosixUserOutputReference" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointPosixUserOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointPosixUserOutputReference.Initializer"></a>
 
@@ -2457,6 +2465,8 @@ internal_value: IResolvable | EfsAccessPointPosixUser
 
 ### EfsAccessPointRootDirectoryCreationInfoOutputReference <a name="EfsAccessPointRootDirectoryCreationInfoOutputReference" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointRootDirectoryCreationInfoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointRootDirectoryCreationInfoOutputReference.Initializer"></a>
 
 ```python
@@ -2818,6 +2828,8 @@ internal_value: IResolvable | EfsAccessPointRootDirectoryCreationInfo
 
 ### EfsAccessPointRootDirectoryOutputReference <a name="EfsAccessPointRootDirectoryOutputReference" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointRootDirectoryOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.efsAccessPoint.EfsAccessPointRootDirectoryOutputReference.Initializer"></a>
 
 ```python
@@ -3063,7 +3075,7 @@ def put_creation_info(
 
 Specifies the POSIX group ID to apply to the ``RootDirectory``. Accepts values from 0 to 2^32 (4294967295).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_gid EfsAccessPoint#owner_gid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_gid | EfsAccessPoint#owner_gid}
 
 ---
 
@@ -3073,7 +3085,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the POSIX user ID to apply to the ``RootDirectory``. Accepts values from 0 to 2^32 (4294967295).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_uid EfsAccessPoint#owner_uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#owner_uid | EfsAccessPoint#owner_uid}
 
 ---
 
@@ -3083,7 +3095,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the POSIX permissions to apply to the ``RootDirectory``, in the format of an octal number representing the file's mode bits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#permissions EfsAccessPoint#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/efs_access_point#permissions | EfsAccessPoint#permissions}
 
 ---
 

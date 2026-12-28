@@ -4,7 +4,9 @@
 
 ### DataAwsccDatasyncStorageSystem <a name="DataAwsccDatasyncStorageSystem" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystem"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_storage_system awscc_datasync_storage_system}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_storage_system | awscc_datasync_storage_system}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystem.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccDatasyncStorageSy
 
 The id of the existing DataAwsccDatasyncStorageSystem that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_storage_system#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_storage_system#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -843,7 +845,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_storage_system#id DataAwsccDatasyncStorageSystem#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_storage_system#id | DataAwsccDatasyncStorageSystem#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -886,6 +888,8 @@ const dataAwsccDatasyncStorageSystemTags: dataAwsccDatasyncStorageSystem.DataAws
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccDatasyncStorageSystemServerConfigurationOutputReference <a name="DataAwsccDatasyncStorageSystemServerConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerConfigurationOutputReference.Initializer"></a>
 
@@ -1158,6 +1162,8 @@ public readonly internalValue: DataAwsccDatasyncStorageSystemServerConfiguration
 
 ### DataAwsccDatasyncStorageSystemServerCredentialsOutputReference <a name="DataAwsccDatasyncStorageSystemServerCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerCredentialsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemServerCredentialsOutputReference.Initializer"></a>
 
 ```typescript
@@ -1429,6 +1435,8 @@ public readonly internalValue: DataAwsccDatasyncStorageSystemServerCredentials;
 
 ### DataAwsccDatasyncStorageSystemTagsList <a name="DataAwsccDatasyncStorageSystemTagsList" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemTagsList.Initializer"></a>
 
 ```typescript
@@ -1577,6 +1585,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccDatasyncStorageSystemTagsOutputReference <a name="DataAwsccDatasyncStorageSystemTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncStorageSystem.DataAwsccDatasyncStorageSystemTagsOutputReference.Initializer"></a>
 

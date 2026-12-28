@@ -4,7 +4,9 @@
 
 ### DataAwsccIotRoleAlias <a name="DataAwsccIotRoleAlias" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAlias"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_role_alias awscc_iot_role_alias}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_role_alias | awscc_iot_role_alias}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAlias.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccIotRoleAlias to i
 
 The id of the existing DataAwsccIotRoleAlias that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_role_alias#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_role_alias#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -786,7 +788,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_role_alias#id DataAwsccIotRoleAlias#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_role_alias#id | DataAwsccIotRoleAlias#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -809,6 +811,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/iot/v3/dataawscciotrolealias
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccIotRoleAliasTagsList <a name="DataAwsccIotRoleAliasTagsList" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasTagsList.Initializer"></a>
 
@@ -958,6 +962,8 @@ func Fqn() *string
 
 
 ### DataAwsccIotRoleAliasTagsOutputReference <a name="DataAwsccIotRoleAliasTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotRoleAlias.DataAwsccIotRoleAliasTagsOutputReference.Initializer"></a>
 

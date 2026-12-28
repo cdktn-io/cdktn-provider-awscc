@@ -4,7 +4,9 @@
 
 ### ConnectUserHierarchyStructure <a name="ConnectUserHierarchyStructure" id="@cdktn/provider-awscc.connectUserHierarchyStructure.ConnectUserHierarchyStructure"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure awscc_connect_user_hierarchy_structure}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure | awscc_connect_user_hierarchy_structure}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectUserHierarchyStructure.ConnectUserHierarchyStructure.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the ConnectUserHierarchyStruct
 
 The id of the existing ConnectUserHierarchyStructure that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -921,7 +923,7 @@ InstanceArn *string
 
 The identifier of the Amazon Connect instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#instance_arn ConnectUserHierarchyStructure#instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#instance_arn | ConnectUserHierarchyStructure#instance_arn}
 
 ---
 
@@ -935,7 +937,7 @@ UserHierarchyStructure ConnectUserHierarchyStructureUserHierarchyStructure
 
 Information about the hierarchy structure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#user_hierarchy_structure ConnectUserHierarchyStructure#user_hierarchy_structure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#user_hierarchy_structure | ConnectUserHierarchyStructure#user_hierarchy_structure}
 
 ---
 
@@ -977,7 +979,7 @@ LevelFive ConnectUserHierarchyStructureUserHierarchyStructureLevelFive
 
 Information about level five.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_five ConnectUserHierarchyStructure#level_five}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_five | ConnectUserHierarchyStructure#level_five}
 
 ---
 
@@ -991,7 +993,7 @@ LevelFour ConnectUserHierarchyStructureUserHierarchyStructureLevelFour
 
 Information about level four.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_four ConnectUserHierarchyStructure#level_four}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_four | ConnectUserHierarchyStructure#level_four}
 
 ---
 
@@ -1005,7 +1007,7 @@ LevelOne ConnectUserHierarchyStructureUserHierarchyStructureLevelOne
 
 Information about level one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_one ConnectUserHierarchyStructure#level_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_one | ConnectUserHierarchyStructure#level_one}
 
 ---
 
@@ -1019,7 +1021,7 @@ LevelThree ConnectUserHierarchyStructureUserHierarchyStructureLevelThree
 
 Information about level three.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_three ConnectUserHierarchyStructure#level_three}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_three | ConnectUserHierarchyStructure#level_three}
 
 ---
 
@@ -1033,7 +1035,7 @@ LevelTwo ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo
 
 Information about level two.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_two ConnectUserHierarchyStructure#level_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#level_two | ConnectUserHierarchyStructure#level_two}
 
 ---
 
@@ -1071,7 +1073,7 @@ HierarchyLevelArn *string
 
 The Amazon Resource Name (ARN) of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn ConnectUserHierarchyStructure#hierarchy_level_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn | ConnectUserHierarchyStructure#hierarchy_level_arn}
 
 ---
 
@@ -1085,7 +1087,7 @@ HierarchyLevelId *string
 
 The identifier of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id ConnectUserHierarchyStructure#hierarchy_level_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id | ConnectUserHierarchyStructure#hierarchy_level_id}
 
 ---
 
@@ -1099,7 +1101,7 @@ Name *string
 
 The name of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name ConnectUserHierarchyStructure#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name | ConnectUserHierarchyStructure#name}
 
 ---
 
@@ -1137,7 +1139,7 @@ HierarchyLevelArn *string
 
 The Amazon Resource Name (ARN) of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn ConnectUserHierarchyStructure#hierarchy_level_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn | ConnectUserHierarchyStructure#hierarchy_level_arn}
 
 ---
 
@@ -1151,7 +1153,7 @@ HierarchyLevelId *string
 
 The identifier of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id ConnectUserHierarchyStructure#hierarchy_level_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id | ConnectUserHierarchyStructure#hierarchy_level_id}
 
 ---
 
@@ -1165,7 +1167,7 @@ Name *string
 
 The name of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name ConnectUserHierarchyStructure#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name | ConnectUserHierarchyStructure#name}
 
 ---
 
@@ -1203,7 +1205,7 @@ HierarchyLevelArn *string
 
 The Amazon Resource Name (ARN) of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn ConnectUserHierarchyStructure#hierarchy_level_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn | ConnectUserHierarchyStructure#hierarchy_level_arn}
 
 ---
 
@@ -1217,7 +1219,7 @@ HierarchyLevelId *string
 
 The identifier of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id ConnectUserHierarchyStructure#hierarchy_level_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id | ConnectUserHierarchyStructure#hierarchy_level_id}
 
 ---
 
@@ -1231,7 +1233,7 @@ Name *string
 
 The name of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name ConnectUserHierarchyStructure#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name | ConnectUserHierarchyStructure#name}
 
 ---
 
@@ -1269,7 +1271,7 @@ HierarchyLevelArn *string
 
 The Amazon Resource Name (ARN) of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn ConnectUserHierarchyStructure#hierarchy_level_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn | ConnectUserHierarchyStructure#hierarchy_level_arn}
 
 ---
 
@@ -1283,7 +1285,7 @@ HierarchyLevelId *string
 
 The identifier of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id ConnectUserHierarchyStructure#hierarchy_level_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id | ConnectUserHierarchyStructure#hierarchy_level_id}
 
 ---
 
@@ -1297,7 +1299,7 @@ Name *string
 
 The name of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name ConnectUserHierarchyStructure#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name | ConnectUserHierarchyStructure#name}
 
 ---
 
@@ -1335,7 +1337,7 @@ HierarchyLevelArn *string
 
 The Amazon Resource Name (ARN) of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn ConnectUserHierarchyStructure#hierarchy_level_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_arn | ConnectUserHierarchyStructure#hierarchy_level_arn}
 
 ---
 
@@ -1349,7 +1351,7 @@ HierarchyLevelId *string
 
 The identifier of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id ConnectUserHierarchyStructure#hierarchy_level_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#hierarchy_level_id | ConnectUserHierarchyStructure#hierarchy_level_id}
 
 ---
 
@@ -1363,13 +1365,15 @@ Name *string
 
 The name of the hierarchy level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name ConnectUserHierarchyStructure#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user_hierarchy_structure#name | ConnectUserHierarchyStructure#name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference <a name="ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference" id="@cdktn/provider-awscc.connectUserHierarchyStructure.ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectUserHierarchyStructure.ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference.Initializer"></a>
 
@@ -1706,6 +1710,8 @@ func InternalValue() interface{}
 
 
 ### ConnectUserHierarchyStructureUserHierarchyStructureOutputReference <a name="ConnectUserHierarchyStructureUserHierarchyStructureOutputReference" id="@cdktn/provider-awscc.connectUserHierarchyStructure.ConnectUserHierarchyStructureUserHierarchyStructureOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectUserHierarchyStructure.ConnectUserHierarchyStructureUserHierarchyStructureOutputReference.Initializer"></a>
 

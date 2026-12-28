@@ -4,7 +4,9 @@
 
 ### SmsvoiceRegistration <a name="SmsvoiceRegistration" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration awscc_smsvoice_registration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration | awscc_smsvoice_registration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The type of registration form to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#registration_type SmsvoiceRegistration#registration_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#registration_type | SmsvoiceRegistration#registration_type}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of tags (key and value pairs) to associate with the registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#tags SmsvoiceRegistration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#tags | SmsvoiceRegistration#tags}
 
 ---
 
@@ -676,7 +678,7 @@ The construct id used in the generated config for the SmsvoiceRegistration to im
 
 The id of the existing SmsvoiceRegistration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1097,7 +1099,7 @@ registration_type: str
 
 The type of registration form to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#registration_type SmsvoiceRegistration#registration_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#registration_type | SmsvoiceRegistration#registration_type}
 
 ---
 
@@ -1111,7 +1113,7 @@ tags: IResolvable | typing.List[SmsvoiceRegistrationTags]
 
 An array of tags (key and value pairs) to associate with the registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#tags SmsvoiceRegistration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#tags | SmsvoiceRegistration#tags}
 
 ---
 
@@ -1147,7 +1149,7 @@ key: str
 
 The key identifier, or name, of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#key SmsvoiceRegistration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#key | SmsvoiceRegistration#key}
 
 ---
 
@@ -1161,13 +1163,15 @@ value: str
 
 The string value associated with the key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#value SmsvoiceRegistration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#value | SmsvoiceRegistration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SmsvoiceRegistrationTagsList <a name="SmsvoiceRegistrationTagsList" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsList.Initializer"></a>
 
@@ -1338,6 +1342,8 @@ internal_value: IResolvable | typing.List[SmsvoiceRegistrationTags]
 
 
 ### SmsvoiceRegistrationTagsOutputReference <a name="SmsvoiceRegistrationTagsOutputReference" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsOutputReference.Initializer"></a>
 

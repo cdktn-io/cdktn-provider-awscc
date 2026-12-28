@@ -4,7 +4,9 @@
 
 ### DataAwsccTimestreamInfluxDbInstances <a name="DataAwsccTimestreamInfluxDbInstances" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbInstances.DataAwsccTimestreamInfluxDbInstances"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_influx_db_instances awscc_timestream_influx_db_instances}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_influx_db_instances | awscc_timestream_influx_db_instances}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamInfluxDbInstances.DataAwsccTimestreamInfluxDbInstances.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccTimestreamInfluxD
 
 The id of the existing DataAwsccTimestreamInfluxDbInstances that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_influx_db_instances#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_influx_db_instances#import | import section} in the documentation of this resource for the id to use
 
 ---
 

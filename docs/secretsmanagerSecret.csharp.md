@@ -4,7 +4,9 @@
 
 ### SecretsmanagerSecret <a name="SecretsmanagerSecret" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecret"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret awscc_secretsmanager_secret}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret | awscc_secretsmanager_secret}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecret.Initializer"></a>
 
@@ -619,7 +621,7 @@ The construct id used in the generated config for the SecretsmanagerSecret to im
 
 The id of the existing SecretsmanagerSecret that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1140,7 +1142,7 @@ public string Description { get; set; }
 
 The description of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#description SecretsmanagerSecret#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#description | SecretsmanagerSecret#description}
 
 ---
 
@@ -1157,7 +1159,7 @@ A structure that specifies how to generate a password to encrypt and store in th
 To include a specific string in the secret, use `SecretString` instead. If you omit both `GenerateSecretString` and `SecretString`, you create an empty secret. When you make a change to this property, a new secret version is created.
 We recommend that you specify the maximum length and include every character type that the system you are generating a password for can support.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#generate_secret_string SecretsmanagerSecret#generate_secret_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#generate_secret_string | SecretsmanagerSecret#generate_secret_string}
 
 ---
 
@@ -1176,7 +1178,7 @@ To use a KMS key in a different account, use the key ARN or the alias ARN.
 If you don't specify this value, then Secrets Manager uses the key `aws/secretsmanager`. If that key doesn't yet exist, then Secrets Manager creates it for you automatically the first time it encrypts the secret value.
 If the secret is in a different AWS account from the credentials calling the API, then you can't use `aws/secretsmanager` to encrypt the secret, and you must create and use a customer managed KMS key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#kms_key_id SecretsmanagerSecret#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#kms_key_id | SecretsmanagerSecret#kms_key_id}
 
 ---
 
@@ -1193,7 +1195,7 @@ The name of the new secret.
 The secret name can contain ASCII letters, numbers, and the following characters: /_+=.@-
 Do not end your secret name with a hyphen followed by six characters. If you do so, you risk confusion and unexpected results when searching for a secret by partial ARN. Secrets Manager automatically adds a hyphen and six random characters after the secret name at the end of the ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#name SecretsmanagerSecret#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#name | SecretsmanagerSecret#name}
 
 ---
 
@@ -1207,7 +1209,7 @@ public IResolvable|SecretsmanagerSecretReplicaRegions[] ReplicaRegions { get; se
 
 A custom type that specifies a ``Region`` and the ``KmsKeyId`` for a replica secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#replica_regions SecretsmanagerSecret#replica_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#replica_regions | SecretsmanagerSecret#replica_regions}
 
 ---
 
@@ -1223,7 +1225,7 @@ The text to encrypt and store in the secret.
 
 We recommend you use a JSON structure of key/value pairs for your secret value. To generate a random password, use `GenerateSecretString` instead. If you omit both `GenerateSecretString` and `SecretString`, you create an empty secret. When you make a change to this property, a new secret version is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#secret_string SecretsmanagerSecret#secret_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#secret_string | SecretsmanagerSecret#secret_string}
 
 ---
 
@@ -1250,7 +1252,9 @@ The following restrictions apply to tags:
 * Maximum value length: 255 Unicode characters in UTF-8
 * Tag keys and values are case sensitive.
 * Do not use the `aws:` prefix in your tag names or values because AWS reserves it for AWS use. You can't edit or delete tag names or values with this prefix. Tags with this prefix do not count against your tags per secret limit.
-* If you use your tagging schema across multiple services and resources, other services might have restrictions on allowed characters. Generally allowed characters: letters, spaces, and numbers representable in UTF-8, plus the following special characters: + - = . _ : /
+* If you use your tagging schema across multiple services and resources, other services might have restrictions on allowed characters. Generally allowed characters: letters, spaces, and numbers representable in UTF-8, plus the following special characters: + - = . _ : / @.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#tags | SecretsmanagerSecret#tags}
 
 ---
 
@@ -1266,7 +1270,7 @@ The exact string that identifies the third-party partner that holds the external
 
 For more information, see [Managed external secret partners](https://docs.aws.amazon.com/secretsmanager/latest/userguide/mes-partners.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#type SecretsmanagerSecret#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#type | SecretsmanagerSecret#type}
 
 ---
 
@@ -1318,7 +1322,7 @@ public string ExcludeCharacters { get; set; }
 
 A string of the characters that you don't want in the password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_characters SecretsmanagerSecret#exclude_characters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_characters | SecretsmanagerSecret#exclude_characters}
 
 ---
 
@@ -1334,7 +1338,7 @@ Specifies whether to exclude lowercase letters from the password.
 
 If you don't include this switch, the password can contain lowercase letters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_lowercase SecretsmanagerSecret#exclude_lowercase}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_lowercase | SecretsmanagerSecret#exclude_lowercase}
 
 ---
 
@@ -1348,7 +1352,7 @@ public bool|IResolvable ExcludeNumbers { get; set; }
 
 Specifies whether to exclude numbers from the password. If you don't include this switch, the password can contain numbers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_numbers SecretsmanagerSecret#exclude_numbers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_numbers | SecretsmanagerSecret#exclude_numbers}
 
 ---
 
@@ -1364,7 +1368,7 @@ Specifies whether to exclude the following punctuation characters from the passw
 
 " # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ ` { | } ~``. If you don't include this switch, the password can contain punctuation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_punctuation SecretsmanagerSecret#exclude_punctuation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_punctuation | SecretsmanagerSecret#exclude_punctuation}
 
 ---
 
@@ -1380,7 +1384,7 @@ Specifies whether to exclude uppercase letters from the password.
 
 If you don't include this switch, the password can contain uppercase letters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_uppercase SecretsmanagerSecret#exclude_uppercase}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#exclude_uppercase | SecretsmanagerSecret#exclude_uppercase}
 
 ---
 
@@ -1396,7 +1400,7 @@ The JSON key name for the key/value pair, where the value is the generated passw
 
 This pair is added to the JSON structure specified by the `SecretStringTemplate` parameter. If you specify this parameter, then you must also specify `SecretStringTemplate`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#generate_string_key SecretsmanagerSecret#generate_string_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#generate_string_key | SecretsmanagerSecret#generate_string_key}
 
 ---
 
@@ -1410,7 +1414,7 @@ public bool|IResolvable IncludeSpace { get; set; }
 
 Specifies whether to include the space character. If you include this switch, the password can contain space characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#include_space SecretsmanagerSecret#include_space}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#include_space | SecretsmanagerSecret#include_space}
 
 ---
 
@@ -1424,7 +1428,7 @@ public double PasswordLength { get; set; }
 
 The length of the password. If you don't include this parameter, the default length is 32 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#password_length SecretsmanagerSecret#password_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#password_length | SecretsmanagerSecret#password_length}
 
 ---
 
@@ -1440,7 +1444,7 @@ Specifies whether to include at least one upper and lowercase letter, one number
 
 If you don't include this switch, the password contains at least one of every character type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#require_each_included_type SecretsmanagerSecret#require_each_included_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#require_each_included_type | SecretsmanagerSecret#require_each_included_type}
 
 ---
 
@@ -1456,7 +1460,7 @@ A template that the generated string must match.
 
 When you make a change to this property, a new secret version is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#secret_string_template SecretsmanagerSecret#secret_string_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#secret_string_template | SecretsmanagerSecret#secret_string_template}
 
 ---
 
@@ -1494,7 +1498,7 @@ The ARN, key ID, or alias of the KMS key to encrypt the secret.
 
 If you don't include this field, Secrets Manager uses `aws/secretsmanager`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#kms_key_id SecretsmanagerSecret#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#kms_key_id | SecretsmanagerSecret#kms_key_id}
 
 ---
 
@@ -1508,7 +1512,7 @@ public string Region { get; set; }
 
 A string that represents a ``Region``, for example "us-east-1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#region SecretsmanagerSecret#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#region | SecretsmanagerSecret#region}
 
 ---
 
@@ -1544,7 +1548,7 @@ public string Key { get; set; }
 
 The key identifier, or name, of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#key SecretsmanagerSecret#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#key | SecretsmanagerSecret#key}
 
 ---
 
@@ -1558,13 +1562,15 @@ public string Value { get; set; }
 
 The string value associated with the key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#value SecretsmanagerSecret#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_secret#value | SecretsmanagerSecret#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecretsmanagerSecretGenerateSecretStringOutputReference <a name="SecretsmanagerSecretGenerateSecretStringOutputReference" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretGenerateSecretStringOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretGenerateSecretStringOutputReference.Initializer"></a>
 
@@ -2105,6 +2111,8 @@ public IResolvable|SecretsmanagerSecretGenerateSecretString InternalValue { get;
 
 ### SecretsmanagerSecretReplicaRegionsList <a name="SecretsmanagerSecretReplicaRegionsList" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretReplicaRegionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretReplicaRegionsList.Initializer"></a>
 
 ```csharp
@@ -2264,6 +2272,8 @@ public IResolvable|SecretsmanagerSecretReplicaRegions[] InternalValue { get; }
 
 
 ### SecretsmanagerSecretReplicaRegionsOutputReference <a name="SecretsmanagerSecretReplicaRegionsOutputReference" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretReplicaRegionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretReplicaRegionsOutputReference.Initializer"></a>
 
@@ -2590,6 +2600,8 @@ public IResolvable|SecretsmanagerSecretReplicaRegions InternalValue { get; }
 
 ### SecretsmanagerSecretTagsList <a name="SecretsmanagerSecretTagsList" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretTagsList.Initializer"></a>
 
 ```csharp
@@ -2749,6 +2761,8 @@ public IResolvable|SecretsmanagerSecretTags[] InternalValue { get; }
 
 
 ### SecretsmanagerSecretTagsOutputReference <a name="SecretsmanagerSecretTagsOutputReference" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerSecret.SecretsmanagerSecretTagsOutputReference.Initializer"></a>
 

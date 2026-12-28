@@ -4,7 +4,9 @@
 
 ### DataAwsccSagemakerContext <a name="DataAwsccSagemakerContext" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContext"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context awscc_sagemaker_context}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context | awscc_sagemaker_context}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContext.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSagemakerContext 
 
 The id of the existing DataAwsccSagemakerContext that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -830,7 +832,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#id DataAwsccSagemakerContext#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#id | DataAwsccSagemakerContext#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -866,6 +868,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/dataawsccsagema
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSagemakerContextSourceOutputReference <a name="DataAwsccSagemakerContextSourceOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextSourceOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextSourceOutputReference.Initializer"></a>
 
@@ -1149,6 +1153,8 @@ func InternalValue() DataAwsccSagemakerContextSource
 
 ### DataAwsccSagemakerContextTagsList <a name="DataAwsccSagemakerContextTagsList" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsList.Initializer"></a>
 
 ```go
@@ -1297,6 +1303,8 @@ func Fqn() *string
 
 
 ### DataAwsccSagemakerContextTagsOutputReference <a name="DataAwsccSagemakerContextTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsOutputReference.Initializer"></a>
 

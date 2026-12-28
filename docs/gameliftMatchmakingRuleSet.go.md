@@ -4,7 +4,9 @@
 
 ### GameliftMatchmakingRuleSet <a name="GameliftMatchmakingRuleSet" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set awscc_gamelift_matchmaking_rule_set}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set | awscc_gamelift_matchmaking_rule_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSet.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the GameliftMatchmakingRuleSet
 
 The id of the existing GameliftMatchmakingRuleSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -956,7 +958,7 @@ Name *string
 
 A unique identifier for the matchmaking rule set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#name GameliftMatchmakingRuleSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#name | GameliftMatchmakingRuleSet#name}
 
 ---
 
@@ -970,7 +972,7 @@ RuleSetBody *string
 
 A collection of matchmaking rules, formatted as a JSON string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#rule_set_body GameliftMatchmakingRuleSet#rule_set_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#rule_set_body | GameliftMatchmakingRuleSet#rule_set_body}
 
 ---
 
@@ -984,7 +986,7 @@ Tags interface{}
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#tags GameliftMatchmakingRuleSet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#tags | GameliftMatchmakingRuleSet#tags}
 
 ---
 
@@ -1022,7 +1024,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#key GameliftMatchmakingRuleSet#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#key | GameliftMatchmakingRuleSet#key}
 
 ---
 
@@ -1036,13 +1038,15 @@ Value *string
 
 The value for the tag. You can specify a value that is 1 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#value GameliftMatchmakingRuleSet#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_rule_set#value | GameliftMatchmakingRuleSet#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GameliftMatchmakingRuleSetTagsList <a name="GameliftMatchmakingRuleSetTagsList" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetTagsList.Initializer"></a>
 
@@ -1203,6 +1207,8 @@ func InternalValue() interface{}
 
 
 ### GameliftMatchmakingRuleSetTagsOutputReference <a name="GameliftMatchmakingRuleSetTagsOutputReference" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingRuleSet.GameliftMatchmakingRuleSetTagsOutputReference.Initializer"></a>
 

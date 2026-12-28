@@ -4,7 +4,9 @@
 
 ### AppintegrationsDataIntegration <a name="AppintegrationsDataIntegration" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration awscc_appintegrations_data_integration}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration | awscc_appintegrations_data_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration.Initializer"></a>
 
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The KMS key of the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#kms_key AppintegrationsDataIntegration#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#kms_key | AppintegrationsDataIntegration#kms_key}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#name AppintegrationsDataIntegration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#name | AppintegrationsDataIntegration#name}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The URI of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#source_uri AppintegrationsDataIntegration#source_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#source_uri | AppintegrationsDataIntegration#source_uri}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The data integration description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#description AppintegrationsDataIntegration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#description | AppintegrationsDataIntegration#description}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The configuration for what files should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#file_configuration AppintegrationsDataIntegration#file_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#file_configuration | AppintegrationsDataIntegration#file_configuration}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The configuration for what data should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object_configuration AppintegrationsDataIntegration#object_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object_configuration | AppintegrationsDataIntegration#object_configuration}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the data and how often it should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_config AppintegrationsDataIntegration#schedule_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_config | AppintegrationsDataIntegration#schedule_config}
 
 ---
 
@@ -188,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags (keys and values) associated with the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#tags AppintegrationsDataIntegration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#tags | AppintegrationsDataIntegration#tags}
 
 ---
 
@@ -746,7 +748,7 @@ The construct id used in the generated config for the AppintegrationsDataIntegra
 
 The id of the existing AppintegrationsDataIntegration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1278,7 +1280,7 @@ public java.lang.String getKmsKey();
 
 The KMS key of the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#kms_key AppintegrationsDataIntegration#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#kms_key | AppintegrationsDataIntegration#kms_key}
 
 ---
 
@@ -1292,7 +1294,7 @@ public java.lang.String getName();
 
 The name of the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#name AppintegrationsDataIntegration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#name | AppintegrationsDataIntegration#name}
 
 ---
 
@@ -1306,7 +1308,7 @@ public java.lang.String getSourceUri();
 
 The URI of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#source_uri AppintegrationsDataIntegration#source_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#source_uri | AppintegrationsDataIntegration#source_uri}
 
 ---
 
@@ -1320,7 +1322,7 @@ public java.lang.String getDescription();
 
 The data integration description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#description AppintegrationsDataIntegration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#description | AppintegrationsDataIntegration#description}
 
 ---
 
@@ -1334,7 +1336,7 @@ public AppintegrationsDataIntegrationFileConfiguration getFileConfiguration();
 
 The configuration for what files should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#file_configuration AppintegrationsDataIntegration#file_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#file_configuration | AppintegrationsDataIntegration#file_configuration}
 
 ---
 
@@ -1348,7 +1350,7 @@ public IResolvable|java.util.Map<java.lang.String, IResolvable|java.util.Map<jav
 
 The configuration for what data should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object_configuration AppintegrationsDataIntegration#object_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object_configuration | AppintegrationsDataIntegration#object_configuration}
 
 ---
 
@@ -1362,7 +1364,7 @@ public AppintegrationsDataIntegrationScheduleConfig getScheduleConfig();
 
 The name of the data and how often it should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_config AppintegrationsDataIntegration#schedule_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_config | AppintegrationsDataIntegration#schedule_config}
 
 ---
 
@@ -1376,7 +1378,7 @@ public IResolvable|java.util.List<AppintegrationsDataIntegrationTags> getTags();
 
 The tags (keys and values) associated with the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#tags AppintegrationsDataIntegration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#tags | AppintegrationsDataIntegration#tags}
 
 ---
 
@@ -1412,7 +1414,7 @@ public IResolvable|java.util.Map<java.lang.String, java.util.List<java.lang.Stri
 
 Restrictions for what files should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#filters AppintegrationsDataIntegration#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#filters | AppintegrationsDataIntegration#filters}
 
 ---
 
@@ -1426,7 +1428,7 @@ public java.util.List<java.lang.String> getFolders();
 
 Identifiers for the source folders to pull all files from recursively.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#folders AppintegrationsDataIntegration#folders}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#folders | AppintegrationsDataIntegration#folders}
 
 ---
 
@@ -1464,7 +1466,7 @@ public java.lang.String getFirstExecutionFrom();
 
 The start date for objects to import in the first flow run. Epoch or ISO timestamp format is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#first_execution_from AppintegrationsDataIntegration#first_execution_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#first_execution_from | AppintegrationsDataIntegration#first_execution_from}
 
 ---
 
@@ -1478,7 +1480,7 @@ public java.lang.String getObject();
 
 The name of the object to pull from the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object AppintegrationsDataIntegration#object}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object | AppintegrationsDataIntegration#object}
 
 ---
 
@@ -1492,7 +1494,7 @@ public java.lang.String getScheduleExpression();
 
 How often the data should be pulled from data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_expression AppintegrationsDataIntegration#schedule_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_expression | AppintegrationsDataIntegration#schedule_expression}
 
 ---
 
@@ -1528,7 +1530,7 @@ public java.lang.String getKey();
 
 A key to identify the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#key AppintegrationsDataIntegration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#key | AppintegrationsDataIntegration#key}
 
 ---
 
@@ -1542,13 +1544,15 @@ public java.lang.String getValue();
 
 Corresponding tag value for the key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#value AppintegrationsDataIntegration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#value | AppintegrationsDataIntegration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppintegrationsDataIntegrationFileConfigurationOutputReference <a name="AppintegrationsDataIntegrationFileConfigurationOutputReference" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfigurationOutputReference.Initializer"></a>
 
@@ -1856,6 +1860,8 @@ public IResolvable|AppintegrationsDataIntegrationFileConfiguration getInternalVa
 
 
 ### AppintegrationsDataIntegrationScheduleConfigOutputReference <a name="AppintegrationsDataIntegrationScheduleConfigOutputReference" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfigOutputReference.Initializer"></a>
 
@@ -2193,6 +2199,8 @@ public IResolvable|AppintegrationsDataIntegrationScheduleConfig getInternalValue
 
 ### AppintegrationsDataIntegrationTagsList <a name="AppintegrationsDataIntegrationTagsList" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsList.Initializer"></a>
 
 ```java
@@ -2352,6 +2360,8 @@ public IResolvable|java.util.List<AppintegrationsDataIntegrationTags> getInterna
 
 
 ### AppintegrationsDataIntegrationTagsOutputReference <a name="AppintegrationsDataIntegrationTagsOutputReference" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsOutputReference.Initializer"></a>
 

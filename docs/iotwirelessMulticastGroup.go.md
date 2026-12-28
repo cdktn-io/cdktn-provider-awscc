@@ -4,7 +4,9 @@
 
 ### IotwirelessMulticastGroup <a name="IotwirelessMulticastGroup" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group awscc_iotwireless_multicast_group}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group | awscc_iotwireless_multicast_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroup.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the IotwirelessMulticastGroup 
 
 The id of the existing IotwirelessMulticastGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1080,7 +1082,7 @@ LoRaWan IotwirelessMulticastGroupLoRaWan
 
 Multicast group LoRaWAN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#lo_ra_wan IotwirelessMulticastGroup#lo_ra_wan}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#lo_ra_wan | IotwirelessMulticastGroup#lo_ra_wan}
 
 ---
 
@@ -1094,7 +1096,7 @@ AssociateWirelessDevice *string
 
 Wireless device to associate. Only for update request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#associate_wireless_device IotwirelessMulticastGroup#associate_wireless_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#associate_wireless_device | IotwirelessMulticastGroup#associate_wireless_device}
 
 ---
 
@@ -1108,7 +1110,7 @@ Description *string
 
 Multicast group description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#description IotwirelessMulticastGroup#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#description | IotwirelessMulticastGroup#description}
 
 ---
 
@@ -1122,7 +1124,7 @@ DisassociateWirelessDevice *string
 
 Wireless device to disassociate. Only for update request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#disassociate_wireless_device IotwirelessMulticastGroup#disassociate_wireless_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#disassociate_wireless_device | IotwirelessMulticastGroup#disassociate_wireless_device}
 
 ---
 
@@ -1136,7 +1138,7 @@ Name *string
 
 Name of Multicast group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#name IotwirelessMulticastGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#name | IotwirelessMulticastGroup#name}
 
 ---
 
@@ -1150,7 +1152,7 @@ Tags interface{}
 
 A list of key-value pairs that contain metadata for the Multicast group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#tags IotwirelessMulticastGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#tags | IotwirelessMulticastGroup#tags}
 
 ---
 
@@ -1186,7 +1188,7 @@ DlClass *string
 
 Multicast group LoRaWAN DL Class.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#dl_class IotwirelessMulticastGroup#dl_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#dl_class | IotwirelessMulticastGroup#dl_class}
 
 ---
 
@@ -1200,7 +1202,7 @@ RfRegion *string
 
 Multicast group LoRaWAN RF region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#rf_region IotwirelessMulticastGroup#rf_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#rf_region | IotwirelessMulticastGroup#rf_region}
 
 ---
 
@@ -1221,8 +1223,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/iotwireless/v3/iotwirelessmu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#key IotwirelessMulticastGroup#key}. |
-| <code><a href="#@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#value IotwirelessMulticastGroup#value}. |
+| <code><a href="#@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#key \| IotwirelessMulticastGroup#key}. |
+| <code><a href="#@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#value \| IotwirelessMulticastGroup#value}. |
 
 ---
 
@@ -1234,7 +1236,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#key IotwirelessMulticastGroup#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#key | IotwirelessMulticastGroup#key}.
 
 ---
 
@@ -1246,13 +1248,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#value IotwirelessMulticastGroup#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotwireless_multicast_group#value | IotwirelessMulticastGroup#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotwirelessMulticastGroupLoRaWanOutputReference <a name="IotwirelessMulticastGroupLoRaWanOutputReference" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupLoRaWanOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupLoRaWanOutputReference.Initializer"></a>
 
@@ -1569,6 +1573,8 @@ func InternalValue() interface{}
 
 ### IotwirelessMulticastGroupTagsList <a name="IotwirelessMulticastGroupTagsList" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTagsList.Initializer"></a>
 
 ```go
@@ -1728,6 +1734,8 @@ func InternalValue() interface{}
 
 
 ### IotwirelessMulticastGroupTagsOutputReference <a name="IotwirelessMulticastGroupTagsOutputReference" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotwirelessMulticastGroup.IotwirelessMulticastGroupTagsOutputReference.Initializer"></a>
 

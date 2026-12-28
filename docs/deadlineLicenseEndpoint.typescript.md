@@ -4,7 +4,9 @@
 
 ### DeadlineLicenseEndpoint <a name="DeadlineLicenseEndpoint" id="@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint awscc_deadline_license_endpoint}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint | awscc_deadline_license_endpoint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpoint.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the DeadlineLicenseEndpoint to
 
 The id of the existing DeadlineLicenseEndpoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ const deadlineLicenseEndpointConfig: deadlineLicenseEndpoint.DeadlineLicenseEndp
 | <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.securityGroupIds">securityGroupIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#security_group_ids DeadlineLicenseEndpoint#security_group_ids}. |
-| <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.subnetIds">subnetIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#subnet_ids DeadlineLicenseEndpoint#subnet_ids}. |
-| <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.vpcId">vpcId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#vpc_id DeadlineLicenseEndpoint#vpc_id}. |
+| <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.securityGroupIds">securityGroupIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#security_group_ids \| DeadlineLicenseEndpoint#security_group_ids}. |
+| <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.subnetIds">subnetIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#subnet_ids \| DeadlineLicenseEndpoint#subnet_ids}. |
+| <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.vpcId">vpcId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#vpc_id \| DeadlineLicenseEndpoint#vpc_id}. |
 | <code><a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointTags">DeadlineLicenseEndpointTags</a>[]</code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -999,7 +1001,7 @@ public readonly securityGroupIds: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#security_group_ids DeadlineLicenseEndpoint#security_group_ids}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#security_group_ids | DeadlineLicenseEndpoint#security_group_ids}.
 
 ---
 
@@ -1011,7 +1013,7 @@ public readonly subnetIds: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#subnet_ids DeadlineLicenseEndpoint#subnet_ids}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#subnet_ids | DeadlineLicenseEndpoint#subnet_ids}.
 
 ---
 
@@ -1023,7 +1025,7 @@ public readonly vpcId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#vpc_id DeadlineLicenseEndpoint#vpc_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#vpc_id | DeadlineLicenseEndpoint#vpc_id}.
 
 ---
 
@@ -1037,7 +1039,7 @@ public readonly tags: IResolvable | DeadlineLicenseEndpointTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#tags DeadlineLicenseEndpoint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#tags | DeadlineLicenseEndpoint#tags}
 
 ---
 
@@ -1072,7 +1074,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 127 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#key DeadlineLicenseEndpoint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#key | DeadlineLicenseEndpoint#key}
 
 ---
 
@@ -1088,13 +1090,15 @@ The value for the tag.
 
 You can specify a value that is 1 to 255 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#value DeadlineLicenseEndpoint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_license_endpoint#value | DeadlineLicenseEndpoint#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DeadlineLicenseEndpointTagsList <a name="DeadlineLicenseEndpointTagsList" id="@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointTagsList.Initializer"></a>
 
@@ -1255,6 +1259,8 @@ public readonly internalValue: IResolvable | DeadlineLicenseEndpointTags[];
 
 
 ### DeadlineLicenseEndpointTagsOutputReference <a name="DeadlineLicenseEndpointTagsOutputReference" id="@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineLicenseEndpoint.DeadlineLicenseEndpointTagsOutputReference.Initializer"></a>
 

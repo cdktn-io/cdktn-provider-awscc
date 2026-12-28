@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53HealthCheckSource <a name="DataAwsccRoute53HealthCheckSource" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_source awscc_route53_health_check_source}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_source | awscc_route53_health_check_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSource.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRoute53HealthChec
 
 The id of the existing DataAwsccRoute53HealthCheckSource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_source#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -786,7 +788,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_source#id DataAwsccRoute53HealthCheckSource#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_source#id | DataAwsccRoute53HealthCheckSource#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -835,6 +837,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/route53/v3/dataawsccroute53h
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigOutputReference <a name="DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigOutputReference.Initializer"></a>
 
@@ -1107,6 +1111,8 @@ func InternalValue() DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfig
 
 ### DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructList <a name="DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructList" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructList.Initializer"></a>
 
 ```go
@@ -1255,6 +1261,8 @@ func Fqn() *string
 
 
 ### DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructOutputReference <a name="DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructOutputReference" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSubnetConfigurationListStructOutputReference.Initializer"></a>
 
@@ -1556,6 +1564,8 @@ func InternalValue() DataAwsccRoute53HealthCheckSourceHealthCheckSourceConfigSub
 
 ### DataAwsccRoute53HealthCheckSourceTagsList <a name="DataAwsccRoute53HealthCheckSourceTagsList" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceTagsList.Initializer"></a>
 
 ```go
@@ -1704,6 +1714,8 @@ func Fqn() *string
 
 
 ### DataAwsccRoute53HealthCheckSourceTagsOutputReference <a name="DataAwsccRoute53HealthCheckSourceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSource.DataAwsccRoute53HealthCheckSourceTagsOutputReference.Initializer"></a>
 

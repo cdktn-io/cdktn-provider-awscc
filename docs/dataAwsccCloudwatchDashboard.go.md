@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudwatchDashboard <a name="DataAwsccCloudwatchDashboard" id="@cdktn/provider-awscc.dataAwsccCloudwatchDashboard.DataAwsccCloudwatchDashboard"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_dashboard awscc_cloudwatch_dashboard}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_dashboard | awscc_cloudwatch_dashboard}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDashboard.DataAwsccCloudwatchDashboard.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCloudwatchDashboa
 
 The id of the existing DataAwsccCloudwatchDashboard that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_dashboard#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_dashboard#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -764,7 +766,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_dashboard#id DataAwsccCloudwatchDashboard#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_dashboard#id | DataAwsccCloudwatchDashboard#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -787,6 +789,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/cloudwatch/v3/dataawscccloud
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccCloudwatchDashboardTagsList <a name="DataAwsccCloudwatchDashboardTagsList" id="@cdktn/provider-awscc.dataAwsccCloudwatchDashboard.DataAwsccCloudwatchDashboardTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDashboard.DataAwsccCloudwatchDashboardTagsList.Initializer"></a>
 
@@ -936,6 +940,8 @@ func Fqn() *string
 
 
 ### DataAwsccCloudwatchDashboardTagsOutputReference <a name="DataAwsccCloudwatchDashboardTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchDashboard.DataAwsccCloudwatchDashboardTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDashboard.DataAwsccCloudwatchDashboardTagsOutputReference.Initializer"></a>
 

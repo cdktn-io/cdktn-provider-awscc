@@ -4,7 +4,9 @@
 
 ### GlueTrigger <a name="GlueTrigger" id="@cdktn/provider-awscc.glueTrigger.GlueTrigger"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger awscc_glue_trigger}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger | awscc_glue_trigger}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTrigger.Initializer"></a>
 
@@ -619,7 +621,7 @@ The construct id used in the generated config for the GlueTrigger to import.
 
 The id of the existing GlueTrigger that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1087,7 +1089,7 @@ The job arguments used when this trigger fires.
 
 For this job run, they replace the default arguments set in the job definition itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#arguments GlueTrigger#arguments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#arguments | GlueTrigger#arguments}
 
 ---
 
@@ -1101,7 +1103,7 @@ public string CrawlerName { get; set; }
 
 The name of the crawler to be used with this action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#crawler_name GlueTrigger#crawler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#crawler_name | GlueTrigger#crawler_name}
 
 ---
 
@@ -1115,7 +1117,7 @@ public string JobName { get; set; }
 
 The name of a job to be executed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#job_name GlueTrigger#job_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#job_name | GlueTrigger#job_name}
 
 ---
 
@@ -1129,7 +1131,7 @@ public GlueTriggerActionsNotificationProperty NotificationProperty { get; set; }
 
 Specifies configuration properties of a job run notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#notification_property GlueTrigger#notification_property}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#notification_property | GlueTrigger#notification_property}
 
 ---
 
@@ -1143,7 +1145,7 @@ public string SecurityConfiguration { get; set; }
 
 The name of the SecurityConfiguration structure to be used with this action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#security_configuration GlueTrigger#security_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#security_configuration | GlueTrigger#security_configuration}
 
 ---
 
@@ -1159,7 +1161,7 @@ The JobRun timeout in minutes.
 
 This is the maximum time that a job run can consume resources before it is terminated and enters TIMEOUT status. The default is 2,880 minutes (48 hours). This overrides the timeout value set in the parent job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#timeout GlueTrigger#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#timeout | GlueTrigger#timeout}
 
 ---
 
@@ -1193,7 +1195,7 @@ public double NotifyDelayAfter { get; set; }
 
 After a job run starts, the number of minutes to wait before sending a job run delay notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#notify_delay_after GlueTrigger#notify_delay_after}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#notify_delay_after | GlueTrigger#notify_delay_after}
 
 ---
 
@@ -1329,7 +1331,7 @@ public IResolvable|GlueTriggerActions[] Actions { get; set; }
 
 The actions initiated by this trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#actions GlueTrigger#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#actions | GlueTrigger#actions}
 
 ---
 
@@ -1343,7 +1345,7 @@ public string Type { get; set; }
 
 The type of trigger that this is.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#type GlueTrigger#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#type | GlueTrigger#type}
 
 ---
 
@@ -1357,7 +1359,7 @@ public string Description { get; set; }
 
 A description of this trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#description GlueTrigger#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#description | GlueTrigger#description}
 
 ---
 
@@ -1371,7 +1373,7 @@ public GlueTriggerEventBatchingCondition EventBatchingCondition { get; set; }
 
 Batch condition that must be met (specified number of events received or batch time window expired) before EventBridge event trigger fires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#event_batching_condition GlueTrigger#event_batching_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#event_batching_condition | GlueTrigger#event_batching_condition}
 
 ---
 
@@ -1385,7 +1387,7 @@ public string Name { get; set; }
 
 The name of the trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#name GlueTrigger#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#name | GlueTrigger#name}
 
 ---
 
@@ -1399,7 +1401,7 @@ public GlueTriggerPredicate Predicate { get; set; }
 
 The predicate of this trigger, which defines when it will fire.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#predicate GlueTrigger#predicate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#predicate | GlueTrigger#predicate}
 
 ---
 
@@ -1413,7 +1415,7 @@ public string Schedule { get; set; }
 
 A cron expression used to specify the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#schedule GlueTrigger#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#schedule | GlueTrigger#schedule}
 
 ---
 
@@ -1427,7 +1429,7 @@ public bool|IResolvable StartOnCreation { get; set; }
 
 Set to true to start SCHEDULED and CONDITIONAL triggers when created. True is not supported for ON_DEMAND triggers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#start_on_creation GlueTrigger#start_on_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#start_on_creation | GlueTrigger#start_on_creation}
 
 ---
 
@@ -1441,7 +1443,7 @@ public string Tags { get; set; }
 
 The tags to use with this trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#tags GlueTrigger#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#tags | GlueTrigger#tags}
 
 ---
 
@@ -1455,7 +1457,7 @@ public string WorkflowName { get; set; }
 
 The name of the workflow associated with the trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#workflow_name GlueTrigger#workflow_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#workflow_name | GlueTrigger#workflow_name}
 
 ---
 
@@ -1491,7 +1493,7 @@ public double BatchSize { get; set; }
 
 Number of events that must be received from Amazon EventBridge before EventBridge event trigger fires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#batch_size GlueTrigger#batch_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#batch_size | GlueTrigger#batch_size}
 
 ---
 
@@ -1505,7 +1507,7 @@ public double BatchWindow { get; set; }
 
 Window of time in seconds after which EventBridge event trigger fires. Window starts when first event is received.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#batch_window GlueTrigger#batch_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#batch_window | GlueTrigger#batch_window}
 
 ---
 
@@ -1541,7 +1543,7 @@ public IResolvable|GlueTriggerPredicateConditions[] Conditions { get; set; }
 
 A list of the conditions that determine when the trigger will fire.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#conditions GlueTrigger#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#conditions | GlueTrigger#conditions}
 
 ---
 
@@ -1555,7 +1557,7 @@ public string Logical { get; set; }
 
 An optional field if only one condition is listed. If multiple conditions are listed, then this field is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#logical GlueTrigger#logical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#logical | GlueTrigger#logical}
 
 ---
 
@@ -1597,7 +1599,7 @@ public string CrawlerName { get; set; }
 
 The name of the crawler to which this condition applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#crawler_name GlueTrigger#crawler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#crawler_name | GlueTrigger#crawler_name}
 
 ---
 
@@ -1611,7 +1613,7 @@ public string CrawlState { get; set; }
 
 The state of the crawler to which this condition applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#crawl_state GlueTrigger#crawl_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#crawl_state | GlueTrigger#crawl_state}
 
 ---
 
@@ -1625,7 +1627,7 @@ public string JobName { get; set; }
 
 The name of the job whose JobRuns this condition applies to, and on which this trigger waits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#job_name GlueTrigger#job_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#job_name | GlueTrigger#job_name}
 
 ---
 
@@ -1639,7 +1641,7 @@ public string LogicalOperator { get; set; }
 
 A logical operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#logical_operator GlueTrigger#logical_operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#logical_operator | GlueTrigger#logical_operator}
 
 ---
 
@@ -1653,13 +1655,15 @@ public string State { get; set; }
 
 The condition state. Currently, the values supported are SUCCEEDED, STOPPED, TIMEOUT, and FAILED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#state GlueTrigger#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_trigger#state | GlueTrigger#state}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueTriggerActionsList <a name="GlueTriggerActionsList" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsList.Initializer"></a>
 
@@ -1820,6 +1824,8 @@ public IResolvable|GlueTriggerActions[] InternalValue { get; }
 
 
 ### GlueTriggerActionsNotificationPropertyOutputReference <a name="GlueTriggerActionsNotificationPropertyOutputReference" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsNotificationPropertyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsNotificationPropertyOutputReference.Initializer"></a>
 
@@ -2098,6 +2104,8 @@ public IResolvable|GlueTriggerActionsNotificationProperty InternalValue { get; }
 
 
 ### GlueTriggerActionsOutputReference <a name="GlueTriggerActionsOutputReference" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerActionsOutputReference.Initializer"></a>
 
@@ -2553,6 +2561,8 @@ public IResolvable|GlueTriggerActions InternalValue { get; }
 
 ### GlueTriggerEventBatchingConditionOutputReference <a name="GlueTriggerEventBatchingConditionOutputReference" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerEventBatchingConditionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerEventBatchingConditionOutputReference.Initializer"></a>
 
 ```csharp
@@ -2860,6 +2870,8 @@ public IResolvable|GlueTriggerEventBatchingCondition InternalValue { get; }
 
 ### GlueTriggerPredicateConditionsList <a name="GlueTriggerPredicateConditionsList" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateConditionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateConditionsList.Initializer"></a>
 
 ```csharp
@@ -3019,6 +3031,8 @@ public IResolvable|GlueTriggerPredicateConditions[] InternalValue { get; }
 
 
 ### GlueTriggerPredicateConditionsOutputReference <a name="GlueTriggerPredicateConditionsOutputReference" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateConditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateConditionsOutputReference.Initializer"></a>
 
@@ -3431,6 +3445,8 @@ public IResolvable|GlueTriggerPredicateConditions InternalValue { get; }
 
 
 ### GlueTriggerPredicateOutputReference <a name="GlueTriggerPredicateOutputReference" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueTrigger.GlueTriggerPredicateOutputReference.Initializer"></a>
 

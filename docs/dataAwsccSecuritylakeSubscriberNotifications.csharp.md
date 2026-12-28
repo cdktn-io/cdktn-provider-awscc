@@ -4,7 +4,9 @@
 
 ### DataAwsccSecuritylakeSubscriberNotifications <a name="DataAwsccSecuritylakeSubscriberNotifications" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotifications.DataAwsccSecuritylakeSubscriberNotifications"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securitylake_subscriber_notifications awscc_securitylake_subscriber_notifications}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securitylake_subscriber_notifications | awscc_securitylake_subscriber_notifications}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecuritylakeSubscriberNotifications.DataAwsccSecuritylakeSubscriberNotifications.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSecuritylakeSubsc
 
 The id of the existing DataAwsccSecuritylakeSubscriberNotifications that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securitylake_subscriber_notifications#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securitylake_subscriber_notifications#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccConnectUserHierarchyGroup <a name="DataAwsccConnectUserHierarchyGroup" id="@cdktn/provider-awscc.dataAwsccConnectUserHierarchyGroup.DataAwsccConnectUserHierarchyGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_user_hierarchy_group awscc_connect_user_hierarchy_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_user_hierarchy_group | awscc_connect_user_hierarchy_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectUserHierarchyGroup.DataAwsccConnectUserHierarchyGroup.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccConnectUserHierar
 
 The id of the existing DataAwsccConnectUserHierarchyGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_user_hierarchy_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_user_hierarchy_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -777,7 +779,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_user_hierarchy_group#id DataAwsccConnectUserHierarchyGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_user_hierarchy_group#id | DataAwsccConnectUserHierarchyGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -798,6 +800,8 @@ const dataAwsccConnectUserHierarchyGroupTags: dataAwsccConnectUserHierarchyGroup
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccConnectUserHierarchyGroupTagsList <a name="DataAwsccConnectUserHierarchyGroupTagsList" id="@cdktn/provider-awscc.dataAwsccConnectUserHierarchyGroup.DataAwsccConnectUserHierarchyGroupTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectUserHierarchyGroup.DataAwsccConnectUserHierarchyGroupTagsList.Initializer"></a>
 
@@ -947,6 +951,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccConnectUserHierarchyGroupTagsOutputReference <a name="DataAwsccConnectUserHierarchyGroupTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccConnectUserHierarchyGroup.DataAwsccConnectUserHierarchyGroupTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectUserHierarchyGroup.DataAwsccConnectUserHierarchyGroupTagsOutputReference.Initializer"></a>
 

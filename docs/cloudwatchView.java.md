@@ -4,7 +4,9 @@
 
 ### CloudwatchView <a name="CloudwatchView" id="@cdktn/provider-awscc.cloudwatchView.CloudwatchView"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view awscc_cloudwatch_view}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view | awscc_cloudwatch_view}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchView.CloudwatchView.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The SQL query that defines the view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#definition CloudwatchView#definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#definition | CloudwatchView#definition}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#description CloudwatchView#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#description | CloudwatchView#description}
 
 ---
 
@@ -132,7 +134,7 @@ The name of the view.
 
 Must begin with the "view." prefix followed by lowercase alphanumeric characters, hyphens, and underscores. View names must be unique within the account and region. If not specified, a name is generated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#name CloudwatchView#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#name | CloudwatchView#name}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to the view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#tags CloudwatchView#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#tags | CloudwatchView#tags}
 
 ---
 
@@ -660,7 +662,7 @@ The construct id used in the generated config for the CloudwatchView to import.
 
 The id of the existing CloudwatchView that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1118,7 +1120,7 @@ public java.lang.String getDefinition();
 
 The SQL query that defines the view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#definition CloudwatchView#definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#definition | CloudwatchView#definition}
 
 ---
 
@@ -1132,7 +1134,7 @@ public java.lang.String getDescription();
 
 A description of the view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#description CloudwatchView#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#description | CloudwatchView#description}
 
 ---
 
@@ -1148,7 +1150,7 @@ The name of the view.
 
 Must begin with the "view." prefix followed by lowercase alphanumeric characters, hyphens, and underscores. View names must be unique within the account and region. If not specified, a name is generated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#name CloudwatchView#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#name | CloudwatchView#name}
 
 ---
 
@@ -1162,7 +1164,7 @@ public IResolvable|java.util.List<CloudwatchViewTags> getTags();
 
 An array of key-value pairs to apply to the view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#tags CloudwatchView#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#tags | CloudwatchView#tags}
 
 ---
 
@@ -1198,7 +1200,7 @@ public java.lang.String getKey();
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#key CloudwatchView#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#key | CloudwatchView#key}
 
 ---
 
@@ -1212,13 +1214,15 @@ public java.lang.String getValue();
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#value CloudwatchView#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_view#value | CloudwatchView#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudwatchViewTagsList <a name="CloudwatchViewTagsList" id="@cdktn/provider-awscc.cloudwatchView.CloudwatchViewTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchView.CloudwatchViewTagsList.Initializer"></a>
 
@@ -1379,6 +1383,8 @@ public IResolvable|java.util.List<CloudwatchViewTags> getInternalValue();
 
 
 ### CloudwatchViewTagsOutputReference <a name="CloudwatchViewTagsOutputReference" id="@cdktn/provider-awscc.cloudwatchView.CloudwatchViewTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchView.CloudwatchViewTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccPipesPipe <a name="DataAwsccPipesPipe" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipe"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe awscc_pipes_pipe}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe | awscc_pipes_pipe}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipe.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id DataAwsccPipesPipe#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id | DataAwsccPipesPipe#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccPipesPipe to impo
 
 The id of the existing DataAwsccPipesPipe that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -994,7 +996,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id DataAwsccPipesPipe#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id | DataAwsccPipesPipe#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1725,6 +1727,8 @@ DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappings.buil
 
 ### DataAwsccPipesPipeEnrichmentParametersOutputReference <a name="DataAwsccPipesPipeEnrichmentParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeEnrichmentParametersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeEnrichmentParametersOutputReference.Initializer"></a>
 
 ```java
@@ -1996,6 +2000,8 @@ public DataAwsccPipesPipeEnrichmentParameters getInternalValue();
 
 ### DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference.Initializer"></a>
 
 ```java
@@ -2256,6 +2262,8 @@ public DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestination getInterna
 
 ### DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference.Initializer"></a>
 
 ```java
@@ -2515,6 +2523,8 @@ public DataAwsccPipesPipeLogConfigurationFirehoseLogDestination getInternalValue
 
 
 ### DataAwsccPipesPipeLogConfigurationOutputReference <a name="DataAwsccPipesPipeLogConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationOutputReference.Initializer"></a>
 
@@ -2820,6 +2830,8 @@ public DataAwsccPipesPipeLogConfiguration getInternalValue();
 
 ### DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference.Initializer"></a>
 
 ```java
@@ -3113,6 +3125,8 @@ public DataAwsccPipesPipeLogConfigurationS3LogDestination getInternalValue();
 
 ### DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference.Initializer"></a>
 
 ```java
@@ -3372,6 +3386,8 @@ public DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentials get
 
 
 ### DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference.Initializer"></a>
 
@@ -3665,6 +3681,8 @@ public DataAwsccPipesPipeSourceParametersActiveMqBrokerParameters getInternalVal
 
 
 ### DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference.Initializer"></a>
 
@@ -4003,6 +4021,8 @@ public DataAwsccPipesPipeSourceParametersDynamoDbStreamParameters getInternalVal
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList.Initializer"></a>
 
 ```java
@@ -4151,6 +4171,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference.Initializer"></a>
 
@@ -4430,6 +4452,8 @@ public DataAwsccPipesPipeSourceParametersFilterCriteriaFilters getInternalValue(
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference.Initializer"></a>
 
 ```java
@@ -4690,6 +4714,8 @@ public DataAwsccPipesPipeSourceParametersFilterCriteria getInternalValue();
 
 ### DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference <a name="DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference.Initializer"></a>
 
 ```java
@@ -4949,6 +4975,8 @@ public DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig
 
 
 ### DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
@@ -5298,6 +5326,8 @@ public DataAwsccPipesPipeSourceParametersKinesisStreamParameters getInternalValu
 
 ### DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```java
@@ -5568,6 +5598,8 @@ public DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredenti
 
 
 ### DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference.Initializer"></a>
 
@@ -5883,6 +5915,8 @@ public DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParameters getInte
 
 
 ### DataAwsccPipesPipeSourceParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersOutputReference.Initializer"></a>
 
@@ -6221,6 +6255,8 @@ public DataAwsccPipesPipeSourceParameters getInternalValue();
 
 ### DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference.Initializer"></a>
 
 ```java
@@ -6525,6 +6561,8 @@ public DataAwsccPipesPipeSourceParametersRabbitMqBrokerParameters getInternalVal
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```java
@@ -6817,6 +6855,8 @@ public DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentials g
 
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference.Initializer"></a>
 
@@ -7166,6 +7206,8 @@ public DataAwsccPipesPipeSourceParametersSelfManagedKafkaParameters getInternalV
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference.Initializer"></a>
 
 ```java
@@ -7436,6 +7478,8 @@ public DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpc getIntern
 
 
 ### DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -7708,6 +7752,8 @@ public DataAwsccPipesPipeSourceParametersSqsQueueParameters getInternalValue();
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -7968,6 +8014,8 @@ public DataAwsccPipesPipeTargetParametersBatchJobParametersArrayProperties getIn
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList.Initializer"></a>
 
 ```java
@@ -8116,6 +8164,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference.Initializer"></a>
 
@@ -8405,6 +8455,8 @@ public DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnv
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference.Initializer"></a>
 
@@ -8699,6 +8751,8 @@ public DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverrides ge
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList.Initializer"></a>
 
 ```java
@@ -8847,6 +8901,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference.Initializer"></a>
 
@@ -9137,6 +9193,8 @@ public DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesRes
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList.Initializer"></a>
 
 ```java
@@ -9285,6 +9343,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference.Initializer"></a>
 
@@ -9574,6 +9634,8 @@ public DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOn getInternal
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference.Initializer"></a>
 
@@ -9901,6 +9963,8 @@ public DataAwsccPipesPipeTargetParametersBatchJobParameters getInternalValue();
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference.Initializer"></a>
 
 ```java
@@ -10160,6 +10224,8 @@ public DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategy getInte
 
 
 ### DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference.Initializer"></a>
 
@@ -10432,6 +10498,8 @@ public DataAwsccPipesPipeTargetParametersCloudwatchLogsParameters getInternalVal
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList.Initializer"></a>
 
 ```java
@@ -10580,6 +10648,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference.Initializer"></a>
 
@@ -10881,6 +10951,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrate
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -11163,6 +11235,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAw
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -11422,6 +11496,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfiguration g
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference.Initializer"></a>
 
@@ -11837,6 +11913,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParameters getInternalValue();
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList.Initializer"></a>
 
 ```java
@@ -11985,6 +12063,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference.Initializer"></a>
 
@@ -12341,6 +12421,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOver
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference.Initializer"></a>
 
 ```java
@@ -12601,6 +12683,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStor
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList.Initializer"></a>
 
 ```java
@@ -12749,6 +12833,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference.Initializer"></a>
 
@@ -13038,6 +13124,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcce
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference.Initializer"></a>
 
@@ -13365,6 +13453,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersOverrides getInternalV
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList.Initializer"></a>
 
 ```java
@@ -13513,6 +13603,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference.Initializer"></a>
 
@@ -13803,6 +13895,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraints g
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList.Initializer"></a>
 
 ```java
@@ -13951,6 +14045,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference.Initializer"></a>
 
@@ -14241,6 +14337,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategy getI
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList.Initializer"></a>
 
 ```java
@@ -14389,6 +14487,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference.Initializer"></a>
 
@@ -14678,6 +14778,8 @@ public DataAwsccPipesPipeTargetParametersEcsTaskParametersTags getInternalValue(
 
 
 ### DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference.Initializer"></a>
 
@@ -14983,6 +15085,8 @@ public DataAwsccPipesPipeTargetParametersEventBridgeEventBusParameters getIntern
 
 ### DataAwsccPipesPipeTargetParametersHttpParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersHttpParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersHttpParametersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersHttpParametersOutputReference.Initializer"></a>
 
 ```java
@@ -15265,6 +15369,8 @@ public DataAwsccPipesPipeTargetParametersHttpParameters getInternalValue();
 
 ### DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
 ```java
@@ -15525,6 +15631,8 @@ public DataAwsccPipesPipeTargetParametersKinesisStreamParameters getInternalValu
 
 ### DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference.Initializer"></a>
 
 ```java
@@ -15784,6 +15892,8 @@ public DataAwsccPipesPipeTargetParametersLambdaFunctionParameters getInternalVal
 
 
 ### DataAwsccPipesPipeTargetParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersOutputReference.Initializer"></a>
 
@@ -16177,6 +16287,8 @@ public DataAwsccPipesPipeTargetParameters getInternalValue();
 
 ### DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference.Initializer"></a>
 
 ```java
@@ -16492,6 +16604,8 @@ public DataAwsccPipesPipeTargetParametersRedshiftDataParameters getInternalValue
 
 ### DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference.Initializer"></a>
 
 ```java
@@ -16751,6 +16865,8 @@ public DataAwsccPipesPipeTargetParametersSageMakerPipelineParameters getInternal
 
 
 ### DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -17023,6 +17139,8 @@ public DataAwsccPipesPipeTargetParametersSqsQueueParameters getInternalValue();
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList.Initializer"></a>
 
 ```java
@@ -17171,6 +17289,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference.Initializer"></a>
 
@@ -17472,6 +17592,8 @@ public DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappings g
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList.Initializer"></a>
 
 ```java
@@ -17621,6 +17743,8 @@ public java.lang.String getFqn();
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList.Initializer"></a>
 
 ```java
@@ -17769,6 +17893,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference.Initializer"></a>
 
@@ -18070,6 +18196,8 @@ public DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMapping
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference.Initializer"></a>
 
 ```java
@@ -18358,6 +18486,8 @@ public DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMapping
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference.Initializer"></a>
 
@@ -18696,6 +18826,8 @@ public DataAwsccPipesPipeTargetParametersTimestreamParameters getInternalValue()
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList.Initializer"></a>
 
 ```java
@@ -18844,6 +18976,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference.Initializer"></a>
 

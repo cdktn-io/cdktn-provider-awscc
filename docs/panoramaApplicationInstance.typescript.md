@@ -4,7 +4,9 @@
 
 ### PanoramaApplicationInstance <a name="PanoramaApplicationInstance" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance awscc_panorama_application_instance}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance | awscc_panorama_application_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.Initializer"></a>
 
@@ -605,7 +607,7 @@ The construct id used in the generated config for the PanoramaApplicationInstanc
 
 The id of the existing PanoramaApplicationInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1187,7 +1189,7 @@ public readonly defaultRuntimeContextDevice: string;
 
 The device's ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#default_runtime_context_device PanoramaApplicationInstance#default_runtime_context_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#default_runtime_context_device | PanoramaApplicationInstance#default_runtime_context_device}
 
 ---
 
@@ -1201,7 +1203,7 @@ public readonly manifestPayload: PanoramaApplicationInstanceManifestPayload;
 
 The application's manifest document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#manifest_payload PanoramaApplicationInstance#manifest_payload}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#manifest_payload | PanoramaApplicationInstance#manifest_payload}
 
 ---
 
@@ -1215,7 +1217,7 @@ public readonly applicationInstanceIdToReplace: string;
 
 The ID of an application instance to replace with the new instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#application_instance_id_to_replace PanoramaApplicationInstance#application_instance_id_to_replace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#application_instance_id_to_replace | PanoramaApplicationInstance#application_instance_id_to_replace}
 
 ---
 
@@ -1229,7 +1231,7 @@ public readonly description: string;
 
 A description for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#description PanoramaApplicationInstance#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#description | PanoramaApplicationInstance#description}
 
 ---
 
@@ -1243,7 +1245,7 @@ public readonly manifestOverridesPayload: PanoramaApplicationInstanceManifestOve
 
 Setting overrides for the application manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#manifest_overrides_payload PanoramaApplicationInstance#manifest_overrides_payload}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#manifest_overrides_payload | PanoramaApplicationInstance#manifest_overrides_payload}
 
 ---
 
@@ -1257,7 +1259,7 @@ public readonly name: string;
 
 A name for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#name PanoramaApplicationInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#name | PanoramaApplicationInstance#name}
 
 ---
 
@@ -1271,7 +1273,7 @@ public readonly runtimeRoleArn: string;
 
 The ARN of a runtime role for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#runtime_role_arn PanoramaApplicationInstance#runtime_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#runtime_role_arn | PanoramaApplicationInstance#runtime_role_arn}
 
 ---
 
@@ -1285,7 +1287,7 @@ public readonly tags: IResolvable | PanoramaApplicationInstanceTags[];
 
 Tags for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#tags PanoramaApplicationInstance#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#tags | PanoramaApplicationInstance#tags}
 
 ---
 
@@ -1317,7 +1319,7 @@ public readonly payloadData: string;
 
 The overrides document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#payload_data PanoramaApplicationInstance#payload_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#payload_data | PanoramaApplicationInstance#payload_data}
 
 ---
 
@@ -1349,7 +1351,7 @@ public readonly payloadData: string;
 
 The application manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#payload_data PanoramaApplicationInstance#payload_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#payload_data | PanoramaApplicationInstance#payload_data}
 
 ---
 
@@ -1367,8 +1369,8 @@ const panoramaApplicationInstanceTags: panoramaApplicationInstance.PanoramaAppli
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#key PanoramaApplicationInstance#key}. |
-| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#value PanoramaApplicationInstance#value}. |
+| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#key \| PanoramaApplicationInstance#key}. |
+| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#value \| PanoramaApplicationInstance#value}. |
 
 ---
 
@@ -1380,7 +1382,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#key PanoramaApplicationInstance#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#key | PanoramaApplicationInstance#key}.
 
 ---
 
@@ -1392,13 +1394,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#value PanoramaApplicationInstance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#value | PanoramaApplicationInstance#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PanoramaApplicationInstanceManifestPayloadOutputReference <a name="PanoramaApplicationInstanceManifestPayloadOutputReference" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceManifestPayloadOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceManifestPayloadOutputReference.Initializer"></a>
 
@@ -1678,6 +1682,8 @@ public readonly internalValue: IResolvable | PanoramaApplicationInstanceManifest
 
 ### PanoramaApplicationInstanceTagsList <a name="PanoramaApplicationInstanceTagsList" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTagsList.Initializer"></a>
 
 ```typescript
@@ -1837,6 +1843,8 @@ public readonly internalValue: IResolvable | PanoramaApplicationInstanceTags[];
 
 
 ### PanoramaApplicationInstanceTagsOutputReference <a name="PanoramaApplicationInstanceTagsOutputReference" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTagsOutputReference.Initializer"></a>
 

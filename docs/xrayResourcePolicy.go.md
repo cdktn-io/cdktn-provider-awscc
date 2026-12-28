@@ -4,7 +4,9 @@
 
 ### XrayResourcePolicy <a name="XrayResourcePolicy" id="@cdktn/provider-awscc.xrayResourcePolicy.XrayResourcePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy awscc_xray_resource_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy | awscc_xray_resource_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.xrayResourcePolicy.XrayResourcePolicy.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the XrayResourcePolicy to impo
 
 The id of the existing XrayResourcePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -921,7 +923,7 @@ PolicyDocument *string
 
 The resource policy document, which can be up to 5kb in size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#policy_document XrayResourcePolicy#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#policy_document | XrayResourcePolicy#policy_document}
 
 ---
 
@@ -935,7 +937,7 @@ PolicyName *string
 
 The name of the resource policy. Must be unique within a specific AWS account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#policy_name XrayResourcePolicy#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#policy_name | XrayResourcePolicy#policy_name}
 
 ---
 
@@ -949,7 +951,7 @@ BypassPolicyLockoutCheck interface{}
 
 A flag to indicate whether to bypass the resource policy lockout safety check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#bypass_policy_lockout_check XrayResourcePolicy#bypass_policy_lockout_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_resource_policy#bypass_policy_lockout_check | XrayResourcePolicy#bypass_policy_lockout_check}
 
 ---
 

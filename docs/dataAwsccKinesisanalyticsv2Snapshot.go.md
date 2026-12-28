@@ -4,7 +4,9 @@
 
 ### DataAwsccKinesisanalyticsv2Snapshot <a name="DataAwsccKinesisanalyticsv2Snapshot" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2Snapshot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kinesisanalyticsv2_snapshot awscc_kinesisanalyticsv2_snapshot}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kinesisanalyticsv2_snapshot | awscc_kinesisanalyticsv2_snapshot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2Snapshot.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccKinesisanalyticsv
 
 The id of the existing DataAwsccKinesisanalyticsv2Snapshot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kinesisanalyticsv2_snapshot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kinesisanalyticsv2_snapshot#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -896,7 +898,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kinesisanalyticsv2_snapshot#id DataAwsccKinesisanalyticsv2Snapshot#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kinesisanalyticsv2_snapshot#id | DataAwsccKinesisanalyticsv2Snapshot#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1010,6 +1012,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/kinesisanalyticsv2/v3/dataaw
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationOutputReference <a name="DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationOutputReference.Initializer"></a>
 
@@ -1304,6 +1308,8 @@ func InternalValue() DataAwsccKinesisanalyticsv2SnapshotImportSourceConfiguratio
 
 ### DataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionOutputReference <a name="DataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionOutputReference" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionOutputReference.Initializer"></a>
 
 ```go
@@ -1574,6 +1580,8 @@ func InternalValue() DataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfig
 
 
 ### DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionOutputReference <a name="DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionOutputReference" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionOutputReference.Initializer"></a>
 
@@ -1846,6 +1854,8 @@ func InternalValue() DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptio
 
 ### DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionS3PrefixLocationOutputReference <a name="DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionS3PrefixLocationOutputReference" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionS3PrefixLocationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionS3PrefixLocationOutputReference.Initializer"></a>
 
 ```go
@@ -2116,6 +2126,8 @@ func InternalValue() DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptio
 
 
 ### DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionSourceApplicationDescriptionOutputReference <a name="DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionSourceApplicationDescriptionOutputReference" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionSourceApplicationDescriptionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionSourceApplicationDescriptionOutputReference.Initializer"></a>
 
@@ -2399,6 +2411,8 @@ func InternalValue() DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptio
 
 ### DataAwsccKinesisanalyticsv2SnapshotTagsList <a name="DataAwsccKinesisanalyticsv2SnapshotTagsList" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotTagsList.Initializer"></a>
 
 ```go
@@ -2547,6 +2561,8 @@ func Fqn() *string
 
 
 ### DataAwsccKinesisanalyticsv2SnapshotTagsOutputReference <a name="DataAwsccKinesisanalyticsv2SnapshotTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKinesisanalyticsv2Snapshot.DataAwsccKinesisanalyticsv2SnapshotTagsOutputReference.Initializer"></a>
 

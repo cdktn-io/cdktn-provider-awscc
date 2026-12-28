@@ -4,7 +4,9 @@
 
 ### DataAwsccAccessanalyzerAnalyzers <a name="DataAwsccAccessanalyzerAnalyzers" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerAnalyzers.DataAwsccAccessanalyzerAnalyzers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accessanalyzer_analyzers awscc_accessanalyzer_analyzers}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accessanalyzer_analyzers | awscc_accessanalyzer_analyzers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccessanalyzerAnalyzers.DataAwsccAccessanalyzerAnalyzers.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccAccessanalyzerAna
 
 The id of the existing DataAwsccAccessanalyzerAnalyzers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accessanalyzer_analyzers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accessanalyzer_analyzers#import | import section} in the documentation of this resource for the id to use
 
 ---
 

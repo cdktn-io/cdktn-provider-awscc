@@ -4,7 +4,9 @@
 
 ### DataAwsccGuarddutyTrustedEntitySets <a name="DataAwsccGuarddutyTrustedEntitySets" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_trusted_entity_sets awscc_guardduty_trusted_entity_sets}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_trusted_entity_sets | awscc_guardduty_trusted_entity_sets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyTrustedEntitySets.DataAwsccGuarddutyTrustedEntitySets.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccGuarddutyTrustedE
 
 The id of the existing DataAwsccGuarddutyTrustedEntitySets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_trusted_entity_sets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_trusted_entity_sets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

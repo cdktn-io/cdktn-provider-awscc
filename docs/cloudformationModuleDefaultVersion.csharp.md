@@ -4,7 +4,9 @@
 
 ### CloudformationModuleDefaultVersion <a name="CloudformationModuleDefaultVersion" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version awscc_cloudformation_module_default_version}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version | awscc_cloudformation_module_default_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationModuleDefaultVersion.CloudformationModuleDefaultVersion.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the CloudformationModuleDefaul
 
 The id of the existing CloudformationModuleDefaultVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -935,7 +937,7 @@ public string Arn { get; set; }
 
 The Amazon Resource Name (ARN) of the module version to set as the default version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#arn CloudformationModuleDefaultVersion#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#arn | CloudformationModuleDefaultVersion#arn}
 
 ---
 
@@ -949,7 +951,7 @@ public string ModuleName { get; set; }
 
 The name of a module existing in the registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#module_name CloudformationModuleDefaultVersion#module_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#module_name | CloudformationModuleDefaultVersion#module_name}
 
 ---
 
@@ -963,7 +965,7 @@ public string VersionId { get; set; }
 
 The ID of an existing version of the named module to set as the default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#version_id CloudformationModuleDefaultVersion#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_module_default_version#version_id | CloudformationModuleDefaultVersion#version_id}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### NetworkflowmonitorMonitor <a name="NetworkflowmonitorMonitor" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor awscc_networkflowmonitor_monitor}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor | awscc_networkflowmonitor_monitor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitor.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the NetworkflowmonitorMonitor 
 
 The id of the existing NetworkflowmonitorMonitor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1066,7 +1068,7 @@ public IResolvable|NetworkflowmonitorMonitorLocalResources[] LocalResources { ge
 
 The local resources to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#local_resources NetworkflowmonitorMonitor#local_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#local_resources | NetworkflowmonitorMonitor#local_resources}
 
 ---
 
@@ -1080,7 +1082,7 @@ public string MonitorName { get; set; }
 
 The name of the monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#monitor_name NetworkflowmonitorMonitor#monitor_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#monitor_name | NetworkflowmonitorMonitor#monitor_name}
 
 ---
 
@@ -1094,7 +1096,7 @@ public IResolvable|NetworkflowmonitorMonitorRemoteResources[] RemoteResources { 
 
 The remote resources to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#remote_resources NetworkflowmonitorMonitor#remote_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#remote_resources | NetworkflowmonitorMonitor#remote_resources}
 
 ---
 
@@ -1108,7 +1110,7 @@ public string ScopeArn { get; set; }
 
 The Amazon Resource Name (ARN) of the scope for the monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#scope_arn NetworkflowmonitorMonitor#scope_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#scope_arn | NetworkflowmonitorMonitor#scope_arn}
 
 ---
 
@@ -1122,7 +1124,7 @@ public IResolvable|NetworkflowmonitorMonitorTags[] Tags { get; set; }
 
 The tags for the monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#tags NetworkflowmonitorMonitor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#tags | NetworkflowmonitorMonitor#tags}
 
 ---
 
@@ -1158,7 +1160,7 @@ public string Identifier { get; set; }
 
 The identifier of the local resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#identifier NetworkflowmonitorMonitor#identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#identifier | NetworkflowmonitorMonitor#identifier}
 
 ---
 
@@ -1172,7 +1174,7 @@ public string Type { get; set; }
 
 The type of the local resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#type NetworkflowmonitorMonitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#type | NetworkflowmonitorMonitor#type}
 
 ---
 
@@ -1208,7 +1210,7 @@ public string Identifier { get; set; }
 
 The identifier of the remote resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#identifier NetworkflowmonitorMonitor#identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#identifier | NetworkflowmonitorMonitor#identifier}
 
 ---
 
@@ -1222,7 +1224,7 @@ public string Type { get; set; }
 
 The type of the remote resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#type NetworkflowmonitorMonitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#type | NetworkflowmonitorMonitor#type}
 
 ---
 
@@ -1243,8 +1245,8 @@ new NetworkflowmonitorMonitorTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#key NetworkflowmonitorMonitor#key}. |
-| <code><a href="#@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#value NetworkflowmonitorMonitor#value}. |
+| <code><a href="#@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#key \| NetworkflowmonitorMonitor#key}. |
+| <code><a href="#@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#value \| NetworkflowmonitorMonitor#value}. |
 
 ---
 
@@ -1256,7 +1258,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#key NetworkflowmonitorMonitor#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#key | NetworkflowmonitorMonitor#key}.
 
 ---
 
@@ -1268,13 +1270,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#value NetworkflowmonitorMonitor#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkflowmonitor_monitor#value | NetworkflowmonitorMonitor#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkflowmonitorMonitorLocalResourcesList <a name="NetworkflowmonitorMonitorLocalResourcesList" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorLocalResourcesList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorLocalResourcesList.Initializer"></a>
 
@@ -1435,6 +1439,8 @@ public IResolvable|NetworkflowmonitorMonitorLocalResources[] InternalValue { get
 
 
 ### NetworkflowmonitorMonitorLocalResourcesOutputReference <a name="NetworkflowmonitorMonitorLocalResourcesOutputReference" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorLocalResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorLocalResourcesOutputReference.Initializer"></a>
 
@@ -1747,6 +1753,8 @@ public IResolvable|NetworkflowmonitorMonitorLocalResources InternalValue { get; 
 
 ### NetworkflowmonitorMonitorRemoteResourcesList <a name="NetworkflowmonitorMonitorRemoteResourcesList" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorRemoteResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorRemoteResourcesList.Initializer"></a>
 
 ```csharp
@@ -1906,6 +1914,8 @@ public IResolvable|NetworkflowmonitorMonitorRemoteResources[] InternalValue { ge
 
 
 ### NetworkflowmonitorMonitorRemoteResourcesOutputReference <a name="NetworkflowmonitorMonitorRemoteResourcesOutputReference" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorRemoteResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorRemoteResourcesOutputReference.Initializer"></a>
 
@@ -2232,6 +2242,8 @@ public IResolvable|NetworkflowmonitorMonitorRemoteResources InternalValue { get;
 
 ### NetworkflowmonitorMonitorTagsList <a name="NetworkflowmonitorMonitorTagsList" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTagsList.Initializer"></a>
 
 ```csharp
@@ -2391,6 +2403,8 @@ public IResolvable|NetworkflowmonitorMonitorTags[] InternalValue { get; }
 
 
 ### NetworkflowmonitorMonitorTagsOutputReference <a name="NetworkflowmonitorMonitorTagsOutputReference" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkflowmonitorMonitor.NetworkflowmonitorMonitorTagsOutputReference.Initializer"></a>
 

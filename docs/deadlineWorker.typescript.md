@@ -4,7 +4,9 @@
 
 ### DeadlineWorker <a name="DeadlineWorker" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorker"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker awscc_deadline_worker}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker | awscc_deadline_worker}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorker.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the DeadlineWorker to import.
 
 The id of the existing DeadlineWorker that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1021,7 +1023,7 @@ public readonly farmId: string;
 
 The farm ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#farm_id DeadlineWorker#farm_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#farm_id | DeadlineWorker#farm_id}
 
 ---
 
@@ -1035,7 +1037,7 @@ public readonly fleetId: string;
 
 The fleet ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#fleet_id DeadlineWorker#fleet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#fleet_id | DeadlineWorker#fleet_id}
 
 ---
 
@@ -1049,7 +1051,7 @@ public readonly hostProperties: DeadlineWorkerHostProperties;
 
 The IP address and host name of the worker.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#host_properties DeadlineWorker#host_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#host_properties | DeadlineWorker#host_properties}
 
 ---
 
@@ -1063,7 +1065,7 @@ public readonly tags: IResolvable | DeadlineWorkerTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#tags DeadlineWorker#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#tags | DeadlineWorker#tags}
 
 ---
 
@@ -1096,7 +1098,7 @@ public readonly hostName: string;
 
 The host name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#host_name DeadlineWorker#host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#host_name | DeadlineWorker#host_name}
 
 ---
 
@@ -1110,7 +1112,7 @@ public readonly ipAddresses: DeadlineWorkerHostPropertiesIpAddresses;
 
 The IP addresses for a host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#ip_addresses DeadlineWorker#ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#ip_addresses | DeadlineWorker#ip_addresses}
 
 ---
 
@@ -1143,7 +1145,7 @@ public readonly ipV4Addresses: string[];
 
 The IpV4 address of the network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#ip_v4_addresses DeadlineWorker#ip_v4_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#ip_v4_addresses | DeadlineWorker#ip_v4_addresses}
 
 ---
 
@@ -1157,7 +1159,7 @@ public readonly ipV6Addresses: string[];
 
 The IpV6 address for the network and node component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#ip_v6_addresses DeadlineWorker#ip_v6_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#ip_v6_addresses | DeadlineWorker#ip_v6_addresses}
 
 ---
 
@@ -1175,8 +1177,8 @@ const deadlineWorkerTags: deadlineWorker.DeadlineWorkerTags = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#key DeadlineWorker#key}. |
-| <code><a href="#@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#value DeadlineWorker#value}. |
+| <code><a href="#@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#key \| DeadlineWorker#key}. |
+| <code><a href="#@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#value \| DeadlineWorker#value}. |
 
 ---
 
@@ -1188,7 +1190,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#key DeadlineWorker#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#key | DeadlineWorker#key}.
 
 ---
 
@@ -1200,13 +1202,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#value DeadlineWorker#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/deadline_worker#value | DeadlineWorker#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DeadlineWorkerHostPropertiesIpAddressesOutputReference <a name="DeadlineWorkerHostPropertiesIpAddressesOutputReference" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostPropertiesIpAddressesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostPropertiesIpAddressesOutputReference.Initializer"></a>
 
@@ -1514,6 +1518,8 @@ public readonly internalValue: IResolvable | DeadlineWorkerHostPropertiesIpAddre
 
 
 ### DeadlineWorkerHostPropertiesOutputReference <a name="DeadlineWorkerHostPropertiesOutputReference" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostPropertiesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerHostPropertiesOutputReference.Initializer"></a>
 
@@ -1835,6 +1841,8 @@ public readonly internalValue: IResolvable | DeadlineWorkerHostProperties;
 
 ### DeadlineWorkerTagsList <a name="DeadlineWorkerTagsList" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTagsList.Initializer"></a>
 
 ```typescript
@@ -1994,6 +2002,8 @@ public readonly internalValue: IResolvable | DeadlineWorkerTags[];
 
 
 ### DeadlineWorkerTagsOutputReference <a name="DeadlineWorkerTagsOutputReference" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.deadlineWorker.DeadlineWorkerTagsOutputReference.Initializer"></a>
 

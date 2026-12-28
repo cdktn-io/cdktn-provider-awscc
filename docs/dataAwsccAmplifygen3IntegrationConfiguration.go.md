@@ -4,7 +4,9 @@
 
 ### DataAwsccAmplifygen3IntegrationConfiguration <a name="DataAwsccAmplifygen3IntegrationConfiguration" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_integration_configuration awscc_amplifygen3_integration_configuration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_integration_configuration | awscc_amplifygen3_integration_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfiguration.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccAmplifygen3Integr
 
 The id of the existing DataAwsccAmplifygen3IntegrationConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_integration_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_integration_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -808,7 +810,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_integration_configuration#id DataAwsccAmplifygen3IntegrationConfiguration#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_integration_configuration#id | DataAwsccAmplifygen3IntegrationConfiguration#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -909,6 +911,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/amplifygen3/v3/dataawsccampl
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesList <a name="DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesList" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesList.Initializer"></a>
 
@@ -1058,6 +1062,8 @@ func Fqn() *string
 
 
 ### DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesOutputReference <a name="DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesOutputReference" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVariablesOutputReference.Initializer"></a>
 
@@ -1370,6 +1376,8 @@ func InternalValue() DataAwsccAmplifygen3IntegrationConfigurationEnvironmentVari
 
 ### DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationBedrockOutputReference <a name="DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationBedrockOutputReference" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationBedrockOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationBedrockOutputReference.Initializer"></a>
 
 ```go
@@ -1641,6 +1649,8 @@ func InternalValue() DataAwsccAmplifygen3IntegrationConfigurationResourceConfigu
 
 ### DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationCustomOutputReference <a name="DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationCustomOutputReference" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationCustomOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationCustomOutputReference.Initializer"></a>
 
 ```go
@@ -1900,6 +1910,8 @@ func InternalValue() DataAwsccAmplifygen3IntegrationConfigurationResourceConfigu
 
 
 ### DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationDsqlOutputReference <a name="DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationDsqlOutputReference" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationDsqlOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationDsqlOutputReference.Initializer"></a>
 
@@ -2171,6 +2183,8 @@ func InternalValue() DataAwsccAmplifygen3IntegrationConfigurationResourceConfigu
 
 
 ### DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationOutputReference <a name="DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationOutputReference.Initializer"></a>
 
@@ -2465,6 +2479,8 @@ func InternalValue() DataAwsccAmplifygen3IntegrationConfigurationResourceConfigu
 
 ### DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationS3OutputReference <a name="DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationS3OutputReference" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationS3OutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationResourceConfigurationS3OutputReference.Initializer"></a>
 
 ```go
@@ -2725,6 +2741,8 @@ func InternalValue() DataAwsccAmplifygen3IntegrationConfigurationResourceConfigu
 
 ### DataAwsccAmplifygen3IntegrationConfigurationTagsList <a name="DataAwsccAmplifygen3IntegrationConfigurationTagsList" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationTagsList.Initializer"></a>
 
 ```go
@@ -2873,6 +2891,8 @@ func Fqn() *string
 
 
 ### DataAwsccAmplifygen3IntegrationConfigurationTagsOutputReference <a name="DataAwsccAmplifygen3IntegrationConfigurationTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3IntegrationConfiguration.DataAwsccAmplifygen3IntegrationConfigurationTagsOutputReference.Initializer"></a>
 

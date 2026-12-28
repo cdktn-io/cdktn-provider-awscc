@@ -4,7 +4,9 @@
 
 ### RamPrincipalAssociation <a name="RamPrincipalAssociation" id="@cdktn/provider-awscc.ramPrincipalAssociation.RamPrincipalAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association awscc_ram_principal_association}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association | awscc_ram_principal_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ramPrincipalAssociation.RamPrincipalAssociation.Initializer"></a>
 
@@ -114,7 +116,7 @@ Specifies the principal to associate with the resource share. The possible value
 * An ARN of an IAM role
 * An ARN of an IAM user
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#principal RamPrincipalAssociation#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#principal | RamPrincipalAssociation#principal}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the [Amazon Resource Name (ARN)](https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html) of the resource share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#resource_share_arn RamPrincipalAssociation#resource_share_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#resource_share_arn | RamPrincipalAssociation#resource_share_arn}
 
 ---
 
@@ -660,7 +662,7 @@ The construct id used in the generated config for the RamPrincipalAssociation to
 
 The id of the existing RamPrincipalAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1087,7 +1089,7 @@ Specifies the principal to associate with the resource share. The possible value
 * An ARN of an IAM role
 * An ARN of an IAM user
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#principal RamPrincipalAssociation#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#principal | RamPrincipalAssociation#principal}
 
 ---
 
@@ -1101,7 +1103,7 @@ resource_share_arn: str
 
 Specifies the [Amazon Resource Name (ARN)](https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html) of the resource share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#resource_share_arn RamPrincipalAssociation#resource_share_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ram_principal_association#resource_share_arn | RamPrincipalAssociation#resource_share_arn}
 
 ---
 

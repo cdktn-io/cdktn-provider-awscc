@@ -4,7 +4,9 @@
 
 ### CloudwatchAlert <a name="CloudwatchAlert" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlert"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert awscc_cloudwatch_alert}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert | awscc_cloudwatch_alert}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlert.Initializer"></a>
 
@@ -591,7 +593,7 @@ The construct id used in the generated config for the CloudwatchAlert to import.
 
 The id of the existing CloudwatchAlert that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1142,7 +1144,7 @@ The display name of the alert.
 
 Names don't need to be unique within a space; the alert is identified by AlertId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#name CloudwatchAlert#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#name | CloudwatchAlert#name}
 
 ---
 
@@ -1156,7 +1158,7 @@ public readonly profileId: string;
 
 The ID of the access profile the alert uses to run its query and send notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#profile_id CloudwatchAlert#profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#profile_id | CloudwatchAlert#profile_id}
 
 ---
 
@@ -1172,7 +1174,7 @@ The rule that defines how the alert is evaluated.
 
 Specify exactly one of TelemetryRule and SloRule. An alert cannot change from one to the other: an update that does so fails. To change the kind, give the alert a new logical ID, so that CloudFormation creates a new alert and deletes the old one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#rule CloudwatchAlert#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#rule | CloudwatchAlert#rule}
 
 ---
 
@@ -1186,7 +1188,7 @@ public readonly spaceId: string;
 
 The ID of the space to create the alert in. Changing this value replaces the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#space_id CloudwatchAlert#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#space_id | CloudwatchAlert#space_id}
 
 ---
 
@@ -1200,7 +1202,7 @@ public readonly description: string;
 
 A description of the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#description CloudwatchAlert#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#description | CloudwatchAlert#description}
 
 ---
 
@@ -1214,7 +1216,7 @@ public readonly notificationRules: IResolvable | CloudwatchAlertNotificationRule
 
 The notification rules that determine when and where notifications are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notification_rules CloudwatchAlert#notification_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notification_rules | CloudwatchAlert#notification_rules}
 
 ---
 
@@ -1230,7 +1232,7 @@ Whether the alert sends notifications.
 
 When false, the alert is still evaluated and records its state, but sends nothing. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notifications_enabled CloudwatchAlert#notifications_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notifications_enabled | CloudwatchAlert#notifications_enabled}
 
 ---
 
@@ -1244,7 +1246,7 @@ public readonly tags: IResolvable | CloudwatchAlertTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#tags CloudwatchAlert#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#tags | CloudwatchAlert#tags}
 
 ---
 
@@ -1277,7 +1279,7 @@ public readonly target: CloudwatchAlertNotificationRulesTarget;
 
 Where the notification is sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#target CloudwatchAlert#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#target | CloudwatchAlert#target}
 
 ---
 
@@ -1291,7 +1293,7 @@ public readonly trigger: CloudwatchAlertNotificationRulesTrigger;
 
 The alert states that trigger the notification rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#trigger CloudwatchAlert#trigger}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#trigger | CloudwatchAlert#trigger}
 
 ---
 
@@ -1327,7 +1329,7 @@ The ARN of the target.
 
 For sns, the ARN of the Amazon SNS topic. For slack and pagerduty, the ARN of a CloudWatch Omni integration. For investigation, the ARN of an external agent integration in the same account and Region; the rule's StateValues must list one or more of WARNING, CRITICAL and NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#arn CloudwatchAlert#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#arn | CloudwatchAlert#arn}
 
 ---
 
@@ -1343,7 +1345,7 @@ Settings specific to the target, as key-value pairs (up to 20).
 
 The keys depend on the integration type. Not used for sns and investigation targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#metadata CloudwatchAlert#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#metadata | CloudwatchAlert#metadata}
 
 ---
 
@@ -1357,7 +1359,7 @@ public readonly type: string;
 
 The target type. Valid values: sns, slack, pagerduty, investigation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#type CloudwatchAlert#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#type | CloudwatchAlert#type}
 
 ---
 
@@ -1391,7 +1393,7 @@ The alert states that trigger this rule.
 
 A notification is sent when the alert enters any listed state. If omitted or empty, every state triggers the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#state_values CloudwatchAlert#state_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#state_values | CloudwatchAlert#state_values}
 
 ---
 
@@ -1424,7 +1426,7 @@ public readonly sloRule: CloudwatchAlertRuleSloRule;
 
 A rule on the burn rate or the error budget of a service level objective (SLO) in the same space as the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_rule CloudwatchAlert#slo_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_rule | CloudwatchAlert#slo_rule}
 
 ---
 
@@ -1438,7 +1440,7 @@ public readonly telemetryRule: CloudwatchAlertRuleTelemetryRule;
 
 A rule that queries telemetry, evaluates the result against a condition, and sets how missing data is handled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#telemetry_rule CloudwatchAlert#telemetry_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#telemetry_rule | CloudwatchAlert#telemetry_rule}
 
 ---
 
@@ -1473,7 +1475,7 @@ public readonly condition: CloudwatchAlertRuleSloRuleCondition;
 
 What changes the alert's state. Specify exactly one of BurnRate and ErrorBudget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition | CloudwatchAlert#condition}
 
 ---
 
@@ -1487,7 +1489,7 @@ public readonly evaluation: CloudwatchAlertRuleSloRuleEvaluation;
 
 How often the alert is evaluated, and how long a change must last before the state changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation | CloudwatchAlert#evaluation}
 
 ---
 
@@ -1501,7 +1503,7 @@ public readonly noData: CloudwatchAlertRuleSloRuleNoData;
 
 How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data | CloudwatchAlert#no_data}
 
 ---
 
@@ -1515,7 +1517,7 @@ public readonly sloId: string;
 
 The ID of the SLO. It must be in the same space as the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_id CloudwatchAlert#slo_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_id | CloudwatchAlert#slo_id}
 
 ---
 
@@ -1550,7 +1552,7 @@ A burn-rate condition.
 
 With one window, the burn rate over WindowMinutes is compared with the thresholds. With ShortWindowMinutes as well, the lower of the two burn rates is compared, so the alert changes state only when both windows breach. Specify at least one of WarningThreshold and CriticalThreshold. Each is breached at or above its value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#burn_rate CloudwatchAlert#burn_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#burn_rate | CloudwatchAlert#burn_rate}
 
 ---
 
@@ -1566,7 +1568,7 @@ An error-budget condition on the share of the error budget used over the SLO's w
 
 Specify at least one of WarningThreshold and CriticalThreshold. Each is breached at or above its value. A CriticalThreshold of 1 is breached when the SLO misses its target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#error_budget CloudwatchAlert#error_budget}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#error_budget | CloudwatchAlert#error_budget}
 
 ---
 
@@ -1603,7 +1605,7 @@ The alert is CRITICAL when the burn rate reaches this multiple of the sustainabl
 
 Greater than 0, and greater than WarningThreshold when both are set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold | CloudwatchAlert#critical_threshold}
 
 ---
 
@@ -1619,7 +1621,7 @@ The short window of a pair, in minutes.
 
 A multiple of 5, from 5 through 10080, and shorter than WindowMinutes. Omit for a single window. Recommended pairs: 60/5, 360/30, 1440/60 and 4320/360.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#short_window_minutes CloudwatchAlert#short_window_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#short_window_minutes | CloudwatchAlert#short_window_minutes}
 
 ---
 
@@ -1633,7 +1635,7 @@ public readonly warningThreshold: number;
 
 The alert is WARNING when the burn rate reaches this multiple of the sustainable rate. Greater than 0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold | CloudwatchAlert#warning_threshold}
 
 ---
 
@@ -1649,7 +1651,7 @@ The burn-rate window, in minutes.
 
 A multiple of 5, from 5 through 10080 (7 days). WindowMinutes x 60 must be at least Evaluation IntervalSeconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#window_minutes CloudwatchAlert#window_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#window_minutes | CloudwatchAlert#window_minutes}
 
 ---
 
@@ -1684,7 +1686,7 @@ The alert is CRITICAL when the used share reaches this value.
 
 Greater than 0, at most 1, and greater than WarningThreshold when both are set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold | CloudwatchAlert#critical_threshold}
 
 ---
 
@@ -1698,7 +1700,7 @@ public readonly warningThreshold: number;
 
 The alert is WARNING when the used share reaches this value. Greater than 0, at most 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold | CloudwatchAlert#warning_threshold}
 
 ---
 
@@ -1732,7 +1734,7 @@ public readonly intervalSeconds: number;
 
 The time between evaluations, in seconds. Valid values: 60, 120, 300, 600, 900, 1800, 3600.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds | CloudwatchAlert#interval_seconds}
 
 ---
 
@@ -1748,7 +1750,7 @@ How long a threshold breach must last before the alert changes state, in seconds
 
 Must be a multiple of IntervalSeconds. 0 changes state immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds | CloudwatchAlert#pending_duration_seconds}
 
 ---
 
@@ -1764,7 +1766,7 @@ How long the result must stay within its thresholds before the alert returns to 
 
 Must be a multiple of IntervalSeconds. 0 returns to OK immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds | CloudwatchAlert#recovery_duration_seconds}
 
 ---
 
@@ -1796,7 +1798,7 @@ public readonly treatAs: string;
 
 The state to report when an evaluation returns no data. Valid values: OK, WARNING, CRITICAL, NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as | CloudwatchAlert#treat_as}
 
 ---
 
@@ -1831,7 +1833,7 @@ public readonly condition: CloudwatchAlertRuleTelemetryRuleCondition;
 
 The thresholds that set the alert's state. Specify at least one of WarningThreshold and CriticalThreshold.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition | CloudwatchAlert#condition}
 
 ---
 
@@ -1845,7 +1847,7 @@ public readonly evaluation: CloudwatchAlertRuleTelemetryRuleEvaluation;
 
 How often the alert is evaluated, and how long a change must last before the state changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation | CloudwatchAlert#evaluation}
 
 ---
 
@@ -1859,7 +1861,7 @@ public readonly noData: CloudwatchAlertRuleTelemetryRuleNoData;
 
 How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data | CloudwatchAlert#no_data}
 
 ---
 
@@ -1873,7 +1875,7 @@ public readonly query: CloudwatchAlertRuleTelemetryRuleQuery;
 
 The query the alert runs, and the language it is written in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#query CloudwatchAlert#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#query | CloudwatchAlert#query}
 
 ---
 
@@ -1911,7 +1913,7 @@ The comparison operator.
 
 Valid values: GT, GTE, LT, LTE (greater than, greater than or equal to, less than, less than or equal to).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#comparator CloudwatchAlert#comparator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#comparator | CloudwatchAlert#comparator}
 
 ---
 
@@ -1925,7 +1927,7 @@ public readonly criticalThreshold: number;
 
 The value at which the alert enters the CRITICAL state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold | CloudwatchAlert#critical_threshold}
 
 ---
 
@@ -1939,7 +1941,7 @@ public readonly thresholdField: string;
 
 The result field to compare against the threshold. Required when ThresholdMode is FIELD_VALUE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_field CloudwatchAlert#threshold_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_field | CloudwatchAlert#threshold_field}
 
 ---
 
@@ -1955,7 +1957,7 @@ How the threshold is applied.
 
 COUNT_OF_RESULTS compares the number of rows the query returns. FIELD_VALUE compares the value of ThresholdField in each result row; each row is tracked separately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_mode CloudwatchAlert#threshold_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_mode | CloudwatchAlert#threshold_mode}
 
 ---
 
@@ -1969,7 +1971,7 @@ public readonly warningThreshold: number;
 
 The value at which the alert enters the WARNING state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold | CloudwatchAlert#warning_threshold}
 
 ---
 
@@ -2003,7 +2005,7 @@ public readonly intervalSeconds: number;
 
 The time between evaluations, in seconds. Valid values: 30, 60, 120, 300, 600, 900, 1800, 3600.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds | CloudwatchAlert#interval_seconds}
 
 ---
 
@@ -2019,7 +2021,7 @@ How long a threshold breach must last before the alert changes state, in seconds
 
 Must be a multiple of IntervalSeconds. 0 changes state immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds | CloudwatchAlert#pending_duration_seconds}
 
 ---
 
@@ -2035,7 +2037,7 @@ How long the result must stay within its thresholds before the alert returns to 
 
 Must be a multiple of IntervalSeconds. 0 returns to OK immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds | CloudwatchAlert#recovery_duration_seconds}
 
 ---
 
@@ -2067,7 +2069,7 @@ public readonly treatAs: string;
 
 The state to report when an evaluation returns no data. Valid values: OK, WARNING, CRITICAL, NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as | CloudwatchAlert#treat_as}
 
 ---
 
@@ -2100,7 +2102,7 @@ public readonly expression: string;
 
 The query expression. For PromQL, the series value is returned in a field named value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#expression CloudwatchAlert#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#expression | CloudwatchAlert#expression}
 
 ---
 
@@ -2114,7 +2116,7 @@ public readonly language: string;
 
 The query language. Valid values: SQL, PROMQL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#language CloudwatchAlert#language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#language | CloudwatchAlert#language}
 
 ---
 
@@ -2147,7 +2149,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#key CloudwatchAlert#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#key | CloudwatchAlert#key}
 
 ---
 
@@ -2161,13 +2163,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#value CloudwatchAlert#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#value | CloudwatchAlert#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudwatchAlertNotificationRulesList <a name="CloudwatchAlertNotificationRulesList" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesList.Initializer"></a>
 
@@ -2328,6 +2332,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertNotificationRules[];
 
 
 ### CloudwatchAlertNotificationRulesOutputReference <a name="CloudwatchAlertNotificationRulesOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesOutputReference.Initializer"></a>
 
@@ -2680,6 +2686,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertNotificationRules;
 
 ### CloudwatchAlertNotificationRulesTargetOutputReference <a name="CloudwatchAlertNotificationRulesTargetOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTargetOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTargetOutputReference.Initializer"></a>
 
 ```typescript
@@ -3016,6 +3024,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertNotificationRulesTar
 
 ### CloudwatchAlertNotificationRulesTriggerOutputReference <a name="CloudwatchAlertNotificationRulesTriggerOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTriggerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTriggerOutputReference.Initializer"></a>
 
 ```typescript
@@ -3293,6 +3303,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertNotificationRulesTri
 
 
 ### CloudwatchAlertRuleOutputReference <a name="CloudwatchAlertRuleOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.Initializer"></a>
 
@@ -3626,6 +3638,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRule;
 
 
 ### CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference <a name="CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.Initializer"></a>
 
@@ -3992,6 +4006,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleSloRuleCondition
 
 ### CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference <a name="CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.Initializer"></a>
 
 ```typescript
@@ -4298,6 +4314,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleSloRuleCondition
 
 
 ### CloudwatchAlertRuleSloRuleConditionOutputReference <a name="CloudwatchAlertRuleSloRuleConditionOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.Initializer"></a>
 
@@ -4631,6 +4649,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleSloRuleCondition
 
 
 ### CloudwatchAlertRuleSloRuleEvaluationOutputReference <a name="CloudwatchAlertRuleSloRuleEvaluationOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.Initializer"></a>
 
@@ -4968,6 +4988,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleSloRuleEvaluatio
 
 ### CloudwatchAlertRuleSloRuleNoDataOutputReference <a name="CloudwatchAlertRuleSloRuleNoDataOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.Initializer"></a>
 
 ```typescript
@@ -5245,6 +5267,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleSloRuleNoData;
 
 
 ### CloudwatchAlertRuleSloRuleOutputReference <a name="CloudwatchAlertRuleSloRuleOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.Initializer"></a>
 
@@ -5650,6 +5674,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleSloRule;
 
 ### CloudwatchAlertRuleTelemetryRuleConditionOutputReference <a name="CloudwatchAlertRuleTelemetryRuleConditionOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleConditionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleConditionOutputReference.Initializer"></a>
 
 ```typescript
@@ -6043,6 +6069,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleTelemetryRuleCon
 
 
 ### CloudwatchAlertRuleTelemetryRuleOutputReference <a name="CloudwatchAlertRuleTelemetryRuleOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.Initializer"></a>
 
@@ -6461,6 +6489,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleTelemetryRule;
 
 ### CloudwatchAlertRuleTelemetryRuleQueryOutputReference <a name="CloudwatchAlertRuleTelemetryRuleQueryOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.Initializer"></a>
 
 ```typescript
@@ -6768,6 +6798,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertRuleTelemetryRuleQue
 
 ### CloudwatchAlertTagsList <a name="CloudwatchAlertTagsList" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertTagsList.Initializer"></a>
 
 ```typescript
@@ -6927,6 +6959,8 @@ public readonly internalValue: IResolvable | CloudwatchAlertTags[];
 
 
 ### CloudwatchAlertTagsOutputReference <a name="CloudwatchAlertTagsOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertTagsOutputReference.Initializer"></a>
 

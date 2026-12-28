@@ -4,7 +4,9 @@
 
 ### Ec2IpPoolRouteTableAssociation <a name="Ec2IpPoolRouteTableAssociation" id="@cdktn/provider-awscc.ec2IpPoolRouteTableAssociation.Ec2IpPoolRouteTableAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association awscc_ec2_ip_pool_route_table_association}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association | awscc_ec2_ip_pool_route_table_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpPoolRouteTableAssociation.Ec2IpPoolRouteTableAssociation.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the public IPv4 pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#public_ipv_4_pool Ec2IpPoolRouteTableAssociation#public_ipv_4_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#public_ipv_4_pool | Ec2IpPoolRouteTableAssociation#public_ipv_4_pool}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the route table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#route_table_id Ec2IpPoolRouteTableAssociation#route_table_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#route_table_id | Ec2IpPoolRouteTableAssociation#route_table_id}
 
 ---
 
@@ -600,7 +602,7 @@ The construct id used in the generated config for the Ec2IpPoolRouteTableAssocia
 
 The id of the existing Ec2IpPoolRouteTableAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -977,7 +979,7 @@ public java.lang.String getPublicIpv4Pool();
 
 The ID of the public IPv4 pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#public_ipv_4_pool Ec2IpPoolRouteTableAssociation#public_ipv_4_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#public_ipv_4_pool | Ec2IpPoolRouteTableAssociation#public_ipv_4_pool}
 
 ---
 
@@ -991,7 +993,7 @@ public java.lang.String getRouteTableId();
 
 The ID of the route table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#route_table_id Ec2IpPoolRouteTableAssociation#route_table_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ip_pool_route_table_association#route_table_id | Ec2IpPoolRouteTableAssociation#route_table_id}
 
 ---
 

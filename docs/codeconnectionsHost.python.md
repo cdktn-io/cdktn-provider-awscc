@@ -4,7 +4,9 @@
 
 ### CodeconnectionsHost <a name="CodeconnectionsHost" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host awscc_codeconnections_host}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host | awscc_codeconnections_host}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#name CodeconnectionsHost#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#name | CodeconnectionsHost#name}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The endpoint of the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_endpoint CodeconnectionsHost#provider_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_endpoint | CodeconnectionsHost#provider_endpoint}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the installed provider to be associated with your connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_type CodeconnectionsHost#provider_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_type | CodeconnectionsHost#provider_type}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags to apply to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tags CodeconnectionsHost#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tags | CodeconnectionsHost#tags}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The VPC configuration provisioned for the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_configuration CodeconnectionsHost#vpc_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_configuration | CodeconnectionsHost#vpc_configuration}
 
 ---
 
@@ -611,7 +613,7 @@ def put_vpc_configuration(
 
 The ID of the security group or security groups associated with the Amazon VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#security_group_ids CodeconnectionsHost#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#security_group_ids | CodeconnectionsHost#security_group_ids}
 
 ---
 
@@ -621,7 +623,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the subnet or subnets associated with the Amazon VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#subnet_ids CodeconnectionsHost#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#subnet_ids | CodeconnectionsHost#subnet_ids}
 
 ---
 
@@ -631,7 +633,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value of the Transport Layer Security (TLS) certificate associated with the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tls_certificate CodeconnectionsHost#tls_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tls_certificate | CodeconnectionsHost#tls_certificate}
 
 ---
 
@@ -641,7 +643,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the Amazon VPC connected to the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_id CodeconnectionsHost#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_id | CodeconnectionsHost#vpc_id}
 
 ---
 
@@ -771,7 +773,7 @@ The construct id used in the generated config for the CodeconnectionsHost to imp
 
 The id of the existing CodeconnectionsHost that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1242,7 +1244,7 @@ name: str
 
 The name of the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#name CodeconnectionsHost#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#name | CodeconnectionsHost#name}
 
 ---
 
@@ -1256,7 +1258,7 @@ provider_endpoint: str
 
 The endpoint of the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_endpoint CodeconnectionsHost#provider_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_endpoint | CodeconnectionsHost#provider_endpoint}
 
 ---
 
@@ -1270,7 +1272,7 @@ provider_type: str
 
 The name of the installed provider to be associated with your connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_type CodeconnectionsHost#provider_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_type | CodeconnectionsHost#provider_type}
 
 ---
 
@@ -1284,7 +1286,7 @@ tags: IResolvable | typing.List[CodeconnectionsHostTags]
 
 Tags to apply to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tags CodeconnectionsHost#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tags | CodeconnectionsHost#tags}
 
 ---
 
@@ -1298,7 +1300,7 @@ vpc_configuration: CodeconnectionsHostVpcConfiguration
 
 The VPC configuration provisioned for the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_configuration CodeconnectionsHost#vpc_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_configuration | CodeconnectionsHost#vpc_configuration}
 
 ---
 
@@ -1334,7 +1336,7 @@ key: str
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#key CodeconnectionsHost#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#key | CodeconnectionsHost#key}
 
 ---
 
@@ -1348,7 +1350,7 @@ value: str
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#value CodeconnectionsHost#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#value | CodeconnectionsHost#value}
 
 ---
 
@@ -1388,7 +1390,7 @@ security_group_ids: typing.List[str]
 
 The ID of the security group or security groups associated with the Amazon VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#security_group_ids CodeconnectionsHost#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#security_group_ids | CodeconnectionsHost#security_group_ids}
 
 ---
 
@@ -1402,7 +1404,7 @@ subnet_ids: typing.List[str]
 
 The ID of the subnet or subnets associated with the Amazon VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#subnet_ids CodeconnectionsHost#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#subnet_ids | CodeconnectionsHost#subnet_ids}
 
 ---
 
@@ -1416,7 +1418,7 @@ tls_certificate: str
 
 The value of the Transport Layer Security (TLS) certificate associated with the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tls_certificate CodeconnectionsHost#tls_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tls_certificate | CodeconnectionsHost#tls_certificate}
 
 ---
 
@@ -1430,13 +1432,15 @@ vpc_id: str
 
 The ID of the Amazon VPC connected to the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_id CodeconnectionsHost#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_id | CodeconnectionsHost#vpc_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CodeconnectionsHostTagsList <a name="CodeconnectionsHostTagsList" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsList.Initializer"></a>
 
@@ -1607,6 +1611,8 @@ internal_value: IResolvable | typing.List[CodeconnectionsHostTags]
 
 
 ### CodeconnectionsHostTagsOutputReference <a name="CodeconnectionsHostTagsOutputReference" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsOutputReference.Initializer"></a>
 
@@ -1959,6 +1965,8 @@ internal_value: IResolvable | CodeconnectionsHostTags
 
 
 ### CodeconnectionsHostVpcConfigurationOutputReference <a name="CodeconnectionsHostVpcConfigurationOutputReference" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostVpcConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostVpcConfigurationOutputReference.Initializer"></a>
 

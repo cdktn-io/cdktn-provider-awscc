@@ -4,7 +4,9 @@
 
 ### DataAwsccPipesPipe <a name="DataAwsccPipesPipe" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipe"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe awscc_pipes_pipe}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe | awscc_pipes_pipe}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipe.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccPipesPipe to impo
 
 The id of the existing DataAwsccPipesPipe that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -929,7 +931,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id DataAwsccPipesPipe#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id | DataAwsccPipesPipe#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1720,6 +1722,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/dataawsccpipespipe"
 
 ### DataAwsccPipesPipeEnrichmentParametersOutputReference <a name="DataAwsccPipesPipeEnrichmentParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeEnrichmentParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeEnrichmentParametersOutputReference.Initializer"></a>
 
 ```go
@@ -1991,6 +1995,8 @@ func InternalValue() DataAwsccPipesPipeEnrichmentParameters
 
 ### DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference.Initializer"></a>
 
 ```go
@@ -2251,6 +2257,8 @@ func InternalValue() DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinat
 
 ### DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference.Initializer"></a>
 
 ```go
@@ -2510,6 +2518,8 @@ func InternalValue() DataAwsccPipesPipeLogConfigurationFirehoseLogDestination
 
 
 ### DataAwsccPipesPipeLogConfigurationOutputReference <a name="DataAwsccPipesPipeLogConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationOutputReference.Initializer"></a>
 
@@ -2815,6 +2825,8 @@ func InternalValue() DataAwsccPipesPipeLogConfiguration
 
 ### DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference.Initializer"></a>
 
 ```go
@@ -3108,6 +3120,8 @@ func InternalValue() DataAwsccPipesPipeLogConfigurationS3LogDestination
 
 ### DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -3367,6 +3381,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersC
 
 
 ### DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference.Initializer"></a>
 
@@ -3660,6 +3676,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersActiveMqBrokerParameters
 
 
 ### DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference.Initializer"></a>
 
@@ -3998,6 +4016,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersDynamoDbStreamParameters
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList.Initializer"></a>
 
 ```go
@@ -4146,6 +4166,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference.Initializer"></a>
 
@@ -4425,6 +4447,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersFilterCriteriaFilters
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference.Initializer"></a>
 
 ```go
@@ -4685,6 +4709,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersFilterCriteria
 
 ### DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference <a name="DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference.Initializer"></a>
 
 ```go
@@ -4944,6 +4970,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersKinesisStreamParametersDe
 
 
 ### DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
@@ -5293,6 +5321,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersKinesisStreamParameters
 
 ### DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -5563,6 +5593,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersManagedStreamingKafkaPara
 
 
 ### DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference.Initializer"></a>
 
@@ -5878,6 +5910,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersManagedStreamingKafkaPara
 
 
 ### DataAwsccPipesPipeSourceParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersOutputReference.Initializer"></a>
 
@@ -6216,6 +6250,8 @@ func InternalValue() DataAwsccPipesPipeSourceParameters
 
 ### DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference.Initializer"></a>
 
 ```go
@@ -6520,6 +6556,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersRabbitMqBrokerParameters
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -6812,6 +6850,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersSelfManagedKafkaParameter
 
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference.Initializer"></a>
 
@@ -7161,6 +7201,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersSelfManagedKafkaParameter
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference.Initializer"></a>
 
 ```go
@@ -7431,6 +7473,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersSelfManagedKafkaParameter
 
 
 ### DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -7703,6 +7747,8 @@ func InternalValue() DataAwsccPipesPipeSourceParametersSqsQueueParameters
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -7963,6 +8009,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPr
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList.Initializer"></a>
 
 ```go
@@ -8111,6 +8159,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference.Initializer"></a>
 
@@ -8400,6 +8450,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersBatchJobParametersContain
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference.Initializer"></a>
 
@@ -8694,6 +8746,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersBatchJobParametersContain
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList.Initializer"></a>
 
 ```go
@@ -8842,6 +8896,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference.Initializer"></a>
 
@@ -9132,6 +9188,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersBatchJobParametersContain
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList.Initializer"></a>
 
 ```go
@@ -9280,6 +9338,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference.Initializer"></a>
 
@@ -9569,6 +9629,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersBatchJobParametersDepends
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference.Initializer"></a>
 
@@ -9896,6 +9958,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersBatchJobParameters
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference.Initializer"></a>
 
 ```go
@@ -10155,6 +10219,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersBatchJobParametersRetrySt
 
 
 ### DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference.Initializer"></a>
 
@@ -10427,6 +10493,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersCloudwatchLogsParameters
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList.Initializer"></a>
 
 ```go
@@ -10575,6 +10643,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference.Initializer"></a>
 
@@ -10876,6 +10946,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacity
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -11158,6 +11230,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkC
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -11417,6 +11491,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkC
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference.Initializer"></a>
 
@@ -11832,6 +11908,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParameters
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList.Initializer"></a>
 
 ```go
@@ -11980,6 +12058,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference.Initializer"></a>
 
@@ -12336,6 +12416,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersOverride
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference.Initializer"></a>
 
 ```go
@@ -12596,6 +12678,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersOverride
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList.Initializer"></a>
 
 ```go
@@ -12744,6 +12828,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference.Initializer"></a>
 
@@ -13033,6 +13119,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersOverride
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference.Initializer"></a>
 
@@ -13360,6 +13448,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersOverride
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList.Initializer"></a>
 
 ```go
@@ -13508,6 +13598,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference.Initializer"></a>
 
@@ -13798,6 +13890,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacemen
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList.Initializer"></a>
 
 ```go
@@ -13946,6 +14040,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference.Initializer"></a>
 
@@ -14236,6 +14332,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacemen
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList.Initializer"></a>
 
 ```go
@@ -14384,6 +14482,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference.Initializer"></a>
 
@@ -14673,6 +14773,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEcsTaskParametersTags
 
 
 ### DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference.Initializer"></a>
 
@@ -14978,6 +15080,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersEventBridgeEventBusParame
 
 ### DataAwsccPipesPipeTargetParametersHttpParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersHttpParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersHttpParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersHttpParametersOutputReference.Initializer"></a>
 
 ```go
@@ -15260,6 +15364,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersHttpParameters
 
 ### DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
 ```go
@@ -15520,6 +15626,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersKinesisStreamParameters
 
 ### DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference.Initializer"></a>
 
 ```go
@@ -15779,6 +15887,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersLambdaFunctionParameters
 
 
 ### DataAwsccPipesPipeTargetParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersOutputReference.Initializer"></a>
 
@@ -16172,6 +16282,8 @@ func InternalValue() DataAwsccPipesPipeTargetParameters
 
 ### DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference.Initializer"></a>
 
 ```go
@@ -16487,6 +16599,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersRedshiftDataParameters
 
 ### DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference.Initializer"></a>
 
 ```go
@@ -16746,6 +16860,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersSageMakerPipelineParamete
 
 
 ### DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -17018,6 +17134,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersSqsQueueParameters
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList.Initializer"></a>
 
 ```go
@@ -17166,6 +17284,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference.Initializer"></a>
 
@@ -17467,6 +17587,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersTimestreamParametersDimen
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList.Initializer"></a>
 
 ```go
@@ -17616,6 +17738,8 @@ func Fqn() *string
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList.Initializer"></a>
 
 ```go
@@ -17764,6 +17888,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference.Initializer"></a>
 
@@ -18065,6 +18191,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersTimestreamParametersMulti
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference.Initializer"></a>
 
 ```go
@@ -18353,6 +18481,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersTimestreamParametersMulti
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference.Initializer"></a>
 
@@ -18691,6 +18821,8 @@ func InternalValue() DataAwsccPipesPipeTargetParametersTimestreamParameters
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList.Initializer"></a>
 
 ```go
@@ -18839,6 +18971,8 @@ func Fqn() *string
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference.Initializer"></a>
 

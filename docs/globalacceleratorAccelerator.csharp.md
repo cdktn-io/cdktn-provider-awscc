@@ -4,7 +4,9 @@
 
 ### GlobalacceleratorAccelerator <a name="GlobalacceleratorAccelerator" id="@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAccelerator"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator awscc_globalaccelerator_accelerator}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator | awscc_globalaccelerator_accelerator}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAccelerator.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the GlobalacceleratorAccelerat
 
 The id of the existing GlobalacceleratorAccelerator that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1067,7 +1069,7 @@ new GlobalacceleratorAcceleratorConfig {
 | <code><a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorConfig.property.flowLogsS3Prefix">FlowLogsS3Prefix</a></code> | <code>string</code> | The prefix for the location in the Amazon S3 bucket for the flow logs. |
 | <code><a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorConfig.property.ipAddresses">IpAddresses</a></code> | <code>string[]</code> | The IP addresses from BYOIP Prefix pool. |
 | <code><a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorConfig.property.ipAddressType">IpAddressType</a></code> | <code>string</code> | IP Address type. |
-| <code><a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorTags">GlobalacceleratorAcceleratorTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#tags GlobalacceleratorAccelerator#tags}. |
+| <code><a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorTags">GlobalacceleratorAcceleratorTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#tags \| GlobalacceleratorAccelerator#tags}. |
 
 ---
 
@@ -1151,7 +1153,7 @@ public string Name { get; set; }
 
 Name of accelerator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#name GlobalacceleratorAccelerator#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#name | GlobalacceleratorAccelerator#name}
 
 ---
 
@@ -1165,7 +1167,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Indicates whether an accelerator is enabled. The value is true or false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#enabled GlobalacceleratorAccelerator#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#enabled | GlobalacceleratorAccelerator#enabled}
 
 ---
 
@@ -1179,7 +1181,7 @@ public bool|IResolvable FlowLogsEnabled { get; set; }
 
 Indicates whether flow logs are enabled for the accelerator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#flow_logs_enabled GlobalacceleratorAccelerator#flow_logs_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#flow_logs_enabled | GlobalacceleratorAccelerator#flow_logs_enabled}
 
 ---
 
@@ -1193,7 +1195,7 @@ public string FlowLogsS3Bucket { get; set; }
 
 The name of the Amazon S3 bucket for the flow logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#flow_logs_s3_bucket GlobalacceleratorAccelerator#flow_logs_s3_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#flow_logs_s3_bucket | GlobalacceleratorAccelerator#flow_logs_s3_bucket}
 
 ---
 
@@ -1207,7 +1209,7 @@ public string FlowLogsS3Prefix { get; set; }
 
 The prefix for the location in the Amazon S3 bucket for the flow logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#flow_logs_s3_prefix GlobalacceleratorAccelerator#flow_logs_s3_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#flow_logs_s3_prefix | GlobalacceleratorAccelerator#flow_logs_s3_prefix}
 
 ---
 
@@ -1221,7 +1223,7 @@ public string[] IpAddresses { get; set; }
 
 The IP addresses from BYOIP Prefix pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#ip_addresses GlobalacceleratorAccelerator#ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#ip_addresses | GlobalacceleratorAccelerator#ip_addresses}
 
 ---
 
@@ -1235,7 +1237,7 @@ public string IpAddressType { get; set; }
 
 IP Address type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#ip_address_type GlobalacceleratorAccelerator#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#ip_address_type | GlobalacceleratorAccelerator#ip_address_type}
 
 ---
 
@@ -1247,7 +1249,7 @@ public IResolvable|GlobalacceleratorAcceleratorTags[] Tags { get; set; }
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorTags">GlobalacceleratorAcceleratorTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#tags GlobalacceleratorAccelerator#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#tags | GlobalacceleratorAccelerator#tags}.
 
 ---
 
@@ -1283,7 +1285,7 @@ public string Key { get; set; }
 
 Key of the tag. Value can be 1 to 127 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#key GlobalacceleratorAccelerator#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#key | GlobalacceleratorAccelerator#key}
 
 ---
 
@@ -1297,13 +1299,15 @@ public string Value { get; set; }
 
 Value for the tag. Value can be 1 to 255 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#value GlobalacceleratorAccelerator#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/globalaccelerator_accelerator#value | GlobalacceleratorAccelerator#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlobalacceleratorAcceleratorTagsList <a name="GlobalacceleratorAcceleratorTagsList" id="@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorTagsList.Initializer"></a>
 
@@ -1464,6 +1468,8 @@ public IResolvable|GlobalacceleratorAcceleratorTags[] InternalValue { get; }
 
 
 ### GlobalacceleratorAcceleratorTagsOutputReference <a name="GlobalacceleratorAcceleratorTagsOutputReference" id="@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.globalacceleratorAccelerator.GlobalacceleratorAcceleratorTagsOutputReference.Initializer"></a>
 

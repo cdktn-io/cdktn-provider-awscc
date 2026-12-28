@@ -4,7 +4,9 @@
 
 ### DataAwsccEcrSigningConfigurations <a name="DataAwsccEcrSigningConfigurations" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_signing_configurations awscc_ecr_signing_configurations}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_signing_configurations | awscc_ecr_signing_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrSigningConfigurations.DataAwsccEcrSigningConfigurations.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEcrSigningConfigu
 
 The id of the existing DataAwsccEcrSigningConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_signing_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_signing_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

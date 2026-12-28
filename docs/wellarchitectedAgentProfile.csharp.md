@@ -4,7 +4,9 @@
 
 ### WellarchitectedAgentProfile <a name="WellarchitectedAgentProfile" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile awscc_wellarchitected_agent_profile}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile | awscc_wellarchitected_agent_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfile.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the WellarchitectedAgentProfil
 
 The id of the existing WellarchitectedAgentProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1078,7 +1080,7 @@ public string AccessRoleArn { get; set; }
 
 The ARN of the IAM role used to access resources in this account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#access_role_arn WellarchitectedAgentProfile#access_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#access_role_arn | WellarchitectedAgentProfile#access_role_arn}
 
 ---
 
@@ -1092,7 +1094,7 @@ public string AccountId { get; set; }
 
 The target AWS account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#account_id WellarchitectedAgentProfile#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#account_id | WellarchitectedAgentProfile#account_id}
 
 ---
 
@@ -1106,7 +1108,7 @@ public string[] Regions { get; set; }
 
 The target regions in the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#regions WellarchitectedAgentProfile#regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#regions | WellarchitectedAgentProfile#regions}
 
 ---
 
@@ -1240,7 +1242,7 @@ public IResolvable|WellarchitectedAgentProfileAggregationConfiguration[] Aggrega
 
 The aggregation configuration entries (account, regions, access role) associated with this profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#aggregation_configuration WellarchitectedAgentProfile#aggregation_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#aggregation_configuration | WellarchitectedAgentProfile#aggregation_configuration}
 
 ---
 
@@ -1254,7 +1256,7 @@ public string ExecutionRoleArn { get; set; }
 
 The ARN of the IAM role assumed to execute recommendation actions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#execution_role_arn WellarchitectedAgentProfile#execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#execution_role_arn | WellarchitectedAgentProfile#execution_role_arn}
 
 ---
 
@@ -1268,7 +1270,7 @@ public string Name { get; set; }
 
 The name of the profile. Unique within the account and used as the last component of the ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#name WellarchitectedAgentProfile#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#name | WellarchitectedAgentProfile#name}
 
 ---
 
@@ -1282,7 +1284,7 @@ public string[] Pillars { get; set; }
 
 The list of Well-Architected pillars to focus on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#pillars WellarchitectedAgentProfile#pillars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#pillars | WellarchitectedAgentProfile#pillars}
 
 ---
 
@@ -1296,7 +1298,7 @@ public string BusinessOverview { get; set; }
 
 A business overview for the profile used to improve recommendation quality.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#business_overview WellarchitectedAgentProfile#business_overview}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#business_overview | WellarchitectedAgentProfile#business_overview}
 
 ---
 
@@ -1312,7 +1314,7 @@ Whether deletion protection is enabled for the profile.
 
 When enabled, the profile cannot be deleted until deletion protection is disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#deletion_protection WellarchitectedAgentProfile#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#deletion_protection | WellarchitectedAgentProfile#deletion_protection}
 
 ---
 
@@ -1326,7 +1328,7 @@ public string Description { get; set; }
 
 A description of the profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#description WellarchitectedAgentProfile#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#description | WellarchitectedAgentProfile#description}
 
 ---
 
@@ -1340,7 +1342,7 @@ public string DisplayName { get; set; }
 
 The human-readable display name of the profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#display_name WellarchitectedAgentProfile#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#display_name | WellarchitectedAgentProfile#display_name}
 
 ---
 
@@ -1354,7 +1356,7 @@ public IResolvable|WellarchitectedAgentProfileTags[] Tags { get; set; }
 
 Key-value pairs to associate with the Agent Profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#tags WellarchitectedAgentProfile#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#tags | WellarchitectedAgentProfile#tags}
 
 ---
 
@@ -1390,7 +1392,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#key WellarchitectedAgentProfile#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#key | WellarchitectedAgentProfile#key}
 
 ---
 
@@ -1404,13 +1406,15 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#value WellarchitectedAgentProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_profile#value | WellarchitectedAgentProfile#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WellarchitectedAgentProfileAggregationConfigurationList <a name="WellarchitectedAgentProfileAggregationConfigurationList" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileAggregationConfigurationList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileAggregationConfigurationList.Initializer"></a>
 
@@ -1571,6 +1575,8 @@ public IResolvable|WellarchitectedAgentProfileAggregationConfiguration[] Interna
 
 
 ### WellarchitectedAgentProfileAggregationConfigurationOutputReference <a name="WellarchitectedAgentProfileAggregationConfigurationOutputReference" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileAggregationConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileAggregationConfigurationOutputReference.Initializer"></a>
 
@@ -1905,6 +1911,8 @@ public IResolvable|WellarchitectedAgentProfileAggregationConfiguration InternalV
 
 ### WellarchitectedAgentProfileTagsList <a name="WellarchitectedAgentProfileTagsList" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileTagsList.Initializer"></a>
 
 ```csharp
@@ -2064,6 +2072,8 @@ public IResolvable|WellarchitectedAgentProfileTags[] InternalValue { get; }
 
 
 ### WellarchitectedAgentProfileTagsOutputReference <a name="WellarchitectedAgentProfileTagsOutputReference" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentProfile.WellarchitectedAgentProfileTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### SmsvoiceRegistrationAttachment <a name="SmsvoiceRegistrationAttachment" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment awscc_smsvoice_registration_attachment}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment | awscc_smsvoice_registration_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.Initializer"></a>
 
@@ -110,7 +112,7 @@ The registration file to upload.
 
 The maximum file size is 1500KB and valid file extensions are PDF, JPEG and PNG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_body SmsvoiceRegistrationAttachment#attachment_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_body | SmsvoiceRegistrationAttachment#attachment_body}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A URL to the required registration file. For example, the URL to an MMS/shortcode form.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_url SmsvoiceRegistrationAttachment#attachment_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_url | SmsvoiceRegistrationAttachment#attachment_url}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of tags (key and value pairs) to associate with the registration attachment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#tags SmsvoiceRegistrationAttachment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#tags | SmsvoiceRegistrationAttachment#tags}
 
 ---
 
@@ -648,7 +650,7 @@ The construct id used in the generated config for the SmsvoiceRegistrationAttach
 
 The id of the existing SmsvoiceRegistrationAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1095,7 +1097,7 @@ The registration file to upload.
 
 The maximum file size is 1500KB and valid file extensions are PDF, JPEG and PNG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_body SmsvoiceRegistrationAttachment#attachment_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_body | SmsvoiceRegistrationAttachment#attachment_body}
 
 ---
 
@@ -1109,7 +1111,7 @@ public java.lang.String getAttachmentUrl();
 
 A URL to the required registration file. For example, the URL to an MMS/shortcode form.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_url SmsvoiceRegistrationAttachment#attachment_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_url | SmsvoiceRegistrationAttachment#attachment_url}
 
 ---
 
@@ -1123,7 +1125,7 @@ public IResolvable|java.util.List<SmsvoiceRegistrationAttachmentTags> getTags();
 
 An array of tags (key and value pairs) to associate with the registration attachment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#tags SmsvoiceRegistrationAttachment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#tags | SmsvoiceRegistrationAttachment#tags}
 
 ---
 
@@ -1159,7 +1161,7 @@ public java.lang.String getKey();
 
 The key identifier, or name, of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#key SmsvoiceRegistrationAttachment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#key | SmsvoiceRegistrationAttachment#key}
 
 ---
 
@@ -1173,13 +1175,15 @@ public java.lang.String getValue();
 
 The string value associated with the key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#value SmsvoiceRegistrationAttachment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#value | SmsvoiceRegistrationAttachment#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SmsvoiceRegistrationAttachmentTagsList <a name="SmsvoiceRegistrationAttachmentTagsList" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachmentTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachmentTagsList.Initializer"></a>
 
@@ -1340,6 +1344,8 @@ public IResolvable|java.util.List<SmsvoiceRegistrationAttachmentTags> getInterna
 
 
 ### SmsvoiceRegistrationAttachmentTagsOutputReference <a name="SmsvoiceRegistrationAttachmentTagsOutputReference" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachmentTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachmentTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccBillingconductorPricingPlan <a name="DataAwsccBillingconductorPricingPlan" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlan"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_pricing_plan awscc_billingconductor_pricing_plan}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_pricing_plan | awscc_billingconductor_pricing_plan}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlan.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccBillingconductorP
 
 The id of the existing DataAwsccBillingconductorPricingPlan that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_pricing_plan#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_pricing_plan#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -819,7 +821,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_pricing_plan#id DataAwsccBillingconductorPricingPlan#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_pricing_plan#id | DataAwsccBillingconductorPricingPlan#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -842,6 +844,8 @@ new DataAwsccBillingconductorPricingPlanTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccBillingconductorPricingPlanTagsList <a name="DataAwsccBillingconductorPricingPlanTagsList" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanTagsList.Initializer"></a>
 
@@ -991,6 +995,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBillingconductorPricingPlanTagsOutputReference <a name="DataAwsccBillingconductorPricingPlanTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorPricingPlan.DataAwsccBillingconductorPricingPlanTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccMedialiveInput <a name="DataAwsccMedialiveInput" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInput"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input awscc_medialive_input}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input | awscc_medialive_input}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInput.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccMedialiveInput to
 
 The id of the existing DataAwsccMedialiveInput that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1017,7 +1019,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#id DataAwsccMedialiveInput#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#id | DataAwsccMedialiveInput#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1314,6 +1316,8 @@ new DataAwsccMedialiveInputVpc {
 
 ### DataAwsccMedialiveInputDestinationsList <a name="DataAwsccMedialiveInputDestinationsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsList.Initializer"></a>
 
 ```csharp
@@ -1463,6 +1467,8 @@ public string Fqn { get; }
 
 ### DataAwsccMedialiveInputDestinationsNetworkRoutesList <a name="DataAwsccMedialiveInputDestinationsNetworkRoutesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesList.Initializer"></a>
 
 ```csharp
@@ -1611,6 +1617,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference <a name="DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference.Initializer"></a>
 
@@ -1900,6 +1908,8 @@ public DataAwsccMedialiveInputDestinationsNetworkRoutes InternalValue { get; }
 
 
 ### DataAwsccMedialiveInputDestinationsOutputReference <a name="DataAwsccMedialiveInputDestinationsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsOutputReference.Initializer"></a>
 
@@ -2256,6 +2266,8 @@ public DataAwsccMedialiveInputDestinations InternalValue { get; }
 
 ### DataAwsccMedialiveInputDestinationsVpcOutputReference <a name="DataAwsccMedialiveInputDestinationsVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsVpcOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsVpcOutputReference.Initializer"></a>
 
 ```csharp
@@ -2527,6 +2539,8 @@ public DataAwsccMedialiveInputDestinationsVpc InternalValue { get; }
 
 ### DataAwsccMedialiveInputInputDevicesList <a name="DataAwsccMedialiveInputInputDevicesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesList.Initializer"></a>
 
 ```csharp
@@ -2675,6 +2689,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputInputDevicesOutputReference <a name="DataAwsccMedialiveInputInputDevicesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesOutputReference.Initializer"></a>
 
@@ -2954,6 +2970,8 @@ public DataAwsccMedialiveInputInputDevices InternalValue { get; }
 
 ### DataAwsccMedialiveInputMediaConnectFlowsList <a name="DataAwsccMedialiveInputMediaConnectFlowsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsList.Initializer"></a>
 
 ```csharp
@@ -3102,6 +3120,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputMediaConnectFlowsOutputReference <a name="DataAwsccMedialiveInputMediaConnectFlowsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsOutputReference.Initializer"></a>
 
@@ -3381,6 +3401,8 @@ public DataAwsccMedialiveInputMediaConnectFlows InternalValue { get; }
 
 ### DataAwsccMedialiveInputMulticastSettingsOutputReference <a name="DataAwsccMedialiveInputMulticastSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -3641,6 +3663,8 @@ public DataAwsccMedialiveInputMulticastSettings InternalValue { get; }
 
 ### DataAwsccMedialiveInputMulticastSettingsSourcesList <a name="DataAwsccMedialiveInputMulticastSettingsSourcesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesList.Initializer"></a>
 
 ```csharp
@@ -3789,6 +3813,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference <a name="DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference.Initializer"></a>
 
@@ -4079,6 +4105,8 @@ public DataAwsccMedialiveInputMulticastSettingsSources InternalValue { get; }
 
 ### DataAwsccMedialiveInputRouterSettingsDestinationsList <a name="DataAwsccMedialiveInputRouterSettingsDestinationsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsList.Initializer"></a>
 
 ```csharp
@@ -4227,6 +4255,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference <a name="DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference.Initializer"></a>
 
@@ -4517,6 +4547,8 @@ public DataAwsccMedialiveInputRouterSettingsDestinations InternalValue { get; }
 
 ### DataAwsccMedialiveInputRouterSettingsOutputReference <a name="DataAwsccMedialiveInputRouterSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -4799,6 +4831,8 @@ public DataAwsccMedialiveInputRouterSettings InternalValue { get; }
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -5059,6 +5093,8 @@ public DataAwsccMedialiveInputSmpte2110ReceiverGroupSettings InternalValue { get
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList.Initializer"></a>
 
 ```csharp
@@ -5207,6 +5243,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference.Initializer"></a>
 
@@ -5486,6 +5524,8 @@ public DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGro
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList.Initializer"></a>
 
 ```csharp
@@ -5634,6 +5674,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference.Initializer"></a>
 
@@ -5924,6 +5966,8 @@ public DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGro
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -6206,6 +6250,8 @@ public DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGro
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference.Initializer"></a>
 
 ```csharp
@@ -6477,6 +6523,8 @@ public DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGro
 
 ### DataAwsccMedialiveInputSourcesList <a name="DataAwsccMedialiveInputSourcesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesList.Initializer"></a>
 
 ```csharp
@@ -6625,6 +6673,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputSourcesOutputReference <a name="DataAwsccMedialiveInputSourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesOutputReference.Initializer"></a>
 
@@ -6926,6 +6976,8 @@ public DataAwsccMedialiveInputSources InternalValue { get; }
 
 ### DataAwsccMedialiveInputSrtSettingsOutputReference <a name="DataAwsccMedialiveInputSrtSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -7196,6 +7248,8 @@ public DataAwsccMedialiveInputSrtSettings InternalValue { get; }
 
 
 ### DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference <a name="DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference.Initializer"></a>
 
@@ -7468,6 +7522,8 @@ public DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryption InternalValu
 
 ### DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList <a name="DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList.Initializer"></a>
 
 ```csharp
@@ -7616,6 +7672,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference <a name="DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference.Initializer"></a>
 
@@ -7939,6 +7997,8 @@ public DataAwsccMedialiveInputSrtSettingsSrtCallerSources InternalValue { get; }
 
 ### DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference <a name="DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -8220,6 +8280,8 @@ public DataAwsccMedialiveInputSrtSettingsSrtListenerSettings InternalValue { get
 
 
 ### DataAwsccMedialiveInputVpcOutputReference <a name="DataAwsccMedialiveInputVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputVpcOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputVpcOutputReference.Initializer"></a>
 

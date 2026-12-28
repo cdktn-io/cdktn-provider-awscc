@@ -4,7 +4,9 @@
 
 ### FrauddetectorList <a name="FrauddetectorList" id="@cdktn/provider-awscc.frauddetectorList.FrauddetectorList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list awscc_frauddetector_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list | awscc_frauddetector_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorList.FrauddetectorList.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the FrauddetectorList to impor
 
 The id of the existing FrauddetectorList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1023,7 +1025,7 @@ public readonly name: string;
 
 The name of the list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#name FrauddetectorList#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#name | FrauddetectorList#name}
 
 ---
 
@@ -1037,7 +1039,7 @@ public readonly description: string;
 
 The description of the list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#description FrauddetectorList#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#description | FrauddetectorList#description}
 
 ---
 
@@ -1051,7 +1053,7 @@ public readonly elements: string[];
 
 The elements in this list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#elements FrauddetectorList#elements}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#elements | FrauddetectorList#elements}
 
 ---
 
@@ -1065,7 +1067,7 @@ public readonly tags: IResolvable | FrauddetectorListTags[];
 
 Tags associated with this list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#tags FrauddetectorList#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#tags | FrauddetectorList#tags}
 
 ---
 
@@ -1079,7 +1081,7 @@ public readonly variableType: string;
 
 The variable type of the list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#variable_type FrauddetectorList#variable_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#variable_type | FrauddetectorList#variable_type}
 
 ---
 
@@ -1114,7 +1116,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#key FrauddetectorList#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#key | FrauddetectorList#key}
 
 ---
 
@@ -1130,13 +1132,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#value FrauddetectorList#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_list#value | FrauddetectorList#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FrauddetectorListTagsList <a name="FrauddetectorListTagsList" id="@cdktn/provider-awscc.frauddetectorList.FrauddetectorListTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorList.FrauddetectorListTagsList.Initializer"></a>
 
@@ -1297,6 +1301,8 @@ public readonly internalValue: IResolvable | FrauddetectorListTags[];
 
 
 ### FrauddetectorListTagsOutputReference <a name="FrauddetectorListTagsOutputReference" id="@cdktn/provider-awscc.frauddetectorList.FrauddetectorListTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorList.FrauddetectorListTagsOutputReference.Initializer"></a>
 

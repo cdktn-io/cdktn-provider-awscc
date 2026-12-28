@@ -4,7 +4,9 @@
 
 ### Amplifygen3DomainAssociation <a name="Amplifygen3DomainAssociation" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association awscc_amplifygen3_domain_association}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association | awscc_amplifygen3_domain_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociation.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#app_name Amplifygen3DomainAssociation#app_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#app_name | Amplifygen3DomainAssociation#app_name}
 
 ---
 
@@ -124,7 +126,7 @@ Who manages the domain's DNS records.
 
 ROUTE_53: the service creates them in a Route 53 hosted zone of the account. MANUAL: the customer creates the records. NS_DELEGATION: the service creates a hosted zone and the customer delegates the domain to its name servers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#dns_management_type Amplifygen3DomainAssociation#dns_management_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#dns_management_type | Amplifygen3DomainAssociation#dns_management_type}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The custom domain name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#domain_name Amplifygen3DomainAssociation#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#domain_name | Amplifygen3DomainAssociation#domain_name}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Where requests for the domain go. Specify exactly one of Alias and Redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#routing Amplifygen3DomainAssociation#routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#routing | Amplifygen3DomainAssociation#routing}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags to apply to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#tags Amplifygen3DomainAssociation#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#tags | Amplifygen3DomainAssociation#tags}
 
 ---
 
@@ -671,7 +673,7 @@ The construct id used in the generated config for the Amplifygen3DomainAssociati
 
 The id of the existing Amplifygen3DomainAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1131,7 +1133,7 @@ public java.lang.String getAppName();
 
 The name of the app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#app_name Amplifygen3DomainAssociation#app_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#app_name | Amplifygen3DomainAssociation#app_name}
 
 ---
 
@@ -1147,7 +1149,7 @@ Who manages the domain's DNS records.
 
 ROUTE_53: the service creates them in a Route 53 hosted zone of the account. MANUAL: the customer creates the records. NS_DELEGATION: the service creates a hosted zone and the customer delegates the domain to its name servers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#dns_management_type Amplifygen3DomainAssociation#dns_management_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#dns_management_type | Amplifygen3DomainAssociation#dns_management_type}
 
 ---
 
@@ -1161,7 +1163,7 @@ public java.lang.String getDomainName();
 
 The custom domain name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#domain_name Amplifygen3DomainAssociation#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#domain_name | Amplifygen3DomainAssociation#domain_name}
 
 ---
 
@@ -1175,7 +1177,7 @@ public Amplifygen3DomainAssociationRouting getRouting();
 
 Where requests for the domain go. Specify exactly one of Alias and Redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#routing Amplifygen3DomainAssociation#routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#routing | Amplifygen3DomainAssociation#routing}
 
 ---
 
@@ -1189,7 +1191,7 @@ public IResolvable|java.util.List<Amplifygen3DomainAssociationTags> getTags();
 
 Tags to apply to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#tags Amplifygen3DomainAssociation#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#tags | Amplifygen3DomainAssociation#tags}
 
 ---
 
@@ -1225,7 +1227,7 @@ public Amplifygen3DomainAssociationRoutingAlias getAlias();
 
 Routes the domain to an alias of an environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#alias Amplifygen3DomainAssociation#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#alias | Amplifygen3DomainAssociation#alias}
 
 ---
 
@@ -1239,7 +1241,7 @@ public Amplifygen3DomainAssociationRoutingRedirect getRedirect();
 
 Redirects requests for the domain to a URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#redirect Amplifygen3DomainAssociation#redirect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#redirect | Amplifygen3DomainAssociation#redirect}
 
 ---
 
@@ -1273,7 +1275,7 @@ public java.lang.String getAliasArn();
 
 The ARN of the alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#alias_arn Amplifygen3DomainAssociation#alias_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#alias_arn | Amplifygen3DomainAssociation#alias_arn}
 
 ---
 
@@ -1309,7 +1311,7 @@ public java.lang.String getStatusCode();
 
 The HTTP status code of the redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#status_code Amplifygen3DomainAssociation#status_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#status_code | Amplifygen3DomainAssociation#status_code}
 
 ---
 
@@ -1323,7 +1325,7 @@ public java.lang.String getTargetUrl();
 
 The URL to redirect to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#target_url Amplifygen3DomainAssociation#target_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#target_url | Amplifygen3DomainAssociation#target_url}
 
 ---
 
@@ -1359,7 +1361,7 @@ public java.lang.String getKey();
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#key Amplifygen3DomainAssociation#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#key | Amplifygen3DomainAssociation#key}
 
 ---
 
@@ -1373,13 +1375,15 @@ public java.lang.String getValue();
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#value Amplifygen3DomainAssociation#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_domain_association#value | Amplifygen3DomainAssociation#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Amplifygen3DomainAssociationRoutingAliasOutputReference <a name="Amplifygen3DomainAssociationRoutingAliasOutputReference" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingAliasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingAliasOutputReference.Initializer"></a>
 
@@ -1658,6 +1662,8 @@ public IResolvable|Amplifygen3DomainAssociationRoutingAlias getInternalValue();
 
 
 ### Amplifygen3DomainAssociationRoutingOutputReference <a name="Amplifygen3DomainAssociationRoutingOutputReference" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingOutputReference.Initializer"></a>
 
@@ -1992,6 +1998,8 @@ public IResolvable|Amplifygen3DomainAssociationRouting getInternalValue();
 
 ### Amplifygen3DomainAssociationRoutingRedirectOutputReference <a name="Amplifygen3DomainAssociationRoutingRedirectOutputReference" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingRedirectOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationRoutingRedirectOutputReference.Initializer"></a>
 
 ```java
@@ -2299,6 +2307,8 @@ public IResolvable|Amplifygen3DomainAssociationRoutingRedirect getInternalValue(
 
 ### Amplifygen3DomainAssociationTagsList <a name="Amplifygen3DomainAssociationTagsList" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationTagsList.Initializer"></a>
 
 ```java
@@ -2458,6 +2468,8 @@ public IResolvable|java.util.List<Amplifygen3DomainAssociationTags> getInternalV
 
 
 ### Amplifygen3DomainAssociationTagsOutputReference <a name="Amplifygen3DomainAssociationTagsOutputReference" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3DomainAssociation.Amplifygen3DomainAssociationTagsOutputReference.Initializer"></a>
 

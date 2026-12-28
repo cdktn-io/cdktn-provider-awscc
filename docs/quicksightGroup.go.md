@@ -4,7 +4,9 @@
 
 ### QuicksightGroup <a name="QuicksightGroup" id="@cdktn/provider-awscc.quicksightGroup.QuicksightGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group awscc_quicksight_group}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group | awscc_quicksight_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightGroup.QuicksightGroup.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the QuicksightGroup to import.
 
 The id of the existing QuicksightGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -943,7 +945,7 @@ GroupName *string
 
 A name for the group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#group_name QuicksightGroup#group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#group_name | QuicksightGroup#group_name}
 
 ---
 
@@ -957,7 +959,7 @@ Namespace *string
 
 The namespace that you want the group to be a part of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#namespace QuicksightGroup#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#namespace | QuicksightGroup#namespace}
 
 ---
 
@@ -971,7 +973,7 @@ Description *string
 
 A description for the group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#description QuicksightGroup#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_group#description | QuicksightGroup#description}
 
 ---
 

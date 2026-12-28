@@ -4,7 +4,9 @@
 
 ### DataAwsccBackupBackupAccessPoint <a name="DataAwsccBackupBackupAccessPoint" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point awscc_backup_backup_access_point}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point | awscc_backup_backup_access_point}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPoint.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point#id DataAwsccBackupBackupAccessPoint#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point#id | DataAwsccBackupBackupAccessPoint#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccBackupBackupAcces
 
 The id of the existing DataAwsccBackupBackupAccessPoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -951,7 +953,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point#id DataAwsccBackupBackupAccessPoint#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_access_point#id | DataAwsccBackupBackupAccessPoint#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -973,6 +975,8 @@ DataAwsccBackupBackupAccessPointTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccBackupBackupAccessPointAccessPointMetadataOutputReference <a name="DataAwsccBackupBackupAccessPointAccessPointMetadataOutputReference" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointAccessPointMetadataOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointAccessPointMetadataOutputReference.Initializer"></a>
 
@@ -1256,6 +1260,8 @@ public DataAwsccBackupBackupAccessPointAccessPointMetadata getInternalValue();
 
 ### DataAwsccBackupBackupAccessPointTagsList <a name="DataAwsccBackupBackupAccessPointTagsList" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointTagsList.Initializer"></a>
 
 ```java
@@ -1404,6 +1410,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccBackupBackupAccessPointTagsOutputReference <a name="DataAwsccBackupBackupAccessPointTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupAccessPoint.DataAwsccBackupBackupAccessPointTagsOutputReference.Initializer"></a>
 

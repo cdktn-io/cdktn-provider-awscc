@@ -4,7 +4,9 @@
 
 ### DataAwsccEcsDaemonTaskDefinition <a name="DataAwsccEcsDaemonTaskDefinition" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_daemon_task_definition awscc_ecs_daemon_task_definition}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_daemon_task_definition | awscc_ecs_daemon_task_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinition.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEcsDaemonTaskDefi
 
 The id of the existing DataAwsccEcsDaemonTaskDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_daemon_task_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_daemon_task_definition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,7 +854,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_daemon_task_definition#id DataAwsccEcsDaemonTaskDefinition#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_daemon_task_definition#id | DataAwsccEcsDaemonTaskDefinition#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1149,6 +1151,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/ecs/v3/dataawsccecsdaemontas
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnList.Initializer"></a>
 
 ```go
@@ -1297,6 +1301,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference.Initializer"></a>
 
@@ -1587,6 +1593,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsDepends
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList.Initializer"></a>
 
 ```go
@@ -1735,6 +1743,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference.Initializer"></a>
 
@@ -2025,6 +2035,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnviron
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList.Initializer"></a>
 
 ```go
@@ -2173,6 +2185,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference.Initializer"></a>
 
@@ -2463,6 +2477,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsEnviron
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -2733,6 +2749,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsFirelen
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference.Initializer"></a>
 
@@ -3038,6 +3056,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsHealthC
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference.Initializer"></a>
 
 ```go
@@ -3309,6 +3329,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxPa
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList.Initializer"></a>
 
 ```go
@@ -3457,6 +3479,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference.Initializer"></a>
 
@@ -3758,6 +3782,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxPa
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference.Initializer"></a>
 
 ```go
@@ -4051,6 +4077,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxPa
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList.Initializer"></a>
 
 ```go
@@ -4199,6 +4227,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference.Initializer"></a>
 
@@ -4500,6 +4530,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLinuxPa
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsList.Initializer"></a>
 
 ```go
@@ -4648,6 +4680,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference.Initializer"></a>
 
@@ -4931,6 +4965,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsLogConf
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsList.Initializer"></a>
 
 ```go
@@ -5079,6 +5115,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference.Initializer"></a>
 
@@ -5379,6 +5417,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsMountPo
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsOutputReference.Initializer"></a>
 
@@ -5966,6 +6006,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitions
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -6225,6 +6267,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsReposit
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference.Initializer"></a>
 
@@ -6508,6 +6552,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsRestart
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsList.Initializer"></a>
 
 ```go
@@ -6656,6 +6702,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference.Initializer"></a>
 
@@ -6946,6 +6994,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSecrets
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList.Initializer"></a>
 
 ```go
@@ -7094,6 +7144,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference.Initializer"></a>
 
@@ -7384,6 +7436,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsSystemC
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsList <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsList.Initializer"></a>
 
 ```go
@@ -7532,6 +7586,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference.Initializer"></a>
 
@@ -7833,6 +7889,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionContainerDefinitionsUlimits
 
 ### DataAwsccEcsDaemonTaskDefinitionTagsList <a name="DataAwsccEcsDaemonTaskDefinitionTagsList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionTagsList.Initializer"></a>
 
 ```go
@@ -7981,6 +8039,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionTagsOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionTagsOutputReference.Initializer"></a>
 
@@ -8271,6 +8331,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionTags
 
 ### DataAwsccEcsDaemonTaskDefinitionVolumesHostOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionVolumesHostOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesHostOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesHostOutputReference.Initializer"></a>
 
 ```go
@@ -8531,6 +8593,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionVolumesHost
 
 ### DataAwsccEcsDaemonTaskDefinitionVolumesList <a name="DataAwsccEcsDaemonTaskDefinitionVolumesList" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesList.Initializer"></a>
 
 ```go
@@ -8679,6 +8743,8 @@ func Fqn() *string
 
 
 ### DataAwsccEcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference.Initializer"></a>
 
@@ -8939,6 +9005,8 @@ func InternalValue() DataAwsccEcsDaemonTaskDefinitionVolumesLogDriverVolumeConfi
 
 
 ### DataAwsccEcsDaemonTaskDefinitionVolumesOutputReference <a name="DataAwsccEcsDaemonTaskDefinitionVolumesOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsDaemonTaskDefinition.DataAwsccEcsDaemonTaskDefinitionVolumesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### IottwinmakerSyncJob <a name="IottwinmakerSyncJob" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJob"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job awscc_iottwinmaker_sync_job}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job | awscc_iottwinmaker_sync_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iottwinmakerSyncJob.IottwinmakerSyncJob.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the IottwinmakerSyncJob to imp
 
 The id of the existing IottwinmakerSyncJob that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -989,7 +991,7 @@ SyncRole *string
 
 The IAM Role that execute SyncJob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#sync_role IottwinmakerSyncJob#sync_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#sync_role | IottwinmakerSyncJob#sync_role}
 
 ---
 
@@ -1003,7 +1005,7 @@ SyncSource *string
 
 The source of the SyncJob.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#sync_source IottwinmakerSyncJob#sync_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#sync_source | IottwinmakerSyncJob#sync_source}
 
 ---
 
@@ -1017,7 +1019,7 @@ WorkspaceId *string
 
 The ID of the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#workspace_id IottwinmakerSyncJob#workspace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#workspace_id | IottwinmakerSyncJob#workspace_id}
 
 ---
 
@@ -1031,7 +1033,7 @@ Tags *map[string]*string
 
 A key-value pair to associate with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#tags IottwinmakerSyncJob#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_sync_job#tags | IottwinmakerSyncJob#tags}
 
 ---
 

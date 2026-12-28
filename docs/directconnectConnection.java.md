@@ -4,7 +4,9 @@
 
 ### DirectconnectConnection <a name="DirectconnectConnection" id="@cdktn/provider-awscc.directconnectConnection.DirectconnectConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection awscc_directconnect_connection}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection | awscc_directconnect_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectConnection.DirectconnectConnection.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The bandwidth of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#bandwidth DirectconnectConnection#bandwidth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#bandwidth | DirectconnectConnection#bandwidth}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#connection_name DirectconnectConnection#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#connection_name | DirectconnectConnection#connection_name}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The location of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#location DirectconnectConnection#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#location | DirectconnectConnection#location}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID or ARN of the LAG to associate the connection with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#lag_id DirectconnectConnection#lag_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#lag_id | DirectconnectConnection#lag_id}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the service provider associated with the requested connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#provider_name DirectconnectConnection#provider_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#provider_name | DirectconnectConnection#provider_name}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether you want the connection to support MAC Security (MACsec).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#request_mac_sec DirectconnectConnection#request_mac_sec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#request_mac_sec | DirectconnectConnection#request_mac_sec}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags associated with the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#tags DirectconnectConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#tags | DirectconnectConnection#tags}
 
 ---
 
@@ -701,7 +703,7 @@ The construct id used in the generated config for the DirectconnectConnection to
 
 The id of the existing DirectconnectConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1220,7 +1222,7 @@ public java.lang.String getBandwidth();
 
 The bandwidth of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#bandwidth DirectconnectConnection#bandwidth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#bandwidth | DirectconnectConnection#bandwidth}
 
 ---
 
@@ -1234,7 +1236,7 @@ public java.lang.String getConnectionName();
 
 The name of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#connection_name DirectconnectConnection#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#connection_name | DirectconnectConnection#connection_name}
 
 ---
 
@@ -1248,7 +1250,7 @@ public java.lang.String getLocation();
 
 The location of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#location DirectconnectConnection#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#location | DirectconnectConnection#location}
 
 ---
 
@@ -1262,7 +1264,7 @@ public java.lang.String getLagId();
 
 The ID or ARN of the LAG to associate the connection with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#lag_id DirectconnectConnection#lag_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#lag_id | DirectconnectConnection#lag_id}
 
 ---
 
@@ -1276,7 +1278,7 @@ public java.lang.String getProviderName();
 
 The name of the service provider associated with the requested connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#provider_name DirectconnectConnection#provider_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#provider_name | DirectconnectConnection#provider_name}
 
 ---
 
@@ -1290,7 +1292,7 @@ public java.lang.Boolean|IResolvable getRequestMacSec();
 
 Indicates whether you want the connection to support MAC Security (MACsec).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#request_mac_sec DirectconnectConnection#request_mac_sec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#request_mac_sec | DirectconnectConnection#request_mac_sec}
 
 ---
 
@@ -1304,7 +1306,7 @@ public IResolvable|java.util.List<DirectconnectConnectionTags> getTags();
 
 The tags associated with the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#tags DirectconnectConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#tags | DirectconnectConnection#tags}
 
 ---
 
@@ -1342,7 +1344,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#key DirectconnectConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#key | DirectconnectConnection#key}
 
 ---
 
@@ -1358,13 +1360,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#value DirectconnectConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_connection#value | DirectconnectConnection#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DirectconnectConnectionTagsList <a name="DirectconnectConnectionTagsList" id="@cdktn/provider-awscc.directconnectConnection.DirectconnectConnectionTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectConnection.DirectconnectConnectionTagsList.Initializer"></a>
 
@@ -1525,6 +1529,8 @@ public IResolvable|java.util.List<DirectconnectConnectionTags> getInternalValue(
 
 
 ### DirectconnectConnectionTagsOutputReference <a name="DirectconnectConnectionTagsOutputReference" id="@cdktn/provider-awscc.directconnectConnection.DirectconnectConnectionTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectConnection.DirectconnectConnectionTagsOutputReference.Initializer"></a>
 

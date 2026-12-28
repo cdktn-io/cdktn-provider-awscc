@@ -4,7 +4,9 @@
 
 ### NetworkmanagerSseConnectTransitGatewayAttachment <a name="NetworkmanagerSseConnectTransitGatewayAttachment" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment awscc_networkmanager_sse_connect_transit_gateway_attachment}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment | awscc_networkmanager_sse_connect_transit_gateway_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachment.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the NetworkmanagerSseConnectTr
 
 The id of the existing NetworkmanagerSseConnectTransitGatewayAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -925,8 +927,8 @@ const networkmanagerSseConnectTransitGatewayAttachmentConfig: networkmanagerSseC
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.sseConnectId">sseConnectId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#sse_connect_id NetworkmanagerSseConnectTransitGatewayAttachment#sse_connect_id}. |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.transitGatewayArn">transitGatewayArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#transit_gateway_arn NetworkmanagerSseConnectTransitGatewayAttachment#transit_gateway_arn}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.sseConnectId">sseConnectId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#sse_connect_id \| NetworkmanagerSseConnectTransitGatewayAttachment#sse_connect_id}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.transitGatewayArn">transitGatewayArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#transit_gateway_arn \| NetworkmanagerSseConnectTransitGatewayAttachment#transit_gateway_arn}. |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTags">NetworkmanagerSseConnectTransitGatewayAttachmentTags</a>[]</code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -1009,7 +1011,7 @@ public readonly sseConnectId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#sse_connect_id NetworkmanagerSseConnectTransitGatewayAttachment#sse_connect_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#sse_connect_id | NetworkmanagerSseConnectTransitGatewayAttachment#sse_connect_id}.
 
 ---
 
@@ -1021,7 +1023,7 @@ public readonly transitGatewayArn: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#transit_gateway_arn NetworkmanagerSseConnectTransitGatewayAttachment#transit_gateway_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#transit_gateway_arn | NetworkmanagerSseConnectTransitGatewayAttachment#transit_gateway_arn}.
 
 ---
 
@@ -1035,7 +1037,7 @@ public readonly tags: IResolvable | NetworkmanagerSseConnectTransitGatewayAttach
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#tags NetworkmanagerSseConnectTransitGatewayAttachment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#tags | NetworkmanagerSseConnectTransitGatewayAttachment#tags}
 
 ---
 
@@ -1068,7 +1070,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#key NetworkmanagerSseConnectTransitGatewayAttachment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#key | NetworkmanagerSseConnectTransitGatewayAttachment#key}
 
 ---
 
@@ -1082,13 +1084,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#value NetworkmanagerSseConnectTransitGatewayAttachment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect_transit_gateway_attachment#value | NetworkmanagerSseConnectTransitGatewayAttachment#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkmanagerSseConnectTransitGatewayAttachmentTagsList <a name="NetworkmanagerSseConnectTransitGatewayAttachmentTagsList" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTagsList.Initializer"></a>
 
@@ -1249,6 +1253,8 @@ public readonly internalValue: IResolvable | NetworkmanagerSseConnectTransitGate
 
 
 ### NetworkmanagerSseConnectTransitGatewayAttachmentTagsOutputReference <a name="NetworkmanagerSseConnectTransitGatewayAttachmentTagsOutputReference" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnectTransitGatewayAttachment.NetworkmanagerSseConnectTransitGatewayAttachmentTagsOutputReference.Initializer"></a>
 

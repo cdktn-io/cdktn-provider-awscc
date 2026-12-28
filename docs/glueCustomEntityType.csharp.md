@@ -4,7 +4,9 @@
 
 ### GlueCustomEntityType <a name="GlueCustomEntityType" id="@cdktn/provider-awscc.glueCustomEntityType.GlueCustomEntityType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type awscc_glue_custom_entity_type}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type | awscc_glue_custom_entity_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCustomEntityType.GlueCustomEntityType.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the GlueCustomEntityType to im
 
 The id of the existing GlueCustomEntityType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -966,7 +968,7 @@ public string[] ContextWords { get; set; }
 
 A list of context words.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#context_words GlueCustomEntityType#context_words}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#context_words | GlueCustomEntityType#context_words}
 
 ---
 
@@ -980,7 +982,7 @@ public string Name { get; set; }
 
 The name of the custom entity type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#name GlueCustomEntityType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#name | GlueCustomEntityType#name}
 
 ---
 
@@ -994,7 +996,7 @@ public string RegexString { get; set; }
 
 A regular expression string that is used for detecting sensitive data in a custom pattern.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#regex_string GlueCustomEntityType#regex_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#regex_string | GlueCustomEntityType#regex_string}
 
 ---
 
@@ -1008,7 +1010,7 @@ public string Tags { get; set; }
 
 Tags to associate with the custom entity type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#tags GlueCustomEntityType#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_custom_entity_type#tags | GlueCustomEntityType#tags}
 
 ---
 

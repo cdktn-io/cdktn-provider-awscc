@@ -4,7 +4,9 @@
 
 ### CognitoUserPoolSessionConfigurationAttachment <a name="CognitoUserPoolSessionConfigurationAttachment" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment awscc_cognito_user_pool_session_configuration_attachment}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment | awscc_cognito_user_pool_session_configuration_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachment.Initializer"></a>
 
@@ -537,7 +539,7 @@ The construct id used in the generated config for the CognitoUserPoolSessionConf
 
 The id of the existing CognitoUserPoolSessionConfigurationAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -927,7 +929,7 @@ public CognitoUserPoolSessionConfigurationAttachmentTokenSession TokenSession { 
 
 Token session settings that apply to every app client in the user pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#token_session CognitoUserPoolSessionConfigurationAttachment#token_session}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#token_session | CognitoUserPoolSessionConfigurationAttachment#token_session}
 
 ---
 
@@ -941,7 +943,7 @@ public string UserPoolId { get; set; }
 
 The ID of the user pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#user_pool_id CognitoUserPoolSessionConfigurationAttachment#user_pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#user_pool_id | CognitoUserPoolSessionConfigurationAttachment#user_pool_id}
 
 ---
 
@@ -955,7 +957,7 @@ public string UserSessionTracking { get; set; }
 
 Whether server-side user session tracking is enabled for the user pool. Requires the ESSENTIALS or PLUS feature plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#user_session_tracking CognitoUserPoolSessionConfigurationAttachment#user_session_tracking}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#user_session_tracking | CognitoUserPoolSessionConfigurationAttachment#user_session_tracking}
 
 ---
 
@@ -991,13 +993,15 @@ The maximum number of concurrent token sessions per user across all app clients.
 
 When a new session would exceed this number, the least recently used session ends.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#max_per_user CognitoUserPoolSessionConfigurationAttachment#max_per_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_session_configuration_attachment#max_per_user | CognitoUserPoolSessionConfigurationAttachment#max_per_user}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference <a name="CognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolSessionConfigurationAttachment.CognitoUserPoolSessionConfigurationAttachmentTokenSessionOutputReference.Initializer"></a>
 

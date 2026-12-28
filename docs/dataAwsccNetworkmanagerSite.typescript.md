@@ -4,7 +4,9 @@
 
 ### DataAwsccNetworkmanagerSite <a name="DataAwsccNetworkmanagerSite" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSite"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_site awscc_networkmanager_site}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_site | awscc_networkmanager_site}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSite.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccNetworkmanagerSit
 
 The id of the existing DataAwsccNetworkmanagerSite that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_site#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_site#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -810,7 +812,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_site#id DataAwsccNetworkmanagerSite#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_site#id | DataAwsccNetworkmanagerSite#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -842,6 +844,8 @@ const dataAwsccNetworkmanagerSiteTags: dataAwsccNetworkmanagerSite.DataAwsccNetw
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccNetworkmanagerSiteLocationOutputReference <a name="DataAwsccNetworkmanagerSiteLocationOutputReference" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSiteLocationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSiteLocationOutputReference.Initializer"></a>
 
@@ -1125,6 +1129,8 @@ public readonly internalValue: DataAwsccNetworkmanagerSiteLocation;
 
 ### DataAwsccNetworkmanagerSiteTagsList <a name="DataAwsccNetworkmanagerSiteTagsList" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSiteTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSiteTagsList.Initializer"></a>
 
 ```typescript
@@ -1273,6 +1279,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccNetworkmanagerSiteTagsOutputReference <a name="DataAwsccNetworkmanagerSiteTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSiteTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSite.DataAwsccNetworkmanagerSiteTagsOutputReference.Initializer"></a>
 

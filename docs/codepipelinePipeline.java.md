@@ -4,7 +4,9 @@
 
 ### CodepipelinePipeline <a name="CodepipelinePipeline" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipeline"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline awscc_codepipeline_pipeline}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline | awscc_codepipeline_pipeline}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipeline.Initializer"></a>
 
@@ -126,7 +128,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Name (ARN) for CodePipeline to use to either perform actions with no actionRoleArn, or to use to assume roles for actions with an actionRoleArn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn CodepipelinePipeline#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn | CodepipelinePipeline#role_arn}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Represents information about a stage and its definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#stages CodepipelinePipeline#stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#stages | CodepipelinePipeline#stages}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The S3 bucket where artifacts for the pipeline are stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_store CodepipelinePipeline#artifact_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_store | CodepipelinePipeline#artifact_store}
 
 ---
 
@@ -158,7 +160,7 @@ A mapping of artifactStore objects and their corresponding AWS Regions.
 
 There must be an artifact store for the pipeline Region and for each cross-region action in the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_stores CodepipelinePipeline#artifact_stores}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_stores | CodepipelinePipeline#artifact_stores}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Represents the input of a DisableStageTransition action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#disable_inbound_stage_transitions CodepipelinePipeline#disable_inbound_stage_transitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#disable_inbound_stage_transitions | CodepipelinePipeline#disable_inbound_stage_transitions}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The method that the pipeline will use to handle multiple executions. The default mode is SUPERSEDED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#execution_mode CodepipelinePipeline#execution_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#execution_mode | CodepipelinePipeline#execution_mode}
 
 ---
 
@@ -188,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -198,7 +200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 CodePipeline provides the following pipeline types, which differ in characteristics and price, so that you can tailor your pipeline features and cost to the needs of your applications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#pipeline_type CodepipelinePipeline#pipeline_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#pipeline_type | CodepipelinePipeline#pipeline_type}
 
 ---
 
@@ -208,7 +210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether to rerun the CodePipeline pipeline after you update it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#restart_execution_on_update CodepipelinePipeline#restart_execution_on_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#restart_execution_on_update | CodepipelinePipeline#restart_execution_on_update}
 
 ---
 
@@ -218,7 +220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the tags applied to the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#tags CodepipelinePipeline#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#tags | CodepipelinePipeline#tags}
 
 ---
 
@@ -228,7 +230,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The trigger configuration specifying a type of event, such as Git tags, that starts the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#triggers CodepipelinePipeline#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#triggers | CodepipelinePipeline#triggers}
 
 ---
 
@@ -240,7 +242,7 @@ A list that defines the pipeline variables for a pipeline resource.
 
 Variable names can have alphanumeric and underscore characters, and the values must match [A-Za-z0-9@-_]+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#variables CodepipelinePipeline#variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#variables | CodepipelinePipeline#variables}
 
 ---
 
@@ -885,7 +887,7 @@ The construct id used in the generated config for the CodepipelinePipeline to im
 
 The id of the existing CodepipelinePipeline that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1411,7 +1413,7 @@ public CodepipelinePipelineArtifactStoreEncryptionKey getEncryptionKey();
 
 Represents information about the key used to encrypt data in the artifact store, such as an AWS Key Management Service (AWS KMS) key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#encryption_key CodepipelinePipeline#encryption_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#encryption_key | CodepipelinePipeline#encryption_key}
 
 ---
 
@@ -1427,7 +1429,7 @@ The S3 bucket used for storing the artifacts for a pipeline.
 
 You can specify the name of an S3 bucket but not a folder in the bucket. A folder to contain the pipeline artifacts is created for you based on the name of the pipeline. You can use any S3 bucket in the same AWS Region as the pipeline to store your pipeline artifacts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#location CodepipelinePipeline#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#location | CodepipelinePipeline#location}
 
 ---
 
@@ -1441,7 +1443,7 @@ public java.lang.String getType();
 
 The type of the artifact store, such as S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type CodepipelinePipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type | CodepipelinePipeline#type}
 
 ---
 
@@ -1479,7 +1481,7 @@ The ID used to identify the key.
 
 For an AWS KMS key, you can use the key ID, the key ARN, or the alias ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#id CodepipelinePipeline#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#id | CodepipelinePipeline#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1498,7 +1500,7 @@ The type of encryption key, such as an AWS KMS key.
 
 When creating or updating a pipeline, the value must be set to 'KMS'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type CodepipelinePipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type | CodepipelinePipeline#type}
 
 ---
 
@@ -1534,7 +1536,7 @@ public CodepipelinePipelineArtifactStoresArtifactStore getArtifactStore();
 
 The S3 bucket where artifacts for the pipeline are stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_store CodepipelinePipeline#artifact_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_store | CodepipelinePipeline#artifact_store}
 
 ---
 
@@ -1548,7 +1550,7 @@ public java.lang.String getRegion();
 
 The action declaration's AWS Region, such as us-east-1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region CodepipelinePipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region | CodepipelinePipeline#region}
 
 ---
 
@@ -1586,7 +1588,7 @@ public CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey getEncryptio
 
 Represents information about the key used to encrypt data in the artifact store, such as an AWS Key Management Service (AWS KMS) key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#encryption_key CodepipelinePipeline#encryption_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#encryption_key | CodepipelinePipeline#encryption_key}
 
 ---
 
@@ -1602,7 +1604,7 @@ The S3 bucket used for storing the artifacts for a pipeline.
 
 You can specify the name of an S3 bucket but not a folder in the bucket. A folder to contain the pipeline artifacts is created for you based on the name of the pipeline. You can use any S3 bucket in the same AWS Region as the pipeline to store your pipeline artifacts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#location CodepipelinePipeline#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#location | CodepipelinePipeline#location}
 
 ---
 
@@ -1616,7 +1618,7 @@ public java.lang.String getType();
 
 The type of the artifact store, such as S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type CodepipelinePipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type | CodepipelinePipeline#type}
 
 ---
 
@@ -1654,7 +1656,7 @@ The ID used to identify the key.
 
 For an AWS KMS key, you can use the key ID, the key ARN, or the alias ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#id CodepipelinePipeline#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#id | CodepipelinePipeline#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1673,7 +1675,7 @@ The type of encryption key, such as an AWS KMS key.
 
 When creating or updating a pipeline, the value must be set to 'KMS'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type CodepipelinePipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type | CodepipelinePipeline#type}
 
 ---
 
@@ -1813,7 +1815,7 @@ public java.lang.String getRoleArn();
 
 The Amazon Resource Name (ARN) for CodePipeline to use to either perform actions with no actionRoleArn, or to use to assume roles for actions with an actionRoleArn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn CodepipelinePipeline#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn | CodepipelinePipeline#role_arn}
 
 ---
 
@@ -1827,7 +1829,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStages> getStages();
 
 Represents information about a stage and its definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#stages CodepipelinePipeline#stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#stages | CodepipelinePipeline#stages}
 
 ---
 
@@ -1841,7 +1843,7 @@ public CodepipelinePipelineArtifactStore getArtifactStore();
 
 The S3 bucket where artifacts for the pipeline are stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_store CodepipelinePipeline#artifact_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_store | CodepipelinePipeline#artifact_store}
 
 ---
 
@@ -1857,7 +1859,7 @@ A mapping of artifactStore objects and their corresponding AWS Regions.
 
 There must be an artifact store for the pipeline Region and for each cross-region action in the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_stores CodepipelinePipeline#artifact_stores}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#artifact_stores | CodepipelinePipeline#artifact_stores}
 
 ---
 
@@ -1871,7 +1873,7 @@ public IResolvable|java.util.List<CodepipelinePipelineDisableInboundStageTransit
 
 Represents the input of a DisableStageTransition action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#disable_inbound_stage_transitions CodepipelinePipeline#disable_inbound_stage_transitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#disable_inbound_stage_transitions | CodepipelinePipeline#disable_inbound_stage_transitions}
 
 ---
 
@@ -1885,7 +1887,7 @@ public java.lang.String getExecutionMode();
 
 The method that the pipeline will use to handle multiple executions. The default mode is SUPERSEDED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#execution_mode CodepipelinePipeline#execution_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#execution_mode | CodepipelinePipeline#execution_mode}
 
 ---
 
@@ -1899,7 +1901,7 @@ public java.lang.String getName();
 
 The name of the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -1913,7 +1915,7 @@ public java.lang.String getPipelineType();
 
 CodePipeline provides the following pipeline types, which differ in characteristics and price, so that you can tailor your pipeline features and cost to the needs of your applications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#pipeline_type CodepipelinePipeline#pipeline_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#pipeline_type | CodepipelinePipeline#pipeline_type}
 
 ---
 
@@ -1927,7 +1929,7 @@ public java.lang.Boolean|IResolvable getRestartExecutionOnUpdate();
 
 Indicates whether to rerun the CodePipeline pipeline after you update it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#restart_execution_on_update CodepipelinePipeline#restart_execution_on_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#restart_execution_on_update | CodepipelinePipeline#restart_execution_on_update}
 
 ---
 
@@ -1941,7 +1943,7 @@ public IResolvable|java.util.List<CodepipelinePipelineTags> getTags();
 
 Specifies the tags applied to the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#tags CodepipelinePipeline#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#tags | CodepipelinePipeline#tags}
 
 ---
 
@@ -1955,7 +1957,7 @@ public IResolvable|java.util.List<CodepipelinePipelineTriggers> getTriggers();
 
 The trigger configuration specifying a type of event, such as Git tags, that starts the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#triggers CodepipelinePipeline#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#triggers | CodepipelinePipeline#triggers}
 
 ---
 
@@ -1971,7 +1973,7 @@ A list that defines the pipeline variables for a pipeline resource.
 
 Variable names can have alphanumeric and underscore characters, and the values must match [A-Za-z0-9@-_]+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#variables CodepipelinePipeline#variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#variables | CodepipelinePipeline#variables}
 
 ---
 
@@ -2009,7 +2011,7 @@ The reason given to the user that a stage is disabled, such as waiting for manua
 
 This message is displayed in the pipeline console UI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#reason CodepipelinePipeline#reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#reason | CodepipelinePipeline#reason}
 
 ---
 
@@ -2023,7 +2025,7 @@ public java.lang.String getStageName();
 
 The name of the stage where you want to disable the inbound or outbound transition of artifacts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#stage_name CodepipelinePipeline#stage_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#stage_name | CodepipelinePipeline#stage_name}
 
 ---
 
@@ -2048,10 +2050,10 @@ CodepipelinePipelineStages.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.actions">actions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions">CodepipelinePipelineStagesActions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#actions CodepipelinePipeline#actions}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.actions">actions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions">CodepipelinePipelineStagesActions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#actions \| CodepipelinePipeline#actions}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.name">name</a></code> | <code>java.lang.String</code> | The name of the stage. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.beforeEntry">beforeEntry</a></code> | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntry">CodepipelinePipelineStagesBeforeEntry</a></code> | The method to use before stage runs. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.blockers">blockers</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBlockers">CodepipelinePipelineStagesBlockers</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#blockers CodepipelinePipeline#blockers}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.blockers">blockers</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBlockers">CodepipelinePipelineStagesBlockers</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#blockers \| CodepipelinePipeline#blockers}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.onFailure">onFailure</a></code> | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailure">CodepipelinePipelineStagesOnFailure</a></code> | The method to use when a stage has not completed successfully. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStages.property.onSuccess">onSuccess</a></code> | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccess">CodepipelinePipelineStagesOnSuccess</a></code> | The method to use when a stage has completed successfully. |
 
@@ -2065,7 +2067,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActions> getActions(
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions">CodepipelinePipelineStagesActions</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#actions CodepipelinePipeline#actions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#actions | CodepipelinePipeline#actions}.
 
 ---
 
@@ -2079,7 +2081,7 @@ public java.lang.String getName();
 
 The name of the stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2093,7 +2095,7 @@ public CodepipelinePipelineStagesBeforeEntry getBeforeEntry();
 
 The method to use before stage runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#before_entry CodepipelinePipeline#before_entry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#before_entry | CodepipelinePipeline#before_entry}
 
 ---
 
@@ -2105,7 +2107,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesBlockers> getBlocker
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBlockers">CodepipelinePipelineStagesBlockers</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#blockers CodepipelinePipeline#blockers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#blockers | CodepipelinePipeline#blockers}.
 
 ---
 
@@ -2119,7 +2121,7 @@ public CodepipelinePipelineStagesOnFailure getOnFailure();
 
 The method to use when a stage has not completed successfully.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#on_failure CodepipelinePipeline#on_failure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#on_failure | CodepipelinePipeline#on_failure}
 
 ---
 
@@ -2133,7 +2135,7 @@ public CodepipelinePipelineStagesOnSuccess getOnSuccess();
 
 The method to use when a stage has completed successfully.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#on_success CodepipelinePipeline#on_success}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#on_success | CodepipelinePipeline#on_success}
 
 ---
 
@@ -2170,9 +2172,9 @@ CodepipelinePipelineStagesActions.builder()
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.commands">commands</a></code> | <code>java.util.List<java.lang.String></code> | The shell commands to run with your compute action in CodePipeline. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.configuration">configuration</a></code> | <code>java.lang.String</code> | The action's configuration. These are key-value pairs that specify input values for an action. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.environmentVariables">environmentVariables</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsEnvironmentVariables">CodepipelinePipelineStagesActionsEnvironmentVariables</a>></code> | The list of environment variables that are input to a compute based action. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsInputArtifacts">CodepipelinePipelineStagesActionsInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsInputArtifacts">CodepipelinePipelineStagesActionsInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts \| CodepipelinePipeline#input_artifacts}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.namespace">namespace</a></code> | <code>java.lang.String</code> | The variable namespace associated with the action. All variables produced as output by this action fall under this namespace. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.outputArtifacts">outputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputArtifacts">CodepipelinePipelineStagesActionsOutputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#output_artifacts CodepipelinePipeline#output_artifacts}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.outputArtifacts">outputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputArtifacts">CodepipelinePipelineStagesActionsOutputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#output_artifacts \| CodepipelinePipeline#output_artifacts}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.outputVariables">outputVariables</a></code> | <code>java.util.List<java.lang.String></code> | The list of variables that are to be exported from the compute action. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.region">region</a></code> | <code>java.lang.String</code> | The action declaration's AWS Region, such as us-east-1. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActions.property.roleArn">roleArn</a></code> | <code>java.lang.String</code> | The ARN of the IAM service role that performs the declared action. |
@@ -2191,7 +2193,7 @@ public CodepipelinePipelineStagesActionsActionTypeId getActionTypeId();
 
 Represents information about an action type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#action_type_id CodepipelinePipeline#action_type_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#action_type_id | CodepipelinePipeline#action_type_id}
 
 ---
 
@@ -2205,7 +2207,7 @@ public java.lang.String getName();
 
 The action declaration's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2219,7 +2221,7 @@ public java.util.List<java.lang.String> getCommands();
 
 The shell commands to run with your compute action in CodePipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands CodepipelinePipeline#commands}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands | CodepipelinePipeline#commands}
 
 ---
 
@@ -2233,7 +2235,7 @@ public java.lang.String getConfiguration();
 
 The action's configuration. These are key-value pairs that specify input values for an action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration CodepipelinePipeline#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration | CodepipelinePipeline#configuration}
 
 ---
 
@@ -2247,7 +2249,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActionsEnvironmentVa
 
 The list of environment variables that are input to a compute based action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#environment_variables CodepipelinePipeline#environment_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#environment_variables | CodepipelinePipeline#environment_variables}
 
 ---
 
@@ -2259,7 +2261,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActionsInputArtifact
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsInputArtifacts">CodepipelinePipelineStagesActionsInputArtifacts</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts | CodepipelinePipeline#input_artifacts}.
 
 ---
 
@@ -2273,7 +2275,7 @@ public java.lang.String getNamespace();
 
 The variable namespace associated with the action. All variables produced as output by this action fall under this namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#namespace CodepipelinePipeline#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#namespace | CodepipelinePipeline#namespace}
 
 ---
 
@@ -2285,7 +2287,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActionsOutputArtifac
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputArtifacts">CodepipelinePipelineStagesActionsOutputArtifacts</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#output_artifacts CodepipelinePipeline#output_artifacts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#output_artifacts | CodepipelinePipeline#output_artifacts}.
 
 ---
 
@@ -2299,7 +2301,7 @@ public java.util.List<java.lang.String> getOutputVariables();
 
 The list of variables that are to be exported from the compute action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#output_variables CodepipelinePipeline#output_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#output_variables | CodepipelinePipeline#output_variables}
 
 ---
 
@@ -2313,7 +2315,7 @@ public java.lang.String getRegion();
 
 The action declaration's AWS Region, such as us-east-1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region CodepipelinePipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region | CodepipelinePipeline#region}
 
 ---
 
@@ -2329,7 +2331,7 @@ The ARN of the IAM service role that performs the declared action.
 
 This is assumed through the roleArn for the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn CodepipelinePipeline#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn | CodepipelinePipeline#role_arn}
 
 ---
 
@@ -2343,7 +2345,7 @@ public java.lang.Number getRunOrder();
 
 The order in which actions are run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#run_order CodepipelinePipeline#run_order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#run_order | CodepipelinePipeline#run_order}
 
 ---
 
@@ -2357,7 +2359,7 @@ public java.lang.Number getTimeoutInMinutes();
 
 A timeout duration in minutes that can be applied against the ActionType?s default timeout value specified in Quotas for AWS CodePipeline. This attribute is available only to the manual approval ActionType.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#timeout_in_minutes CodepipelinePipeline#timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#timeout_in_minutes | CodepipelinePipeline#timeout_in_minutes}
 
 ---
 
@@ -2399,7 +2401,7 @@ A category defines what kind of action can be taken in the stage, and constrains
 
 Valid categories are limited to one of the values below.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category CodepipelinePipeline#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category | CodepipelinePipeline#category}
 
 ---
 
@@ -2415,7 +2417,7 @@ The creator of the action being called.
 
 There are three valid values for the Owner field in the action category section within your pipeline structure: AWS, ThirdParty, and Custom.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner CodepipelinePipeline#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner | CodepipelinePipeline#owner}
 
 ---
 
@@ -2431,7 +2433,7 @@ The provider of the service being called by the action.
 
 Valid providers are determined by the action category. For example, an action in the Deploy category type might have a provider of CodeDeploy, which would be specified as CodeDeploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider CodepipelinePipeline#provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider | CodepipelinePipeline#provider}
 
 ---
 
@@ -2445,7 +2447,7 @@ public java.lang.String getVersion();
 
 A string that describes the action version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version CodepipelinePipeline#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version | CodepipelinePipeline#version}
 
 ---
 
@@ -2483,7 +2485,7 @@ public java.lang.String getName();
 
 The name of the environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2497,7 +2499,7 @@ public java.lang.String getType();
 
 The type of the environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type CodepipelinePipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type | CodepipelinePipeline#type}
 
 ---
 
@@ -2511,7 +2513,7 @@ public java.lang.String getValue();
 
 The value of the environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#value CodepipelinePipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#value | CodepipelinePipeline#value}
 
 ---
 
@@ -2545,7 +2547,7 @@ public java.lang.String getName();
 
 The name of the artifact to be worked on (for example, "My App").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2581,7 +2583,7 @@ public java.util.List<java.lang.String> getFiles();
 
 The files that you want to associate with the output artifact that will be exported from the compute action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#files CodepipelinePipeline#files}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#files | CodepipelinePipeline#files}
 
 ---
 
@@ -2595,7 +2597,7 @@ public java.lang.String getName();
 
 The name of the output of an artifact, such as "My App".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2615,7 +2617,7 @@ CodepipelinePipelineStagesBeforeEntry.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntry.property.conditions">conditions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditions">CodepipelinePipelineStagesBeforeEntryConditions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions CodepipelinePipeline#conditions}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntry.property.conditions">conditions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditions">CodepipelinePipelineStagesBeforeEntryConditions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions \| CodepipelinePipeline#conditions}. |
 
 ---
 
@@ -2627,7 +2629,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesBeforeEntryCondition
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditions">CodepipelinePipelineStagesBeforeEntryConditions</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions CodepipelinePipeline#conditions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions | CodepipelinePipeline#conditions}.
 
 ---
 
@@ -2649,7 +2651,7 @@ CodepipelinePipelineStagesBeforeEntryConditions.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditions.property.result">result</a></code> | <code>java.lang.String</code> | The specified result for when the failure conditions are met, such as rolling back the stage. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditions.property.rules">rules</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules">CodepipelinePipelineStagesBeforeEntryConditionsRules</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules CodepipelinePipeline#rules}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditions.property.rules">rules</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules">CodepipelinePipelineStagesBeforeEntryConditionsRules</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules \| CodepipelinePipeline#rules}. |
 
 ---
 
@@ -2663,7 +2665,7 @@ public java.lang.String getResult();
 
 The specified result for when the failure conditions are met, such as rolling back the stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result CodepipelinePipeline#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result | CodepipelinePipeline#result}
 
 ---
 
@@ -2675,7 +2677,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesBeforeEntryCondition
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules">CodepipelinePipelineStagesBeforeEntryConditionsRules</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules CodepipelinePipeline#rules}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules | CodepipelinePipeline#rules}.
 
 ---
 
@@ -2703,7 +2705,7 @@ CodepipelinePipelineStagesBeforeEntryConditionsRules.builder()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules.property.commands">commands</a></code> | <code>java.util.List<java.lang.String></code> | The shell commands to run with your compute action in CodePipeline. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules.property.configuration">configuration</a></code> | <code>java.lang.String</code> | The rule's configuration. These are key-value pairs that specify input values for a rule. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts">CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts">CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts \| CodepipelinePipeline#input_artifacts}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules.property.name">name</a></code> | <code>java.lang.String</code> | The rule declaration's name. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules.property.region">region</a></code> | <code>java.lang.String</code> | The rule declaration's AWS Region, such as us-east-1. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRules.property.roleArn">roleArn</a></code> | <code>java.lang.String</code> | The ARN of the IAM service role that performs the declared rule. |
@@ -2721,7 +2723,7 @@ public java.util.List<java.lang.String> getCommands();
 
 The shell commands to run with your compute action in CodePipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands CodepipelinePipeline#commands}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands | CodepipelinePipeline#commands}
 
 ---
 
@@ -2735,7 +2737,7 @@ public java.lang.String getConfiguration();
 
 The rule's configuration. These are key-value pairs that specify input values for a rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration CodepipelinePipeline#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration | CodepipelinePipeline#configuration}
 
 ---
 
@@ -2747,7 +2749,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesBeforeEntryCondition
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts">CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts | CodepipelinePipeline#input_artifacts}.
 
 ---
 
@@ -2761,7 +2763,7 @@ public java.lang.String getName();
 
 The rule declaration's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2775,7 +2777,7 @@ public java.lang.String getRegion();
 
 The rule declaration's AWS Region, such as us-east-1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region CodepipelinePipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region | CodepipelinePipeline#region}
 
 ---
 
@@ -2791,7 +2793,7 @@ The ARN of the IAM service role that performs the declared rule.
 
 This is assumed through the roleArn for the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn CodepipelinePipeline#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn | CodepipelinePipeline#role_arn}
 
 ---
 
@@ -2805,7 +2807,7 @@ public CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId getRuleTyp
 
 Represents information about a rule type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rule_type_id CodepipelinePipeline#rule_type_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rule_type_id | CodepipelinePipeline#rule_type_id}
 
 ---
 
@@ -2839,7 +2841,7 @@ public java.lang.String getName();
 
 The name of the artifact to be worked on (for example, "My App").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2879,7 +2881,7 @@ public java.lang.String getCategory();
 
 A category for the provider type for the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category CodepipelinePipeline#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category | CodepipelinePipeline#category}
 
 ---
 
@@ -2893,7 +2895,7 @@ public java.lang.String getOwner();
 
 The creator of the rule being called. Only AWS is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner CodepipelinePipeline#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner | CodepipelinePipeline#owner}
 
 ---
 
@@ -2907,7 +2909,7 @@ public java.lang.String getProvider();
 
 The provider of the service being called by the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider CodepipelinePipeline#provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider | CodepipelinePipeline#provider}
 
 ---
 
@@ -2921,7 +2923,7 @@ public java.lang.String getVersion();
 
 A string that describes the rule version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version CodepipelinePipeline#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version | CodepipelinePipeline#version}
 
 ---
 
@@ -2957,7 +2959,7 @@ public java.lang.String getName();
 
 Reserved for future use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -2971,7 +2973,7 @@ public java.lang.String getType();
 
 Reserved for future use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type CodepipelinePipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#type | CodepipelinePipeline#type}
 
 ---
 
@@ -2993,7 +2995,7 @@ CodepipelinePipelineStagesOnFailure.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailure.property.conditions">conditions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditions">CodepipelinePipelineStagesOnFailureConditions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions CodepipelinePipeline#conditions}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailure.property.conditions">conditions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditions">CodepipelinePipelineStagesOnFailureConditions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions \| CodepipelinePipeline#conditions}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailure.property.result">result</a></code> | <code>java.lang.String</code> | The specified result for when the failure conditions are met, such as rolling back the stage. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailure.property.retryConfiguration">retryConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureRetryConfiguration">CodepipelinePipelineStagesOnFailureRetryConfiguration</a></code> | The configuration that specifies the retry configuration for a stage. |
 
@@ -3007,7 +3009,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnFailureConditions>
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditions">CodepipelinePipelineStagesOnFailureConditions</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions CodepipelinePipeline#conditions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions | CodepipelinePipeline#conditions}.
 
 ---
 
@@ -3021,7 +3023,7 @@ public java.lang.String getResult();
 
 The specified result for when the failure conditions are met, such as rolling back the stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result CodepipelinePipeline#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result | CodepipelinePipeline#result}
 
 ---
 
@@ -3035,7 +3037,7 @@ public CodepipelinePipelineStagesOnFailureRetryConfiguration getRetryConfigurati
 
 The configuration that specifies the retry configuration for a stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#retry_configuration CodepipelinePipeline#retry_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#retry_configuration | CodepipelinePipeline#retry_configuration}
 
 ---
 
@@ -3057,7 +3059,7 @@ CodepipelinePipelineStagesOnFailureConditions.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditions.property.result">result</a></code> | <code>java.lang.String</code> | The specified result for when the failure conditions are met, such as rolling back the stage. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditions.property.rules">rules</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules">CodepipelinePipelineStagesOnFailureConditionsRules</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules CodepipelinePipeline#rules}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditions.property.rules">rules</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules">CodepipelinePipelineStagesOnFailureConditionsRules</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules \| CodepipelinePipeline#rules}. |
 
 ---
 
@@ -3071,7 +3073,7 @@ public java.lang.String getResult();
 
 The specified result for when the failure conditions are met, such as rolling back the stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result CodepipelinePipeline#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result | CodepipelinePipeline#result}
 
 ---
 
@@ -3083,7 +3085,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnFailureConditionsR
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules">CodepipelinePipelineStagesOnFailureConditionsRules</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules CodepipelinePipeline#rules}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules | CodepipelinePipeline#rules}.
 
 ---
 
@@ -3111,7 +3113,7 @@ CodepipelinePipelineStagesOnFailureConditionsRules.builder()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules.property.commands">commands</a></code> | <code>java.util.List<java.lang.String></code> | The shell commands to run with your compute action in CodePipeline. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules.property.configuration">configuration</a></code> | <code>java.lang.String</code> | The rule's configuration. These are key-value pairs that specify input values for a rule. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts">CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts">CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts \| CodepipelinePipeline#input_artifacts}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules.property.name">name</a></code> | <code>java.lang.String</code> | The rule declaration's name. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules.property.region">region</a></code> | <code>java.lang.String</code> | The rule declaration's AWS Region, such as us-east-1. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRules.property.roleArn">roleArn</a></code> | <code>java.lang.String</code> | The ARN of the IAM service role that performs the declared rule. |
@@ -3129,7 +3131,7 @@ public java.util.List<java.lang.String> getCommands();
 
 The shell commands to run with your compute action in CodePipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands CodepipelinePipeline#commands}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands | CodepipelinePipeline#commands}
 
 ---
 
@@ -3143,7 +3145,7 @@ public java.lang.String getConfiguration();
 
 The rule's configuration. These are key-value pairs that specify input values for a rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration CodepipelinePipeline#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration | CodepipelinePipeline#configuration}
 
 ---
 
@@ -3155,7 +3157,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnFailureConditionsR
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts">CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts | CodepipelinePipeline#input_artifacts}.
 
 ---
 
@@ -3169,7 +3171,7 @@ public java.lang.String getName();
 
 The rule declaration's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -3183,7 +3185,7 @@ public java.lang.String getRegion();
 
 The rule declaration's AWS Region, such as us-east-1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region CodepipelinePipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region | CodepipelinePipeline#region}
 
 ---
 
@@ -3199,7 +3201,7 @@ The ARN of the IAM service role that performs the declared rule.
 
 This is assumed through the roleArn for the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn CodepipelinePipeline#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn | CodepipelinePipeline#role_arn}
 
 ---
 
@@ -3213,7 +3215,7 @@ public CodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId getRuleTypeI
 
 Represents information about a rule type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rule_type_id CodepipelinePipeline#rule_type_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rule_type_id | CodepipelinePipeline#rule_type_id}
 
 ---
 
@@ -3247,7 +3249,7 @@ public java.lang.String getName();
 
 The name of the artifact to be worked on (for example, "My App").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -3287,7 +3289,7 @@ public java.lang.String getCategory();
 
 A category for the provider type for the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category CodepipelinePipeline#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category | CodepipelinePipeline#category}
 
 ---
 
@@ -3301,7 +3303,7 @@ public java.lang.String getOwner();
 
 The creator of the rule being called. Only AWS is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner CodepipelinePipeline#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner | CodepipelinePipeline#owner}
 
 ---
 
@@ -3315,7 +3317,7 @@ public java.lang.String getProvider();
 
 The provider of the service being called by the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider CodepipelinePipeline#provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider | CodepipelinePipeline#provider}
 
 ---
 
@@ -3329,7 +3331,7 @@ public java.lang.String getVersion();
 
 A string that describes the rule version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version CodepipelinePipeline#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version | CodepipelinePipeline#version}
 
 ---
 
@@ -3365,7 +3367,7 @@ The specified retry mode type for the given stage.
 
 FAILED_ACTIONS will retry only the failed actions. ALL_ACTIONS will retry both failed and successful
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#retry_mode CodepipelinePipeline#retry_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#retry_mode | CodepipelinePipeline#retry_mode}
 
 ---
 
@@ -3385,7 +3387,7 @@ CodepipelinePipelineStagesOnSuccess.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccess.property.conditions">conditions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditions">CodepipelinePipelineStagesOnSuccessConditions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions CodepipelinePipeline#conditions}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccess.property.conditions">conditions</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditions">CodepipelinePipelineStagesOnSuccessConditions</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions \| CodepipelinePipeline#conditions}. |
 
 ---
 
@@ -3397,7 +3399,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnSuccessConditions>
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditions">CodepipelinePipelineStagesOnSuccessConditions</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions CodepipelinePipeline#conditions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#conditions | CodepipelinePipeline#conditions}.
 
 ---
 
@@ -3419,7 +3421,7 @@ CodepipelinePipelineStagesOnSuccessConditions.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditions.property.result">result</a></code> | <code>java.lang.String</code> | The specified result for when the failure conditions are met, such as rolling back the stage. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditions.property.rules">rules</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules">CodepipelinePipelineStagesOnSuccessConditionsRules</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules CodepipelinePipeline#rules}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditions.property.rules">rules</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules">CodepipelinePipelineStagesOnSuccessConditionsRules</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules \| CodepipelinePipeline#rules}. |
 
 ---
 
@@ -3433,7 +3435,7 @@ public java.lang.String getResult();
 
 The specified result for when the failure conditions are met, such as rolling back the stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result CodepipelinePipeline#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#result | CodepipelinePipeline#result}
 
 ---
 
@@ -3445,7 +3447,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnSuccessConditionsR
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules">CodepipelinePipelineStagesOnSuccessConditionsRules</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules CodepipelinePipeline#rules}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rules | CodepipelinePipeline#rules}.
 
 ---
 
@@ -3473,7 +3475,7 @@ CodepipelinePipelineStagesOnSuccessConditionsRules.builder()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules.property.commands">commands</a></code> | <code>java.util.List<java.lang.String></code> | The shell commands to run with your compute action in CodePipeline. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules.property.configuration">configuration</a></code> | <code>java.lang.String</code> | The rule's configuration. These are key-value pairs that specify input values for a rule. |
-| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts">CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}. |
+| <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules.property.inputArtifacts">inputArtifacts</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts">CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts \| CodepipelinePipeline#input_artifacts}. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules.property.name">name</a></code> | <code>java.lang.String</code> | The rule declaration's name. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules.property.region">region</a></code> | <code>java.lang.String</code> | The rule declaration's AWS Region, such as us-east-1. |
 | <code><a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRules.property.roleArn">roleArn</a></code> | <code>java.lang.String</code> | The ARN of the IAM service role that performs the declared rule. |
@@ -3491,7 +3493,7 @@ public java.util.List<java.lang.String> getCommands();
 
 The shell commands to run with your compute action in CodePipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands CodepipelinePipeline#commands}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#commands | CodepipelinePipeline#commands}
 
 ---
 
@@ -3505,7 +3507,7 @@ public java.lang.String getConfiguration();
 
 The rule's configuration. These are key-value pairs that specify input values for a rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration CodepipelinePipeline#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#configuration | CodepipelinePipeline#configuration}
 
 ---
 
@@ -3517,7 +3519,7 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnSuccessConditionsR
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts">CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts CodepipelinePipeline#input_artifacts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#input_artifacts | CodepipelinePipeline#input_artifacts}.
 
 ---
 
@@ -3531,7 +3533,7 @@ public java.lang.String getName();
 
 The rule declaration's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -3545,7 +3547,7 @@ public java.lang.String getRegion();
 
 The rule declaration's AWS Region, such as us-east-1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region CodepipelinePipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#region | CodepipelinePipeline#region}
 
 ---
 
@@ -3561,7 +3563,7 @@ The ARN of the IAM service role that performs the declared rule.
 
 This is assumed through the roleArn for the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn CodepipelinePipeline#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#role_arn | CodepipelinePipeline#role_arn}
 
 ---
 
@@ -3575,7 +3577,7 @@ public CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId getRuleTypeI
 
 Represents information about a rule type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rule_type_id CodepipelinePipeline#rule_type_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#rule_type_id | CodepipelinePipeline#rule_type_id}
 
 ---
 
@@ -3609,7 +3611,7 @@ public java.lang.String getName();
 
 The name of the artifact to be worked on (for example, "My App").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
@@ -3649,7 +3651,7 @@ public java.lang.String getCategory();
 
 A category for the provider type for the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category CodepipelinePipeline#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#category | CodepipelinePipeline#category}
 
 ---
 
@@ -3663,7 +3665,7 @@ public java.lang.String getOwner();
 
 The creator of the rule being called. Only AWS is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner CodepipelinePipeline#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#owner | CodepipelinePipeline#owner}
 
 ---
 
@@ -3677,7 +3679,7 @@ public java.lang.String getProvider();
 
 The provider of the service being called by the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider CodepipelinePipeline#provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider | CodepipelinePipeline#provider}
 
 ---
 
@@ -3691,7 +3693,7 @@ public java.lang.String getVersion();
 
 A string that describes the rule version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version CodepipelinePipeline#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#version | CodepipelinePipeline#version}
 
 ---
 
@@ -3727,7 +3729,7 @@ public java.lang.String getKey();
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#key CodepipelinePipeline#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#key | CodepipelinePipeline#key}
 
 ---
 
@@ -3741,7 +3743,7 @@ public java.lang.String getValue();
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#value CodepipelinePipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#value | CodepipelinePipeline#value}
 
 ---
 
@@ -3777,7 +3779,7 @@ public CodepipelinePipelineTriggersGitConfiguration getGitConfiguration();
 
 A type of trigger configuration for Git-based source actions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#git_configuration CodepipelinePipeline#git_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#git_configuration | CodepipelinePipeline#git_configuration}
 
 ---
 
@@ -3791,7 +3793,7 @@ public java.lang.String getProviderType();
 
 The source provider for the event, such as connections configured for a repository with Git tags, for the specified trigger configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider_type CodepipelinePipeline#provider_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#provider_type | CodepipelinePipeline#provider_type}
 
 ---
 
@@ -3829,7 +3831,7 @@ public IResolvable|java.util.List<CodepipelinePipelineTriggersGitConfigurationPu
 
 The field where the repository event that will start the pipeline is specified as pull requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#pull_request CodepipelinePipeline#pull_request}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#pull_request | CodepipelinePipeline#pull_request}
 
 ---
 
@@ -3843,7 +3845,7 @@ public IResolvable|java.util.List<CodepipelinePipelineTriggersGitConfigurationPu
 
 The field where the repository event that will start the pipeline, such as pushing Git tags, is specified with details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#push CodepipelinePipeline#push}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#push | CodepipelinePipeline#push}
 
 ---
 
@@ -3859,7 +3861,7 @@ The name of the pipeline source action where the trigger configuration, such as 
 
 The trigger configuration will start the pipeline upon the specified change only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#source_action_name CodepipelinePipeline#source_action_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#source_action_name | CodepipelinePipeline#source_action_name}
 
 ---
 
@@ -3897,7 +3899,7 @@ public CodepipelinePipelineTriggersGitConfigurationPullRequestBranches getBranch
 
 The Git repository branches specified as filter criteria to start the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#branches CodepipelinePipeline#branches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#branches | CodepipelinePipeline#branches}
 
 ---
 
@@ -3911,7 +3913,7 @@ public java.util.List<java.lang.String> getEvents();
 
 The field that specifies which pull request events to filter on (opened, updated, closed) for the trigger configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#events CodepipelinePipeline#events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#events | CodepipelinePipeline#events}
 
 ---
 
@@ -3925,7 +3927,7 @@ public CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths getFileP
 
 The Git repository file paths specified as filter criteria to start the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#file_paths CodepipelinePipeline#file_paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#file_paths | CodepipelinePipeline#file_paths}
 
 ---
 
@@ -3961,7 +3963,7 @@ public java.util.List<java.lang.String> getExcludes();
 
 The list of patterns of Git branches that, when a commit is pushed, are to be excluded from starting the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes CodepipelinePipeline#excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes | CodepipelinePipeline#excludes}
 
 ---
 
@@ -3975,7 +3977,7 @@ public java.util.List<java.lang.String> getIncludes();
 
 The list of patterns of Git branches that, when a commit is pushed, are to be included as criteria that starts the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes CodepipelinePipeline#includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes | CodepipelinePipeline#includes}
 
 ---
 
@@ -4011,7 +4013,7 @@ public java.util.List<java.lang.String> getExcludes();
 
 The list of patterns of Git repository file paths that, when a commit is pushed, are to be excluded from starting the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes CodepipelinePipeline#excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes | CodepipelinePipeline#excludes}
 
 ---
 
@@ -4025,7 +4027,7 @@ public java.util.List<java.lang.String> getIncludes();
 
 The list of patterns of Git repository file paths that, when a commit is pushed, are to be included as criteria that starts the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes CodepipelinePipeline#includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes | CodepipelinePipeline#includes}
 
 ---
 
@@ -4063,7 +4065,7 @@ public CodepipelinePipelineTriggersGitConfigurationPushBranches getBranches();
 
 The Git repository branches specified as filter criteria to start the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#branches CodepipelinePipeline#branches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#branches | CodepipelinePipeline#branches}
 
 ---
 
@@ -4077,7 +4079,7 @@ public CodepipelinePipelineTriggersGitConfigurationPushFilePaths getFilePaths();
 
 The Git repository file paths specified as filter criteria to start the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#file_paths CodepipelinePipeline#file_paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#file_paths | CodepipelinePipeline#file_paths}
 
 ---
 
@@ -4091,7 +4093,7 @@ public CodepipelinePipelineTriggersGitConfigurationPushTags getTags();
 
 The Git tags specified as filter criteria for whether a Git tag repository event will start the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#tags CodepipelinePipeline#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#tags | CodepipelinePipeline#tags}
 
 ---
 
@@ -4127,7 +4129,7 @@ public java.util.List<java.lang.String> getExcludes();
 
 The list of patterns of Git branches that, when a commit is pushed, are to be excluded from starting the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes CodepipelinePipeline#excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes | CodepipelinePipeline#excludes}
 
 ---
 
@@ -4141,7 +4143,7 @@ public java.util.List<java.lang.String> getIncludes();
 
 The list of patterns of Git branches that, when a commit is pushed, are to be included as criteria that starts the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes CodepipelinePipeline#includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes | CodepipelinePipeline#includes}
 
 ---
 
@@ -4177,7 +4179,7 @@ public java.util.List<java.lang.String> getExcludes();
 
 The list of patterns of Git repository file paths that, when a commit is pushed, are to be excluded from starting the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes CodepipelinePipeline#excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes | CodepipelinePipeline#excludes}
 
 ---
 
@@ -4191,7 +4193,7 @@ public java.util.List<java.lang.String> getIncludes();
 
 The list of patterns of Git repository file paths that, when a commit is pushed, are to be included as criteria that starts the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes CodepipelinePipeline#includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes | CodepipelinePipeline#includes}
 
 ---
 
@@ -4227,7 +4229,7 @@ public java.util.List<java.lang.String> getExcludes();
 
 The list of patterns of Git tags that, when pushed, are to be excluded from starting the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes CodepipelinePipeline#excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#excludes | CodepipelinePipeline#excludes}
 
 ---
 
@@ -4241,7 +4243,7 @@ public java.util.List<java.lang.String> getIncludes();
 
 The list of patterns of Git tags that, when pushed, are to be included as criteria that starts the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes CodepipelinePipeline#includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#includes | CodepipelinePipeline#includes}
 
 ---
 
@@ -4279,7 +4281,7 @@ public java.lang.String getDefaultValue();
 
 The value of a pipeline-level variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#default_value CodepipelinePipeline#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#default_value | CodepipelinePipeline#default_value}
 
 ---
 
@@ -4295,7 +4297,7 @@ The description of a pipeline-level variable.
 
 It's used to add additional context about the variable, and not being used at time when pipeline executes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#description CodepipelinePipeline#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#description | CodepipelinePipeline#description}
 
 ---
 
@@ -4309,13 +4311,15 @@ public java.lang.String getName();
 
 The name of a pipeline-level variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name CodepipelinePipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codepipeline_pipeline#name | CodepipelinePipeline#name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CodepipelinePipelineArtifactStoreEncryptionKeyOutputReference <a name="CodepipelinePipelineArtifactStoreEncryptionKeyOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoreEncryptionKeyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoreEncryptionKeyOutputReference.Initializer"></a>
 
@@ -4623,6 +4627,8 @@ public IResolvable|CodepipelinePipelineArtifactStoreEncryptionKey getInternalVal
 
 
 ### CodepipelinePipelineArtifactStoreOutputReference <a name="CodepipelinePipelineArtifactStoreOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoreOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoreOutputReference.Initializer"></a>
 
@@ -4973,6 +4979,8 @@ public IResolvable|CodepipelinePipelineArtifactStore getInternalValue();
 
 ### CodepipelinePipelineArtifactStoresList <a name="CodepipelinePipelineArtifactStoresList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoresList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoresList.Initializer"></a>
 
 ```java
@@ -5132,6 +5140,8 @@ public IResolvable|java.util.List<CodepipelinePipelineArtifactStores> getInterna
 
 
 ### CodepipelinePipelineArtifactStoresOutputReference <a name="CodepipelinePipelineArtifactStoresOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoresOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineArtifactStoresOutputReference.Initializer"></a>
 
@@ -5471,6 +5481,8 @@ public IResolvable|CodepipelinePipelineArtifactStores getInternalValue();
 
 ### CodepipelinePipelineDisableInboundStageTransitionsList <a name="CodepipelinePipelineDisableInboundStageTransitionsList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineDisableInboundStageTransitionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineDisableInboundStageTransitionsList.Initializer"></a>
 
 ```java
@@ -5630,6 +5642,8 @@ public IResolvable|java.util.List<CodepipelinePipelineDisableInboundStageTransit
 
 
 ### CodepipelinePipelineDisableInboundStageTransitionsOutputReference <a name="CodepipelinePipelineDisableInboundStageTransitionsOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineDisableInboundStageTransitionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineDisableInboundStageTransitionsOutputReference.Initializer"></a>
 
@@ -5955,6 +5969,8 @@ public IResolvable|CodepipelinePipelineDisableInboundStageTransitions getInterna
 
 
 ### CodepipelinePipelineStagesActionsActionTypeIdOutputReference <a name="CodepipelinePipelineStagesActionsActionTypeIdOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsActionTypeIdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsActionTypeIdOutputReference.Initializer"></a>
 
@@ -6293,6 +6309,8 @@ public IResolvable|CodepipelinePipelineStagesActionsActionTypeId getInternalValu
 
 ### CodepipelinePipelineStagesActionsEnvironmentVariablesList <a name="CodepipelinePipelineStagesActionsEnvironmentVariablesList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsEnvironmentVariablesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsEnvironmentVariablesList.Initializer"></a>
 
 ```java
@@ -6452,6 +6470,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActionsEnvironmentVa
 
 
 ### CodepipelinePipelineStagesActionsEnvironmentVariablesOutputReference <a name="CodepipelinePipelineStagesActionsEnvironmentVariablesOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsEnvironmentVariablesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsEnvironmentVariablesOutputReference.Initializer"></a>
 
@@ -6807,6 +6827,8 @@ public IResolvable|CodepipelinePipelineStagesActionsEnvironmentVariables getInte
 
 ### CodepipelinePipelineStagesActionsInputArtifactsList <a name="CodepipelinePipelineStagesActionsInputArtifactsList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsInputArtifactsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsInputArtifactsList.Initializer"></a>
 
 ```java
@@ -6966,6 +6988,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActionsInputArtifact
 
 
 ### CodepipelinePipelineStagesActionsInputArtifactsOutputReference <a name="CodepipelinePipelineStagesActionsInputArtifactsOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsInputArtifactsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsInputArtifactsOutputReference.Initializer"></a>
 
@@ -7263,6 +7287,8 @@ public IResolvable|CodepipelinePipelineStagesActionsInputArtifacts getInternalVa
 
 ### CodepipelinePipelineStagesActionsList <a name="CodepipelinePipelineStagesActionsList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsList.Initializer"></a>
 
 ```java
@@ -7423,6 +7449,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActions> getInternal
 
 ### CodepipelinePipelineStagesActionsOutputArtifactsList <a name="CodepipelinePipelineStagesActionsOutputArtifactsList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputArtifactsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputArtifactsList.Initializer"></a>
 
 ```java
@@ -7582,6 +7610,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesActionsOutputArtifac
 
 
 ### CodepipelinePipelineStagesActionsOutputArtifactsOutputReference <a name="CodepipelinePipelineStagesActionsOutputArtifactsOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputArtifactsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputArtifactsOutputReference.Initializer"></a>
 
@@ -7907,6 +7937,8 @@ public IResolvable|CodepipelinePipelineStagesActionsOutputArtifacts getInternalV
 
 
 ### CodepipelinePipelineStagesActionsOutputReference <a name="CodepipelinePipelineStagesActionsOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesActionsOutputReference.Initializer"></a>
 
@@ -8590,6 +8622,8 @@ public IResolvable|CodepipelinePipelineStagesActions getInternalValue();
 
 ### CodepipelinePipelineStagesBlockersList <a name="CodepipelinePipelineStagesBlockersList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBlockersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBlockersList.Initializer"></a>
 
 ```java
@@ -8749,6 +8783,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesBlockers> getInterna
 
 
 ### CodepipelinePipelineStagesBlockersOutputReference <a name="CodepipelinePipelineStagesBlockersOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBlockersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesBlockersOutputReference.Initializer"></a>
 
@@ -9075,6 +9111,8 @@ public IResolvable|CodepipelinePipelineStagesBlockers getInternalValue();
 
 ### CodepipelinePipelineStagesList <a name="CodepipelinePipelineStagesList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesList.Initializer"></a>
 
 ```java
@@ -9235,6 +9273,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStages> getInternalValue()
 
 ### CodepipelinePipelineStagesOnFailureConditionsList <a name="CodepipelinePipelineStagesOnFailureConditionsList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsList.Initializer"></a>
 
 ```java
@@ -9394,6 +9434,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnFailureConditions>
 
 
 ### CodepipelinePipelineStagesOnFailureConditionsOutputReference <a name="CodepipelinePipelineStagesOnFailureConditionsOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsOutputReference.Initializer"></a>
 
@@ -9733,6 +9775,8 @@ public IResolvable|CodepipelinePipelineStagesOnFailureConditions getInternalValu
 
 ### CodepipelinePipelineStagesOnFailureConditionsRulesList <a name="CodepipelinePipelineStagesOnFailureConditionsRulesList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesList.Initializer"></a>
 
 ```java
@@ -9892,6 +9936,8 @@ public IResolvable|java.util.List<CodepipelinePipelineStagesOnFailureConditionsR
 
 
 ### CodepipelinePipelineStagesOnFailureConditionsRulesOutputReference <a name="CodepipelinePipelineStagesOnFailureConditionsRulesOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesOutputReference.Initializer"></a>
 
@@ -10389,6 +10435,8 @@ public IResolvable|CodepipelinePipelineStagesOnFailureConditionsRules getInterna
 
 ### CodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdOutputReference <a name="CodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdOutputReference.Initializer"></a>
 
 ```java
@@ -10754,6 +10802,8 @@ public IResolvable|CodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId 
 
 ### CodepipelinePipelineStagesOnFailureOutputReference <a name="CodepipelinePipelineStagesOnFailureOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureOutputReference.Initializer"></a>
 
 ```java
@@ -11116,6 +11166,8 @@ public IResolvable|CodepipelinePipelineStagesOnFailure getInternalValue();
 
 ### CodepipelinePipelineStagesOnFailureRetryConfigurationOutputReference <a name="CodepipelinePipelineStagesOnFailureRetryConfigurationOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureRetryConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnFailureRetryConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -11393,6 +11445,8 @@ public IResolvable|CodepipelinePipelineStagesOnFailureRetryConfiguration getInte
 
 
 ### CodepipelinePipelineStagesOnSuccessOutputReference <a name="CodepipelinePipelineStagesOnSuccessOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOnSuccessOutputReference.Initializer"></a>
 
@@ -11684,6 +11738,8 @@ public IResolvable|CodepipelinePipelineStagesOnSuccess getInternalValue();
 
 
 ### CodepipelinePipelineStagesOutputReference <a name="CodepipelinePipelineStagesOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineStagesOutputReference.Initializer"></a>
 
@@ -12177,6 +12233,8 @@ public IResolvable|CodepipelinePipelineStages getInternalValue();
 
 ### CodepipelinePipelineTagsList <a name="CodepipelinePipelineTagsList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTagsList.Initializer"></a>
 
 ```java
@@ -12336,6 +12394,8 @@ public IResolvable|java.util.List<CodepipelinePipelineTags> getInternalValue();
 
 
 ### CodepipelinePipelineTagsOutputReference <a name="CodepipelinePipelineTagsOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTagsOutputReference.Initializer"></a>
 
@@ -12661,6 +12721,8 @@ public IResolvable|CodepipelinePipelineTags getInternalValue();
 
 
 ### CodepipelinePipelineTriggersGitConfigurationOutputReference <a name="CodepipelinePipelineTriggersGitConfigurationOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationOutputReference.Initializer"></a>
 
@@ -13024,6 +13086,8 @@ public IResolvable|CodepipelinePipelineTriggersGitConfiguration getInternalValue
 
 ### CodepipelinePipelineTriggersGitConfigurationPullRequestList <a name="CodepipelinePipelineTriggersGitConfigurationPullRequestList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPullRequestList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPullRequestList.Initializer"></a>
 
 ```java
@@ -13183,6 +13247,8 @@ public IResolvable|java.util.List<CodepipelinePipelineTriggersGitConfigurationPu
 
 
 ### CodepipelinePipelineTriggersGitConfigurationPullRequestOutputReference <a name="CodepipelinePipelineTriggersGitConfigurationPullRequestOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPullRequestOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPullRequestOutputReference.Initializer"></a>
 
@@ -13564,6 +13630,8 @@ public IResolvable|CodepipelinePipelineTriggersGitConfigurationPullRequest getIn
 
 ### CodepipelinePipelineTriggersGitConfigurationPushList <a name="CodepipelinePipelineTriggersGitConfigurationPushList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPushList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPushList.Initializer"></a>
 
 ```java
@@ -13723,6 +13791,8 @@ public IResolvable|java.util.List<CodepipelinePipelineTriggersGitConfigurationPu
 
 
 ### CodepipelinePipelineTriggersGitConfigurationPushOutputReference <a name="CodepipelinePipelineTriggersGitConfigurationPushOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPushOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPushOutputReference.Initializer"></a>
 
@@ -14117,6 +14187,8 @@ public IResolvable|CodepipelinePipelineTriggersGitConfigurationPush getInternalV
 
 ### CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference <a name="CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference.Initializer"></a>
 
 ```java
@@ -14424,6 +14496,8 @@ public IResolvable|CodepipelinePipelineTriggersGitConfigurationPushTags getInter
 
 ### CodepipelinePipelineTriggersList <a name="CodepipelinePipelineTriggersList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersList.Initializer"></a>
 
 ```java
@@ -14583,6 +14657,8 @@ public IResolvable|java.util.List<CodepipelinePipelineTriggers> getInternalValue
 
 
 ### CodepipelinePipelineTriggersOutputReference <a name="CodepipelinePipelineTriggersOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineTriggersOutputReference.Initializer"></a>
 
@@ -14922,6 +14998,8 @@ public IResolvable|CodepipelinePipelineTriggers getInternalValue();
 
 ### CodepipelinePipelineVariablesList <a name="CodepipelinePipelineVariablesList" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineVariablesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineVariablesList.Initializer"></a>
 
 ```java
@@ -15081,6 +15159,8 @@ public IResolvable|java.util.List<CodepipelinePipelineVariables> getInternalValu
 
 
 ### CodepipelinePipelineVariablesOutputReference <a name="CodepipelinePipelineVariablesOutputReference" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineVariablesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codepipelinePipeline.CodepipelinePipelineVariablesOutputReference.Initializer"></a>
 

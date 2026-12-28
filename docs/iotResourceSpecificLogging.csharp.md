@@ -4,7 +4,9 @@
 
 ### IotResourceSpecificLogging <a name="IotResourceSpecificLogging" id="@cdktn/provider-awscc.iotResourceSpecificLogging.IotResourceSpecificLogging"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging awscc_iot_resource_specific_logging}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging | awscc_iot_resource_specific_logging}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotResourceSpecificLogging.IotResourceSpecificLogging.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the IotResourceSpecificLogging
 
 The id of the existing IotResourceSpecificLogging that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -925,7 +927,7 @@ public string LogLevel { get; set; }
 
 The log level for a specific target. Valid values are: ERROR, WARN, INFO, DEBUG, or DISABLED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#log_level IotResourceSpecificLogging#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#log_level | IotResourceSpecificLogging#log_level}
 
 ---
 
@@ -939,7 +941,7 @@ public string TargetName { get; set; }
 
 The target name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#target_name IotResourceSpecificLogging#target_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#target_name | IotResourceSpecificLogging#target_name}
 
 ---
 
@@ -953,7 +955,7 @@ public string TargetType { get; set; }
 
 The target type. Value must be THING_GROUP, CLIENT_ID, SOURCE_IP, PRINCIPAL_ID, or EVENT_TYPE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#target_type IotResourceSpecificLogging#target_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_resource_specific_logging#target_type | IotResourceSpecificLogging#target_type}
 
 ---
 

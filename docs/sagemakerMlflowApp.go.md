@@ -4,7 +4,9 @@
 
 ### SagemakerMlflowApp <a name="SagemakerMlflowApp" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowApp"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app awscc_sagemaker_mlflow_app}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app | awscc_sagemaker_mlflow_app}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowApp.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SagemakerMlflowApp to impo
 
 The id of the existing SagemakerMlflowApp that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1086,7 +1088,7 @@ ArtifactStoreUri *string
 
 The S3 URI for a general purpose bucket to use as the MLflow App artifact store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#artifact_store_uri SagemakerMlflowApp#artifact_store_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#artifact_store_uri | SagemakerMlflowApp#artifact_store_uri}
 
 ---
 
@@ -1100,7 +1102,7 @@ Name *string
 
 The name of the MLflow App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#name SagemakerMlflowApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#name | SagemakerMlflowApp#name}
 
 ---
 
@@ -1114,7 +1116,7 @@ RoleArn *string
 
 The Amazon Resource Name (ARN) for an IAM role in your account that the MLflow App uses to access the artifact store in Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#role_arn SagemakerMlflowApp#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#role_arn | SagemakerMlflowApp#role_arn}
 
 ---
 
@@ -1128,7 +1130,7 @@ ModelRegistrationMode *string
 
 Whether to enable or disable automatic registration of new MLflow models to the SageMaker Model Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#model_registration_mode SagemakerMlflowApp#model_registration_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#model_registration_mode | SagemakerMlflowApp#model_registration_mode}
 
 ---
 
@@ -1142,7 +1144,7 @@ Tags interface{}
 
 Tags to associate with the MLflow App.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#tags SagemakerMlflowApp#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#tags | SagemakerMlflowApp#tags}
 
 ---
 
@@ -1158,7 +1160,7 @@ The day and time of the week in Coordinated Universal Time (UTC) 24-hour standar
 
 For example: Tue:03:30.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#weekly_maintenance_window_start SagemakerMlflowApp#weekly_maintenance_window_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#weekly_maintenance_window_start | SagemakerMlflowApp#weekly_maintenance_window_start}
 
 ---
 
@@ -1179,8 +1181,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/sagemaker/v3/sagemakermlflow
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#key SagemakerMlflowApp#key}. |
-| <code><a href="#@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#value SagemakerMlflowApp#value}. |
+| <code><a href="#@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#key \| SagemakerMlflowApp#key}. |
+| <code><a href="#@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#value \| SagemakerMlflowApp#value}. |
 
 ---
 
@@ -1192,7 +1194,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#key SagemakerMlflowApp#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#key | SagemakerMlflowApp#key}.
 
 ---
 
@@ -1204,13 +1206,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#value SagemakerMlflowApp#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_mlflow_app#value | SagemakerMlflowApp#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SagemakerMlflowAppTagsList <a name="SagemakerMlflowAppTagsList" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTagsList.Initializer"></a>
 
@@ -1371,6 +1375,8 @@ func InternalValue() interface{}
 
 
 ### SagemakerMlflowAppTagsOutputReference <a name="SagemakerMlflowAppTagsOutputReference" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerMlflowApp.SagemakerMlflowAppTagsOutputReference.Initializer"></a>
 

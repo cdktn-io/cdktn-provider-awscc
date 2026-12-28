@@ -4,7 +4,9 @@
 
 ### EksCertificateAuthority <a name="EksCertificateAuthority" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthority"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_certificate_authority awscc_eks_certificate_authority}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_certificate_authority | awscc_eks_certificate_authority}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthority.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the EksCertificateAuthority to
 
 The id of the existing EksCertificateAuthority that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_certificate_authority#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_certificate_authority#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -978,7 +980,7 @@ public readonly clusterName: string;
 
 The name of the EKS cluster that the certificate authority belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_certificate_authority#cluster_name EksCertificateAuthority#cluster_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_certificate_authority#cluster_name | EksCertificateAuthority#cluster_name}
 
 ---
 
@@ -1007,6 +1009,8 @@ const eksCertificateAuthorityValidity: eksCertificateAuthority.EksCertificateAut
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EksCertificateAuthorityScheduledEventsOutputReference <a name="EksCertificateAuthorityScheduledEventsOutputReference" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityScheduledEventsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityScheduledEventsOutputReference.Initializer"></a>
 
@@ -1278,6 +1282,8 @@ public readonly internalValue: EksCertificateAuthorityScheduledEvents;
 
 
 ### EksCertificateAuthorityValidityOutputReference <a name="EksCertificateAuthorityValidityOutputReference" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityValidityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksCertificateAuthority.EksCertificateAuthorityValidityOutputReference.Initializer"></a>
 

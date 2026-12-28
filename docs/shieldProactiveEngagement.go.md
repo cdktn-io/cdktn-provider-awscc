@@ -4,7 +4,9 @@
 
 ### ShieldProactiveEngagement <a name="ShieldProactiveEngagement" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagement"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement awscc_shield_proactive_engagement}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement | awscc_shield_proactive_engagement}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagement.Initializer"></a>
 
@@ -537,7 +539,7 @@ The construct id used in the generated config for the ShieldProactiveEngagement 
 
 The id of the existing ShieldProactiveEngagement that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -916,7 +918,7 @@ A list of email addresses and phone numbers that the Shield Response Team (SRT) 
 
 To enable proactive engagement, the contact list must include at least one phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#emergency_contact_list ShieldProactiveEngagement#emergency_contact_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#emergency_contact_list | ShieldProactiveEngagement#emergency_contact_list}
 
 ---
 
@@ -932,7 +934,7 @@ If `ENABLED`, the Shield Response Team (SRT) will use email and phone to notify 
 
 If `DISABLED`, the SRT will not proactively notify contacts about escalations or to initiate proactive customer support.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#proactive_engagement_status ShieldProactiveEngagement#proactive_engagement_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#proactive_engagement_status | ShieldProactiveEngagement#proactive_engagement_status}
 
 ---
 
@@ -970,7 +972,7 @@ EmailAddress *string
 
 The email address for the contact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#email_address ShieldProactiveEngagement#email_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#email_address | ShieldProactiveEngagement#email_address}
 
 ---
 
@@ -984,7 +986,7 @@ ContactNotes *string
 
 Additional notes regarding the contact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#contact_notes ShieldProactiveEngagement#contact_notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#contact_notes | ShieldProactiveEngagement#contact_notes}
 
 ---
 
@@ -998,13 +1000,15 @@ PhoneNumber *string
 
 The phone number for the contact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#phone_number ShieldProactiveEngagement#phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/shield_proactive_engagement#phone_number | ShieldProactiveEngagement#phone_number}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ShieldProactiveEngagementEmergencyContactListStructList <a name="ShieldProactiveEngagementEmergencyContactListStructList" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementEmergencyContactListStructList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementEmergencyContactListStructList.Initializer"></a>
 
@@ -1165,6 +1169,8 @@ func InternalValue() interface{}
 
 
 ### ShieldProactiveEngagementEmergencyContactListStructOutputReference <a name="ShieldProactiveEngagementEmergencyContactListStructOutputReference" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementEmergencyContactListStructOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.shieldProactiveEngagement.ShieldProactiveEngagementEmergencyContactListStructOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### CredentialbrokerCredentialProvider <a name="CredentialbrokerCredentialProvider" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider awscc_credentialbroker_credential_provider}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider | awscc_credentialbroker_credential_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the CredentialbrokerCredential
 
 The id of the existing CredentialbrokerCredentialProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -953,8 +955,8 @@ const credentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigur
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -966,7 +968,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -978,7 +980,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderea688a3
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -996,9 +998,9 @@ const credentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorCon
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -1010,7 +1012,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -1022,7 +1024,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -1034,7 +1036,7 @@ public readonly clientSecret: CredentialbrokerCredentialProvider3d5433ccConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1052,8 +1054,8 @@ const credentialbrokerCredentialProvider3d5433ccConfigurationVendorConfiguration
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3d5433ccConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -1065,7 +1067,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1077,7 +1079,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProvider3de59d5
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -1095,8 +1097,8 @@ const credentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider3de59d5dConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -1108,7 +1110,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -1120,7 +1122,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -1138,8 +1140,8 @@ const credentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfiguration
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -1151,7 +1153,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1163,7 +1165,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderf7e19d5
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -1192,8 +1194,8 @@ const credentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfiguration
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -1205,7 +1207,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1217,7 +1219,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderc34feea
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -1235,8 +1237,8 @@ const credentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBe
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -1248,7 +1250,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -1260,7 +1262,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -1278,8 +1280,8 @@ const credentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesfor
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -1291,7 +1293,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1303,7 +1305,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProvider7b5b821
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProvider7b5b821dInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -1332,9 +1334,9 @@ const credentialbrokerCredentialProviderab209516InputOauthConfigurationVendorCon
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -1346,7 +1348,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -1358,7 +1360,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -1370,7 +1372,7 @@ public readonly clientSecret: CredentialbrokerCredentialProvider2a6d84a7OauthCon
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider2a6d84a7OauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1410,8 +1412,8 @@ const credentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigur
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderc34feea8ConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -1423,7 +1425,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -1435,7 +1437,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -1462,7 +1464,7 @@ const credentialbrokerCredentialProviderConfig: credentialbrokerCredentialProvid
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderConfig.property.credentialProviderPoolIdentifier">credentialProviderPoolIdentifier</a></code> | <code>string</code> | Service-generated identifier of a credential provider pool. |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderConfig.property.name">name</a></code> | <code>string</code> | The name of a credential provider. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderConfig.property.providerConfigurationInput">providerConfigurationInput</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInput">CredentialbrokerCredentialProviderProviderConfigurationInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_configuration_input CredentialbrokerCredentialProvider#provider_configuration_input}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderConfig.property.providerConfigurationInput">providerConfigurationInput</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInput">CredentialbrokerCredentialProviderProviderConfigurationInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_configuration_input \| CredentialbrokerCredentialProvider#provider_configuration_input}. |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderTags">CredentialbrokerCredentialProviderTags</a>[]</code> | An array of key-value pairs to apply to this resource. You can specify up to 50 tags. |
 
 ---
@@ -1550,7 +1552,7 @@ Service-generated identifier of a credential provider pool.
 Opaque and stable for the life of
 the pool. Accepted anywhere an operation takes a pool identifier, in place of the pool's ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_pool_identifier CredentialbrokerCredentialProvider#credential_provider_pool_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_pool_identifier | CredentialbrokerCredentialProvider#credential_provider_pool_identifier}
 
 ---
 
@@ -1568,7 +1570,7 @@ Must be unique among the providers that currently exist in
 the same pool, and can be changed after creation with UpdateCredentialProvider. A deleted
 provider's name becomes available for reuse.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#name CredentialbrokerCredentialProvider#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#name | CredentialbrokerCredentialProvider#name}
 
 ---
 
@@ -1580,7 +1582,7 @@ public readonly providerConfigurationInput: CredentialbrokerCredentialProviderPr
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInput">CredentialbrokerCredentialProviderProviderConfigurationInput</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_configuration_input CredentialbrokerCredentialProvider#provider_configuration_input}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_configuration_input | CredentialbrokerCredentialProvider#provider_configuration_input}.
 
 ---
 
@@ -1594,7 +1596,7 @@ public readonly tags: IResolvable | CredentialbrokerCredentialProviderTags[];
 
 An array of key-value pairs to apply to this resource. You can specify up to 50 tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#tags CredentialbrokerCredentialProvider#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#tags | CredentialbrokerCredentialProvider#tags}
 
 ---
 
@@ -1612,9 +1614,9 @@ const credentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorCon
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -1626,7 +1628,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -1638,7 +1640,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -1650,7 +1652,7 @@ public readonly clientSecret: CredentialbrokerCredentialProvider4d6bc2d5Configur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider4d6bc2d5ConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1668,9 +1670,9 @@ const credentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorCon
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -1682,7 +1684,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -1694,7 +1696,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -1706,7 +1708,7 @@ public readonly clientSecret: CredentialbrokerCredentialProvidera002f555VendorCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvidera002f555VendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1724,8 +1726,8 @@ const credentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurat
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderea688a31ConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -1737,7 +1739,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -1749,7 +1751,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -1767,8 +1769,8 @@ const credentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBeh
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderf7e19d5cInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -1780,7 +1782,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -1792,7 +1794,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -1810,9 +1812,9 @@ const credentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorCon
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -1824,7 +1826,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -1836,7 +1838,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -1848,7 +1850,7 @@ public readonly clientSecret: CredentialbrokerCredentialProvider65f8fbb4Configur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProvider65f8fbb4ConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -1899,8 +1901,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInput: credentialbr
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInput.property.apiKeyConfiguration">apiKeyConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_configuration CredentialbrokerCredentialProvider#api_key_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInput.property.oauthConfiguration">oauthConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_configuration CredentialbrokerCredentialProvider#oauth_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInput.property.apiKeyConfiguration">apiKeyConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_configuration \| CredentialbrokerCredentialProvider#api_key_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInput.property.oauthConfiguration">oauthConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_configuration \| CredentialbrokerCredentialProvider#oauth_configuration}. |
 
 ---
 
@@ -1912,7 +1914,7 @@ public readonly apiKeyConfiguration: CredentialbrokerCredentialProviderProviderC
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_configuration CredentialbrokerCredentialProvider#api_key_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_configuration | CredentialbrokerCredentialProvider#api_key_configuration}.
 
 ---
 
@@ -1924,7 +1926,7 @@ public readonly oauthConfiguration: CredentialbrokerCredentialProviderProviderCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_configuration CredentialbrokerCredentialProvider#oauth_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_configuration | CredentialbrokerCredentialProvider#oauth_configuration}.
 
 ---
 
@@ -1942,7 +1944,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigur
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration.property.apiKeySecretInput">apiKeySecretInput</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_input CredentialbrokerCredentialProvider#api_key_secret_input}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfiguration.property.apiKeySecretInput">apiKeySecretInput</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_input \| CredentialbrokerCredentialProvider#api_key_secret_input}. |
 
 ---
 
@@ -1954,7 +1956,7 @@ public readonly apiKeySecretInput: CredentialbrokerCredentialProviderProviderCon
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_input CredentialbrokerCredentialProvider#api_key_secret_input}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_input | CredentialbrokerCredentialProvider#api_key_secret_input}.
 
 ---
 
@@ -1973,7 +1975,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigur
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput.property.apiKey">apiKey</a></code> | <code>string</code> | An API key a credential provider presents to a third party. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput.property.apiKeySecretReference">apiKeySecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_reference CredentialbrokerCredentialProvider#api_key_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInput.property.apiKeySecretReference">apiKeySecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_reference \| CredentialbrokerCredentialProvider#api_key_secret_reference}. |
 
 ---
 
@@ -1991,7 +1993,7 @@ Write-only on the control plane:
 supply it when creating or updating a provider and the service stores it in AWS Secrets
 Manager, where reads return only the ARN of the secret holding it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key CredentialbrokerCredentialProvider#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key | CredentialbrokerCredentialProvider#api_key}
 
 ---
 
@@ -2003,7 +2005,7 @@ public readonly apiKeySecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_reference CredentialbrokerCredentialProvider#api_key_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#api_key_secret_reference | CredentialbrokerCredentialProvider#api_key_secret_reference}.
 
 ---
 
@@ -2021,8 +2023,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigur
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -2034,7 +2036,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -2046,7 +2048,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -2064,10 +2066,10 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.allowedGrantTypes">allowedGrantTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_grant_types CredentialbrokerCredentialProvider#allowed_grant_types}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.allowedSessionBindingUrls">allowedSessionBindingUrls</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_session_binding_urls CredentialbrokerCredentialProvider#allowed_session_binding_urls}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.providerEncryptionConfiguration">providerEncryptionConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_encryption_configuration CredentialbrokerCredentialProvider#provider_encryption_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.vendorConfigurationInput">vendorConfigurationInput</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#vendor_configuration_input CredentialbrokerCredentialProvider#vendor_configuration_input}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.allowedGrantTypes">allowedGrantTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_grant_types \| CredentialbrokerCredentialProvider#allowed_grant_types}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.allowedSessionBindingUrls">allowedSessionBindingUrls</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_session_binding_urls \| CredentialbrokerCredentialProvider#allowed_session_binding_urls}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.providerEncryptionConfiguration">providerEncryptionConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_encryption_configuration \| CredentialbrokerCredentialProvider#provider_encryption_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfiguration.property.vendorConfigurationInput">vendorConfigurationInput</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#vendor_configuration_input \| CredentialbrokerCredentialProvider#vendor_configuration_input}. |
 
 ---
 
@@ -2079,7 +2081,7 @@ public readonly allowedGrantTypes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_grant_types CredentialbrokerCredentialProvider#allowed_grant_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_grant_types | CredentialbrokerCredentialProvider#allowed_grant_types}.
 
 ---
 
@@ -2091,7 +2093,7 @@ public readonly allowedSessionBindingUrls: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_session_binding_urls CredentialbrokerCredentialProvider#allowed_session_binding_urls}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#allowed_session_binding_urls | CredentialbrokerCredentialProvider#allowed_session_binding_urls}.
 
 ---
 
@@ -2103,7 +2105,7 @@ public readonly providerEncryptionConfiguration: CredentialbrokerCredentialProvi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_encryption_configuration CredentialbrokerCredentialProvider#provider_encryption_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#provider_encryption_configuration | CredentialbrokerCredentialProvider#provider_encryption_configuration}.
 
 ---
 
@@ -2115,7 +2117,7 @@ public readonly vendorConfigurationInput: CredentialbrokerCredentialProviderProv
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#vendor_configuration_input CredentialbrokerCredentialProvider#vendor_configuration_input}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#vendor_configuration_input | CredentialbrokerCredentialProvider#vendor_configuration_input}.
 
 ---
 
@@ -2133,8 +2135,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration.property.customerManaged">customerManaged</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#customer_managed CredentialbrokerCredentialProvider#customer_managed}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration.property.inheritFromPool">inheritFromPool</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#inherit_from_pool CredentialbrokerCredentialProvider#inherit_from_pool}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration.property.customerManaged">customerManaged</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#customer_managed \| CredentialbrokerCredentialProvider#customer_managed}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfiguration.property.inheritFromPool">inheritFromPool</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#inherit_from_pool \| CredentialbrokerCredentialProvider#inherit_from_pool}. |
 
 ---
 
@@ -2146,7 +2148,7 @@ public readonly customerManaged: CredentialbrokerCredentialProviderProviderConfi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#customer_managed CredentialbrokerCredentialProvider#customer_managed}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#customer_managed | CredentialbrokerCredentialProvider#customer_managed}.
 
 ---
 
@@ -2158,7 +2160,7 @@ public readonly inheritFromPool: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#inherit_from_pool CredentialbrokerCredentialProvider#inherit_from_pool}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#inherit_from_pool | CredentialbrokerCredentialProvider#inherit_from_pool}.
 
 ---
 
@@ -2176,7 +2178,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged.property.kmsKeyIdentifier">kmsKeyIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#kms_key_identifier CredentialbrokerCredentialProvider#kms_key_identifier}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManaged.property.kmsKeyIdentifier">kmsKeyIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#kms_key_identifier \| CredentialbrokerCredentialProvider#kms_key_identifier}. |
 
 ---
 
@@ -2188,7 +2190,7 @@ public readonly kmsKeyIdentifier: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#kms_key_identifier CredentialbrokerCredentialProvider#kms_key_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#kms_key_identifier | CredentialbrokerCredentialProvider#kms_key_identifier}.
 
 ---
 
@@ -2206,16 +2208,16 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.atlassianConfiguration">atlassianConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#atlassian_configuration CredentialbrokerCredentialProvider#atlassian_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.cognitoConfiguration">cognitoConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_configuration CredentialbrokerCredentialProvider#cognito_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.customConfiguration">customConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#custom_configuration CredentialbrokerCredentialProvider#custom_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.githubConfiguration">githubConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#github_configuration CredentialbrokerCredentialProvider#github_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.googleConfiguration">googleConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#google_configuration CredentialbrokerCredentialProvider#google_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.linkedinConfiguration">linkedinConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#linkedin_configuration CredentialbrokerCredentialProvider#linkedin_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.microsoftConfiguration">microsoftConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#microsoft_configuration CredentialbrokerCredentialProvider#microsoft_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.oktaConfiguration">oktaConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_configuration CredentialbrokerCredentialProvider#okta_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.salesforceConfiguration">salesforceConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#salesforce_configuration CredentialbrokerCredentialProvider#salesforce_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.slackConfiguration">slackConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#slack_configuration CredentialbrokerCredentialProvider#slack_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.atlassianConfiguration">atlassianConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#atlassian_configuration \| CredentialbrokerCredentialProvider#atlassian_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.cognitoConfiguration">cognitoConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_configuration \| CredentialbrokerCredentialProvider#cognito_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.customConfiguration">customConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#custom_configuration \| CredentialbrokerCredentialProvider#custom_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.githubConfiguration">githubConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#github_configuration \| CredentialbrokerCredentialProvider#github_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.googleConfiguration">googleConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#google_configuration \| CredentialbrokerCredentialProvider#google_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.linkedinConfiguration">linkedinConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#linkedin_configuration \| CredentialbrokerCredentialProvider#linkedin_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.microsoftConfiguration">microsoftConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#microsoft_configuration \| CredentialbrokerCredentialProvider#microsoft_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.oktaConfiguration">oktaConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_configuration \| CredentialbrokerCredentialProvider#okta_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.salesforceConfiguration">salesforceConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#salesforce_configuration \| CredentialbrokerCredentialProvider#salesforce_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInput.property.slackConfiguration">slackConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#slack_configuration \| CredentialbrokerCredentialProvider#slack_configuration}. |
 
 ---
 
@@ -2227,7 +2229,7 @@ public readonly atlassianConfiguration: CredentialbrokerCredentialProviderProvid
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#atlassian_configuration CredentialbrokerCredentialProvider#atlassian_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#atlassian_configuration | CredentialbrokerCredentialProvider#atlassian_configuration}.
 
 ---
 
@@ -2239,7 +2241,7 @@ public readonly cognitoConfiguration: CredentialbrokerCredentialProviderProvider
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_configuration CredentialbrokerCredentialProvider#cognito_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_configuration | CredentialbrokerCredentialProvider#cognito_configuration}.
 
 ---
 
@@ -2251,7 +2253,7 @@ public readonly customConfiguration: CredentialbrokerCredentialProviderProviderC
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#custom_configuration CredentialbrokerCredentialProvider#custom_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#custom_configuration | CredentialbrokerCredentialProvider#custom_configuration}.
 
 ---
 
@@ -2263,7 +2265,7 @@ public readonly githubConfiguration: CredentialbrokerCredentialProviderProviderC
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#github_configuration CredentialbrokerCredentialProvider#github_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#github_configuration | CredentialbrokerCredentialProvider#github_configuration}.
 
 ---
 
@@ -2275,7 +2277,7 @@ public readonly googleConfiguration: CredentialbrokerCredentialProviderProviderC
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#google_configuration CredentialbrokerCredentialProvider#google_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#google_configuration | CredentialbrokerCredentialProvider#google_configuration}.
 
 ---
 
@@ -2287,7 +2289,7 @@ public readonly linkedinConfiguration: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#linkedin_configuration CredentialbrokerCredentialProvider#linkedin_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#linkedin_configuration | CredentialbrokerCredentialProvider#linkedin_configuration}.
 
 ---
 
@@ -2299,7 +2301,7 @@ public readonly microsoftConfiguration: CredentialbrokerCredentialProviderProvid
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#microsoft_configuration CredentialbrokerCredentialProvider#microsoft_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#microsoft_configuration | CredentialbrokerCredentialProvider#microsoft_configuration}.
 
 ---
 
@@ -2311,7 +2313,7 @@ public readonly oktaConfiguration: CredentialbrokerCredentialProviderProviderCon
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_configuration CredentialbrokerCredentialProvider#okta_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_configuration | CredentialbrokerCredentialProvider#okta_configuration}.
 
 ---
 
@@ -2323,7 +2325,7 @@ public readonly salesforceConfiguration: CredentialbrokerCredentialProviderProvi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#salesforce_configuration CredentialbrokerCredentialProvider#salesforce_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#salesforce_configuration | CredentialbrokerCredentialProvider#salesforce_configuration}.
 
 ---
 
@@ -2335,7 +2337,7 @@ public readonly slackConfiguration: CredentialbrokerCredentialProviderProviderCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#slack_configuration CredentialbrokerCredentialProvider#slack_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#slack_configuration | CredentialbrokerCredentialProvider#slack_configuration}.
 
 ---
 
@@ -2353,7 +2355,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
 
 ---
 
@@ -2365,7 +2367,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -2383,9 +2385,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -2397,7 +2399,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -2409,7 +2411,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -2421,7 +2423,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -2439,8 +2441,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -2452,7 +2454,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -2464,7 +2466,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -2482,8 +2484,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputAtlassianConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -2495,7 +2497,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -2507,7 +2509,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -2525,10 +2527,10 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.cognitoRegion">cognitoRegion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_region CredentialbrokerCredentialProvider#cognito_region}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.userPoolId">userPoolId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#user_pool_id CredentialbrokerCredentialProvider#user_pool_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.cognitoRegion">cognitoRegion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_region \| CredentialbrokerCredentialProvider#cognito_region}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration \| CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfiguration.property.userPoolId">userPoolId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#user_pool_id \| CredentialbrokerCredentialProvider#user_pool_id}. |
 
 ---
 
@@ -2540,7 +2542,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -2552,7 +2554,7 @@ public readonly cognitoRegion: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_region CredentialbrokerCredentialProvider#cognito_region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#cognito_region | CredentialbrokerCredentialProvider#cognito_region}.
 
 ---
 
@@ -2564,7 +2566,7 @@ public readonly onBehalfOfTokenExchangeConfiguration: CredentialbrokerCredential
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration | CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
 
 ---
 
@@ -2576,7 +2578,7 @@ public readonly userPoolId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#user_pool_id CredentialbrokerCredentialProvider#user_pool_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#user_pool_id | CredentialbrokerCredentialProvider#user_pool_id}.
 
 ---
 
@@ -2594,9 +2596,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -2608,7 +2610,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -2620,7 +2622,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -2632,7 +2634,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -2650,8 +2652,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -2663,7 +2665,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -2675,7 +2677,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -2693,8 +2695,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -2706,7 +2708,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -2718,7 +2720,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -2736,9 +2738,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source \| CredentialbrokerCredentialProvider#subject_token_source}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration \| CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration \| CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
 
 ---
 
@@ -2750,7 +2752,7 @@ public readonly subjectTokenSource: CredentialbrokerCredentialProviderProviderCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source | CredentialbrokerCredentialProvider#subject_token_source}.
 
 ---
 
@@ -2762,7 +2764,7 @@ public readonly tokenExchangeActorConfiguration: CredentialbrokerCredentialProvi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration | CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
 
 ---
 
@@ -2774,7 +2776,7 @@ public readonly tokenExchangeRequesterConfiguration: CredentialbrokerCredentialP
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration | CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
 
 ---
 
@@ -2793,8 +2795,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProvider">credentialProvider</a></code> | <code>string</code> | Amazon Resource Name of a credential provider. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self \| CredentialbrokerCredentialProvider#credential_provider_self}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center \| CredentialbrokerCredentialProvider#iam_identity_center}. |
 
 ---
 
@@ -2813,7 +2815,7 @@ the provider. The ARN embeds the parent pool, so it identifies the provider on i
 a separate pool identifier. Use it in IAM policies and anywhere an operation accepts a
 credential provider identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider CredentialbrokerCredentialProvider#credential_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider | CredentialbrokerCredentialProvider#credential_provider}
 
 ---
 
@@ -2825,7 +2827,7 @@ public readonly credentialProviderSelf: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self | CredentialbrokerCredentialProvider#credential_provider_self}.
 
 ---
 
@@ -2837,7 +2839,7 @@ public readonly iamIdentityCenter: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center | CredentialbrokerCredentialProvider#iam_identity_center}.
 
 ---
 
@@ -2855,8 +2857,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content \| CredentialbrokerCredentialProvider#actor_token_content}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes \| CredentialbrokerCredentialProvider#actor_token_scopes}. |
 
 ---
 
@@ -2868,7 +2870,7 @@ public readonly actorTokenContent: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content | CredentialbrokerCredentialProvider#actor_token_content}.
 
 ---
 
@@ -2880,7 +2882,7 @@ public readonly actorTokenScopes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes | CredentialbrokerCredentialProvider#actor_token_scopes}.
 
 ---
 
@@ -2898,8 +2900,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client \| CredentialbrokerCredentialProvider#no_client}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration \| CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
 
 ---
 
@@ -2911,7 +2913,7 @@ public readonly noClient: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client | CredentialbrokerCredentialProvider#no_client}.
 
 ---
 
@@ -2923,7 +2925,7 @@ public readonly requesterClientAuthenticationConfiguration: CredentialbrokerCred
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProvider34ae83c7InputOauthConfigurationVendorConfigurationInputCognitoConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration | CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
 
 ---
 
@@ -2941,9 +2943,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration.property.oauthDiscovery">oauthDiscovery</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_discovery CredentialbrokerCredentialProvider#oauth_discovery}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration.property.oauthDiscovery">oauthDiscovery</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_discovery \| CredentialbrokerCredentialProvider#oauth_discovery}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration \| CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
 
 ---
 
@@ -2955,7 +2957,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -2967,7 +2969,7 @@ public readonly oauthDiscovery: CredentialbrokerCredentialProviderProviderConfig
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_discovery CredentialbrokerCredentialProvider#oauth_discovery}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#oauth_discovery | CredentialbrokerCredentialProvider#oauth_discovery}.
 
 ---
 
@@ -2979,7 +2981,7 @@ public readonly onBehalfOfTokenExchangeConfiguration: CredentialbrokerCredential
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration | CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
 
 ---
 
@@ -2997,9 +2999,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -3011,7 +3013,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -3023,7 +3025,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -3035,7 +3037,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3053,8 +3055,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -3066,7 +3068,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3078,7 +3080,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -3096,8 +3098,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -3109,7 +3111,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -3121,7 +3123,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -3139,8 +3141,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery.property.authorizationServerMetadata">authorizationServerMetadata</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_server_metadata CredentialbrokerCredentialProvider#authorization_server_metadata}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery.property.discoveryUrl">discoveryUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#discovery_url CredentialbrokerCredentialProvider#discovery_url}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery.property.authorizationServerMetadata">authorizationServerMetadata</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_server_metadata \| CredentialbrokerCredentialProvider#authorization_server_metadata}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscovery.property.discoveryUrl">discoveryUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#discovery_url \| CredentialbrokerCredentialProvider#discovery_url}. |
 
 ---
 
@@ -3152,7 +3154,7 @@ public readonly authorizationServerMetadata: CredentialbrokerCredentialProviderP
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_server_metadata CredentialbrokerCredentialProvider#authorization_server_metadata}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_server_metadata | CredentialbrokerCredentialProvider#authorization_server_metadata}.
 
 ---
 
@@ -3164,7 +3166,7 @@ public readonly discoveryUrl: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#discovery_url CredentialbrokerCredentialProvider#discovery_url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#discovery_url | CredentialbrokerCredentialProvider#discovery_url}.
 
 ---
 
@@ -3182,9 +3184,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata.property.authorizationEndpoint">authorizationEndpoint</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_endpoint CredentialbrokerCredentialProvider#authorization_endpoint}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata.property.issuer">issuer</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#issuer CredentialbrokerCredentialProvider#issuer}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata.property.tokenEndpoint">tokenEndpoint</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_endpoint CredentialbrokerCredentialProvider#token_endpoint}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata.property.authorizationEndpoint">authorizationEndpoint</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_endpoint \| CredentialbrokerCredentialProvider#authorization_endpoint}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata.property.issuer">issuer</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#issuer \| CredentialbrokerCredentialProvider#issuer}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadata.property.tokenEndpoint">tokenEndpoint</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_endpoint \| CredentialbrokerCredentialProvider#token_endpoint}. |
 
 ---
 
@@ -3196,7 +3198,7 @@ public readonly authorizationEndpoint: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_endpoint CredentialbrokerCredentialProvider#authorization_endpoint}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#authorization_endpoint | CredentialbrokerCredentialProvider#authorization_endpoint}.
 
 ---
 
@@ -3208,7 +3210,7 @@ public readonly issuer: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#issuer CredentialbrokerCredentialProvider#issuer}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#issuer | CredentialbrokerCredentialProvider#issuer}.
 
 ---
 
@@ -3220,7 +3222,7 @@ public readonly tokenEndpoint: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_endpoint CredentialbrokerCredentialProvider#token_endpoint}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_endpoint | CredentialbrokerCredentialProvider#token_endpoint}.
 
 ---
 
@@ -3238,9 +3240,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source \| CredentialbrokerCredentialProvider#subject_token_source}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration \| CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration \| CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
 
 ---
 
@@ -3252,7 +3254,7 @@ public readonly subjectTokenSource: CredentialbrokerCredentialProviderProviderCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source | CredentialbrokerCredentialProvider#subject_token_source}.
 
 ---
 
@@ -3264,7 +3266,7 @@ public readonly tokenExchangeActorConfiguration: CredentialbrokerCredentialProvi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration | CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
 
 ---
 
@@ -3276,7 +3278,7 @@ public readonly tokenExchangeRequesterConfiguration: CredentialbrokerCredentialP
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration | CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
 
 ---
 
@@ -3295,8 +3297,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProvider">credentialProvider</a></code> | <code>string</code> | Amazon Resource Name of a credential provider. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self \| CredentialbrokerCredentialProvider#credential_provider_self}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center \| CredentialbrokerCredentialProvider#iam_identity_center}. |
 
 ---
 
@@ -3315,7 +3317,7 @@ the provider. The ARN embeds the parent pool, so it identifies the provider on i
 a separate pool identifier. Use it in IAM policies and anywhere an operation accepts a
 credential provider identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider CredentialbrokerCredentialProvider#credential_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider | CredentialbrokerCredentialProvider#credential_provider}
 
 ---
 
@@ -3327,7 +3329,7 @@ public readonly credentialProviderSelf: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self | CredentialbrokerCredentialProvider#credential_provider_self}.
 
 ---
 
@@ -3339,7 +3341,7 @@ public readonly iamIdentityCenter: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center | CredentialbrokerCredentialProvider#iam_identity_center}.
 
 ---
 
@@ -3357,8 +3359,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content \| CredentialbrokerCredentialProvider#actor_token_content}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes \| CredentialbrokerCredentialProvider#actor_token_scopes}. |
 
 ---
 
@@ -3370,7 +3372,7 @@ public readonly actorTokenContent: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content | CredentialbrokerCredentialProvider#actor_token_content}.
 
 ---
 
@@ -3382,7 +3384,7 @@ public readonly actorTokenScopes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes | CredentialbrokerCredentialProvider#actor_token_scopes}.
 
 ---
 
@@ -3400,8 +3402,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client \| CredentialbrokerCredentialProvider#no_client}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration \| CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
 
 ---
 
@@ -3413,7 +3415,7 @@ public readonly noClient: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client | CredentialbrokerCredentialProvider#no_client}.
 
 ---
 
@@ -3425,7 +3427,7 @@ public readonly requesterClientAuthenticationConfiguration: CredentialbrokerCred
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderfbe9a7cdInputOauthConfigurationVendorConfigurationInputCustomConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration | CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
 
 ---
 
@@ -3443,7 +3445,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
 
 ---
 
@@ -3455,7 +3457,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -3473,9 +3475,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -3487,7 +3489,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -3499,7 +3501,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -3511,7 +3513,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3529,8 +3531,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -3542,7 +3544,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3554,7 +3556,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -3572,8 +3574,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGithubConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -3585,7 +3587,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -3597,7 +3599,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -3615,7 +3617,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
 
 ---
 
@@ -3627,7 +3629,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -3645,9 +3647,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -3659,7 +3661,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -3671,7 +3673,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -3683,7 +3685,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3701,8 +3703,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -3714,7 +3716,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3726,7 +3728,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -3744,8 +3746,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputGoogleConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -3757,7 +3759,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -3769,7 +3771,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -3787,7 +3789,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
 
 ---
 
@@ -3799,7 +3801,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -3817,9 +3819,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -3831,7 +3833,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -3843,7 +3845,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -3855,7 +3857,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3873,8 +3875,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -3886,7 +3888,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -3898,7 +3900,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -3916,8 +3918,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputLinkedinConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -3929,7 +3931,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -3941,7 +3943,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -3959,9 +3961,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration.property.tenantId">tenantId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#tenant_id CredentialbrokerCredentialProvider#tenant_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration \| CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfiguration.property.tenantId">tenantId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#tenant_id \| CredentialbrokerCredentialProvider#tenant_id}. |
 
 ---
 
@@ -3973,7 +3975,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -3985,7 +3987,7 @@ public readonly onBehalfOfTokenExchangeConfiguration: CredentialbrokerCredential
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration | CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
 
 ---
 
@@ -3997,7 +3999,7 @@ public readonly tenantId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#tenant_id CredentialbrokerCredentialProvider#tenant_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#tenant_id | CredentialbrokerCredentialProvider#tenant_id}.
 
 ---
 
@@ -4015,9 +4017,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -4029,7 +4031,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -4041,7 +4043,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -4053,7 +4055,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -4071,8 +4073,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -4084,7 +4086,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -4096,7 +4098,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -4114,8 +4116,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -4127,7 +4129,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -4139,7 +4141,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -4157,9 +4159,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source \| CredentialbrokerCredentialProvider#subject_token_source}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration \| CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration \| CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
 
 ---
 
@@ -4171,7 +4173,7 @@ public readonly subjectTokenSource: CredentialbrokerCredentialProviderProviderCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source | CredentialbrokerCredentialProvider#subject_token_source}.
 
 ---
 
@@ -4183,7 +4185,7 @@ public readonly tokenExchangeActorConfiguration: CredentialbrokerCredentialProvi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration | CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
 
 ---
 
@@ -4195,7 +4197,7 @@ public readonly tokenExchangeRequesterConfiguration: CredentialbrokerCredentialP
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration | CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
 
 ---
 
@@ -4214,8 +4216,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProvider">credentialProvider</a></code> | <code>string</code> | Amazon Resource Name of a credential provider. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self \| CredentialbrokerCredentialProvider#credential_provider_self}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center \| CredentialbrokerCredentialProvider#iam_identity_center}. |
 
 ---
 
@@ -4234,7 +4236,7 @@ the provider. The ARN embeds the parent pool, so it identifies the provider on i
 a separate pool identifier. Use it in IAM policies and anywhere an operation accepts a
 credential provider identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider CredentialbrokerCredentialProvider#credential_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider | CredentialbrokerCredentialProvider#credential_provider}
 
 ---
 
@@ -4246,7 +4248,7 @@ public readonly credentialProviderSelf: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self | CredentialbrokerCredentialProvider#credential_provider_self}.
 
 ---
 
@@ -4258,7 +4260,7 @@ public readonly iamIdentityCenter: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center | CredentialbrokerCredentialProvider#iam_identity_center}.
 
 ---
 
@@ -4276,8 +4278,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content \| CredentialbrokerCredentialProvider#actor_token_content}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes \| CredentialbrokerCredentialProvider#actor_token_scopes}. |
 
 ---
 
@@ -4289,7 +4291,7 @@ public readonly actorTokenContent: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content | CredentialbrokerCredentialProvider#actor_token_content}.
 
 ---
 
@@ -4301,7 +4303,7 @@ public readonly actorTokenScopes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes | CredentialbrokerCredentialProvider#actor_token_scopes}.
 
 ---
 
@@ -4319,8 +4321,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client \| CredentialbrokerCredentialProvider#no_client}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration \| CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
 
 ---
 
@@ -4332,7 +4334,7 @@ public readonly noClient: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client | CredentialbrokerCredentialProvider#no_client}.
 
 ---
 
@@ -4344,7 +4346,7 @@ public readonly requesterClientAuthenticationConfiguration: CredentialbrokerCred
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderd48ec7dfInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration | CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
 
 ---
 
@@ -4362,9 +4364,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration.property.oktaDomain">oktaDomain</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_domain CredentialbrokerCredentialProvider#okta_domain}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration.property.oktaDomain">oktaDomain</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_domain \| CredentialbrokerCredentialProvider#okta_domain}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration \| CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
 
 ---
 
@@ -4376,7 +4378,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -4388,7 +4390,7 @@ public readonly oktaDomain: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_domain CredentialbrokerCredentialProvider#okta_domain}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#okta_domain | CredentialbrokerCredentialProvider#okta_domain}.
 
 ---
 
@@ -4400,7 +4402,7 @@ public readonly onBehalfOfTokenExchangeConfiguration: CredentialbrokerCredential
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration | CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
 
 ---
 
@@ -4418,9 +4420,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -4432,7 +4434,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -4444,7 +4446,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -4456,7 +4458,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -4474,8 +4476,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -4487,7 +4489,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -4499,7 +4501,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -4517,8 +4519,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -4530,7 +4532,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -4542,7 +4544,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -4560,9 +4562,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source \| CredentialbrokerCredentialProvider#subject_token_source}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration \| CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration \| CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
 
 ---
 
@@ -4574,7 +4576,7 @@ public readonly subjectTokenSource: CredentialbrokerCredentialProviderProviderCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source | CredentialbrokerCredentialProvider#subject_token_source}.
 
 ---
 
@@ -4586,7 +4588,7 @@ public readonly tokenExchangeActorConfiguration: CredentialbrokerCredentialProvi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration | CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
 
 ---
 
@@ -4598,7 +4600,7 @@ public readonly tokenExchangeRequesterConfiguration: CredentialbrokerCredentialP
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration | CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
 
 ---
 
@@ -4617,8 +4619,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProvider">credentialProvider</a></code> | <code>string</code> | Amazon Resource Name of a credential provider. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self \| CredentialbrokerCredentialProvider#credential_provider_self}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center \| CredentialbrokerCredentialProvider#iam_identity_center}. |
 
 ---
 
@@ -4637,7 +4639,7 @@ the provider. The ARN embeds the parent pool, so it identifies the provider on i
 a separate pool identifier. Use it in IAM policies and anywhere an operation accepts a
 credential provider identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider CredentialbrokerCredentialProvider#credential_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider | CredentialbrokerCredentialProvider#credential_provider}
 
 ---
 
@@ -4649,7 +4651,7 @@ public readonly credentialProviderSelf: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self | CredentialbrokerCredentialProvider#credential_provider_self}.
 
 ---
 
@@ -4661,7 +4663,7 @@ public readonly iamIdentityCenter: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center | CredentialbrokerCredentialProvider#iam_identity_center}.
 
 ---
 
@@ -4679,8 +4681,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content \| CredentialbrokerCredentialProvider#actor_token_content}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes \| CredentialbrokerCredentialProvider#actor_token_scopes}. |
 
 ---
 
@@ -4692,7 +4694,7 @@ public readonly actorTokenContent: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content | CredentialbrokerCredentialProvider#actor_token_content}.
 
 ---
 
@@ -4704,7 +4706,7 @@ public readonly actorTokenScopes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes | CredentialbrokerCredentialProvider#actor_token_scopes}.
 
 ---
 
@@ -4722,8 +4724,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client \| CredentialbrokerCredentialProvider#no_client}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration \| CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
 
 ---
 
@@ -4735,7 +4737,7 @@ public readonly noClient: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client | CredentialbrokerCredentialProvider#no_client}.
 
 ---
 
@@ -4747,7 +4749,7 @@ public readonly requesterClientAuthenticationConfiguration: CredentialbrokerCred
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProviderab209516InputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration | CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
 
 ---
 
@@ -4765,9 +4767,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration.property.instanceUrl">instanceUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#instance_url CredentialbrokerCredentialProvider#instance_url}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration.property.instanceUrl">instanceUrl</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#instance_url \| CredentialbrokerCredentialProvider#instance_url}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfiguration.property.onBehalfOfTokenExchangeConfiguration">onBehalfOfTokenExchangeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration \| CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}. |
 
 ---
 
@@ -4779,7 +4781,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -4791,7 +4793,7 @@ public readonly instanceUrl: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#instance_url CredentialbrokerCredentialProvider#instance_url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#instance_url | CredentialbrokerCredentialProvider#instance_url}.
 
 ---
 
@@ -4803,7 +4805,7 @@ public readonly onBehalfOfTokenExchangeConfiguration: CredentialbrokerCredential
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#on_behalf_of_token_exchange_configuration | CredentialbrokerCredentialProvider#on_behalf_of_token_exchange_configuration}.
 
 ---
 
@@ -4821,9 +4823,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -4835,7 +4837,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -4847,7 +4849,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -4859,7 +4861,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -4877,8 +4879,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -4890,7 +4892,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -4902,7 +4904,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -4920,8 +4922,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -4933,7 +4935,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -4945,7 +4947,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -4963,9 +4965,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration.property.subjectTokenSource">subjectTokenSource</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source \| CredentialbrokerCredentialProvider#subject_token_source}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeActorConfiguration">tokenExchangeActorConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration \| CredentialbrokerCredentialProvider#token_exchange_actor_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfiguration.property.tokenExchangeRequesterConfiguration">tokenExchangeRequesterConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration \| CredentialbrokerCredentialProvider#token_exchange_requester_configuration}. |
 
 ---
 
@@ -4977,7 +4979,7 @@ public readonly subjectTokenSource: CredentialbrokerCredentialProviderProviderCo
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source CredentialbrokerCredentialProvider#subject_token_source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#subject_token_source | CredentialbrokerCredentialProvider#subject_token_source}.
 
 ---
 
@@ -4989,7 +4991,7 @@ public readonly tokenExchangeActorConfiguration: CredentialbrokerCredentialProvi
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_actor_configuration | CredentialbrokerCredentialProvider#token_exchange_actor_configuration}.
 
 ---
 
@@ -5001,7 +5003,7 @@ public readonly tokenExchangeRequesterConfiguration: CredentialbrokerCredentialP
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#token_exchange_requester_configuration | CredentialbrokerCredentialProvider#token_exchange_requester_configuration}.
 
 ---
 
@@ -5020,8 +5022,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProvider">credentialProvider</a></code> | <code>string</code> | Amazon Resource Name of a credential provider. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.credentialProviderSelf">credentialProviderSelf</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self \| CredentialbrokerCredentialProvider#credential_provider_self}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSource.property.iamIdentityCenter">iamIdentityCenter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center \| CredentialbrokerCredentialProvider#iam_identity_center}. |
 
 ---
 
@@ -5040,7 +5042,7 @@ the provider. The ARN embeds the parent pool, so it identifies the provider on i
 a separate pool identifier. Use it in IAM policies and anywhere an operation accepts a
 credential provider identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider CredentialbrokerCredentialProvider#credential_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider | CredentialbrokerCredentialProvider#credential_provider}
 
 ---
 
@@ -5052,7 +5054,7 @@ public readonly credentialProviderSelf: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self CredentialbrokerCredentialProvider#credential_provider_self}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#credential_provider_self | CredentialbrokerCredentialProvider#credential_provider_self}.
 
 ---
 
@@ -5064,7 +5066,7 @@ public readonly iamIdentityCenter: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center CredentialbrokerCredentialProvider#iam_identity_center}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#iam_identity_center | CredentialbrokerCredentialProvider#iam_identity_center}.
 
 ---
 
@@ -5082,8 +5084,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenContent">actorTokenContent</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content \| CredentialbrokerCredentialProvider#actor_token_content}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfiguration.property.actorTokenScopes">actorTokenScopes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes \| CredentialbrokerCredentialProvider#actor_token_scopes}. |
 
 ---
 
@@ -5095,7 +5097,7 @@ public readonly actorTokenContent: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content CredentialbrokerCredentialProvider#actor_token_content}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_content | CredentialbrokerCredentialProvider#actor_token_content}.
 
 ---
 
@@ -5107,7 +5109,7 @@ public readonly actorTokenScopes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes CredentialbrokerCredentialProvider#actor_token_scopes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#actor_token_scopes | CredentialbrokerCredentialProvider#actor_token_scopes}.
 
 ---
 
@@ -5125,8 +5127,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.noClient">noClient</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client \| CredentialbrokerCredentialProvider#no_client}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfiguration.property.requesterClientAuthenticationConfiguration">requesterClientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration \| CredentialbrokerCredentialProvider#requester_client_authentication_configuration}. |
 
 ---
 
@@ -5138,7 +5140,7 @@ public readonly noClient: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client CredentialbrokerCredentialProvider#no_client}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#no_client | CredentialbrokerCredentialProvider#no_client}.
 
 ---
 
@@ -5150,7 +5152,7 @@ public readonly requesterClientAuthenticationConfiguration: CredentialbrokerCred
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration">CredentialbrokerCredentialProvidere3d0427eInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationRequesterClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#requester_client_authentication_configuration | CredentialbrokerCredentialProvider#requester_client_authentication_configuration}.
 
 ---
 
@@ -5168,7 +5170,7 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfiguration.property.clientAuthenticationConfiguration">clientAuthenticationConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration \| CredentialbrokerCredentialProvider#client_authentication_configuration}. |
 
 ---
 
@@ -5180,7 +5182,7 @@ public readonly clientAuthenticationConfiguration: CredentialbrokerCredentialPro
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration CredentialbrokerCredentialProvider#client_authentication_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_configuration | CredentialbrokerCredentialProvider#client_authentication_configuration}.
 
 ---
 
@@ -5198,9 +5200,9 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration.property.clientAuthenticationMethod">clientAuthenticationMethod</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method \| CredentialbrokerCredentialProvider#client_authentication_method}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration.property.clientId">clientId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id \| CredentialbrokerCredentialProvider#client_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfiguration.property.clientSecret">clientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
 
 ---
 
@@ -5212,7 +5214,7 @@ public readonly clientAuthenticationMethod: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method CredentialbrokerCredentialProvider#client_authentication_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_authentication_method | CredentialbrokerCredentialProvider#client_authentication_method}.
 
 ---
 
@@ -5224,7 +5226,7 @@ public readonly clientId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id CredentialbrokerCredentialProvider#client_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_id | CredentialbrokerCredentialProvider#client_id}.
 
 ---
 
@@ -5236,7 +5238,7 @@ public readonly clientSecret: CredentialbrokerCredentialProviderProviderConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -5254,8 +5256,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecret">clientSecret</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret \| CredentialbrokerCredentialProvider#client_secret}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecret.property.clientSecretReference">clientSecretReference</a></code> | <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference \| CredentialbrokerCredentialProvider#client_secret_reference}. |
 
 ---
 
@@ -5267,7 +5269,7 @@ public readonly clientSecret: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret CredentialbrokerCredentialProvider#client_secret}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret | CredentialbrokerCredentialProvider#client_secret}.
 
 ---
 
@@ -5279,7 +5281,7 @@ public readonly clientSecretReference: CredentialbrokerCredentialProviderProvide
 
 - *Type:* <a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference">CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference CredentialbrokerCredentialProvider#client_secret_reference}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#client_secret_reference | CredentialbrokerCredentialProvider#client_secret_reference}.
 
 ---
 
@@ -5297,8 +5299,8 @@ const credentialbrokerCredentialProviderProviderConfigurationInputOauthConfigura
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}. |
-| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.jsonKey">jsonKey</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key \| CredentialbrokerCredentialProvider#json_key}. |
+| <code><a href="#@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationClientAuthenticationConfigurationClientSecretClientSecretReference.property.secretId">secretId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id \| CredentialbrokerCredentialProvider#secret_id}. |
 
 ---
 
@@ -5310,7 +5312,7 @@ public readonly jsonKey: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key CredentialbrokerCredentialProvider#json_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#json_key | CredentialbrokerCredentialProvider#json_key}.
 
 ---
 
@@ -5322,7 +5324,7 @@ public readonly secretId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id CredentialbrokerCredentialProvider#secret_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#secret_id | CredentialbrokerCredentialProvider#secret_id}.
 
 ---
 
@@ -6059,7 +6061,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#key CredentialbrokerCredentialProvider#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#key | CredentialbrokerCredentialProvider#key}
 
 ---
 
@@ -6073,13 +6075,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#value CredentialbrokerCredentialProvider#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/credentialbroker_credential_provider#value | CredentialbrokerCredentialProvider#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference.Initializer"></a>
 
@@ -6363,6 +6367,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -6622,6 +6628,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference.Initializer"></a>
 
@@ -6929,6 +6937,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference.Initializer"></a>
 
@@ -7250,6 +7260,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -7540,6 +7552,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference.Initializer"></a>
 
@@ -7932,6 +7946,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationCustomerManagedOutputReference.Initializer"></a>
 
 ```typescript
@@ -8209,6 +8225,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -8529,6 +8547,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference.Initializer"></a>
 
@@ -8921,6 +8941,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference.Initializer"></a>
 
 ```typescript
@@ -9257,6 +9279,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOauthDiscoveryOutputReference.Initializer"></a>
 
 ```typescript
@@ -9576,6 +9600,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference.Initializer"></a>
 
@@ -9952,6 +9978,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -10314,6 +10342,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference.Initializer"></a>
 
 ```typescript
@@ -10633,6 +10663,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference.Initializer"></a>
 
@@ -10982,6 +11014,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference.Initializer"></a>
 
@@ -11358,6 +11392,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference.Initializer"></a>
 
 ```typescript
@@ -11694,6 +11730,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -12000,6 +12038,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference.Initializer"></a>
 
@@ -12320,6 +12360,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference.Initializer"></a>
 
@@ -12682,6 +12724,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference.Initializer"></a>
 
@@ -13352,6 +13396,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -13714,6 +13760,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -14004,6 +14052,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationInputOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationInputOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationInputOutputReference.Initializer"></a>
 
@@ -14338,6 +14388,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderP
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference.Initializer"></a>
 
 ```typescript
@@ -14597,6 +14649,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -14868,6 +14922,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference.Initializer"></a>
 
@@ -15206,6 +15262,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -15510,6 +15568,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference.Initializer"></a>
 
 ```typescript
@@ -15792,6 +15852,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference.Initializer"></a>
 
 ```typescript
@@ -16062,6 +16124,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference.Initializer"></a>
 
@@ -16345,6 +16409,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference.Initializer"></a>
 
 ```typescript
@@ -16627,6 +16693,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -16898,6 +16966,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -17168,6 +17238,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference.Initializer"></a>
 
@@ -17450,6 +17522,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference.Initializer"></a>
 
@@ -17810,6 +17884,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -18080,6 +18156,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 
 ### CredentialbrokerCredentialProviderProviderConfigurationOutputReference <a name="CredentialbrokerCredentialProviderProviderConfigurationOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderProviderConfigurationOutputReference.Initializer"></a>
 
@@ -18352,6 +18430,8 @@ public readonly internalValue: CredentialbrokerCredentialProviderProviderConfigu
 
 ### CredentialbrokerCredentialProviderTagsList <a name="CredentialbrokerCredentialProviderTagsList" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderTagsList.Initializer"></a>
 
 ```typescript
@@ -18511,6 +18591,8 @@ public readonly internalValue: IResolvable | CredentialbrokerCredentialProviderT
 
 
 ### CredentialbrokerCredentialProviderTagsOutputReference <a name="CredentialbrokerCredentialProviderTagsOutputReference" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.credentialbrokerCredentialProvider.CredentialbrokerCredentialProviderTagsOutputReference.Initializer"></a>
 

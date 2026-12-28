@@ -4,7 +4,9 @@
 
 ### AppstreamApplicationFleetAssociation <a name="AppstreamApplicationFleetAssociation" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association awscc_appstream_application_fleet_association}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association | awscc_appstream_application_fleet_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociation.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the AppstreamApplicationFleetA
 
 The id of the existing AppstreamApplicationFleetAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -805,8 +807,8 @@ new AppstreamApplicationFleetAssociationConfig {
 | <code><a href="#@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.property.applicationArn">ApplicationArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#application_arn AppstreamApplicationFleetAssociation#application_arn}. |
-| <code><a href="#@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.property.fleetName">FleetName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#fleet_name AppstreamApplicationFleetAssociation#fleet_name}. |
+| <code><a href="#@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.property.applicationArn">ApplicationArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#application_arn \| AppstreamApplicationFleetAssociation#application_arn}. |
+| <code><a href="#@cdktn/provider-awscc.appstreamApplicationFleetAssociation.AppstreamApplicationFleetAssociationConfig.property.fleetName">FleetName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#fleet_name \| AppstreamApplicationFleetAssociation#fleet_name}. |
 
 ---
 
@@ -888,7 +890,7 @@ public string ApplicationArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#application_arn AppstreamApplicationFleetAssociation#application_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#application_arn | AppstreamApplicationFleetAssociation#application_arn}.
 
 ---
 
@@ -900,7 +902,7 @@ public string FleetName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#fleet_name AppstreamApplicationFleetAssociation#fleet_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_application_fleet_association#fleet_name | AppstreamApplicationFleetAssociation#fleet_name}.
 
 ---
 

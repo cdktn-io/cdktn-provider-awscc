@@ -4,7 +4,9 @@
 
 ### S3FilesFileSystemPolicy <a name="S3FilesFileSystemPolicy" id="@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy awscc_s3files_file_system_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy | awscc_s3files_file_system_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicy.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the S3FilesFileSystemPolicy to
 
 The id of the existing S3FilesFileSystemPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -795,8 +797,8 @@ const s3FilesFileSystemPolicyConfig: s3FilesFileSystemPolicy.S3FilesFileSystemPo
 | <code><a href="#@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicyConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicyConfig.property.fileSystemId">fileSystemId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#file_system_id S3FilesFileSystemPolicy#file_system_id}. |
-| <code><a href="#@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicyConfig.property.policy">policy</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#policy S3FilesFileSystemPolicy#policy}. |
+| <code><a href="#@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicyConfig.property.fileSystemId">fileSystemId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#file_system_id \| S3FilesFileSystemPolicy#file_system_id}. |
+| <code><a href="#@cdktn/provider-awscc.s3FilesFileSystemPolicy.S3FilesFileSystemPolicyConfig.property.policy">policy</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#policy \| S3FilesFileSystemPolicy#policy}. |
 
 ---
 
@@ -878,7 +880,7 @@ public readonly fileSystemId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#file_system_id S3FilesFileSystemPolicy#file_system_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#file_system_id | S3FilesFileSystemPolicy#file_system_id}.
 
 ---
 
@@ -890,7 +892,7 @@ public readonly policy: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#policy S3FilesFileSystemPolicy#policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3files_file_system_policy#policy | S3FilesFileSystemPolicy#policy}.
 
 ---
 

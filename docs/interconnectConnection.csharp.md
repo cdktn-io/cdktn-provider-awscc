@@ -4,7 +4,9 @@
 
 ### InterconnectConnection <a name="InterconnectConnection" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection awscc_interconnect_connection}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection | awscc_interconnect_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnection.Initializer"></a>
 
@@ -612,7 +614,7 @@ The construct id used in the generated config for the InterconnectConnection to 
 
 The id of the existing InterconnectConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1114,7 +1116,7 @@ public string Arn { get; set; }
 
 The ARN of the resource to attach to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#arn InterconnectConnection#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#arn | InterconnectConnection#arn}
 
 ---
 
@@ -1128,7 +1130,7 @@ public string DirectConnectGateway { get; set; }
 
 The ID of the Direct Connect Gateway to attach to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#direct_connect_gateway InterconnectConnection#direct_connect_gateway}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#direct_connect_gateway | InterconnectConnection#direct_connect_gateway}
 
 ---
 
@@ -1260,7 +1262,7 @@ public InterconnectConnectionAttachPoint AttachPoint { get; set; }
 
 The logical attachment point in your AWS network where the managed connection will be connected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#attach_point InterconnectConnection#attach_point}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#attach_point | InterconnectConnection#attach_point}
 
 ---
 
@@ -1274,7 +1276,7 @@ public string ActivationKey { get; set; }
 
 The activation key for accepting a connection proposal from a partner CSP. Mutually exclusive with EnvironmentId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#activation_key InterconnectConnection#activation_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#activation_key | InterconnectConnection#activation_key}
 
 ---
 
@@ -1288,7 +1290,7 @@ public string Bandwidth { get; set; }
 
 The bandwidth of the connection (e.g., 50Mbps, 1Gbps). Required when creating a connection through AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#bandwidth InterconnectConnection#bandwidth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#bandwidth | InterconnectConnection#bandwidth}
 
 ---
 
@@ -1302,7 +1304,7 @@ public string Description { get; set; }
 
 A description of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#description InterconnectConnection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#description | InterconnectConnection#description}
 
 ---
 
@@ -1316,7 +1318,7 @@ public string EnvironmentId { get; set; }
 
 The ID of the environment for the connection. Required when creating a connection through AWS. Mutually exclusive with ActivationKey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#environment_id InterconnectConnection#environment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#environment_id | InterconnectConnection#environment_id}
 
 ---
 
@@ -1330,7 +1332,7 @@ public InterconnectConnectionRemoteAccount RemoteAccount { get; set; }
 
 The remote account identifier for the connection. Required when creating a connection through AWS. Replaces RemoteOwnerAccount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#remote_account InterconnectConnection#remote_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#remote_account | InterconnectConnection#remote_account}
 
 ---
 
@@ -1344,7 +1346,7 @@ public string RemoteOwnerAccount { get; set; }
 
 Deprecated. Use RemoteAccount instead. The account ID of the remote owner. Required when creating a connection through AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#remote_owner_account InterconnectConnection#remote_owner_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#remote_owner_account | InterconnectConnection#remote_owner_account}
 
 ---
 
@@ -1358,7 +1360,7 @@ public IResolvable|InterconnectConnectionTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#tags InterconnectConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#tags | InterconnectConnection#tags}
 
 ---
 
@@ -1405,7 +1407,7 @@ public string Identifier { get; set; }
 
 The identifier of the remote account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#identifier InterconnectConnection#identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#identifier | InterconnectConnection#identifier}
 
 ---
 
@@ -1443,7 +1445,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#key InterconnectConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#key | InterconnectConnection#key}
 
 ---
 
@@ -1459,13 +1461,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#value InterconnectConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/interconnect_connection#value | InterconnectConnection#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### InterconnectConnectionAttachPointOutputReference <a name="InterconnectConnectionAttachPointOutputReference" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionAttachPointOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionAttachPointOutputReference.Initializer"></a>
 
@@ -1774,6 +1778,8 @@ public IResolvable|InterconnectConnectionAttachPoint InternalValue { get; }
 
 ### InterconnectConnectionProviderNameOutputReference <a name="InterconnectConnectionProviderNameOutputReference" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionProviderNameOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionProviderNameOutputReference.Initializer"></a>
 
 ```csharp
@@ -2044,6 +2050,8 @@ public InterconnectConnectionProviderName InternalValue { get; }
 
 
 ### InterconnectConnectionRemoteAccountOutputReference <a name="InterconnectConnectionRemoteAccountOutputReference" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionRemoteAccountOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionRemoteAccountOutputReference.Initializer"></a>
 
@@ -2323,6 +2331,8 @@ public IResolvable|InterconnectConnectionRemoteAccount InternalValue { get; }
 
 ### InterconnectConnectionTagsList <a name="InterconnectConnectionTagsList" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionTagsList.Initializer"></a>
 
 ```csharp
@@ -2482,6 +2492,8 @@ public IResolvable|InterconnectConnectionTags[] InternalValue { get; }
 
 
 ### InterconnectConnectionTagsOutputReference <a name="InterconnectConnectionTagsOutputReference" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.interconnectConnection.InterconnectConnectionTagsOutputReference.Initializer"></a>
 

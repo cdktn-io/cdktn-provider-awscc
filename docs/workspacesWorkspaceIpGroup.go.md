@@ -4,7 +4,9 @@
 
 ### WorkspacesWorkspaceIpGroup <a name="WorkspacesWorkspaceIpGroup" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group awscc_workspaces_workspace_ip_group}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group | awscc_workspaces_workspace_ip_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroup.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the WorkspacesWorkspaceIpGroup
 
 The id of the existing WorkspacesWorkspaceIpGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1007,7 +1009,7 @@ GroupName *string
 
 The name of the group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#group_name WorkspacesWorkspaceIpGroup#group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#group_name | WorkspacesWorkspaceIpGroup#group_name}
 
 ---
 
@@ -1021,7 +1023,7 @@ GroupDesc *string
 
 The description of the group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#group_desc WorkspacesWorkspaceIpGroup#group_desc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#group_desc | WorkspacesWorkspaceIpGroup#group_desc}
 
 ---
 
@@ -1035,7 +1037,7 @@ Tags interface{}
 
 The tags for the IP access control group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#tags WorkspacesWorkspaceIpGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#tags | WorkspacesWorkspaceIpGroup#tags}
 
 ---
 
@@ -1049,7 +1051,7 @@ UserRules interface{}
 
 The rules for the IP access control group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#user_rules WorkspacesWorkspaceIpGroup#user_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#user_rules | WorkspacesWorkspaceIpGroup#user_rules}
 
 ---
 
@@ -1085,7 +1087,7 @@ Key *string
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#key WorkspacesWorkspaceIpGroup#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#key | WorkspacesWorkspaceIpGroup#key}
 
 ---
 
@@ -1099,7 +1101,7 @@ Value *string
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#value WorkspacesWorkspaceIpGroup#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#value | WorkspacesWorkspaceIpGroup#value}
 
 ---
 
@@ -1135,7 +1137,7 @@ IpRule *string
 
 The IP address range, in CIDR notation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#ip_rule WorkspacesWorkspaceIpGroup#ip_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#ip_rule | WorkspacesWorkspaceIpGroup#ip_rule}
 
 ---
 
@@ -1149,13 +1151,15 @@ RuleDesc *string
 
 The description of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#rule_desc WorkspacesWorkspaceIpGroup#rule_desc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_workspace_ip_group#rule_desc | WorkspacesWorkspaceIpGroup#rule_desc}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WorkspacesWorkspaceIpGroupTagsList <a name="WorkspacesWorkspaceIpGroupTagsList" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupTagsList.Initializer"></a>
 
@@ -1316,6 +1320,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesWorkspaceIpGroupTagsOutputReference <a name="WorkspacesWorkspaceIpGroupTagsOutputReference" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupTagsOutputReference.Initializer"></a>
 
@@ -1642,6 +1648,8 @@ func InternalValue() interface{}
 
 ### WorkspacesWorkspaceIpGroupUserRulesList <a name="WorkspacesWorkspaceIpGroupUserRulesList" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupUserRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupUserRulesList.Initializer"></a>
 
 ```go
@@ -1801,6 +1809,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesWorkspaceIpGroupUserRulesOutputReference <a name="WorkspacesWorkspaceIpGroupUserRulesOutputReference" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupUserRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesWorkspaceIpGroup.WorkspacesWorkspaceIpGroupUserRulesOutputReference.Initializer"></a>
 

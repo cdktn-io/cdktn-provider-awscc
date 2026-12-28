@@ -4,7 +4,9 @@
 
 ### SecuritylakeAwsLogSource <a name="SecuritylakeAwsLogSource" id="@cdktn/provider-awscc.securitylakeAwsLogSource.SecuritylakeAwsLogSource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source awscc_securitylake_aws_log_source}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source | awscc_securitylake_aws_log_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securitylakeAwsLogSource.SecuritylakeAwsLogSource.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the SecuritylakeAwsLogSource t
 
 The id of the existing SecuritylakeAwsLogSource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -945,7 +947,7 @@ public string DataLakeArn { get; set; }
 
 The ARN for the data lake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#data_lake_arn SecuritylakeAwsLogSource#data_lake_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#data_lake_arn | SecuritylakeAwsLogSource#data_lake_arn}
 
 ---
 
@@ -959,7 +961,7 @@ public string SourceName { get; set; }
 
 The name for a AWS source. This must be a Regionally unique value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#source_name SecuritylakeAwsLogSource#source_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#source_name | SecuritylakeAwsLogSource#source_name}
 
 ---
 
@@ -973,7 +975,7 @@ public string SourceVersion { get; set; }
 
 The version for a AWS source. This must be a Regionally unique value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#source_version SecuritylakeAwsLogSource#source_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#source_version | SecuritylakeAwsLogSource#source_version}
 
 ---
 
@@ -987,7 +989,7 @@ public string[] Accounts { get; set; }
 
 AWS account where you want to collect logs from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#accounts SecuritylakeAwsLogSource#accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securitylake_aws_log_source#accounts | SecuritylakeAwsLogSource#accounts}
 
 ---
 

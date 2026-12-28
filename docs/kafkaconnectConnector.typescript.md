@@ -4,7 +4,9 @@
 
 ### KafkaconnectConnector <a name="KafkaconnectConnector" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector awscc_kafkaconnect_connector}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector | awscc_kafkaconnect_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnector.Initializer"></a>
 
@@ -663,7 +665,7 @@ The construct id used in the generated config for the KafkaconnectConnector to i
 
 The id of the existing KafkaconnectConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1217,7 +1219,7 @@ public readonly autoScaling: KafkaconnectConnectorCapacityAutoScaling;
 
 Details about auto scaling of a connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#auto_scaling KafkaconnectConnector#auto_scaling}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#auto_scaling | KafkaconnectConnector#auto_scaling}
 
 ---
 
@@ -1231,7 +1233,7 @@ public readonly provisionedCapacity: KafkaconnectConnectorCapacityProvisionedCap
 
 Details about a fixed capacity allocated to a connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#provisioned_capacity KafkaconnectConnector#provisioned_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#provisioned_capacity | KafkaconnectConnector#provisioned_capacity}
 
 ---
 
@@ -1268,7 +1270,7 @@ public readonly maxAutoscalingTaskCount: number;
 
 The maximum number of tasks allocated to the connector during autoscaling operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#max_autoscaling_task_count KafkaconnectConnector#max_autoscaling_task_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#max_autoscaling_task_count | KafkaconnectConnector#max_autoscaling_task_count}
 
 ---
 
@@ -1282,7 +1284,7 @@ public readonly maxWorkerCount: number;
 
 The maximum number of workers for a connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#max_worker_count KafkaconnectConnector#max_worker_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#max_worker_count | KafkaconnectConnector#max_worker_count}
 
 ---
 
@@ -1296,7 +1298,7 @@ public readonly mcuCount: number;
 
 Specifies how many MSK Connect Units (MCU) as the minimum scaling unit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#mcu_count KafkaconnectConnector#mcu_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#mcu_count | KafkaconnectConnector#mcu_count}
 
 ---
 
@@ -1310,7 +1312,7 @@ public readonly minWorkerCount: number;
 
 The minimum number of workers for a connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#min_worker_count KafkaconnectConnector#min_worker_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#min_worker_count | KafkaconnectConnector#min_worker_count}
 
 ---
 
@@ -1324,7 +1326,7 @@ public readonly scaleInPolicy: KafkaconnectConnectorCapacityAutoScalingScaleInPo
 
 Information about the scale in policy of the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#scale_in_policy KafkaconnectConnector#scale_in_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#scale_in_policy | KafkaconnectConnector#scale_in_policy}
 
 ---
 
@@ -1338,7 +1340,7 @@ public readonly scaleOutPolicy: KafkaconnectConnectorCapacityAutoScalingScaleOut
 
 Information about the scale out policy of the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#scale_out_policy KafkaconnectConnector#scale_out_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#scale_out_policy | KafkaconnectConnector#scale_out_policy}
 
 ---
 
@@ -1370,7 +1372,7 @@ public readonly cpuUtilizationPercentage: number;
 
 Specifies the CPU utilization percentage threshold at which connector scale in should trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#cpu_utilization_percentage KafkaconnectConnector#cpu_utilization_percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#cpu_utilization_percentage | KafkaconnectConnector#cpu_utilization_percentage}
 
 ---
 
@@ -1402,7 +1404,7 @@ public readonly cpuUtilizationPercentage: number;
 
 Specifies the CPU utilization percentage threshold at which connector scale out should trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#cpu_utilization_percentage KafkaconnectConnector#cpu_utilization_percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#cpu_utilization_percentage | KafkaconnectConnector#cpu_utilization_percentage}
 
 ---
 
@@ -1435,7 +1437,7 @@ public readonly mcuCount: number;
 
 Specifies how many MSK Connect Units (MCU) are allocated to the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#mcu_count KafkaconnectConnector#mcu_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#mcu_count | KafkaconnectConnector#mcu_count}
 
 ---
 
@@ -1449,7 +1451,7 @@ public readonly workerCount: number;
 
 Number of workers for a connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_count KafkaconnectConnector#worker_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_count | KafkaconnectConnector#worker_count}
 
 ---
 
@@ -1571,7 +1573,7 @@ public readonly capacity: KafkaconnectConnectorCapacity;
 
 Information about the capacity allocated to the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#capacity KafkaconnectConnector#capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#capacity | KafkaconnectConnector#capacity}
 
 ---
 
@@ -1585,7 +1587,7 @@ public readonly connectorConfiguration: {[ key: string ]: string};
 
 The configuration for the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#connector_configuration KafkaconnectConnector#connector_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#connector_configuration | KafkaconnectConnector#connector_configuration}
 
 ---
 
@@ -1599,7 +1601,7 @@ public readonly connectorName: string;
 
 The name of the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#connector_name KafkaconnectConnector#connector_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#connector_name | KafkaconnectConnector#connector_name}
 
 ---
 
@@ -1613,7 +1615,7 @@ public readonly kafkaCluster: KafkaconnectConnectorKafkaCluster;
 
 Details of how to connect to the Kafka cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_cluster KafkaconnectConnector#kafka_cluster}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_cluster | KafkaconnectConnector#kafka_cluster}
 
 ---
 
@@ -1627,7 +1629,7 @@ public readonly kafkaClusterClientAuthentication: KafkaconnectConnectorKafkaClus
 
 Details of the client authentication used by the Kafka cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_cluster_client_authentication KafkaconnectConnector#kafka_cluster_client_authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_cluster_client_authentication | KafkaconnectConnector#kafka_cluster_client_authentication}
 
 ---
 
@@ -1641,7 +1643,7 @@ public readonly kafkaClusterEncryptionInTransit: KafkaconnectConnectorKafkaClust
 
 Details of encryption in transit to the Kafka cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_cluster_encryption_in_transit KafkaconnectConnector#kafka_cluster_encryption_in_transit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_cluster_encryption_in_transit | KafkaconnectConnector#kafka_cluster_encryption_in_transit}
 
 ---
 
@@ -1655,7 +1657,7 @@ public readonly kafkaConnectVersion: string;
 
 The version of Kafka Connect. It has to be compatible with both the Kafka cluster's version and the plugins.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_connect_version KafkaconnectConnector#kafka_connect_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#kafka_connect_version | KafkaconnectConnector#kafka_connect_version}
 
 ---
 
@@ -1669,7 +1671,7 @@ public readonly plugins: IResolvable | KafkaconnectConnectorPlugins[];
 
 List of plugins to use with the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#plugins KafkaconnectConnector#plugins}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#plugins | KafkaconnectConnector#plugins}
 
 ---
 
@@ -1683,7 +1685,7 @@ public readonly serviceExecutionRoleArn: string;
 
 The Amazon Resource Name (ARN) of the IAM role used by the connector to access Amazon S3 objects and other external resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#service_execution_role_arn KafkaconnectConnector#service_execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#service_execution_role_arn | KafkaconnectConnector#service_execution_role_arn}
 
 ---
 
@@ -1697,7 +1699,7 @@ public readonly connectorDescription: string;
 
 A summary description of the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#connector_description KafkaconnectConnector#connector_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#connector_description | KafkaconnectConnector#connector_description}
 
 ---
 
@@ -1711,7 +1713,7 @@ public readonly logDelivery: KafkaconnectConnectorLogDelivery;
 
 Details of what logs are delivered and where they are delivered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#log_delivery KafkaconnectConnector#log_delivery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#log_delivery | KafkaconnectConnector#log_delivery}
 
 ---
 
@@ -1725,7 +1727,7 @@ public readonly networkType: string;
 
 The network type of the Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#network_type KafkaconnectConnector#network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#network_type | KafkaconnectConnector#network_type}
 
 ---
 
@@ -1739,7 +1741,7 @@ public readonly tags: IResolvable | KafkaconnectConnectorTags[];
 
 A collection of tags associated with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#tags KafkaconnectConnector#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#tags | KafkaconnectConnector#tags}
 
 ---
 
@@ -1753,7 +1755,7 @@ public readonly workerConfiguration: KafkaconnectConnectorWorkerConfiguration;
 
 Specifies the worker configuration to use with the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_configuration KafkaconnectConnector#worker_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_configuration | KafkaconnectConnector#worker_configuration}
 
 ---
 
@@ -1785,7 +1787,7 @@ public readonly apacheKafkaCluster: KafkaconnectConnectorKafkaClusterApacheKafka
 
 Details of how to connect to an Apache Kafka cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#apache_kafka_cluster KafkaconnectConnector#apache_kafka_cluster}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#apache_kafka_cluster | KafkaconnectConnector#apache_kafka_cluster}
 
 ---
 
@@ -1818,7 +1820,7 @@ public readonly bootstrapServers: string;
 
 The bootstrap servers string of the Apache Kafka cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#bootstrap_servers KafkaconnectConnector#bootstrap_servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#bootstrap_servers | KafkaconnectConnector#bootstrap_servers}
 
 ---
 
@@ -1832,7 +1834,7 @@ public readonly vpc: KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpc;
 
 Information about a VPC used with the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#vpc KafkaconnectConnector#vpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#vpc | KafkaconnectConnector#vpc}
 
 ---
 
@@ -1865,7 +1867,7 @@ public readonly securityGroups: string[];
 
 The AWS security groups to associate with the elastic network interfaces in order to specify what the connector has access to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#security_groups KafkaconnectConnector#security_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#security_groups | KafkaconnectConnector#security_groups}
 
 ---
 
@@ -1881,7 +1883,7 @@ The list of subnets to connect to in the virtual private cloud (VPC).
 
 AWS creates elastic network interfaces inside these subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#subnets KafkaconnectConnector#subnets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#subnets | KafkaconnectConnector#subnets}
 
 ---
 
@@ -1915,7 +1917,7 @@ The type of client authentication used to connect to the Kafka cluster.
 
 Value NONE means that no client authentication is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#authentication_type KafkaconnectConnector#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#authentication_type | KafkaconnectConnector#authentication_type}
 
 ---
 
@@ -1947,7 +1949,7 @@ public readonly encryptionType: string;
 
 The type of encryption in transit to the Kafka cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#encryption_type KafkaconnectConnector#encryption_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#encryption_type | KafkaconnectConnector#encryption_type}
 
 ---
 
@@ -1979,7 +1981,7 @@ public readonly workerLogDelivery: KafkaconnectConnectorLogDeliveryWorkerLogDeli
 
 Specifies where worker logs are delivered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_log_delivery KafkaconnectConnector#worker_log_delivery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_log_delivery | KafkaconnectConnector#worker_log_delivery}
 
 ---
 
@@ -2013,7 +2015,7 @@ public readonly cloudwatchLogs: KafkaconnectConnectorLogDeliveryWorkerLogDeliver
 
 Details about delivering logs to Amazon CloudWatch Logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#cloudwatch_logs KafkaconnectConnector#cloudwatch_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#cloudwatch_logs | KafkaconnectConnector#cloudwatch_logs}
 
 ---
 
@@ -2027,7 +2029,7 @@ public readonly firehose: KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFireh
 
 Details about delivering logs to Amazon Kinesis Data Firehose.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#firehose KafkaconnectConnector#firehose}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#firehose | KafkaconnectConnector#firehose}
 
 ---
 
@@ -2041,7 +2043,7 @@ public readonly s3: KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3;
 
 Details about delivering logs to Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#s3 KafkaconnectConnector#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#s3 | KafkaconnectConnector#s3}
 
 ---
 
@@ -2074,7 +2076,7 @@ public readonly enabled: boolean | IResolvable;
 
 Specifies whether the logs get sent to the specified CloudWatch Logs destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#enabled KafkaconnectConnector#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#enabled | KafkaconnectConnector#enabled}
 
 ---
 
@@ -2088,7 +2090,7 @@ public readonly logGroup: string;
 
 The CloudWatch log group that is the destination for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#log_group KafkaconnectConnector#log_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#log_group | KafkaconnectConnector#log_group}
 
 ---
 
@@ -2121,7 +2123,7 @@ public readonly deliveryStream: string;
 
 The Kinesis Data Firehose delivery stream that is the destination for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#delivery_stream KafkaconnectConnector#delivery_stream}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#delivery_stream | KafkaconnectConnector#delivery_stream}
 
 ---
 
@@ -2135,7 +2137,7 @@ public readonly enabled: boolean | IResolvable;
 
 Specifies whether the logs get sent to the specified Kinesis Data Firehose delivery stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#enabled KafkaconnectConnector#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#enabled | KafkaconnectConnector#enabled}
 
 ---
 
@@ -2169,7 +2171,7 @@ public readonly bucket: string;
 
 The name of the S3 bucket that is the destination for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#bucket KafkaconnectConnector#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#bucket | KafkaconnectConnector#bucket}
 
 ---
 
@@ -2183,7 +2185,7 @@ public readonly enabled: boolean | IResolvable;
 
 Specifies whether the logs get sent to the specified Amazon S3 destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#enabled KafkaconnectConnector#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#enabled | KafkaconnectConnector#enabled}
 
 ---
 
@@ -2197,7 +2199,7 @@ public readonly prefix: string;
 
 The S3 prefix that is the destination for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#prefix KafkaconnectConnector#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#prefix | KafkaconnectConnector#prefix}
 
 ---
 
@@ -2229,7 +2231,7 @@ public readonly customPlugin: KafkaconnectConnectorPluginsCustomPlugin;
 
 Details about a custom plugin.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#custom_plugin KafkaconnectConnector#custom_plugin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#custom_plugin | KafkaconnectConnector#custom_plugin}
 
 ---
 
@@ -2262,7 +2264,7 @@ public readonly customPluginArn: string;
 
 The Amazon Resource Name (ARN) of the custom plugin to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#custom_plugin_arn KafkaconnectConnector#custom_plugin_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#custom_plugin_arn | KafkaconnectConnector#custom_plugin_arn}
 
 ---
 
@@ -2276,7 +2278,7 @@ public readonly revision: number;
 
 The revision of the custom plugin to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#revision KafkaconnectConnector#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#revision | KafkaconnectConnector#revision}
 
 ---
 
@@ -2294,8 +2296,8 @@ const kafkaconnectConnectorTags: kafkaconnectConnector.KafkaconnectConnectorTags
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#key KafkaconnectConnector#key}. |
-| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#value KafkaconnectConnector#value}. |
+| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#key \| KafkaconnectConnector#key}. |
+| <code><a href="#@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#value \| KafkaconnectConnector#value}. |
 
 ---
 
@@ -2307,7 +2309,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#key KafkaconnectConnector#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#key | KafkaconnectConnector#key}.
 
 ---
 
@@ -2319,7 +2321,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#value KafkaconnectConnector#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#value | KafkaconnectConnector#value}.
 
 ---
 
@@ -2352,7 +2354,7 @@ public readonly revision: number;
 
 The revision of the worker configuration to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#revision KafkaconnectConnector#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#revision | KafkaconnectConnector#revision}
 
 ---
 
@@ -2366,13 +2368,15 @@ public readonly workerConfigurationArn: string;
 
 The Amazon Resource Name (ARN) of the worker configuration to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_configuration_arn KafkaconnectConnector#worker_configuration_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kafkaconnect_connector#worker_configuration_arn | KafkaconnectConnector#worker_configuration_arn}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KafkaconnectConnectorCapacityAutoScalingOutputReference <a name="KafkaconnectConnectorCapacityAutoScalingOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingOutputReference.Initializer"></a>
 
@@ -2823,6 +2827,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorCapacityAutoSc
 
 ### KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference <a name="KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference.Initializer"></a>
 
 ```typescript
@@ -3100,6 +3106,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorCapacityAutoSc
 
 
 ### KafkaconnectConnectorCapacityOutputReference <a name="KafkaconnectConnectorCapacityOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityOutputReference.Initializer"></a>
 
@@ -3434,6 +3442,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorCapacity;
 
 ### KafkaconnectConnectorCapacityProvisionedCapacityOutputReference <a name="KafkaconnectConnectorCapacityProvisionedCapacityOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityProvisionedCapacityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorCapacityProvisionedCapacityOutputReference.Initializer"></a>
 
 ```typescript
@@ -3741,6 +3751,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorCapacityProvis
 
 ### KafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference <a name="KafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference.Initializer"></a>
 
 ```typescript
@@ -4047,6 +4059,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorKafkaClusterAp
 
 ### KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference <a name="KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference.Initializer"></a>
 
 ```typescript
@@ -4340,6 +4354,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorKafkaClusterAp
 
 ### KafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference <a name="KafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4611,6 +4627,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorKafkaClusterCl
 
 ### KafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference <a name="KafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference.Initializer"></a>
 
 ```typescript
@@ -4881,6 +4899,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorKafkaClusterEn
 
 
 ### KafkaconnectConnectorKafkaClusterOutputReference <a name="KafkaconnectConnectorKafkaClusterOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorKafkaClusterOutputReference.Initializer"></a>
 
@@ -5165,6 +5185,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorKafkaCluster;
 
 
 ### KafkaconnectConnectorLogDeliveryOutputReference <a name="KafkaconnectConnectorLogDeliveryOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryOutputReference.Initializer"></a>
 
@@ -5456,6 +5478,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorLogDelivery;
 
 
 ### KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference <a name="KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference.Initializer"></a>
 
@@ -5764,6 +5788,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorLogDeliveryWor
 
 ### KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference <a name="KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference.Initializer"></a>
 
 ```typescript
@@ -6070,6 +6096,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorLogDeliveryWor
 
 
 ### KafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference <a name="KafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference.Initializer"></a>
 
@@ -6446,6 +6474,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorLogDeliveryWor
 
 ### KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference <a name="KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference.Initializer"></a>
 
 ```typescript
@@ -6782,6 +6812,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorLogDeliveryWor
 
 ### KafkaconnectConnectorPluginsCustomPluginOutputReference <a name="KafkaconnectConnectorPluginsCustomPluginOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsCustomPluginOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsCustomPluginOutputReference.Initializer"></a>
 
 ```typescript
@@ -7075,6 +7107,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorPluginsCustomP
 
 ### KafkaconnectConnectorPluginsList <a name="KafkaconnectConnectorPluginsList" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsList.Initializer"></a>
 
 ```typescript
@@ -7234,6 +7268,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorPlugins[];
 
 
 ### KafkaconnectConnectorPluginsOutputReference <a name="KafkaconnectConnectorPluginsOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorPluginsOutputReference.Initializer"></a>
 
@@ -7537,6 +7573,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorPlugins;
 
 ### KafkaconnectConnectorTagsList <a name="KafkaconnectConnectorTagsList" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTagsList.Initializer"></a>
 
 ```typescript
@@ -7696,6 +7734,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorTags[];
 
 
 ### KafkaconnectConnectorTagsOutputReference <a name="KafkaconnectConnectorTagsOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorTagsOutputReference.Initializer"></a>
 
@@ -8021,6 +8061,8 @@ public readonly internalValue: IResolvable | KafkaconnectConnectorTags;
 
 
 ### KafkaconnectConnectorWorkerConfigurationOutputReference <a name="KafkaconnectConnectorWorkerConfigurationOutputReference" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorWorkerConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kafkaconnectConnector.KafkaconnectConnectorWorkerConfigurationOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccSecurityhubInsight <a name="DataAwsccSecurityhubInsight" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsight"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight awscc_securityhub_insight}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight | awscc_securityhub_insight}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsight.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id DataAwsccSecurityhubInsight#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id | DataAwsccSecurityhubInsight#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccSecurityhubInsigh
 
 The id of the existing DataAwsccSecurityhubInsight that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -840,7 +842,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id DataAwsccSecurityhubInsight#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id | DataAwsccSecurityhubInsight#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2243,6 +2245,8 @@ DataAwsccSecurityhubInsightFiltersWorkflowStatus.builder()
 
 ### DataAwsccSecurityhubInsightFiltersConfidenceList <a name="DataAwsccSecurityhubInsightFiltersConfidenceList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceList.Initializer"></a>
 
 ```java
@@ -2391,6 +2395,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSecurityhubInsightFiltersConfidenceOutputReference <a name="DataAwsccSecurityhubInsightFiltersConfidenceOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceOutputReference.Initializer"></a>
 
@@ -2692,6 +2698,8 @@ public DataAwsccSecurityhubInsightFiltersConfidence getInternalValue();
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference <a name="DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference.Initializer"></a>
 
 ```java
@@ -2963,6 +2971,8 @@ public DataAwsccSecurityhubInsightFiltersCreatedAtDateRange getInternalValue();
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtList <a name="DataAwsccSecurityhubInsightFiltersCreatedAtList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtList.Initializer"></a>
 
 ```java
@@ -3111,6 +3121,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference <a name="DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference.Initializer"></a>
 
@@ -3412,6 +3424,8 @@ public DataAwsccSecurityhubInsightFiltersCreatedAt getInternalValue();
 
 ### DataAwsccSecurityhubInsightFiltersIdList <a name="DataAwsccSecurityhubInsightFiltersIdList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdList.Initializer"></a>
 
 ```java
@@ -3560,6 +3574,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSecurityhubInsightFiltersIdOutputReference <a name="DataAwsccSecurityhubInsightFiltersIdOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdOutputReference.Initializer"></a>
 
@@ -3850,6 +3866,8 @@ public DataAwsccSecurityhubInsightFiltersId getInternalValue();
 
 ### DataAwsccSecurityhubInsightFiltersKeywordList <a name="DataAwsccSecurityhubInsightFiltersKeywordList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordList.Initializer"></a>
 
 ```java
@@ -3998,6 +4016,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSecurityhubInsightFiltersKeywordOutputReference <a name="DataAwsccSecurityhubInsightFiltersKeywordOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordOutputReference.Initializer"></a>
 
@@ -4277,6 +4297,8 @@ public DataAwsccSecurityhubInsightFiltersKeyword getInternalValue();
 
 ### DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List <a name="DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List.Initializer"></a>
 
 ```java
@@ -4425,6 +4447,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference <a name="DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference.Initializer"></a>
 
@@ -4703,6 +4727,8 @@ public DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4 getInternalValue();
 
 
 ### DataAwsccSecurityhubInsightFiltersOutputReference <a name="DataAwsccSecurityhubInsightFiltersOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersOutputReference.Initializer"></a>
 
@@ -6097,6 +6123,8 @@ public DataAwsccSecurityhubInsightFilters getInternalValue();
 
 ### DataAwsccSecurityhubInsightFiltersResourceTagsList <a name="DataAwsccSecurityhubInsightFiltersResourceTagsList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsList.Initializer"></a>
 
 ```java
@@ -6245,6 +6273,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference <a name="DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference.Initializer"></a>
 
@@ -6546,6 +6576,8 @@ public DataAwsccSecurityhubInsightFiltersResourceTags getInternalValue();
 
 ### DataAwsccSecurityhubInsightFiltersSampleList <a name="DataAwsccSecurityhubInsightFiltersSampleList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleList.Initializer"></a>
 
 ```java
@@ -6694,6 +6726,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSecurityhubInsightFiltersSampleOutputReference <a name="DataAwsccSecurityhubInsightFiltersSampleOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleOutputReference.Initializer"></a>
 

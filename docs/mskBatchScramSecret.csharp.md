@@ -4,7 +4,9 @@
 
 ### MskBatchScramSecret <a name="MskBatchScramSecret" id="@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecret"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret awscc_msk_batch_scram_secret}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret | awscc_msk_batch_scram_secret}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecret.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the MskBatchScramSecret to imp
 
 The id of the existing MskBatchScramSecret that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -812,8 +814,8 @@ new MskBatchScramSecretConfig {
 | <code><a href="#@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecretConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecretConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecretConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecretConfig.property.clusterArn">ClusterArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#cluster_arn MskBatchScramSecret#cluster_arn}. |
-| <code><a href="#@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecretConfig.property.secretArnList">SecretArnList</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#secret_arn_list MskBatchScramSecret#secret_arn_list}. |
+| <code><a href="#@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecretConfig.property.clusterArn">ClusterArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#cluster_arn \| MskBatchScramSecret#cluster_arn}. |
+| <code><a href="#@cdktn/provider-awscc.mskBatchScramSecret.MskBatchScramSecretConfig.property.secretArnList">SecretArnList</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#secret_arn_list \| MskBatchScramSecret#secret_arn_list}. |
 
 ---
 
@@ -895,7 +897,7 @@ public string ClusterArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#cluster_arn MskBatchScramSecret#cluster_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#cluster_arn | MskBatchScramSecret#cluster_arn}.
 
 ---
 
@@ -907,7 +909,7 @@ public string[] SecretArnList { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#secret_arn_list MskBatchScramSecret#secret_arn_list}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_batch_scram_secret#secret_arn_list | MskBatchScramSecret#secret_arn_list}.
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### RobomakerRobotApplication <a name="RobomakerRobotApplication" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application awscc_robomaker_robot_application}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application | awscc_robomaker_robot_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplication.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the RobomakerRobotApplication 
 
 The id of the existing RobomakerRobotApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1044,7 +1046,7 @@ public readonly robotSoftwareSuite: RobomakerRobotApplicationRobotSoftwareSuite;
 
 The robot software suite used by the robot application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#robot_software_suite RobomakerRobotApplication#robot_software_suite}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#robot_software_suite | RobomakerRobotApplication#robot_software_suite}
 
 ---
 
@@ -1058,7 +1060,7 @@ public readonly currentRevisionId: string;
 
 The revision ID of robot application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#current_revision_id RobomakerRobotApplication#current_revision_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#current_revision_id | RobomakerRobotApplication#current_revision_id}
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly environment: string;
 
 The URI of the Docker image for the robot application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#environment RobomakerRobotApplication#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#environment | RobomakerRobotApplication#environment}
 
 ---
 
@@ -1086,7 +1088,7 @@ public readonly name: string;
 
 The name of the robot application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#name RobomakerRobotApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#name | RobomakerRobotApplication#name}
 
 ---
 
@@ -1100,7 +1102,7 @@ public readonly sources: IResolvable | RobomakerRobotApplicationSources[];
 
 The sources of the robot application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#sources RobomakerRobotApplication#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#sources | RobomakerRobotApplication#sources}
 
 ---
 
@@ -1114,7 +1116,7 @@ public readonly tags: {[ key: string ]: string};
 
 A key-value pair to associate with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#tags RobomakerRobotApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#tags | RobomakerRobotApplication#tags}
 
 ---
 
@@ -1147,7 +1149,7 @@ public readonly name: string;
 
 The name of robot software suite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#name RobomakerRobotApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#name | RobomakerRobotApplication#name}
 
 ---
 
@@ -1161,7 +1163,7 @@ public readonly version: string;
 
 The version of robot software suite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#version RobomakerRobotApplication#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#version | RobomakerRobotApplication#version}
 
 ---
 
@@ -1195,7 +1197,7 @@ public readonly architecture: string;
 
 The architecture of robot application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#architecture RobomakerRobotApplication#architecture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#architecture | RobomakerRobotApplication#architecture}
 
 ---
 
@@ -1209,7 +1211,7 @@ public readonly s3Bucket: string;
 
 The Arn of the S3Bucket that stores the robot application source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#s3_bucket RobomakerRobotApplication#s3_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#s3_bucket | RobomakerRobotApplication#s3_bucket}
 
 ---
 
@@ -1223,13 +1225,15 @@ public readonly s3Key: string;
 
 The s3 key of robot application source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#s3_key RobomakerRobotApplication#s3_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_robot_application#s3_key | RobomakerRobotApplication#s3_key}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RobomakerRobotApplicationRobotSoftwareSuiteOutputReference <a name="RobomakerRobotApplicationRobotSoftwareSuiteOutputReference" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplicationRobotSoftwareSuiteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplicationRobotSoftwareSuiteOutputReference.Initializer"></a>
 
@@ -1531,6 +1535,8 @@ public readonly internalValue: IResolvable | RobomakerRobotApplicationRobotSoftw
 
 ### RobomakerRobotApplicationSourcesList <a name="RobomakerRobotApplicationSourcesList" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplicationSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplicationSourcesList.Initializer"></a>
 
 ```typescript
@@ -1690,6 +1696,8 @@ public readonly internalValue: IResolvable | RobomakerRobotApplicationSources[];
 
 
 ### RobomakerRobotApplicationSourcesOutputReference <a name="RobomakerRobotApplicationSourcesOutputReference" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplicationSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerRobotApplication.RobomakerRobotApplicationSourcesOutputReference.Initializer"></a>
 

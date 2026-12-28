@@ -4,7 +4,9 @@
 
 ### ApiportalProductPage <a name="ApiportalProductPage" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page awscc_apiportal_product_page}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page | awscc_apiportal_product_page}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPage.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the ApiportalProductPage to im
 
 The id of the existing ApiportalProductPage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -969,7 +971,7 @@ public readonly displayContent: ApiportalProductPageDisplayContent;
 
 The displayed content of the product page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#display_content ApiportalProductPage#display_content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#display_content | ApiportalProductPage#display_content}
 
 ---
 
@@ -983,7 +985,7 @@ public readonly productId: string;
 
 The identifier of the parent Product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#product_id ApiportalProductPage#product_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#product_id | ApiportalProductPage#product_id}
 
 ---
 
@@ -997,7 +999,7 @@ public readonly tags: IResolvable | ApiportalProductPageTags[];
 
 The tags associated with the product page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#tags ApiportalProductPage#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#tags | ApiportalProductPage#tags}
 
 ---
 
@@ -1030,7 +1032,7 @@ public readonly body: string;
 
 Markdown-formatted body of the product page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#body ApiportalProductPage#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#body | ApiportalProductPage#body}
 
 ---
 
@@ -1044,7 +1046,7 @@ public readonly title: string;
 
 The title of the product page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#title ApiportalProductPage#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#title | ApiportalProductPage#title}
 
 ---
 
@@ -1062,8 +1064,8 @@ const apiportalProductPageTags: apiportalProductPage.ApiportalProductPageTags = 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#key ApiportalProductPage#key}. |
-| <code><a href="#@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#value ApiportalProductPage#value}. |
+| <code><a href="#@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#key \| ApiportalProductPage#key}. |
+| <code><a href="#@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#value \| ApiportalProductPage#value}. |
 
 ---
 
@@ -1075,7 +1077,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#key ApiportalProductPage#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#key | ApiportalProductPage#key}.
 
 ---
 
@@ -1087,13 +1089,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#value ApiportalProductPage#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#value | ApiportalProductPage#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiportalProductPageDisplayContentOutputReference <a name="ApiportalProductPageDisplayContentOutputReference" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageDisplayContentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageDisplayContentOutputReference.Initializer"></a>
 
@@ -1388,6 +1392,8 @@ public readonly internalValue: IResolvable | ApiportalProductPageDisplayContent;
 
 ### ApiportalProductPageTagsList <a name="ApiportalProductPageTagsList" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTagsList.Initializer"></a>
 
 ```typescript
@@ -1547,6 +1553,8 @@ public readonly internalValue: IResolvable | ApiportalProductPageTags[];
 
 
 ### ApiportalProductPageTagsOutputReference <a name="ApiportalProductPageTagsOutputReference" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductPage.ApiportalProductPageTagsOutputReference.Initializer"></a>
 

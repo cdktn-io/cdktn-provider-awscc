@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudfrontFieldLevelEncryptionProfiles <a name="DataAwsccCloudfrontFieldLevelEncryptionProfiles" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_field_level_encryption_profiles awscc_cloudfront_field_level_encryption_profiles}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_field_level_encryption_profiles | awscc_cloudfront_field_level_encryption_profiles}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontFieldLevelEncryptionProfiles.DataAwsccCloudfrontFieldLevelEncryptionProfiles.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccCloudfrontFieldLe
 
 The id of the existing DataAwsccCloudfrontFieldLevelEncryptionProfiles that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_field_level_encryption_profiles#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_field_level_encryption_profiles#import | import section} in the documentation of this resource for the id to use
 
 ---
 

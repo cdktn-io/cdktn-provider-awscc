@@ -4,7 +4,9 @@
 
 ### IotLogging <a name="IotLogging" id="@cdktn/provider-awscc.iotLogging.IotLogging"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging awscc_iot_logging}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging | awscc_iot_logging}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotLogging.IotLogging.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the IotLogging to import.
 
 The id of the existing IotLogging that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -958,7 +960,7 @@ AccountId *string
 
 Your 12-digit account ID (used as the primary identifier for the CloudFormation resource).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#account_id IotLogging#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#account_id | IotLogging#account_id}
 
 ---
 
@@ -972,7 +974,7 @@ DefaultLogLevel *string
 
 The log level to use. Valid values are: ERROR, WARN, INFO, DEBUG, or DISABLED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#default_log_level IotLogging#default_log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#default_log_level | IotLogging#default_log_level}
 
 ---
 
@@ -986,7 +988,7 @@ RoleArn *string
 
 The ARN of the role that allows IoT to write to Cloudwatch logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#role_arn IotLogging#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#role_arn | IotLogging#role_arn}
 
 ---
 
@@ -1002,7 +1004,7 @@ Configurations for event-based logging that specifies which event types to log a
 
 Overrides account-level logging for the specified event
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#event_configurations IotLogging#event_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#event_configurations | IotLogging#event_configurations}
 
 ---
 
@@ -1040,7 +1042,7 @@ EventType *string
 
 The type of event to log. These include event types like Connect, Publish, and Disconnect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#event_type IotLogging#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#event_type | IotLogging#event_type}
 
 ---
 
@@ -1056,7 +1058,7 @@ CloudWatch Log Group for event-based logging.
 
 Specifies where log events should be sent. The log destination for event-based logging overrides default Log Group for the specified event type and applies to all resources associated with that event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#log_destination IotLogging#log_destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#log_destination | IotLogging#log_destination}
 
 ---
 
@@ -1070,13 +1072,15 @@ LogLevel *string
 
 The logging level for the specified event type. Determines the verbosity of log messages generated for this event type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#log_level IotLogging#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_logging#log_level | IotLogging#log_level}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotLoggingEventConfigurationsList <a name="IotLoggingEventConfigurationsList" id="@cdktn/provider-awscc.iotLogging.IotLoggingEventConfigurationsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotLogging.IotLoggingEventConfigurationsList.Initializer"></a>
 
@@ -1237,6 +1241,8 @@ func InternalValue() interface{}
 
 
 ### IotLoggingEventConfigurationsOutputReference <a name="IotLoggingEventConfigurationsOutputReference" id="@cdktn/provider-awscc.iotLogging.IotLoggingEventConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotLogging.IotLoggingEventConfigurationsOutputReference.Initializer"></a>
 

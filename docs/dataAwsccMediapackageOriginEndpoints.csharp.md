@@ -4,7 +4,9 @@
 
 ### DataAwsccMediapackageOriginEndpoints <a name="DataAwsccMediapackageOriginEndpoints" id="@cdktn/provider-awscc.dataAwsccMediapackageOriginEndpoints.DataAwsccMediapackageOriginEndpoints"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediapackage_origin_endpoints awscc_mediapackage_origin_endpoints}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediapackage_origin_endpoints | awscc_mediapackage_origin_endpoints}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediapackageOriginEndpoints.DataAwsccMediapackageOriginEndpoints.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccMediapackageOrigi
 
 The id of the existing DataAwsccMediapackageOriginEndpoints that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediapackage_origin_endpoints#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediapackage_origin_endpoints#import | import section} in the documentation of this resource for the id to use
 
 ---
 

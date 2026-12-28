@@ -4,7 +4,9 @@
 
 ### RedshiftQev2IdcApplication <a name="RedshiftQev2IdcApplication" id="@cdktn/provider-awscc.redshiftQev2IdcApplication.RedshiftQev2IdcApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application awscc_redshift_qev2_idc_application}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application | awscc_redshift_qev2_idc_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftQev2IdcApplication.RedshiftQev2IdcApplication.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the RedshiftQev2IdcApplication
 
 The id of the existing RedshiftQev2IdcApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -991,7 +993,7 @@ public string IdcDisplayName { get; set; }
 
 The display name for the Amazon Redshift Query Editor (QEV2) IAM Identity Center application. It appears in the console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#idc_display_name RedshiftQev2IdcApplication#idc_display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#idc_display_name | RedshiftQev2IdcApplication#idc_display_name}
 
 ---
 
@@ -1005,7 +1007,7 @@ public string IdcInstanceArn { get; set; }
 
 The Amazon Resource Name (ARN) of the IAM Identity Center instance used to create the Amazon Redshift Query Editor (QEV2) managed application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#idc_instance_arn RedshiftQev2IdcApplication#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#idc_instance_arn | RedshiftQev2IdcApplication#idc_instance_arn}
 
 ---
 
@@ -1019,7 +1021,7 @@ public string Qev2IdcApplicationName { get; set; }
 
 The name of the Amazon Redshift Query Editor (QEV2) application in IAM Identity Center.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#qev_2_idc_application_name RedshiftQev2IdcApplication#qev_2_idc_application_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#qev_2_idc_application_name | RedshiftQev2IdcApplication#qev_2_idc_application_name}
 
 ---
 
@@ -1035,7 +1037,7 @@ A list of tags associated with the application.
 
 Tags are key-value pairs that you can use to organize and identify your resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#tags RedshiftQev2IdcApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#tags | RedshiftQev2IdcApplication#tags}
 
 ---
 
@@ -1071,7 +1073,7 @@ public string Key { get; set; }
 
 The key, or name, for the resource tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#key RedshiftQev2IdcApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#key | RedshiftQev2IdcApplication#key}
 
 ---
 
@@ -1085,13 +1087,15 @@ public string Value { get; set; }
 
 The value for the resource tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#value RedshiftQev2IdcApplication#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_qev2_idc_application#value | RedshiftQev2IdcApplication#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RedshiftQev2IdcApplicationTagsList <a name="RedshiftQev2IdcApplicationTagsList" id="@cdktn/provider-awscc.redshiftQev2IdcApplication.RedshiftQev2IdcApplicationTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftQev2IdcApplication.RedshiftQev2IdcApplicationTagsList.Initializer"></a>
 
@@ -1252,6 +1256,8 @@ public IResolvable|RedshiftQev2IdcApplicationTags[] InternalValue { get; }
 
 
 ### RedshiftQev2IdcApplicationTagsOutputReference <a name="RedshiftQev2IdcApplicationTagsOutputReference" id="@cdktn/provider-awscc.redshiftQev2IdcApplication.RedshiftQev2IdcApplicationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftQev2IdcApplication.RedshiftQev2IdcApplicationTagsOutputReference.Initializer"></a>
 

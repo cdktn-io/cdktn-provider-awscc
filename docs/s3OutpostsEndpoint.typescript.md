@@ -4,7 +4,9 @@
 
 ### S3OutpostsEndpoint <a name="S3OutpostsEndpoint" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint awscc_s3outposts_endpoint}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint | awscc_s3outposts_endpoint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpoint.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the S3OutpostsEndpoint to impo
 
 The id of the existing S3OutpostsEndpoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly outpostId: string;
 
 The id of the customer outpost on which the bucket resides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#outpost_id S3OutpostsEndpoint#outpost_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#outpost_id | S3OutpostsEndpoint#outpost_id}
 
 ---
 
@@ -1086,7 +1088,7 @@ public readonly securityGroupId: string;
 
 The ID of the security group to use with the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#security_group_id S3OutpostsEndpoint#security_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#security_group_id | S3OutpostsEndpoint#security_group_id}
 
 ---
 
@@ -1100,7 +1102,7 @@ public readonly subnetId: string;
 
 The ID of the subnet in the selected VPC. The subnet must belong to the Outpost.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#subnet_id S3OutpostsEndpoint#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#subnet_id | S3OutpostsEndpoint#subnet_id}
 
 ---
 
@@ -1116,7 +1118,7 @@ The type of access for the on-premise network connectivity for the Outpost endpo
 
 To access endpoint from an on-premises network, you must specify the access type and provide the customer owned Ipv4 pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#access_type S3OutpostsEndpoint#access_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#access_type | S3OutpostsEndpoint#access_type}
 
 ---
 
@@ -1132,7 +1134,7 @@ The ID of the customer-owned IPv4 pool for the Endpoint.
 
 IP addresses will be allocated from this pool for the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#customer_owned_ipv_4_pool S3OutpostsEndpoint#customer_owned_ipv_4_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#customer_owned_ipv_4_pool | S3OutpostsEndpoint#customer_owned_ipv_4_pool}
 
 ---
 
@@ -1146,7 +1148,7 @@ public readonly failedReason: S3OutpostsEndpointFailedReason;
 
 The failure reason, if any, for a create or delete endpoint operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#failed_reason S3OutpostsEndpoint#failed_reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#failed_reason | S3OutpostsEndpoint#failed_reason}
 
 ---
 
@@ -1179,7 +1181,7 @@ public readonly errorCode: string;
 
 The failure code, if any, for a create or delete endpoint operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#error_code S3OutpostsEndpoint#error_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#error_code | S3OutpostsEndpoint#error_code}
 
 ---
 
@@ -1193,7 +1195,7 @@ public readonly message: string;
 
 Additional error details describing the endpoint failure and recommended action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#message S3OutpostsEndpoint#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_endpoint#message | S3OutpostsEndpoint#message}
 
 ---
 
@@ -1211,6 +1213,8 @@ const s3OutpostsEndpointNetworkInterfaces: s3OutpostsEndpoint.S3OutpostsEndpoint
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### S3OutpostsEndpointFailedReasonOutputReference <a name="S3OutpostsEndpointFailedReasonOutputReference" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointFailedReasonOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointFailedReasonOutputReference.Initializer"></a>
 
@@ -1519,6 +1523,8 @@ public readonly internalValue: IResolvable | S3OutpostsEndpointFailedReason;
 
 ### S3OutpostsEndpointNetworkInterfacesList <a name="S3OutpostsEndpointNetworkInterfacesList" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointNetworkInterfacesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointNetworkInterfacesList.Initializer"></a>
 
 ```typescript
@@ -1667,6 +1673,8 @@ public readonly fqn: string;
 
 
 ### S3OutpostsEndpointNetworkInterfacesOutputReference <a name="S3OutpostsEndpointNetworkInterfacesOutputReference" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointNetworkInterfacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsEndpoint.S3OutpostsEndpointNetworkInterfacesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### Ec2Snapshot <a name="Ec2Snapshot" id="@cdktn/provider-awscc.ec2Snapshot.Ec2Snapshot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot awscc_ec2_snapshot}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot | awscc_ec2_snapshot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Snapshot.Ec2Snapshot.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the Ec2Snapshot to import.
 
 The id of the existing Ec2Snapshot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1051,7 +1053,7 @@ public string VolumeId { get; set; }
 
 The ID of the Amazon EBS volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#volume_id Ec2Snapshot#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#volume_id | Ec2Snapshot#volume_id}
 
 ---
 
@@ -1065,7 +1067,7 @@ public string Description { get; set; }
 
 A description for the snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#description Ec2Snapshot#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#description | Ec2Snapshot#description}
 
 ---
 
@@ -1079,7 +1081,7 @@ public IResolvable|Ec2SnapshotTags[] Tags { get; set; }
 
 Any tags assigned to the snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#tags Ec2Snapshot#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#tags | Ec2Snapshot#tags}
 
 ---
 
@@ -1100,8 +1102,8 @@ new Ec2SnapshotTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#key Ec2Snapshot#key}. |
-| <code><a href="#@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#value Ec2Snapshot#value}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#key \| Ec2Snapshot#key}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#value \| Ec2Snapshot#value}. |
 
 ---
 
@@ -1113,7 +1115,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#key Ec2Snapshot#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#key | Ec2Snapshot#key}.
 
 ---
 
@@ -1125,13 +1127,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#value Ec2Snapshot#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_snapshot#value | Ec2Snapshot#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2SnapshotTagsList <a name="Ec2SnapshotTagsList" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTagsList.Initializer"></a>
 
@@ -1292,6 +1296,8 @@ public IResolvable|Ec2SnapshotTags[] InternalValue { get; }
 
 
 ### Ec2SnapshotTagsOutputReference <a name="Ec2SnapshotTagsOutputReference" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Snapshot.Ec2SnapshotTagsOutputReference.Initializer"></a>
 

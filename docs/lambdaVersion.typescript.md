@@ -4,7 +4,9 @@
 
 ### LambdaVersion <a name="LambdaVersion" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version awscc_lambda_version}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version | awscc_lambda_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersion.Initializer"></a>
 
@@ -598,7 +600,7 @@ The construct id used in the generated config for the LambdaVersion to import.
 
 The id of the existing LambdaVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1068,7 +1070,7 @@ public readonly functionName: string;
 
 The name of the Lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#function_name LambdaVersion#function_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#function_name | LambdaVersion#function_name}
 
 ---
 
@@ -1084,7 +1086,7 @@ Only publish a version if the hash value matches the value that's specified.
 
 Use this option to avoid publishing a version if the function code has changed since you last updated it. Updates are not supported for this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#code_sha_256 LambdaVersion#code_sha_256}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#code_sha_256 | LambdaVersion#code_sha_256}
 
 ---
 
@@ -1100,7 +1102,7 @@ A description for the version to override the description in the function config
 
 Updates are not supported for this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#description LambdaVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#description | LambdaVersion#description}
 
 ---
 
@@ -1114,7 +1116,7 @@ public readonly functionScalingConfig: LambdaVersionFunctionScalingConfig;
 
 The scaling configuration to apply to the function, including minimum and maximum execution environment limits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#function_scaling_config LambdaVersion#function_scaling_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#function_scaling_config | LambdaVersion#function_scaling_config}
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly provisionedConcurrencyConfig: LambdaVersionProvisionedConcurrenc
 
 Specifies a provisioned concurrency configuration for a function's version. Updates are not supported for this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#provisioned_concurrency_config LambdaVersion#provisioned_concurrency_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#provisioned_concurrency_config | LambdaVersion#provisioned_concurrency_config}
 
 ---
 
@@ -1142,7 +1144,7 @@ public readonly runtimePolicy: LambdaVersionRuntimePolicy;
 
 Specifies the runtime management configuration of a function. Displays runtimeVersionArn only for Manual.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#runtime_policy LambdaVersion#runtime_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#runtime_policy | LambdaVersion#runtime_policy}
 
 ---
 
@@ -1175,7 +1177,7 @@ public readonly maxExecutionEnvironments: number;
 
 The maximum number of execution environments that can be provisioned for the function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#max_execution_environments LambdaVersion#max_execution_environments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#max_execution_environments | LambdaVersion#max_execution_environments}
 
 ---
 
@@ -1189,7 +1191,7 @@ public readonly minExecutionEnvironments: number;
 
 The minimum number of execution environments to maintain for the function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#min_execution_environments LambdaVersion#min_execution_environments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#min_execution_environments | LambdaVersion#min_execution_environments}
 
 ---
 
@@ -1221,7 +1223,7 @@ public readonly provisionedConcurrentExecutions: number;
 
 The amount of provisioned concurrency to allocate for the version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#provisioned_concurrent_executions LambdaVersion#provisioned_concurrent_executions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#provisioned_concurrent_executions | LambdaVersion#provisioned_concurrent_executions}
 
 ---
 
@@ -1256,7 +1258,7 @@ The ARN of the runtime the function is configured to use.
 
 If the runtime update mode is manual, the ARN is returned, otherwise null is returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#runtime_version_arn LambdaVersion#runtime_version_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#runtime_version_arn | LambdaVersion#runtime_version_arn}
 
 ---
 
@@ -1270,13 +1272,15 @@ public readonly updateRuntimeOn: string;
 
 The runtime update mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#update_runtime_on LambdaVersion#update_runtime_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_version#update_runtime_on | LambdaVersion#update_runtime_on}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LambdaVersionFunctionScalingConfigOutputReference <a name="LambdaVersionFunctionScalingConfigOutputReference" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionFunctionScalingConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionFunctionScalingConfigOutputReference.Initializer"></a>
 
@@ -1585,6 +1589,8 @@ public readonly internalValue: IResolvable | LambdaVersionFunctionScalingConfig;
 
 ### LambdaVersionProvisionedConcurrencyConfigOutputReference <a name="LambdaVersionProvisionedConcurrencyConfigOutputReference" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionProvisionedConcurrencyConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionProvisionedConcurrencyConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -1862,6 +1868,8 @@ public readonly internalValue: IResolvable | LambdaVersionProvisionedConcurrency
 
 
 ### LambdaVersionRuntimePolicyOutputReference <a name="LambdaVersionRuntimePolicyOutputReference" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionRuntimePolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaVersion.LambdaVersionRuntimePolicyOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccKafkaconnectConnector <a name="DataAwsccKafkaconnectConnector" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kafkaconnect_connector awscc_kafkaconnect_connector}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kafkaconnect_connector | awscc_kafkaconnect_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnector.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccKafkaconnectConne
 
 The id of the existing DataAwsccKafkaconnectConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kafkaconnect_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kafkaconnect_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +963,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kafkaconnect_connector#id DataAwsccKafkaconnectConnector#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kafkaconnect_connector#id | DataAwsccKafkaconnectConnector#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1153,6 +1155,8 @@ new DataAwsccKafkaconnectConnectorWorkerConfiguration {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccKafkaconnectConnectorCapacityAutoScalingOutputReference <a name="DataAwsccKafkaconnectConnectorCapacityAutoScalingOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityAutoScalingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityAutoScalingOutputReference.Initializer"></a>
 
@@ -1469,6 +1473,8 @@ public DataAwsccKafkaconnectConnectorCapacityAutoScaling InternalValue { get; }
 
 ### DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference <a name="DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference.Initializer"></a>
 
 ```csharp
@@ -1728,6 +1734,8 @@ public DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicy InternalVa
 
 
 ### DataAwsccKafkaconnectConnectorCapacityOutputReference <a name="DataAwsccKafkaconnectConnectorCapacityOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityOutputReference.Initializer"></a>
 
@@ -2000,6 +2008,8 @@ public DataAwsccKafkaconnectConnectorCapacity InternalValue { get; }
 
 ### DataAwsccKafkaconnectConnectorCapacityProvisionedCapacityOutputReference <a name="DataAwsccKafkaconnectConnectorCapacityProvisionedCapacityOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityProvisionedCapacityOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorCapacityProvisionedCapacityOutputReference.Initializer"></a>
 
 ```csharp
@@ -2270,6 +2280,8 @@ public DataAwsccKafkaconnectConnectorCapacityProvisionedCapacity InternalValue {
 
 
 ### DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference <a name="DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterOutputReference.Initializer"></a>
 
@@ -2542,6 +2554,8 @@ public DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaCluster InternalValu
 
 ### DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference <a name="DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference.Initializer"></a>
 
 ```csharp
@@ -2813,6 +2827,8 @@ public DataAwsccKafkaconnectConnectorKafkaClusterApacheKafkaClusterVpc InternalV
 
 ### DataAwsccKafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference <a name="DataAwsccKafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterClientAuthenticationOutputReference.Initializer"></a>
 
 ```csharp
@@ -3072,6 +3088,8 @@ public DataAwsccKafkaconnectConnectorKafkaClusterClientAuthentication InternalVa
 
 
 ### DataAwsccKafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference <a name="DataAwsccKafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterEncryptionInTransitOutputReference.Initializer"></a>
 
@@ -3333,6 +3351,8 @@ public DataAwsccKafkaconnectConnectorKafkaClusterEncryptionInTransit InternalVal
 
 ### DataAwsccKafkaconnectConnectorKafkaClusterOutputReference <a name="DataAwsccKafkaconnectConnectorKafkaClusterOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorKafkaClusterOutputReference.Initializer"></a>
 
 ```csharp
@@ -3593,6 +3613,8 @@ public DataAwsccKafkaconnectConnectorKafkaCluster InternalValue { get; }
 
 ### DataAwsccKafkaconnectConnectorLogDeliveryOutputReference <a name="DataAwsccKafkaconnectConnectorLogDeliveryOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryOutputReference.Initializer"></a>
 
 ```csharp
@@ -3852,6 +3874,8 @@ public DataAwsccKafkaconnectConnectorLogDelivery InternalValue { get; }
 
 
 ### DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference <a name="DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutputReference.Initializer"></a>
 
@@ -4124,6 +4148,8 @@ public DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogs 
 
 ### DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference <a name="DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputReference.Initializer"></a>
 
 ```csharp
@@ -4394,6 +4420,8 @@ public DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryFirehose Intern
 
 
 ### DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference <a name="DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryOutputReference.Initializer"></a>
 
@@ -4677,6 +4705,8 @@ public DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDelivery InternalValue 
 
 ### DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference <a name="DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3OutputReference.Initializer"></a>
 
 ```csharp
@@ -4959,6 +4989,8 @@ public DataAwsccKafkaconnectConnectorLogDeliveryWorkerLogDeliveryS3 InternalValu
 
 ### DataAwsccKafkaconnectConnectorPluginsCustomPluginOutputReference <a name="DataAwsccKafkaconnectConnectorPluginsCustomPluginOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorPluginsCustomPluginOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorPluginsCustomPluginOutputReference.Initializer"></a>
 
 ```csharp
@@ -5230,6 +5262,8 @@ public DataAwsccKafkaconnectConnectorPluginsCustomPlugin InternalValue { get; }
 
 ### DataAwsccKafkaconnectConnectorPluginsList <a name="DataAwsccKafkaconnectConnectorPluginsList" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorPluginsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorPluginsList.Initializer"></a>
 
 ```csharp
@@ -5378,6 +5412,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccKafkaconnectConnectorPluginsOutputReference <a name="DataAwsccKafkaconnectConnectorPluginsOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorPluginsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorPluginsOutputReference.Initializer"></a>
 
@@ -5657,6 +5693,8 @@ public DataAwsccKafkaconnectConnectorPlugins InternalValue { get; }
 
 ### DataAwsccKafkaconnectConnectorTagsList <a name="DataAwsccKafkaconnectConnectorTagsList" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorTagsList.Initializer"></a>
 
 ```csharp
@@ -5805,6 +5843,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccKafkaconnectConnectorTagsOutputReference <a name="DataAwsccKafkaconnectConnectorTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorTagsOutputReference.Initializer"></a>
 
@@ -6094,6 +6134,8 @@ public DataAwsccKafkaconnectConnectorTags InternalValue { get; }
 
 
 ### DataAwsccKafkaconnectConnectorWorkerConfigurationOutputReference <a name="DataAwsccKafkaconnectConnectorWorkerConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorWorkerConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKafkaconnectConnector.DataAwsccKafkaconnectConnectorWorkerConfigurationOutputReference.Initializer"></a>
 

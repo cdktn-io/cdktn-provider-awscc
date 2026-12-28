@@ -4,7 +4,9 @@
 
 ### WellarchitectedAgentGoal <a name="WellarchitectedAgentGoal" id="@cdktn/provider-awscc.wellarchitectedAgentGoal.WellarchitectedAgentGoal"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal awscc_wellarchitected_agent_goal}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal | awscc_wellarchitected_agent_goal}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentGoal.WellarchitectedAgentGoal.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The list of Well-Architected pillars this goal targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#pillars WellarchitectedAgentGoal#pillars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#pillars | WellarchitectedAgentGoal#pillars}
 
 ---
 
@@ -122,7 +124,7 @@ The Amazon Resource Name (ARN) of the parent Agent Profile that owns this goal.
 
 Pass `!Ref` of the parent AWS::WellArchitected::AgentProfile to flow its ARN here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#profile_arn WellarchitectedAgentGoal#profile_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#profile_arn | WellarchitectedAgentGoal#profile_arn}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The title of the Agent Goal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#title WellarchitectedAgentGoal#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#title | WellarchitectedAgentGoal#title}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the Agent Goal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#description WellarchitectedAgentGoal#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#description | WellarchitectedAgentGoal#description}
 
 ---
 
@@ -633,7 +635,7 @@ The construct id used in the generated config for the WellarchitectedAgentGoal t
 
 The id of the existing WellarchitectedAgentGoal that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1113,7 +1115,7 @@ public java.util.List<java.lang.String> getPillars();
 
 The list of Well-Architected pillars this goal targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#pillars WellarchitectedAgentGoal#pillars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#pillars | WellarchitectedAgentGoal#pillars}
 
 ---
 
@@ -1129,7 +1131,7 @@ The Amazon Resource Name (ARN) of the parent Agent Profile that owns this goal.
 
 Pass `!Ref` of the parent AWS::WellArchitected::AgentProfile to flow its ARN here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#profile_arn WellarchitectedAgentGoal#profile_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#profile_arn | WellarchitectedAgentGoal#profile_arn}
 
 ---
 
@@ -1143,7 +1145,7 @@ public java.lang.String getTitle();
 
 The title of the Agent Goal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#title WellarchitectedAgentGoal#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#title | WellarchitectedAgentGoal#title}
 
 ---
 
@@ -1157,7 +1159,7 @@ public java.lang.String getDescription();
 
 A description of the Agent Goal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#description WellarchitectedAgentGoal#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_goal#description | WellarchitectedAgentGoal#description}
 
 ---
 

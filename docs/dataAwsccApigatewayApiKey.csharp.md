@@ -4,7 +4,9 @@
 
 ### DataAwsccApigatewayApiKey <a name="DataAwsccApigatewayApiKey" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigateway_api_key awscc_apigateway_api_key}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigateway_api_key | awscc_apigateway_api_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKey.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccApigatewayApiKey 
 
 The id of the existing DataAwsccApigatewayApiKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigateway_api_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigateway_api_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -830,7 +832,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigateway_api_key#id DataAwsccApigatewayApiKey#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigateway_api_key#id | DataAwsccApigatewayApiKey#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -866,6 +868,8 @@ new DataAwsccApigatewayApiKeyTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccApigatewayApiKeyStageKeysList <a name="DataAwsccApigatewayApiKeyStageKeysList" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyStageKeysList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyStageKeysList.Initializer"></a>
 
@@ -1015,6 +1019,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccApigatewayApiKeyStageKeysOutputReference <a name="DataAwsccApigatewayApiKeyStageKeysOutputReference" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyStageKeysOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyStageKeysOutputReference.Initializer"></a>
 
@@ -1305,6 +1311,8 @@ public DataAwsccApigatewayApiKeyStageKeys InternalValue { get; }
 
 ### DataAwsccApigatewayApiKeyTagsList <a name="DataAwsccApigatewayApiKeyTagsList" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyTagsList.Initializer"></a>
 
 ```csharp
@@ -1453,6 +1461,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccApigatewayApiKeyTagsOutputReference <a name="DataAwsccApigatewayApiKeyTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayApiKey.DataAwsccApigatewayApiKeyTagsOutputReference.Initializer"></a>
 

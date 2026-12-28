@@ -4,7 +4,9 @@
 
 ### ElasticacheSnapshot <a name="ElasticacheSnapshot" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot awscc_elasticache_snapshot}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot | awscc_elasticache_snapshot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshot.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the ElasticacheSnapshot to imp
 
 The id of the existing ElasticacheSnapshot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1256,7 +1258,7 @@ SnapshotName *string
 
 The name of a snapshot. Must be unique within the customer account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#snapshot_name ElasticacheSnapshot#snapshot_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#snapshot_name | ElasticacheSnapshot#snapshot_name}
 
 ---
 
@@ -1270,7 +1272,7 @@ CacheClusterId *string
 
 The identifier of an existing cluster to create a snapshot from. The snapshot is created from this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#cache_cluster_id ElasticacheSnapshot#cache_cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#cache_cluster_id | ElasticacheSnapshot#cache_cluster_id}
 
 ---
 
@@ -1284,7 +1286,7 @@ KmsKeyId *string
 
 The ID of the KMS key used to encrypt the snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#kms_key_id ElasticacheSnapshot#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#kms_key_id | ElasticacheSnapshot#kms_key_id}
 
 ---
 
@@ -1300,7 +1302,7 @@ The identifier of an existing replication group to create a snapshot from.
 
 The snapshot is created from this replication group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#replication_group_id ElasticacheSnapshot#replication_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#replication_group_id | ElasticacheSnapshot#replication_group_id}
 
 ---
 
@@ -1314,7 +1316,7 @@ Tags interface{}
 
 A list of tags to be added to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#tags ElasticacheSnapshot#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#tags | ElasticacheSnapshot#tags}
 
 ---
 
@@ -1363,7 +1365,7 @@ Key *string
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#key ElasticacheSnapshot#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#key | ElasticacheSnapshot#key}
 
 ---
 
@@ -1377,13 +1379,15 @@ Value *string
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#value ElasticacheSnapshot#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_snapshot#value | ElasticacheSnapshot#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ElasticacheSnapshotNodeSnapshotsList <a name="ElasticacheSnapshotNodeSnapshotsList" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotNodeSnapshotsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotNodeSnapshotsList.Initializer"></a>
 
@@ -1533,6 +1537,8 @@ func Fqn() *string
 
 
 ### ElasticacheSnapshotNodeSnapshotsOutputReference <a name="ElasticacheSnapshotNodeSnapshotsOutputReference" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotNodeSnapshotsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotNodeSnapshotsOutputReference.Initializer"></a>
 
@@ -1867,6 +1873,8 @@ func InternalValue() ElasticacheSnapshotNodeSnapshots
 
 ### ElasticacheSnapshotTagsList <a name="ElasticacheSnapshotTagsList" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotTagsList.Initializer"></a>
 
 ```go
@@ -2026,6 +2034,8 @@ func InternalValue() interface{}
 
 
 ### ElasticacheSnapshotTagsOutputReference <a name="ElasticacheSnapshotTagsOutputReference" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSnapshot.ElasticacheSnapshotTagsOutputReference.Initializer"></a>
 

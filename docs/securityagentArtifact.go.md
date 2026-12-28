@@ -4,7 +4,9 @@
 
 ### SecurityagentArtifact <a name="SecurityagentArtifact" id="@cdktn/provider-awscc.securityagentArtifact.SecurityagentArtifact"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact awscc_securityagent_artifact}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact | awscc_securityagent_artifact}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentArtifact.SecurityagentArtifact.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the SecurityagentArtifact to i
 
 The id of the existing SecurityagentArtifact that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -978,7 +980,7 @@ AgentSpaceId *string
 
 The unique identifier of the agent space to add the artifact to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#agent_space_id SecurityagentArtifact#agent_space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#agent_space_id | SecurityagentArtifact#agent_space_id}
 
 ---
 
@@ -992,7 +994,7 @@ ArtifactType *string
 
 The file type of the artifact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#artifact_type SecurityagentArtifact#artifact_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#artifact_type | SecurityagentArtifact#artifact_type}
 
 ---
 
@@ -1006,7 +1008,7 @@ FileName *string
 
 The file name of the artifact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#file_name SecurityagentArtifact#file_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#file_name | SecurityagentArtifact#file_name}
 
 ---
 
@@ -1020,7 +1022,7 @@ ArtifactContent *string
 
 The binary content of the artifact to upload, encoded as a Base64 string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#artifact_content SecurityagentArtifact#artifact_content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_artifact#artifact_content | SecurityagentArtifact#artifact_content}
 
 ---
 

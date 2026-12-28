@@ -4,7 +4,9 @@
 
 ### DataAwsccGameliftLocation <a name="DataAwsccGameliftLocation" id="@cdktn/provider-awscc.dataAwsccGameliftLocation.DataAwsccGameliftLocation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location awscc_gamelift_location}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location | awscc_gamelift_location}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftLocation.DataAwsccGameliftLocation.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location#id DataAwsccGameliftLocation#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location#id | DataAwsccGameliftLocation#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccGameliftLocation 
 
 The id of the existing DataAwsccGameliftLocation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -829,7 +831,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location#id DataAwsccGameliftLocation#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/gamelift_location#id | DataAwsccGameliftLocation#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -851,6 +853,8 @@ DataAwsccGameliftLocationTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccGameliftLocationTagsList <a name="DataAwsccGameliftLocationTagsList" id="@cdktn/provider-awscc.dataAwsccGameliftLocation.DataAwsccGameliftLocationTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftLocation.DataAwsccGameliftLocationTagsList.Initializer"></a>
 
@@ -1000,6 +1004,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccGameliftLocationTagsOutputReference <a name="DataAwsccGameliftLocationTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccGameliftLocation.DataAwsccGameliftLocationTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGameliftLocation.DataAwsccGameliftLocationTagsOutputReference.Initializer"></a>
 

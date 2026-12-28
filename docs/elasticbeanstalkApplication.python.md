@@ -4,7 +4,9 @@
 
 ### ElasticbeanstalkApplication <a name="ElasticbeanstalkApplication" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application awscc_elasticbeanstalk_application}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application | awscc_elasticbeanstalk_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplication.Initializer"></a>
 
@@ -112,7 +114,7 @@ A name for the Elastic Beanstalk application.
 
 If you don't specify a name, AWS CloudFormation generates a unique physical ID and uses that ID for the application name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#application_name ElasticbeanstalkApplication#application_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#application_name | ElasticbeanstalkApplication#application_name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Your description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#description ElasticbeanstalkApplication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#description | ElasticbeanstalkApplication#description}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies an application resource lifecycle configuration to prevent your application from accumulating too many versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#resource_lifecycle_config ElasticbeanstalkApplication#resource_lifecycle_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#resource_lifecycle_config | ElasticbeanstalkApplication#resource_lifecycle_config}
 
 ---
 
@@ -575,7 +577,7 @@ The ARN of an IAM service role that Elastic Beanstalk has permission to assume.
 
 The ServiceRole property is required the first time that you provide a ResourceLifecycleConfig for the application. After you provide it once, Elastic Beanstalk persists the Service Role with the application, and you don't need to specify it again. You can, however, specify it in subsequent updates to change the Service Role to another value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#service_role ElasticbeanstalkApplication#service_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#service_role | ElasticbeanstalkApplication#service_role}
 
 ---
 
@@ -585,7 +587,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Defines lifecycle settings for application versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#version_lifecycle_config ElasticbeanstalkApplication#version_lifecycle_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#version_lifecycle_config | ElasticbeanstalkApplication#version_lifecycle_config}
 
 ---
 
@@ -721,7 +723,7 @@ The construct id used in the generated config for the ElasticbeanstalkApplicatio
 
 The id of the existing ElasticbeanstalkApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1113,7 +1115,7 @@ A name for the Elastic Beanstalk application.
 
 If you don't specify a name, AWS CloudFormation generates a unique physical ID and uses that ID for the application name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#application_name ElasticbeanstalkApplication#application_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#application_name | ElasticbeanstalkApplication#application_name}
 
 ---
 
@@ -1127,7 +1129,7 @@ description: str
 
 Your description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#description ElasticbeanstalkApplication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#description | ElasticbeanstalkApplication#description}
 
 ---
 
@@ -1141,7 +1143,7 @@ resource_lifecycle_config: ElasticbeanstalkApplicationResourceLifecycleConfig
 
 Specifies an application resource lifecycle configuration to prevent your application from accumulating too many versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#resource_lifecycle_config ElasticbeanstalkApplication#resource_lifecycle_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#resource_lifecycle_config | ElasticbeanstalkApplication#resource_lifecycle_config}
 
 ---
 
@@ -1179,7 +1181,7 @@ The ARN of an IAM service role that Elastic Beanstalk has permission to assume.
 
 The ServiceRole property is required the first time that you provide a ResourceLifecycleConfig for the application. After you provide it once, Elastic Beanstalk persists the Service Role with the application, and you don't need to specify it again. You can, however, specify it in subsequent updates to change the Service Role to another value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#service_role ElasticbeanstalkApplication#service_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#service_role | ElasticbeanstalkApplication#service_role}
 
 ---
 
@@ -1193,7 +1195,7 @@ version_lifecycle_config: ElasticbeanstalkApplicationResourceLifecycleConfigVers
 
 Defines lifecycle settings for application versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#version_lifecycle_config ElasticbeanstalkApplication#version_lifecycle_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#version_lifecycle_config | ElasticbeanstalkApplication#version_lifecycle_config}
 
 ---
 
@@ -1229,7 +1231,7 @@ max_age_rule: ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycle
 
 Specify a max age rule to restrict the length of time that application versions are retained for an application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_rule ElasticbeanstalkApplication#max_age_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_rule | ElasticbeanstalkApplication#max_age_rule}
 
 ---
 
@@ -1243,7 +1245,7 @@ max_count_rule: ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecyc
 
 Specify a max count rule to restrict the number of application versions that are retained for an application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count_rule ElasticbeanstalkApplication#max_count_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count_rule | ElasticbeanstalkApplication#max_count_rule}
 
 ---
 
@@ -1281,7 +1283,7 @@ delete_source_from_s3: bool | IResolvable
 
 Set to true to delete a version's source bundle from Amazon S3 when Elastic Beanstalk deletes the application version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 ElasticbeanstalkApplication#delete_source_from_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 | ElasticbeanstalkApplication#delete_source_from_s3}
 
 ---
 
@@ -1295,7 +1297,7 @@ enabled: bool | IResolvable
 
 Specify true to apply the rule, or false to disable it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled ElasticbeanstalkApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled | ElasticbeanstalkApplication#enabled}
 
 ---
 
@@ -1309,7 +1311,7 @@ max_age_in_days: typing.Union[int, float]
 
 Specify the number of days to retain an application versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_in_days ElasticbeanstalkApplication#max_age_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_in_days | ElasticbeanstalkApplication#max_age_in_days}
 
 ---
 
@@ -1347,7 +1349,7 @@ delete_source_from_s3: bool | IResolvable
 
 Set to true to delete a version's source bundle from Amazon S3 when Elastic Beanstalk deletes the application version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 ElasticbeanstalkApplication#delete_source_from_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 | ElasticbeanstalkApplication#delete_source_from_s3}
 
 ---
 
@@ -1361,7 +1363,7 @@ enabled: bool | IResolvable
 
 Specify true to apply the rule, or false to disable it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled ElasticbeanstalkApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled | ElasticbeanstalkApplication#enabled}
 
 ---
 
@@ -1375,13 +1377,15 @@ max_count: typing.Union[int, float]
 
 Specify the maximum number of application versions to retain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count ElasticbeanstalkApplication#max_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count | ElasticbeanstalkApplication#max_count}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ElasticbeanstalkApplicationResourceLifecycleConfigOutputReference <a name="ElasticbeanstalkApplicationResourceLifecycleConfigOutputReference" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigOutputReference.Initializer"></a>
 
@@ -1627,7 +1631,7 @@ def put_version_lifecycle_config(
 
 Specify a max age rule to restrict the length of time that application versions are retained for an application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_rule ElasticbeanstalkApplication#max_age_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_rule | ElasticbeanstalkApplication#max_age_rule}
 
 ---
 
@@ -1637,7 +1641,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specify a max count rule to restrict the number of application versions that are retained for an application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count_rule ElasticbeanstalkApplication#max_count_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count_rule | ElasticbeanstalkApplication#max_count_rule}
 
 ---
 
@@ -1744,6 +1748,8 @@ internal_value: IResolvable | ElasticbeanstalkApplicationResourceLifecycleConfig
 
 
 ### ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRuleOutputReference <a name="ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRuleOutputReference" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxAgeRuleOutputReference.Initializer"></a>
 
@@ -2106,6 +2112,8 @@ internal_value: IResolvable | ElasticbeanstalkApplicationResourceLifecycleConfig
 
 ### ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRuleOutputReference <a name="ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRuleOutputReference" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRuleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigMaxCountRuleOutputReference.Initializer"></a>
 
 ```python
@@ -2467,6 +2475,8 @@ internal_value: IResolvable | ElasticbeanstalkApplicationResourceLifecycleConfig
 
 ### ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigOutputReference <a name="ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigOutputReference" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticbeanstalkApplication.ElasticbeanstalkApplicationResourceLifecycleConfigVersionLifecycleConfigOutputReference.Initializer"></a>
 
 ```python
@@ -2713,7 +2723,7 @@ def put_max_age_rule(
 
 Set to true to delete a version's source bundle from Amazon S3 when Elastic Beanstalk deletes the application version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 ElasticbeanstalkApplication#delete_source_from_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 | ElasticbeanstalkApplication#delete_source_from_s3}
 
 ---
 
@@ -2723,7 +2733,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specify true to apply the rule, or false to disable it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled ElasticbeanstalkApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled | ElasticbeanstalkApplication#enabled}
 
 ---
 
@@ -2733,7 +2743,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specify the number of days to retain an application versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_in_days ElasticbeanstalkApplication#max_age_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_age_in_days | ElasticbeanstalkApplication#max_age_in_days}
 
 ---
 
@@ -2753,7 +2763,7 @@ def put_max_count_rule(
 
 Set to true to delete a version's source bundle from Amazon S3 when Elastic Beanstalk deletes the application version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 ElasticbeanstalkApplication#delete_source_from_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#delete_source_from_s3 | ElasticbeanstalkApplication#delete_source_from_s3}
 
 ---
 
@@ -2763,7 +2773,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specify true to apply the rule, or false to disable it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled ElasticbeanstalkApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#enabled | ElasticbeanstalkApplication#enabled}
 
 ---
 
@@ -2773,7 +2783,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specify the maximum number of application versions to retain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count ElasticbeanstalkApplication#max_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticbeanstalk_application#max_count | ElasticbeanstalkApplication#max_count}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccLambdaWebFunction <a name="DataAwsccLambdaWebFunction" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function awscc_lambda_web_function}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function | awscc_lambda_web_function}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunction.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function#id DataAwsccLambdaWebFunction#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function#id | DataAwsccLambdaWebFunction#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccLambdaWebFunction
 
 The id of the existing DataAwsccLambdaWebFunction that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -917,7 +919,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function#id DataAwsccLambdaWebFunction#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_web_function#id | DataAwsccLambdaWebFunction#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -938,6 +940,8 @@ dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccLambdaWebFunctionTagsList <a name="DataAwsccLambdaWebFunctionTagsList" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTagsList.Initializer"></a>
 
@@ -1097,6 +1101,8 @@ fqn: str
 
 
 ### DataAwsccLambdaWebFunctionTagsOutputReference <a name="DataAwsccLambdaWebFunctionTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaWebFunction.DataAwsccLambdaWebFunctionTagsOutputReference.Initializer"></a>
 

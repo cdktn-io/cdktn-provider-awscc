@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2NetworkInterfaceAttachments <a name="DataAwsccEc2NetworkInterfaceAttachments" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInterfaceAttachments.DataAwsccEc2NetworkInterfaceAttachments"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_interface_attachments awscc_ec2_network_interface_attachments}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_interface_attachments | awscc_ec2_network_interface_attachments}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2NetworkInterfaceAttachments.DataAwsccEc2NetworkInterfaceAttachments.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2NetworkInterfa
 
 The id of the existing DataAwsccEc2NetworkInterfaceAttachments that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_interface_attachments#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_network_interface_attachments#import | import section} in the documentation of this resource for the id to use
 
 ---
 

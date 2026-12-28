@@ -4,7 +4,9 @@
 
 ### DataAwsccBedrockAutomatedReasoningPolicyVersions <a name="DataAwsccBedrockAutomatedReasoningPolicyVersions" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersions.DataAwsccBedrockAutomatedReasoningPolicyVersions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_automated_reasoning_policy_versions awscc_bedrock_automated_reasoning_policy_versions}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_automated_reasoning_policy_versions | awscc_bedrock_automated_reasoning_policy_versions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockAutomatedReasoningPolicyVersions.DataAwsccBedrockAutomatedReasoningPolicyVersions.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccBedrockAutomatedR
 
 The id of the existing DataAwsccBedrockAutomatedReasoningPolicyVersions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_automated_reasoning_policy_versions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_automated_reasoning_policy_versions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

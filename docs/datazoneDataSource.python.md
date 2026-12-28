@@ -4,7 +4,9 @@
 
 ### DatazoneDataSource <a name="DatazoneDataSource" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source awscc_datazone_data_source}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source | awscc_datazone_data_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSource.Initializer"></a>
 
@@ -130,7 +132,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the Amazon DataZone domain where the data source is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#domain_identifier DatazoneDataSource#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#domain_identifier | DatazoneDataSource#domain_identifier}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#name DatazoneDataSource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#name | DatazoneDataSource#name}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier of the Amazon DataZone project in which you want to add the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#project_identifier DatazoneDataSource#project_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#project_identifier | DatazoneDataSource#project_identifier}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type DatazoneDataSource#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type | DatazoneDataSource#type}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The metadata forms that are to be attached to the assets that this data source works with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#asset_forms_input DatazoneDataSource#asset_forms_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#asset_forms_input | DatazoneDataSource#asset_forms_input}
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration of the data source. It can be set to either glueRunConfiguration or redshiftRunConfiguration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#configuration DatazoneDataSource#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#configuration | DatazoneDataSource#configuration}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The unique identifier of a connection used to fetch relevant parameters from connection during Datasource run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#connection_identifier DatazoneDataSource#connection_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#connection_identifier | DatazoneDataSource#connection_identifier}
 
 ---
 
@@ -200,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#description DatazoneDataSource#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#description | DatazoneDataSource#description}
 
 ---
 
@@ -210,7 +212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether the data source is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_setting DatazoneDataSource#enable_setting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_setting | DatazoneDataSource#enable_setting}
 
 ---
 
@@ -220,7 +222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The unique identifier of the Amazon DataZone environment to which the data source publishes assets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#environment_identifier DatazoneDataSource#environment_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#environment_identifier | DatazoneDataSource#environment_identifier}
 
 ---
 
@@ -230,7 +232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether the assets that this data source creates in the inventory are to be also automatically published to the catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#publish_on_import DatazoneDataSource#publish_on_import}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#publish_on_import | DatazoneDataSource#publish_on_import}
 
 ---
 
@@ -240,7 +242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether the business name generation is to be enabled for this data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#recommendation DatazoneDataSource#recommendation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#recommendation | DatazoneDataSource#recommendation}
 
 ---
 
@@ -250,7 +252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The schedule of the data source runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule DatazoneDataSource#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule | DatazoneDataSource#schedule}
 
 ---
 
@@ -713,7 +715,7 @@ def put_configuration(
 
 - *Type:* <a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfiguration">DatazoneDataSourceConfigurationGlueRunConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#glue_run_configuration DatazoneDataSource#glue_run_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#glue_run_configuration | DatazoneDataSource#glue_run_configuration}.
 
 ---
 
@@ -723,7 +725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The configuration details of the Amazon Redshift data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_run_configuration DatazoneDataSource#redshift_run_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_run_configuration | DatazoneDataSource#redshift_run_configuration}
 
 ---
 
@@ -733,7 +735,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The configuration details of the Amazon SageMaker data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#sage_maker_run_configuration DatazoneDataSource#sage_maker_run_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#sage_maker_run_configuration | DatazoneDataSource#sage_maker_run_configuration}
 
 ---
 
@@ -751,7 +753,7 @@ def put_recommendation(
 
 Specifies whether automatic business name generation is to be enabled or not as part of the recommendation configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_business_name_generation DatazoneDataSource#enable_business_name_generation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_business_name_generation | DatazoneDataSource#enable_business_name_generation}
 
 ---
 
@@ -770,7 +772,7 @@ def put_schedule(
 
 The schedule of the data source runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule DatazoneDataSource#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule | DatazoneDataSource#schedule}
 
 ---
 
@@ -780,7 +782,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The timezone of the data source run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#timezone DatazoneDataSource#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#timezone | DatazoneDataSource#timezone}
 
 ---
 
@@ -952,7 +954,7 @@ The construct id used in the generated config for the DatazoneDataSource to impo
 
 The id of the existing DatazoneDataSource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1601,7 +1603,7 @@ content: str
 
 The content of the metadata form.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#content DatazoneDataSource#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#content | DatazoneDataSource#content}
 
 ---
 
@@ -1615,7 +1617,7 @@ form_name: str
 
 The name of the metadata form.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#form_name DatazoneDataSource#form_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#form_name | DatazoneDataSource#form_name}
 
 ---
 
@@ -1629,7 +1631,7 @@ type_identifier: str
 
 The ID of the metadata form type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type_identifier DatazoneDataSource#type_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type_identifier | DatazoneDataSource#type_identifier}
 
 ---
 
@@ -1643,7 +1645,7 @@ type_revision: str
 
 The revision of the metadata form type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type_revision DatazoneDataSource#type_revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type_revision | DatazoneDataSource#type_revision}
 
 ---
 
@@ -1785,7 +1787,7 @@ domain_identifier: str
 
 The ID of the Amazon DataZone domain where the data source is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#domain_identifier DatazoneDataSource#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#domain_identifier | DatazoneDataSource#domain_identifier}
 
 ---
 
@@ -1799,7 +1801,7 @@ name: str
 
 The name of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#name DatazoneDataSource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#name | DatazoneDataSource#name}
 
 ---
 
@@ -1813,7 +1815,7 @@ project_identifier: str
 
 The identifier of the Amazon DataZone project in which you want to add the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#project_identifier DatazoneDataSource#project_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#project_identifier | DatazoneDataSource#project_identifier}
 
 ---
 
@@ -1827,7 +1829,7 @@ type: str
 
 The type of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type DatazoneDataSource#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type | DatazoneDataSource#type}
 
 ---
 
@@ -1841,7 +1843,7 @@ asset_forms_input: IResolvable | typing.List[DatazoneDataSourceAssetFormsInput]
 
 The metadata forms that are to be attached to the assets that this data source works with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#asset_forms_input DatazoneDataSource#asset_forms_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#asset_forms_input | DatazoneDataSource#asset_forms_input}
 
 ---
 
@@ -1855,7 +1857,7 @@ configuration: DatazoneDataSourceConfiguration
 
 Configuration of the data source. It can be set to either glueRunConfiguration or redshiftRunConfiguration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#configuration DatazoneDataSource#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#configuration | DatazoneDataSource#configuration}
 
 ---
 
@@ -1869,7 +1871,7 @@ connection_identifier: str
 
 The unique identifier of a connection used to fetch relevant parameters from connection during Datasource run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#connection_identifier DatazoneDataSource#connection_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#connection_identifier | DatazoneDataSource#connection_identifier}
 
 ---
 
@@ -1883,7 +1885,7 @@ description: str
 
 The description of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#description DatazoneDataSource#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#description | DatazoneDataSource#description}
 
 ---
 
@@ -1897,7 +1899,7 @@ enable_setting: str
 
 Specifies whether the data source is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_setting DatazoneDataSource#enable_setting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_setting | DatazoneDataSource#enable_setting}
 
 ---
 
@@ -1911,7 +1913,7 @@ environment_identifier: str
 
 The unique identifier of the Amazon DataZone environment to which the data source publishes assets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#environment_identifier DatazoneDataSource#environment_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#environment_identifier | DatazoneDataSource#environment_identifier}
 
 ---
 
@@ -1925,7 +1927,7 @@ publish_on_import: bool | IResolvable
 
 Specifies whether the assets that this data source creates in the inventory are to be also automatically published to the catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#publish_on_import DatazoneDataSource#publish_on_import}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#publish_on_import | DatazoneDataSource#publish_on_import}
 
 ---
 
@@ -1939,7 +1941,7 @@ recommendation: DatazoneDataSourceRecommendation
 
 Specifies whether the business name generation is to be enabled for this data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#recommendation DatazoneDataSource#recommendation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#recommendation | DatazoneDataSource#recommendation}
 
 ---
 
@@ -1953,7 +1955,7 @@ schedule: DatazoneDataSourceSchedule
 
 The schedule of the data source runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule DatazoneDataSource#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule | DatazoneDataSource#schedule}
 
 ---
 
@@ -1975,7 +1977,7 @@ datazoneDataSource.DatazoneDataSourceConfiguration(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfiguration.property.glueRunConfiguration">glue_run_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfiguration">DatazoneDataSourceConfigurationGlueRunConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#glue_run_configuration DatazoneDataSource#glue_run_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfiguration.property.glueRunConfiguration">glue_run_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfiguration">DatazoneDataSourceConfigurationGlueRunConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#glue_run_configuration \| DatazoneDataSource#glue_run_configuration}. |
 | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfiguration.property.redshiftRunConfiguration">redshift_run_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfiguration">DatazoneDataSourceConfigurationRedshiftRunConfiguration</a></code> | The configuration details of the Amazon Redshift data source. |
 | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfiguration.property.sageMakerRunConfiguration">sage_maker_run_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationSageMakerRunConfiguration">DatazoneDataSourceConfigurationSageMakerRunConfiguration</a></code> | The configuration details of the Amazon SageMaker data source. |
 
@@ -1989,7 +1991,7 @@ glue_run_configuration: DatazoneDataSourceConfigurationGlueRunConfiguration
 
 - *Type:* <a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfiguration">DatazoneDataSourceConfigurationGlueRunConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#glue_run_configuration DatazoneDataSource#glue_run_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#glue_run_configuration | DatazoneDataSource#glue_run_configuration}.
 
 ---
 
@@ -2003,7 +2005,7 @@ redshift_run_configuration: DatazoneDataSourceConfigurationRedshiftRunConfigurat
 
 The configuration details of the Amazon Redshift data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_run_configuration DatazoneDataSource#redshift_run_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_run_configuration | DatazoneDataSource#redshift_run_configuration}
 
 ---
 
@@ -2017,7 +2019,7 @@ sage_maker_run_configuration: DatazoneDataSourceConfigurationSageMakerRunConfigu
 
 The configuration details of the Amazon SageMaker data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#sage_maker_run_configuration DatazoneDataSource#sage_maker_run_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#sage_maker_run_configuration | DatazoneDataSource#sage_maker_run_configuration}
 
 ---
 
@@ -2057,7 +2059,7 @@ auto_import_data_quality_result: bool | IResolvable
 
 Specifies whether to automatically import data quality metrics as part of the data source run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#auto_import_data_quality_result DatazoneDataSource#auto_import_data_quality_result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#auto_import_data_quality_result | DatazoneDataSource#auto_import_data_quality_result}
 
 ---
 
@@ -2071,7 +2073,7 @@ catalog_name: str
 
 The catalog name in the AWS Glue run configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#catalog_name DatazoneDataSource#catalog_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#catalog_name | DatazoneDataSource#catalog_name}
 
 ---
 
@@ -2085,7 +2087,7 @@ data_access_role: str
 
 The data access role included in the configuration details of the AWS Glue data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role DatazoneDataSource#data_access_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role | DatazoneDataSource#data_access_role}
 
 ---
 
@@ -2099,7 +2101,7 @@ relational_filter_configurations: IResolvable | typing.List[DatazoneDataSourceCo
 
 The relational filter configurations included in the configuration details of the AWS Glue data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations DatazoneDataSource#relational_filter_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations | DatazoneDataSource#relational_filter_configurations}
 
 ---
 
@@ -2137,7 +2139,7 @@ database_name: str
 
 The database name specified in the relational filter configuration for the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#database_name DatazoneDataSource#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#database_name | DatazoneDataSource#database_name}
 
 ---
 
@@ -2151,7 +2153,7 @@ filter_expressions: IResolvable | typing.List[DatazoneDataSourceConfigurationGlu
 
 The filter expressions specified in the relational filter configuration for the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#filter_expressions DatazoneDataSource#filter_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#filter_expressions | DatazoneDataSource#filter_expressions}
 
 ---
 
@@ -2165,7 +2167,7 @@ schema_name: str
 
 The schema name specified in the relational filter configuration for the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schema_name DatazoneDataSource#schema_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schema_name | DatazoneDataSource#schema_name}
 
 ---
 
@@ -2186,7 +2188,7 @@ datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelational
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressions.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression DatazoneDataSource#expression}. |
+| <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressions.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression \| DatazoneDataSource#expression}. |
 | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressions.property.type">type</a></code> | <code>str</code> | The search filter expression type. |
 
 ---
@@ -2199,7 +2201,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression DatazoneDataSource#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression | DatazoneDataSource#expression}.
 
 ---
 
@@ -2213,7 +2215,7 @@ type: str
 
 The search filter expression type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type DatazoneDataSource#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type | DatazoneDataSource#type}
 
 ---
 
@@ -2253,7 +2255,7 @@ data_access_role: str
 
 The data access role included in the configuration details of the Amazon Redshift data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role DatazoneDataSource#data_access_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role | DatazoneDataSource#data_access_role}
 
 ---
 
@@ -2267,7 +2269,7 @@ redshift_credential_configuration: DatazoneDataSourceConfigurationRedshiftRunCon
 
 The details of the credentials required to access an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_credential_configuration DatazoneDataSource#redshift_credential_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_credential_configuration | DatazoneDataSource#redshift_credential_configuration}
 
 ---
 
@@ -2281,7 +2283,7 @@ redshift_storage: DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshif
 
 The details of the Amazon Redshift storage as part of the configuration of an Amazon Redshift data source run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_storage DatazoneDataSource#redshift_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_storage | DatazoneDataSource#redshift_storage}
 
 ---
 
@@ -2295,7 +2297,7 @@ relational_filter_configurations: IResolvable | typing.List[DatazoneDataSourceCo
 
 The relational filter configurations included in the configuration details of the Amazon Redshift data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations DatazoneDataSource#relational_filter_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations | DatazoneDataSource#relational_filter_configurations}
 
 ---
 
@@ -2329,7 +2331,7 @@ secret_manager_arn: str
 
 The ARN of a secret manager for an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#secret_manager_arn DatazoneDataSource#secret_manager_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#secret_manager_arn | DatazoneDataSource#secret_manager_arn}
 
 ---
 
@@ -2365,7 +2367,7 @@ redshift_cluster_source: DatazoneDataSourceConfigurationRedshiftRunConfiguration
 
 The name of an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_cluster_source DatazoneDataSource#redshift_cluster_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_cluster_source | DatazoneDataSource#redshift_cluster_source}
 
 ---
 
@@ -2379,7 +2381,7 @@ redshift_serverless_source: DatazoneDataSourceConfigurationRedshiftRunConfigurat
 
 The details of the Amazon Redshift Serverless workgroup storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_serverless_source DatazoneDataSource#redshift_serverless_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_serverless_source | DatazoneDataSource#redshift_serverless_source}
 
 ---
 
@@ -2413,7 +2415,7 @@ cluster_name: str
 
 The name of an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#cluster_name DatazoneDataSource#cluster_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#cluster_name | DatazoneDataSource#cluster_name}
 
 ---
 
@@ -2447,7 +2449,7 @@ workgroup_name: str
 
 The name of the Amazon Redshift Serverless workgroup.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#workgroup_name DatazoneDataSource#workgroup_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#workgroup_name | DatazoneDataSource#workgroup_name}
 
 ---
 
@@ -2485,7 +2487,7 @@ database_name: str
 
 The database name specified in the relational filter configuration for the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#database_name DatazoneDataSource#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#database_name | DatazoneDataSource#database_name}
 
 ---
 
@@ -2499,7 +2501,7 @@ filter_expressions: IResolvable | typing.List[DatazoneDataSourceConfigurationRed
 
 The filter expressions specified in the relational filter configuration for the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#filter_expressions DatazoneDataSource#filter_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#filter_expressions | DatazoneDataSource#filter_expressions}
 
 ---
 
@@ -2513,7 +2515,7 @@ schema_name: str
 
 The schema name specified in the relational filter configuration for the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schema_name DatazoneDataSource#schema_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schema_name | DatazoneDataSource#schema_name}
 
 ---
 
@@ -2534,7 +2536,7 @@ datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRelati
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression DatazoneDataSource#expression}. |
+| <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression \| DatazoneDataSource#expression}. |
 | <code><a href="#@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions.property.type">type</a></code> | <code>str</code> | The search filter expression type. |
 
 ---
@@ -2547,7 +2549,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression DatazoneDataSource#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#expression | DatazoneDataSource#expression}.
 
 ---
 
@@ -2561,7 +2563,7 @@ type: str
 
 The search filter expression type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type DatazoneDataSource#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#type | DatazoneDataSource#type}
 
 ---
 
@@ -2595,7 +2597,7 @@ tracking_assets: IResolvable | typing.Mapping[typing.List[str]]
 
 The tracking assets of the Amazon SageMaker run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#tracking_assets DatazoneDataSource#tracking_assets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#tracking_assets | DatazoneDataSource#tracking_assets}
 
 ---
 
@@ -2629,7 +2631,7 @@ enable_business_name_generation: bool | IResolvable
 
 Specifies whether automatic business name generation is to be enabled or not as part of the recommendation configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_business_name_generation DatazoneDataSource#enable_business_name_generation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#enable_business_name_generation | DatazoneDataSource#enable_business_name_generation}
 
 ---
 
@@ -2665,7 +2667,7 @@ schedule: str
 
 The schedule of the data source runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule DatazoneDataSource#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#schedule | DatazoneDataSource#schedule}
 
 ---
 
@@ -2679,13 +2681,15 @@ timezone: str
 
 The timezone of the data source run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#timezone DatazoneDataSource#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#timezone | DatazoneDataSource#timezone}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatazoneDataSourceAssetFormsInputList <a name="DatazoneDataSourceAssetFormsInputList" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceAssetFormsInputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceAssetFormsInputList.Initializer"></a>
 
@@ -2856,6 +2860,8 @@ internal_value: IResolvable | typing.List[DatazoneDataSourceAssetFormsInput]
 
 
 ### DatazoneDataSourceAssetFormsInputOutputReference <a name="DatazoneDataSourceAssetFormsInputOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceAssetFormsInputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceAssetFormsInputOutputReference.Initializer"></a>
 
@@ -3267,6 +3273,8 @@ internal_value: IResolvable | DatazoneDataSourceAssetFormsInput
 
 ### DatazoneDataSourceConfigurationGlueRunConfigurationOutputReference <a name="DatazoneDataSourceConfigurationGlueRunConfigurationOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -3672,6 +3680,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationGlueRunConfiguratio
 
 ### DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsList <a name="DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsList" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsList.Initializer"></a>
 
 ```python
@@ -3841,6 +3851,8 @@ internal_value: IResolvable | typing.List[DatazoneDataSourceConfigurationGlueRun
 
 
 ### DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsOutputReference <a name="DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsOutputReference.Initializer"></a>
 
@@ -4194,6 +4206,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationGlueRunConfiguratio
 
 ### DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsList <a name="DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsList" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsList.Initializer"></a>
 
 ```python
@@ -4363,6 +4377,8 @@ internal_value: IResolvable | typing.List[DatazoneDataSourceConfigurationGlueRun
 
 
 ### DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsOutputReference <a name="DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsOutputReference.Initializer"></a>
 
@@ -4760,6 +4776,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationGlueRunConfiguratio
 
 ### DatazoneDataSourceConfigurationOutputReference <a name="DatazoneDataSourceConfigurationOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -5009,7 +5027,7 @@ def put_glue_run_configuration(
 
 Specifies whether to automatically import data quality metrics as part of the data source run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#auto_import_data_quality_result DatazoneDataSource#auto_import_data_quality_result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#auto_import_data_quality_result | DatazoneDataSource#auto_import_data_quality_result}
 
 ---
 
@@ -5019,7 +5037,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The catalog name in the AWS Glue run configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#catalog_name DatazoneDataSource#catalog_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#catalog_name | DatazoneDataSource#catalog_name}
 
 ---
 
@@ -5029,7 +5047,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The data access role included in the configuration details of the AWS Glue data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role DatazoneDataSource#data_access_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role | DatazoneDataSource#data_access_role}
 
 ---
 
@@ -5039,7 +5057,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The relational filter configurations included in the configuration details of the AWS Glue data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations DatazoneDataSource#relational_filter_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations | DatazoneDataSource#relational_filter_configurations}
 
 ---
 
@@ -5060,7 +5078,7 @@ def put_redshift_run_configuration(
 
 The data access role included in the configuration details of the Amazon Redshift data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role DatazoneDataSource#data_access_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#data_access_role | DatazoneDataSource#data_access_role}
 
 ---
 
@@ -5070,7 +5088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The details of the credentials required to access an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_credential_configuration DatazoneDataSource#redshift_credential_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_credential_configuration | DatazoneDataSource#redshift_credential_configuration}
 
 ---
 
@@ -5080,7 +5098,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The details of the Amazon Redshift storage as part of the configuration of an Amazon Redshift data source run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_storage DatazoneDataSource#redshift_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_storage | DatazoneDataSource#redshift_storage}
 
 ---
 
@@ -5090,7 +5108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The relational filter configurations included in the configuration details of the Amazon Redshift data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations DatazoneDataSource#relational_filter_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#relational_filter_configurations | DatazoneDataSource#relational_filter_configurations}
 
 ---
 
@@ -5108,7 +5126,7 @@ def put_sage_maker_run_configuration(
 
 The tracking assets of the Amazon SageMaker run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#tracking_assets DatazoneDataSource#tracking_assets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#tracking_assets | DatazoneDataSource#tracking_assets}
 
 ---
 
@@ -5243,6 +5261,8 @@ internal_value: IResolvable | DatazoneDataSourceConfiguration
 
 
 ### DatazoneDataSourceConfigurationRedshiftRunConfigurationOutputReference <a name="DatazoneDataSourceConfigurationRedshiftRunConfigurationOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationOutputReference.Initializer"></a>
 
@@ -5491,7 +5511,7 @@ def put_redshift_credential_configuration(
 
 The ARN of a secret manager for an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#secret_manager_arn DatazoneDataSource#secret_manager_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#secret_manager_arn | DatazoneDataSource#secret_manager_arn}
 
 ---
 
@@ -5510,7 +5530,7 @@ def put_redshift_storage(
 
 The name of an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_cluster_source DatazoneDataSource#redshift_cluster_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_cluster_source | DatazoneDataSource#redshift_cluster_source}
 
 ---
 
@@ -5520,7 +5540,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The details of the Amazon Redshift Serverless workgroup storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_serverless_source DatazoneDataSource#redshift_serverless_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#redshift_serverless_source | DatazoneDataSource#redshift_serverless_source}
 
 ---
 
@@ -5697,6 +5717,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationRedshiftRunConfigur
 
 
 ### DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftCredentialConfigurationOutputReference <a name="DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftCredentialConfigurationOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftCredentialConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftCredentialConfigurationOutputReference.Initializer"></a>
 
@@ -6001,6 +6023,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationRedshiftRunConfigur
 
 ### DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageOutputReference <a name="DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageOutputReference.Initializer"></a>
 
 ```python
@@ -6245,7 +6269,7 @@ def put_redshift_cluster_source(
 
 The name of an Amazon Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#cluster_name DatazoneDataSource#cluster_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#cluster_name | DatazoneDataSource#cluster_name}
 
 ---
 
@@ -6263,7 +6287,7 @@ def put_redshift_serverless_source(
 
 The name of the Amazon Redshift Serverless workgroup.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#workgroup_name DatazoneDataSource#workgroup_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_data_source#workgroup_name | DatazoneDataSource#workgroup_name}
 
 ---
 
@@ -6370,6 +6394,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationRedshiftRunConfigur
 
 
 ### DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftClusterSourceOutputReference <a name="DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftClusterSourceOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftClusterSourceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftClusterSourceOutputReference.Initializer"></a>
 
@@ -6674,6 +6700,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationRedshiftRunConfigur
 
 ### DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftServerlessSourceOutputReference <a name="DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftServerlessSourceOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftServerlessSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageRedshiftServerlessSourceOutputReference.Initializer"></a>
 
 ```python
@@ -6976,6 +7004,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationRedshiftRunConfigur
 
 
 ### DatazoneDataSourceConfigurationSageMakerRunConfigurationOutputReference <a name="DatazoneDataSourceConfigurationSageMakerRunConfigurationOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationSageMakerRunConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceConfigurationSageMakerRunConfigurationOutputReference.Initializer"></a>
 
@@ -7280,6 +7310,8 @@ internal_value: IResolvable | DatazoneDataSourceConfigurationSageMakerRunConfigu
 
 ### DatazoneDataSourceRecommendationOutputReference <a name="DatazoneDataSourceRecommendationOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceRecommendationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceRecommendationOutputReference.Initializer"></a>
 
 ```python
@@ -7582,6 +7614,8 @@ internal_value: IResolvable | DatazoneDataSourceRecommendation
 
 
 ### DatazoneDataSourceScheduleOutputReference <a name="DatazoneDataSourceScheduleOutputReference" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceScheduleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDataSource.DatazoneDataSourceScheduleOutputReference.Initializer"></a>
 

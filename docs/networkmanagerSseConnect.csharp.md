@@ -4,7 +4,9 @@
 
 ### NetworkmanagerSseConnect <a name="NetworkmanagerSseConnect" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnect"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect awscc_networkmanager_sse_connect}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect | awscc_networkmanager_sse_connect}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnect.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the NetworkmanagerSseConnect t
 
 The id of the existing NetworkmanagerSseConnect that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -987,10 +989,10 @@ new NetworkmanagerSseConnectConfig {
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.sseRegions">SseRegions</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegions">NetworkmanagerSseConnectSseRegions</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_regions NetworkmanagerSseConnect#sse_regions}. |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.sseVendor">SseVendor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_vendor NetworkmanagerSseConnect#sse_vendor}. |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#description NetworkmanagerSseConnect#description}. |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.sseLicenseModel">SseLicenseModel</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_license_model NetworkmanagerSseConnect#sse_license_model}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.sseRegions">SseRegions</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegions">NetworkmanagerSseConnectSseRegions</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_regions \| NetworkmanagerSseConnect#sse_regions}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.sseVendor">SseVendor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_vendor \| NetworkmanagerSseConnect#sse_vendor}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#description \| NetworkmanagerSseConnect#description}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.sseLicenseModel">SseLicenseModel</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_license_model \| NetworkmanagerSseConnect#sse_license_model}. |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTags">NetworkmanagerSseConnectTags</a>[]</code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -1073,7 +1075,7 @@ public IResolvable|NetworkmanagerSseConnectSseRegions[] SseRegions { get; set; }
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegions">NetworkmanagerSseConnectSseRegions</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_regions NetworkmanagerSseConnect#sse_regions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_regions | NetworkmanagerSseConnect#sse_regions}.
 
 ---
 
@@ -1085,7 +1087,7 @@ public string SseVendor { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_vendor NetworkmanagerSseConnect#sse_vendor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_vendor | NetworkmanagerSseConnect#sse_vendor}.
 
 ---
 
@@ -1097,7 +1099,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#description NetworkmanagerSseConnect#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#description | NetworkmanagerSseConnect#description}.
 
 ---
 
@@ -1109,7 +1111,7 @@ public string SseLicenseModel { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_license_model NetworkmanagerSseConnect#sse_license_model}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#sse_license_model | NetworkmanagerSseConnect#sse_license_model}.
 
 ---
 
@@ -1123,7 +1125,7 @@ public IResolvable|NetworkmanagerSseConnectTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#tags NetworkmanagerSseConnect#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#tags | NetworkmanagerSseConnect#tags}
 
 ---
 
@@ -1143,7 +1145,7 @@ new NetworkmanagerSseConnectSseRegions {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegions.property.regionName">RegionName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#region_name NetworkmanagerSseConnect#region_name}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegions.property.regionName">RegionName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#region_name \| NetworkmanagerSseConnect#region_name}. |
 
 ---
 
@@ -1155,7 +1157,7 @@ public string RegionName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#region_name NetworkmanagerSseConnect#region_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#region_name | NetworkmanagerSseConnect#region_name}.
 
 ---
 
@@ -1191,7 +1193,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#key NetworkmanagerSseConnect#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#key | NetworkmanagerSseConnect#key}
 
 ---
 
@@ -1205,13 +1207,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#value NetworkmanagerSseConnect#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_sse_connect#value | NetworkmanagerSseConnect#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkmanagerSseConnectSseRegionsList <a name="NetworkmanagerSseConnectSseRegionsList" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegionsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegionsList.Initializer"></a>
 
@@ -1372,6 +1376,8 @@ public IResolvable|NetworkmanagerSseConnectSseRegions[] InternalValue { get; }
 
 
 ### NetworkmanagerSseConnectSseRegionsOutputReference <a name="NetworkmanagerSseConnectSseRegionsOutputReference" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectSseRegionsOutputReference.Initializer"></a>
 
@@ -1662,6 +1668,8 @@ public IResolvable|NetworkmanagerSseConnectSseRegions InternalValue { get; }
 
 ### NetworkmanagerSseConnectTagsList <a name="NetworkmanagerSseConnectTagsList" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTagsList.Initializer"></a>
 
 ```csharp
@@ -1821,6 +1829,8 @@ public IResolvable|NetworkmanagerSseConnectTags[] InternalValue { get; }
 
 
 ### NetworkmanagerSseConnectTagsOutputReference <a name="NetworkmanagerSseConnectTagsOutputReference" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerSseConnect.NetworkmanagerSseConnectTagsOutputReference.Initializer"></a>
 

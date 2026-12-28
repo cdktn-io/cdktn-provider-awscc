@@ -4,7 +4,9 @@
 
 ### PersonalizeRecommender <a name="PersonalizeRecommender" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommender"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender awscc_personalize_recommender}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender | awscc_personalize_recommender}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommender.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the PersonalizeRecommender to 
 
 The id of the existing PersonalizeRecommender that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1046,7 +1048,7 @@ public string DatasetGroupArn { get; set; }
 
 The ARN of the Domain dataset group that the recommender is created for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#dataset_group_arn PersonalizeRecommender#dataset_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#dataset_group_arn | PersonalizeRecommender#dataset_group_arn}
 
 ---
 
@@ -1060,7 +1062,7 @@ public string Name { get; set; }
 
 The name of the recommender.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#name PersonalizeRecommender#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#name | PersonalizeRecommender#name}
 
 ---
 
@@ -1074,7 +1076,7 @@ public string RecipeArn { get; set; }
 
 The ARN of the recipe (Domain dataset group use case) that the recommender uses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#recipe_arn PersonalizeRecommender#recipe_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#recipe_arn | PersonalizeRecommender#recipe_arn}
 
 ---
 
@@ -1088,7 +1090,7 @@ public PersonalizeRecommenderRecommenderConfig RecommenderConfig { get; set; }
 
 The configuration details of the recommender.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#recommender_config PersonalizeRecommender#recommender_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#recommender_config | PersonalizeRecommender#recommender_config}
 
 ---
 
@@ -1102,7 +1104,7 @@ public IResolvable|PersonalizeRecommenderTags[] Tags { get; set; }
 
 Tags to associate with the recommender.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#tags PersonalizeRecommender#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#tags | PersonalizeRecommender#tags}
 
 ---
 
@@ -1142,7 +1144,7 @@ public bool|IResolvable EnableMetadataWithRecommendations { get; set; }
 
 Whether metadata with recommendations is enabled for the recommender.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#enable_metadata_with_recommendations PersonalizeRecommender#enable_metadata_with_recommendations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#enable_metadata_with_recommendations | PersonalizeRecommender#enable_metadata_with_recommendations}
 
 ---
 
@@ -1156,7 +1158,7 @@ public System.Collections.Generic.IDictionary<string, string> ItemExplorationCon
 
 Specifies the exploration configuration hyperparameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#item_exploration_config PersonalizeRecommender#item_exploration_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#item_exploration_config | PersonalizeRecommender#item_exploration_config}
 
 ---
 
@@ -1170,7 +1172,7 @@ public double MinRecommendationRequestsPerSecond { get; set; }
 
 Specifies the requested minimum provisioned recommendation requests per second.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#min_recommendation_requests_per_second PersonalizeRecommender#min_recommendation_requests_per_second}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#min_recommendation_requests_per_second | PersonalizeRecommender#min_recommendation_requests_per_second}
 
 ---
 
@@ -1184,7 +1186,7 @@ public PersonalizeRecommenderRecommenderConfigTrainingDataConfig TrainingDataCon
 
 The training data configuration to use when creating a domain recommender.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#training_data_config PersonalizeRecommender#training_data_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#training_data_config | PersonalizeRecommender#training_data_config}
 
 ---
 
@@ -1220,7 +1222,7 @@ Specifies the columns to exclude from training.
 
 Each key is a dataset type, and each value is a list of columns.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#excluded_dataset_columns PersonalizeRecommender#excluded_dataset_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#excluded_dataset_columns | PersonalizeRecommender#excluded_dataset_columns}
 
 ---
 
@@ -1256,7 +1258,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#key PersonalizeRecommender#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#key | PersonalizeRecommender#key}
 
 ---
 
@@ -1270,13 +1272,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#value PersonalizeRecommender#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_recommender#value | PersonalizeRecommender#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PersonalizeRecommenderRecommenderConfigOutputReference <a name="PersonalizeRecommenderRecommenderConfigOutputReference" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfigOutputReference.Initializer"></a>
 
@@ -1656,6 +1660,8 @@ public IResolvable|PersonalizeRecommenderRecommenderConfig InternalValue { get; 
 
 ### PersonalizeRecommenderRecommenderConfigTrainingDataConfigOutputReference <a name="PersonalizeRecommenderRecommenderConfigTrainingDataConfigOutputReference" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfigTrainingDataConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderRecommenderConfigTrainingDataConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -1934,6 +1940,8 @@ public IResolvable|PersonalizeRecommenderRecommenderConfigTrainingDataConfig Int
 
 ### PersonalizeRecommenderTagsList <a name="PersonalizeRecommenderTagsList" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderTagsList.Initializer"></a>
 
 ```csharp
@@ -2093,6 +2101,8 @@ public IResolvable|PersonalizeRecommenderTags[] InternalValue { get; }
 
 
 ### PersonalizeRecommenderTagsOutputReference <a name="PersonalizeRecommenderTagsOutputReference" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeRecommender.PersonalizeRecommenderTagsOutputReference.Initializer"></a>
 

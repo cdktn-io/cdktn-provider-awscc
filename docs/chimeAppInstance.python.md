@@ -4,7 +4,9 @@
 
 ### ChimeAppInstance <a name="ChimeAppInstance" id="@cdktn/provider-awscc.chimeAppInstance.ChimeAppInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance awscc_chime_app_instance}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance | awscc_chime_app_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstance.ChimeAppInstance.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the AppInstance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#name ChimeAppInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#name | ChimeAppInstance#name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The metadata of the AppInstance. Limited to a 1KB string in UTF-8.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#metadata ChimeAppInstance#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#metadata | ChimeAppInstance#metadata}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags assigned to the AppInstance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#tags ChimeAppInstance#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#tags | ChimeAppInstance#tags}
 
 ---
 
@@ -695,7 +697,7 @@ The construct id used in the generated config for the ChimeAppInstance to import
 
 The id of the existing ChimeAppInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1118,7 +1120,7 @@ name: str
 
 The name of the AppInstance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#name ChimeAppInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#name | ChimeAppInstance#name}
 
 ---
 
@@ -1132,7 +1134,7 @@ metadata: str
 
 The metadata of the AppInstance. Limited to a 1KB string in UTF-8.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#metadata ChimeAppInstance#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#metadata | ChimeAppInstance#metadata}
 
 ---
 
@@ -1146,7 +1148,7 @@ tags: IResolvable | typing.List[ChimeAppInstanceTags]
 
 Tags assigned to the AppInstance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#tags ChimeAppInstance#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#tags | ChimeAppInstance#tags}
 
 ---
 
@@ -1182,7 +1184,7 @@ key: str
 
 The key in a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#key ChimeAppInstance#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#key | ChimeAppInstance#key}
 
 ---
 
@@ -1196,13 +1198,15 @@ value: str
 
 The value in a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#value ChimeAppInstance#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_app_instance#value | ChimeAppInstance#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChimeAppInstanceTagsList <a name="ChimeAppInstanceTagsList" id="@cdktn/provider-awscc.chimeAppInstance.ChimeAppInstanceTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstance.ChimeAppInstanceTagsList.Initializer"></a>
 
@@ -1373,6 +1377,8 @@ internal_value: IResolvable | typing.List[ChimeAppInstanceTags]
 
 
 ### ChimeAppInstanceTagsOutputReference <a name="ChimeAppInstanceTagsOutputReference" id="@cdktn/provider-awscc.chimeAppInstance.ChimeAppInstanceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeAppInstance.ChimeAppInstanceTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccElasticacheUser <a name="DataAwsccElasticacheUser" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUser"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user awscc_elasticache_user}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user | awscc_elasticache_user}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUser.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user#id DataAwsccElasticacheUser#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user#id | DataAwsccElasticacheUser#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccElasticacheUser t
 
 The id of the existing DataAwsccElasticacheUser that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +963,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user#id DataAwsccElasticacheUser#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_user#id | DataAwsccElasticacheUser#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -982,6 +984,8 @@ dataAwsccElasticacheUser.DataAwsccElasticacheUserTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccElasticacheUserAuthenticationModeOutputReference <a name="DataAwsccElasticacheUserAuthenticationModeOutputReference" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUserAuthenticationModeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUserAuthenticationModeOutputReference.Initializer"></a>
 
@@ -1279,6 +1283,8 @@ internal_value: DataAwsccElasticacheUserAuthenticationMode
 
 ### DataAwsccElasticacheUserTagsList <a name="DataAwsccElasticacheUserTagsList" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUserTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUserTagsList.Initializer"></a>
 
 ```python
@@ -1437,6 +1443,8 @@ fqn: str
 
 
 ### DataAwsccElasticacheUserTagsOutputReference <a name="DataAwsccElasticacheUserTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUserTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheUser.DataAwsccElasticacheUserTagsOutputReference.Initializer"></a>
 

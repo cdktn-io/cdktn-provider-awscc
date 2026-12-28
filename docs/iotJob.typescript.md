@@ -4,7 +4,9 @@
 
 ### IotJob <a name="IotJob" id="@cdktn/provider-awscc.iotJob.IotJob"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job awscc_iot_job}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job | awscc_iot_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJob.Initializer"></a>
 
@@ -713,7 +715,7 @@ The construct id used in the generated config for the IotJob to import.
 
 The id of the existing IotJob that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1321,7 +1323,7 @@ public readonly criteriaList: IResolvable | IotJobAbortConfigCriteriaListStruct[
 
 The list of criteria that determine when and how to abort the job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#criteria_list IotJob#criteria_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#criteria_list | IotJob#criteria_list}
 
 ---
 
@@ -1356,7 +1358,7 @@ public readonly action: string;
 
 The type of job action to take to initiate the job abort.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#action IotJob#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#action | IotJob#action}
 
 ---
 
@@ -1370,7 +1372,7 @@ public readonly failureType: string;
 
 The type of job execution failures that can initiate a job abort.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#failure_type IotJob#failure_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#failure_type | IotJob#failure_type}
 
 ---
 
@@ -1384,7 +1386,7 @@ public readonly minNumberOfExecutedThings: number;
 
 The minimum number of things which must receive job execution notifications before the job can be aborted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#min_number_of_executed_things IotJob#min_number_of_executed_things}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#min_number_of_executed_things | IotJob#min_number_of_executed_things}
 
 ---
 
@@ -1398,7 +1400,7 @@ public readonly thresholdPercentage: number;
 
 The minimum percentage of job execution failures that must occur to initiate the job abort.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#threshold_percentage IotJob#threshold_percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#threshold_percentage | IotJob#threshold_percentage}
 
 ---
 
@@ -1524,7 +1526,7 @@ A job identifier which must be unique for your AWS account.
 
 We recommend using a UUID. Alpha-numeric characters, '-' and '_' are valid for use here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_id IotJob#job_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_id | IotJob#job_id}
 
 ---
 
@@ -1538,7 +1540,7 @@ public readonly targets: string[];
 
 A list of things and thing groups to which the job should be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#targets IotJob#targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#targets | IotJob#targets}
 
 ---
 
@@ -1552,7 +1554,7 @@ public readonly abortConfig: IotJobAbortConfig;
 
 The criteria that determine when and how a job abort takes place.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#abort_config IotJob#abort_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#abort_config | IotJob#abort_config}
 
 ---
 
@@ -1566,7 +1568,7 @@ public readonly description: string;
 
 A short text description of the job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#description IotJob#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#description | IotJob#description}
 
 ---
 
@@ -1580,7 +1582,7 @@ public readonly destinationPackageVersions: string[];
 
 The package version Amazon Resource Names (ARNs) that are installed on the device when the job successfully completes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#destination_package_versions IotJob#destination_package_versions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#destination_package_versions | IotJob#destination_package_versions}
 
 ---
 
@@ -1594,7 +1596,7 @@ public readonly document: string;
 
 The job document. Required if you don't specify a value for documentSource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#document IotJob#document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#document | IotJob#document}
 
 ---
 
@@ -1608,7 +1610,7 @@ public readonly documentParameters: {[ key: string ]: string};
 
 Parameters of an Amazon Web Services managed template that you can specify to create the job document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#document_parameters IotJob#document_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#document_parameters | IotJob#document_parameters}
 
 ---
 
@@ -1624,7 +1626,7 @@ An S3 link, or S3 object URL, to the job document.
 
 The link is an Amazon S3 object URL and is required if you don't specify a value for document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#document_source IotJob#document_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#document_source | IotJob#document_source}
 
 ---
 
@@ -1638,7 +1640,7 @@ public readonly jobExecutionsRetryConfig: IotJobJobExecutionsRetryConfig;
 
 The configuration that determines how many retries are allowed for each failure type for a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_executions_retry_config IotJob#job_executions_retry_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_executions_retry_config | IotJob#job_executions_retry_config}
 
 ---
 
@@ -1652,7 +1654,7 @@ public readonly jobExecutionsRolloutConfig: IotJobJobExecutionsRolloutConfig;
 
 Allows you to create a staged rollout of a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_executions_rollout_config IotJob#job_executions_rollout_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_executions_rollout_config | IotJob#job_executions_rollout_config}
 
 ---
 
@@ -1666,7 +1668,7 @@ public readonly jobTemplateArn: string;
 
 The ARN of the job template used to create the job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_template_arn IotJob#job_template_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#job_template_arn | IotJob#job_template_arn}
 
 ---
 
@@ -1680,7 +1682,7 @@ public readonly presignedUrlConfig: IotJobPresignedUrlConfig;
 
 Configuration for pre-signed S3 URLs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#presigned_url_config IotJob#presigned_url_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#presigned_url_config | IotJob#presigned_url_config}
 
 ---
 
@@ -1694,7 +1696,7 @@ public readonly schedulingConfig: IotJobSchedulingConfig;
 
 Specifies the date and time that a job will begin the rollout of the job document to all devices in the target group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#scheduling_config IotJob#scheduling_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#scheduling_config | IotJob#scheduling_config}
 
 ---
 
@@ -1708,7 +1710,7 @@ public readonly tags: IResolvable | IotJobTags[];
 
 Metadata which can be used to manage the job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#tags IotJob#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#tags | IotJob#tags}
 
 ---
 
@@ -1722,7 +1724,7 @@ public readonly targetSelection: string;
 
 Specifies whether the job will continue to run (CONTINUOUS), or will be complete after all those things specified as targets have completed the job (SNAPSHOT).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#target_selection IotJob#target_selection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#target_selection | IotJob#target_selection}
 
 ---
 
@@ -1736,7 +1738,7 @@ public readonly timeoutConfig: IotJobTimeoutConfig;
 
 Specifies the amount of time each device has to finish its execution of the job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#timeout_config IotJob#timeout_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#timeout_config | IotJob#timeout_config}
 
 ---
 
@@ -1768,7 +1770,7 @@ public readonly criteriaList: IResolvable | IotJobJobExecutionsRetryConfigCriter
 
 The list of criteria that determines how many retries are allowed for each failure type for a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#criteria_list IotJob#criteria_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#criteria_list | IotJob#criteria_list}
 
 ---
 
@@ -1801,7 +1803,7 @@ public readonly failureType: string;
 
 The type of job execution failures that can initiate a job retry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#failure_type IotJob#failure_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#failure_type | IotJob#failure_type}
 
 ---
 
@@ -1815,7 +1817,7 @@ public readonly numberOfRetries: number;
 
 The number of retries allowed for a failure type for the job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#number_of_retries IotJob#number_of_retries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#number_of_retries | IotJob#number_of_retries}
 
 ---
 
@@ -1848,7 +1850,7 @@ public readonly exponentialRate: IotJobJobExecutionsRolloutConfigExponentialRate
 
 Allows you to create an exponential rate of rollout for a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#exponential_rate IotJob#exponential_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#exponential_rate | IotJob#exponential_rate}
 
 ---
 
@@ -1864,7 +1866,7 @@ The maximum number of things that will be notified of a pending job, per minute.
 
 This parameter allows you to create a staged rollout.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#maximum_per_minute IotJob#maximum_per_minute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#maximum_per_minute | IotJob#maximum_per_minute}
 
 ---
 
@@ -1898,7 +1900,7 @@ public readonly baseRatePerMinute: number;
 
 The minimum number of things that will be notified of a pending job, per minute at the start of job rollout.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#base_rate_per_minute IotJob#base_rate_per_minute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#base_rate_per_minute | IotJob#base_rate_per_minute}
 
 ---
 
@@ -1912,7 +1914,7 @@ public readonly incrementFactor: number;
 
 The exponential factor to increase the rate of rollout for a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#increment_factor IotJob#increment_factor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#increment_factor | IotJob#increment_factor}
 
 ---
 
@@ -1926,7 +1928,7 @@ public readonly rateIncreaseCriteria: IotJobJobExecutionsRolloutConfigExponentia
 
 Allows you to define a criteria to initiate the increase in rate of rollout for a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#rate_increase_criteria IotJob#rate_increase_criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#rate_increase_criteria | IotJob#rate_increase_criteria}
 
 ---
 
@@ -1959,7 +1961,7 @@ public readonly numberOfNotifiedThings: number;
 
 The threshold for number of notified things that will initiate the increase in rate of rollout.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#number_of_notified_things IotJob#number_of_notified_things}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#number_of_notified_things | IotJob#number_of_notified_things}
 
 ---
 
@@ -1973,7 +1975,7 @@ public readonly numberOfSucceededThings: number;
 
 The threshold for number of succeeded things that will initiate the increase in rate of rollout.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#number_of_succeeded_things IotJob#number_of_succeeded_things}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#number_of_succeeded_things | IotJob#number_of_succeeded_things}
 
 ---
 
@@ -2008,7 +2010,7 @@ How long (in seconds) pre-signed URLs are valid.
 
 Valid values are 60 - 3600, the default value is 3600 seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#expires_in_sec IotJob#expires_in_sec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#expires_in_sec | IotJob#expires_in_sec}
 
 ---
 
@@ -2022,7 +2024,7 @@ public readonly roleArn: string;
 
 The ARN of an IAM role that grants permission to download files from the S3 bucket where the job data/updates are stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#role_arn IotJob#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#role_arn | IotJob#role_arn}
 
 ---
 
@@ -2057,7 +2059,7 @@ public readonly endBehavior: string;
 
 Specifies the end behavior for all job executions after a job reaches the selected endTime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#end_behavior IotJob#end_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#end_behavior | IotJob#end_behavior}
 
 ---
 
@@ -2071,7 +2073,7 @@ public readonly endTime: string;
 
 The time a job will stop rollout of the job document to all devices in the target group for a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#end_time IotJob#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#end_time | IotJob#end_time}
 
 ---
 
@@ -2085,7 +2087,7 @@ public readonly maintenanceWindows: IResolvable | IotJobSchedulingConfigMaintena
 
 An optional configuration within the SchedulingConfig to setup a recurring maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#maintenance_windows IotJob#maintenance_windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#maintenance_windows | IotJob#maintenance_windows}
 
 ---
 
@@ -2099,7 +2101,7 @@ public readonly startTime: string;
 
 The time a job will begin rollout of the job document to all devices in the target group for a job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#start_time IotJob#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#start_time | IotJob#start_time}
 
 ---
 
@@ -2132,7 +2134,7 @@ public readonly durationInMinutes: number;
 
 Displays the duration of the next maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#duration_in_minutes IotJob#duration_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#duration_in_minutes | IotJob#duration_in_minutes}
 
 ---
 
@@ -2146,7 +2148,7 @@ public readonly startTime: string;
 
 Displays the start time of the next maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#start_time IotJob#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#start_time | IotJob#start_time}
 
 ---
 
@@ -2179,7 +2181,7 @@ public readonly key: string;
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#key IotJob#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#key | IotJob#key}
 
 ---
 
@@ -2193,7 +2195,7 @@ public readonly value: string;
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#value IotJob#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#value | IotJob#value}
 
 ---
 
@@ -2227,13 +2229,15 @@ Specifies the amount of time, in minutes, this device has to finish execution of
 
 The timeout interval can be anywhere between 1 minute and 7 days (1 to 10080 minutes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#in_progress_timeout_in_minutes IotJob#in_progress_timeout_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_job#in_progress_timeout_in_minutes | IotJob#in_progress_timeout_in_minutes}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotJobAbortConfigCriteriaListStructList <a name="IotJobAbortConfigCriteriaListStructList" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigCriteriaListStructList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigCriteriaListStructList.Initializer"></a>
 
@@ -2394,6 +2398,8 @@ public readonly internalValue: IResolvable | IotJobAbortConfigCriteriaListStruct
 
 
 ### IotJobAbortConfigCriteriaListStructOutputReference <a name="IotJobAbortConfigCriteriaListStructOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigCriteriaListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigCriteriaListStructOutputReference.Initializer"></a>
 
@@ -2778,6 +2784,8 @@ public readonly internalValue: IResolvable | IotJobAbortConfigCriteriaListStruct
 
 ### IotJobAbortConfigOutputReference <a name="IotJobAbortConfigOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobAbortConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -3069,6 +3077,8 @@ public readonly internalValue: IResolvable | IotJobAbortConfig;
 
 ### IotJobJobExecutionsRetryConfigCriteriaListStructList <a name="IotJobJobExecutionsRetryConfigCriteriaListStructList" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigCriteriaListStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigCriteriaListStructList.Initializer"></a>
 
 ```typescript
@@ -3228,6 +3238,8 @@ public readonly internalValue: IResolvable | IotJobJobExecutionsRetryConfigCrite
 
 
 ### IotJobJobExecutionsRetryConfigCriteriaListStructOutputReference <a name="IotJobJobExecutionsRetryConfigCriteriaListStructOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigCriteriaListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigCriteriaListStructOutputReference.Initializer"></a>
 
@@ -3554,6 +3566,8 @@ public readonly internalValue: IResolvable | IotJobJobExecutionsRetryConfigCrite
 
 ### IotJobJobExecutionsRetryConfigOutputReference <a name="IotJobJobExecutionsRetryConfigOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRetryConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -3844,6 +3858,8 @@ public readonly internalValue: IResolvable | IotJobJobExecutionsRetryConfig;
 
 
 ### IotJobJobExecutionsRolloutConfigExponentialRateOutputReference <a name="IotJobJobExecutionsRolloutConfigExponentialRateOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateOutputReference.Initializer"></a>
 
@@ -4194,6 +4210,8 @@ public readonly internalValue: IResolvable | IotJobJobExecutionsRolloutConfigExp
 
 ### IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference <a name="IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigExponentialRateRateIncreaseCriteriaOutputReference.Initializer"></a>
 
 ```typescript
@@ -4500,6 +4518,8 @@ public readonly internalValue: IResolvable | IotJobJobExecutionsRolloutConfigExp
 
 
 ### IotJobJobExecutionsRolloutConfigOutputReference <a name="IotJobJobExecutionsRolloutConfigOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobJobExecutionsRolloutConfigOutputReference.Initializer"></a>
 
@@ -4821,6 +4841,8 @@ public readonly internalValue: IResolvable | IotJobJobExecutionsRolloutConfig;
 
 ### IotJobPresignedUrlConfigOutputReference <a name="IotJobPresignedUrlConfigOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobPresignedUrlConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobPresignedUrlConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -5128,6 +5150,8 @@ public readonly internalValue: IResolvable | IotJobPresignedUrlConfig;
 
 ### IotJobSchedulingConfigMaintenanceWindowsList <a name="IotJobSchedulingConfigMaintenanceWindowsList" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigMaintenanceWindowsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigMaintenanceWindowsList.Initializer"></a>
 
 ```typescript
@@ -5287,6 +5311,8 @@ public readonly internalValue: IResolvable | IotJobSchedulingConfigMaintenanceWi
 
 
 ### IotJobSchedulingConfigMaintenanceWindowsOutputReference <a name="IotJobSchedulingConfigMaintenanceWindowsOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigMaintenanceWindowsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigMaintenanceWindowsOutputReference.Initializer"></a>
 
@@ -5612,6 +5638,8 @@ public readonly internalValue: IResolvable | IotJobSchedulingConfigMaintenanceWi
 
 
 ### IotJobSchedulingConfigOutputReference <a name="IotJobSchedulingConfigOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobSchedulingConfigOutputReference.Initializer"></a>
 
@@ -5991,6 +6019,8 @@ public readonly internalValue: IResolvable | IotJobSchedulingConfig;
 
 ### IotJobTagsList <a name="IotJobTagsList" id="@cdktn/provider-awscc.iotJob.IotJobTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobTagsList.Initializer"></a>
 
 ```typescript
@@ -6150,6 +6180,8 @@ public readonly internalValue: IResolvable | IotJobTags[];
 
 
 ### IotJobTagsOutputReference <a name="IotJobTagsOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobTagsOutputReference.Initializer"></a>
 
@@ -6475,6 +6507,8 @@ public readonly internalValue: IResolvable | IotJobTags;
 
 
 ### IotJobTimeoutConfigOutputReference <a name="IotJobTimeoutConfigOutputReference" id="@cdktn/provider-awscc.iotJob.IotJobTimeoutConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotJob.IotJobTimeoutConfigOutputReference.Initializer"></a>
 

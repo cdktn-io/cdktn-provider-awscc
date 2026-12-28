@@ -4,7 +4,9 @@
 
 ### DataAwsccConnectEmailAddress <a name="DataAwsccConnectEmailAddress" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddress"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_email_address awscc_connect_email_address}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_email_address | awscc_connect_email_address}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddress.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccConnectEmailAddre
 
 The id of the existing DataAwsccConnectEmailAddress that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_email_address#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_email_address#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -821,7 +823,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_email_address#id DataAwsccConnectEmailAddress#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_email_address#id | DataAwsccConnectEmailAddress#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -844,6 +846,8 @@ new DataAwsccConnectEmailAddressTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccConnectEmailAddressAliasConfigurationsList <a name="DataAwsccConnectEmailAddressAliasConfigurationsList" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressAliasConfigurationsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressAliasConfigurationsList.Initializer"></a>
 
@@ -993,6 +997,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccConnectEmailAddressAliasConfigurationsOutputReference <a name="DataAwsccConnectEmailAddressAliasConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressAliasConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressAliasConfigurationsOutputReference.Initializer"></a>
 
@@ -1272,6 +1278,8 @@ public DataAwsccConnectEmailAddressAliasConfigurations InternalValue { get; }
 
 ### DataAwsccConnectEmailAddressTagsList <a name="DataAwsccConnectEmailAddressTagsList" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressTagsList.Initializer"></a>
 
 ```csharp
@@ -1420,6 +1428,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccConnectEmailAddressTagsOutputReference <a name="DataAwsccConnectEmailAddressTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectEmailAddress.DataAwsccConnectEmailAddressTagsOutputReference.Initializer"></a>
 

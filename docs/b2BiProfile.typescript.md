@@ -4,7 +4,9 @@
 
 ### B2BiProfile <a name="B2BiProfile" id="@cdktn/provider-awscc.b2BiProfile.B2BiProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile awscc_b2bi_profile}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile | awscc_b2bi_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiProfile.B2BiProfile.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the B2BiProfile to import.
 
 The id of the existing B2BiProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -965,12 +967,12 @@ const b2BiProfileConfig: b2BiProfile.B2BiProfileConfig = { ... }
 | <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.businessName">businessName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#business_name B2BiProfile#business_name}. |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.logging">logging</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#logging B2BiProfile#logging}. |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#name B2BiProfile#name}. |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.phone">phone</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#phone B2BiProfile#phone}. |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#email B2BiProfile#email}. |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileTags">B2BiProfileTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#tags B2BiProfile#tags}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.businessName">businessName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#business_name \| B2BiProfile#business_name}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.logging">logging</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#logging \| B2BiProfile#logging}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#name \| B2BiProfile#name}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.phone">phone</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#phone \| B2BiProfile#phone}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.email">email</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#email \| B2BiProfile#email}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileTags">B2BiProfileTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#tags \| B2BiProfile#tags}. |
 
 ---
 
@@ -1052,7 +1054,7 @@ public readonly businessName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#business_name B2BiProfile#business_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#business_name | B2BiProfile#business_name}.
 
 ---
 
@@ -1064,7 +1066,7 @@ public readonly logging: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#logging B2BiProfile#logging}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#logging | B2BiProfile#logging}.
 
 ---
 
@@ -1076,7 +1078,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#name B2BiProfile#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#name | B2BiProfile#name}.
 
 ---
 
@@ -1088,7 +1090,7 @@ public readonly phone: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#phone B2BiProfile#phone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#phone | B2BiProfile#phone}.
 
 ---
 
@@ -1100,7 +1102,7 @@ public readonly email: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#email B2BiProfile#email}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#email | B2BiProfile#email}.
 
 ---
 
@@ -1112,7 +1114,7 @@ public readonly tags: IResolvable | B2BiProfileTags[];
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileTags">B2BiProfileTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#tags B2BiProfile#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#tags | B2BiProfile#tags}.
 
 ---
 
@@ -1130,8 +1132,8 @@ const b2BiProfileTags: b2BiProfile.B2BiProfileTags = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#key B2BiProfile#key}. |
-| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#value B2BiProfile#value}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#key \| B2BiProfile#key}. |
+| <code><a href="#@cdktn/provider-awscc.b2BiProfile.B2BiProfileTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#value \| B2BiProfile#value}. |
 
 ---
 
@@ -1143,7 +1145,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#key B2BiProfile#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#key | B2BiProfile#key}.
 
 ---
 
@@ -1155,13 +1157,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#value B2BiProfile#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/b2bi_profile#value | B2BiProfile#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### B2BiProfileTagsList <a name="B2BiProfileTagsList" id="@cdktn/provider-awscc.b2BiProfile.B2BiProfileTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiProfile.B2BiProfileTagsList.Initializer"></a>
 
@@ -1322,6 +1326,8 @@ public readonly internalValue: IResolvable | B2BiProfileTags[];
 
 
 ### B2BiProfileTagsOutputReference <a name="B2BiProfileTagsOutputReference" id="@cdktn/provider-awscc.b2BiProfile.B2BiProfileTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.b2BiProfile.B2BiProfileTagsOutputReference.Initializer"></a>
 

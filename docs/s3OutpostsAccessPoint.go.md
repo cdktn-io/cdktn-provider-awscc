@@ -4,7 +4,9 @@
 
 ### S3OutpostsAccessPoint <a name="S3OutpostsAccessPoint" id="@cdktn/provider-awscc.s3OutpostsAccessPoint.S3OutpostsAccessPoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point awscc_s3outposts_access_point}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point | awscc_s3outposts_access_point}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsAccessPoint.S3OutpostsAccessPoint.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the S3OutpostsAccessPoint to i
 
 The id of the existing S3OutpostsAccessPoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -969,7 +971,7 @@ Bucket *string
 
 The Amazon Resource Name (ARN) of the bucket you want to associate this AccessPoint with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#bucket S3OutpostsAccessPoint#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#bucket | S3OutpostsAccessPoint#bucket}
 
 ---
 
@@ -983,7 +985,7 @@ Name *string
 
 A name for the AccessPoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#name S3OutpostsAccessPoint#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#name | S3OutpostsAccessPoint#name}
 
 ---
 
@@ -997,7 +999,7 @@ VpcConfiguration S3OutpostsAccessPointVpcConfiguration
 
 Virtual Private Cloud (VPC) from which requests can be made to the AccessPoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#vpc_configuration S3OutpostsAccessPoint#vpc_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#vpc_configuration | S3OutpostsAccessPoint#vpc_configuration}
 
 ---
 
@@ -1011,7 +1013,7 @@ Policy *string
 
 The access point policy associated with this access point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#policy S3OutpostsAccessPoint#policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#policy | S3OutpostsAccessPoint#policy}
 
 ---
 
@@ -1045,13 +1047,15 @@ VpcId *string
 
 Virtual Private Cloud (VPC) Id from which AccessPoint will allow requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#vpc_id S3OutpostsAccessPoint#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3outposts_access_point#vpc_id | S3OutpostsAccessPoint#vpc_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### S3OutpostsAccessPointVpcConfigurationOutputReference <a name="S3OutpostsAccessPointVpcConfigurationOutputReference" id="@cdktn/provider-awscc.s3OutpostsAccessPoint.S3OutpostsAccessPointVpcConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3OutpostsAccessPoint.S3OutpostsAccessPointVpcConfigurationOutputReference.Initializer"></a>
 

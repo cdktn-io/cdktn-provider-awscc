@@ -4,7 +4,9 @@
 
 ### DataAwsccPipesPipe <a name="DataAwsccPipesPipe" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipe"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe awscc_pipes_pipe}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe | awscc_pipes_pipe}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipe.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id DataAwsccPipesPipe#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id | DataAwsccPipesPipe#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccPipesPipe to impo
 
 The id of the existing DataAwsccPipesPipe that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1038,7 +1040,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id DataAwsccPipesPipe#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pipes_pipe#id | DataAwsccPipesPipe#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1709,6 +1711,8 @@ dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleM
 
 ### DataAwsccPipesPipeEnrichmentParametersOutputReference <a name="DataAwsccPipesPipeEnrichmentParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeEnrichmentParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeEnrichmentParametersOutputReference.Initializer"></a>
 
 ```python
@@ -2005,6 +2009,8 @@ internal_value: DataAwsccPipesPipeEnrichmentParameters
 
 ### DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference.Initializer"></a>
 
 ```python
@@ -2290,6 +2296,8 @@ internal_value: DataAwsccPipesPipeLogConfigurationCloudwatchLogsLogDestination
 
 ### DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationFirehoseLogDestinationOutputReference.Initializer"></a>
 
 ```python
@@ -2574,6 +2582,8 @@ internal_value: DataAwsccPipesPipeLogConfigurationFirehoseLogDestination
 
 
 ### DataAwsccPipesPipeLogConfigurationOutputReference <a name="DataAwsccPipesPipeLogConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationOutputReference.Initializer"></a>
 
@@ -2904,6 +2914,8 @@ internal_value: DataAwsccPipesPipeLogConfiguration
 
 ### DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference <a name="DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeLogConfigurationS3LogDestinationOutputReference.Initializer"></a>
 
 ```python
@@ -3222,6 +3234,8 @@ internal_value: DataAwsccPipesPipeLogConfigurationS3LogDestination
 
 ### DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference.Initializer"></a>
 
 ```python
@@ -3506,6 +3520,8 @@ internal_value: DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersCreden
 
 
 ### DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersActiveMqBrokerParametersOutputReference.Initializer"></a>
 
@@ -3824,6 +3840,8 @@ internal_value: DataAwsccPipesPipeSourceParametersActiveMqBrokerParameters
 
 
 ### DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersDynamoDbStreamParametersOutputReference.Initializer"></a>
 
@@ -4187,6 +4205,8 @@ internal_value: DataAwsccPipesPipeSourceParametersDynamoDbStreamParameters
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersList.Initializer"></a>
 
 ```python
@@ -4345,6 +4365,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaFiltersOutputReference.Initializer"></a>
 
@@ -4651,6 +4673,8 @@ internal_value: DataAwsccPipesPipeSourceParametersFilterCriteriaFilters
 
 ### DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference <a name="DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersFilterCriteriaOutputReference.Initializer"></a>
 
 ```python
@@ -4936,6 +4960,8 @@ internal_value: DataAwsccPipesPipeSourceParametersFilterCriteria
 
 ### DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference <a name="DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference.Initializer"></a>
 
 ```python
@@ -5220,6 +5246,8 @@ internal_value: DataAwsccPipesPipeSourceParametersKinesisStreamParametersDeadLet
 
 
 ### DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
@@ -5594,6 +5622,8 @@ internal_value: DataAwsccPipesPipeSourceParametersKinesisStreamParameters
 
 ### DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```python
@@ -5889,6 +5919,8 @@ internal_value: DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParameter
 
 
 ### DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference.Initializer"></a>
 
@@ -6229,6 +6261,8 @@ internal_value: DataAwsccPipesPipeSourceParametersManagedStreamingKafkaParameter
 
 
 ### DataAwsccPipesPipeSourceParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersOutputReference.Initializer"></a>
 
@@ -6592,6 +6626,8 @@ internal_value: DataAwsccPipesPipeSourceParameters
 
 ### DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersRabbitMqBrokerParametersOutputReference.Initializer"></a>
 
 ```python
@@ -6921,6 +6957,8 @@ internal_value: DataAwsccPipesPipeSourceParametersRabbitMqBrokerParameters
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```python
@@ -7238,6 +7276,8 @@ internal_value: DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersCred
 
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersOutputReference.Initializer"></a>
 
@@ -7612,6 +7652,8 @@ internal_value: DataAwsccPipesPipeSourceParametersSelfManagedKafkaParameters
 
 ### DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference <a name="DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference.Initializer"></a>
 
 ```python
@@ -7907,6 +7949,8 @@ internal_value: DataAwsccPipesPipeSourceParametersSelfManagedKafkaParametersVpc
 
 
 ### DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference <a name="DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeSourceParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -8204,6 +8248,8 @@ internal_value: DataAwsccPipesPipeSourceParametersSqsQueueParameters
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference.Initializer"></a>
 
 ```python
@@ -8489,6 +8535,8 @@ internal_value: DataAwsccPipesPipeTargetParametersBatchJobParametersArrayPropert
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList.Initializer"></a>
 
 ```python
@@ -8647,6 +8695,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference.Initializer"></a>
 
@@ -8963,6 +9013,8 @@ internal_value: DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOve
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference.Initializer"></a>
 
@@ -9282,6 +9334,8 @@ internal_value: DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOve
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList.Initializer"></a>
 
 ```python
@@ -9440,6 +9494,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference.Initializer"></a>
 
@@ -9757,6 +9813,8 @@ internal_value: DataAwsccPipesPipeTargetParametersBatchJobParametersContainerOve
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnList.Initializer"></a>
 
 ```python
@@ -9915,6 +9973,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOnOutputReference.Initializer"></a>
 
@@ -10231,6 +10291,8 @@ internal_value: DataAwsccPipesPipeTargetParametersBatchJobParametersDependsOn
 
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersOutputReference.Initializer"></a>
 
@@ -10583,6 +10645,8 @@ internal_value: DataAwsccPipesPipeTargetParametersBatchJobParameters
 
 ### DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference.Initializer"></a>
 
 ```python
@@ -10867,6 +10931,8 @@ internal_value: DataAwsccPipesPipeTargetParametersBatchJobParametersRetryStrateg
 
 
 ### DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersCloudwatchLogsParametersOutputReference.Initializer"></a>
 
@@ -11164,6 +11230,8 @@ internal_value: DataAwsccPipesPipeTargetParametersCloudwatchLogsParameters
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList.Initializer"></a>
 
 ```python
@@ -11322,6 +11390,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference.Initializer"></a>
 
@@ -11650,6 +11720,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersCapacityProvi
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -11957,6 +12029,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfig
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -12241,6 +12315,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersNetworkConfig
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOutputReference.Initializer"></a>
 
@@ -12681,6 +12757,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParameters
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList.Initializer"></a>
 
 ```python
@@ -12839,6 +12917,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference.Initializer"></a>
 
@@ -13222,6 +13302,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesCont
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference.Initializer"></a>
 
 ```python
@@ -13507,6 +13589,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesEphe
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList.Initializer"></a>
 
 ```python
@@ -13665,6 +13749,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference.Initializer"></a>
 
@@ -13981,6 +14067,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesInfe
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersOverridesOutputReference.Initializer"></a>
 
@@ -14333,6 +14421,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersOverrides
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList.Initializer"></a>
 
 ```python
@@ -14491,6 +14581,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference.Initializer"></a>
 
@@ -14808,6 +14900,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementCons
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyList.Initializer"></a>
 
 ```python
@@ -14966,6 +15060,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference.Initializer"></a>
 
@@ -15283,6 +15379,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersPlacementStra
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsList.Initializer"></a>
 
 ```python
@@ -15441,6 +15539,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference <a name="DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEcsTaskParametersTagsOutputReference.Initializer"></a>
 
@@ -15757,6 +15857,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEcsTaskParametersTags
 
 
 ### DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersEventBridgeEventBusParametersOutputReference.Initializer"></a>
 
@@ -16087,6 +16189,8 @@ internal_value: DataAwsccPipesPipeTargetParametersEventBridgeEventBusParameters
 
 ### DataAwsccPipesPipeTargetParametersHttpParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersHttpParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersHttpParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersHttpParametersOutputReference.Initializer"></a>
 
 ```python
@@ -16394,6 +16498,8 @@ internal_value: DataAwsccPipesPipeTargetParametersHttpParameters
 
 ### DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
 ```python
@@ -16679,6 +16785,8 @@ internal_value: DataAwsccPipesPipeTargetParametersKinesisStreamParameters
 
 ### DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersLambdaFunctionParametersOutputReference.Initializer"></a>
 
 ```python
@@ -16963,6 +17071,8 @@ internal_value: DataAwsccPipesPipeTargetParametersLambdaFunctionParameters
 
 
 ### DataAwsccPipesPipeTargetParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersOutputReference.Initializer"></a>
 
@@ -17381,6 +17491,8 @@ internal_value: DataAwsccPipesPipeTargetParameters
 
 ### DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersRedshiftDataParametersOutputReference.Initializer"></a>
 
 ```python
@@ -17721,6 +17833,8 @@ internal_value: DataAwsccPipesPipeTargetParametersRedshiftDataParameters
 
 ### DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSageMakerPipelineParametersOutputReference.Initializer"></a>
 
 ```python
@@ -18005,6 +18119,8 @@ internal_value: DataAwsccPipesPipeTargetParametersSageMakerPipelineParameters
 
 
 ### DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -18302,6 +18418,8 @@ internal_value: DataAwsccPipesPipeTargetParametersSqsQueueParameters
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsList.Initializer"></a>
 
 ```python
@@ -18460,6 +18578,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference.Initializer"></a>
 
@@ -18788,6 +18908,8 @@ internal_value: DataAwsccPipesPipeTargetParametersTimestreamParametersDimensionM
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList.Initializer"></a>
 
 ```python
@@ -18947,6 +19069,8 @@ fqn: str
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList.Initializer"></a>
 
 ```python
@@ -19105,6 +19229,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference.Initializer"></a>
 
@@ -19433,6 +19559,8 @@ internal_value: DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasu
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference.Initializer"></a>
 
 ```python
@@ -19748,6 +19876,8 @@ internal_value: DataAwsccPipesPipeTargetParametersTimestreamParametersMultiMeasu
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersOutputReference.Initializer"></a>
 
@@ -20111,6 +20241,8 @@ internal_value: DataAwsccPipesPipeTargetParametersTimestreamParameters
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList.Initializer"></a>
 
 ```python
@@ -20269,6 +20401,8 @@ fqn: str
 
 
 ### DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference <a name="DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPipesPipe.DataAwsccPipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference.Initializer"></a>
 

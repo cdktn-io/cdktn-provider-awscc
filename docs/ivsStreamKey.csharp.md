@@ -4,7 +4,9 @@
 
 ### IvsStreamKey <a name="IvsStreamKey" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key awscc_ivs_stream_key}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key | awscc_ivs_stream_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKey.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the IvsStreamKey to import.
 
 The id of the existing IvsStreamKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -932,7 +934,7 @@ public string ChannelArn { get; set; }
 
 Channel ARN for the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#channel_arn IvsStreamKey#channel_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#channel_arn | IvsStreamKey#channel_arn}
 
 ---
 
@@ -946,7 +948,7 @@ public IResolvable|IvsStreamKeyTags[] Tags { get; set; }
 
 A list of key-value pairs that contain metadata for the asset model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#tags IvsStreamKey#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#tags | IvsStreamKey#tags}
 
 ---
 
@@ -984,7 +986,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#key IvsStreamKey#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#key | IvsStreamKey#key}
 
 ---
 
@@ -1000,13 +1002,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#value IvsStreamKey#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_stream_key#value | IvsStreamKey#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IvsStreamKeyTagsList <a name="IvsStreamKeyTagsList" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyTagsList.Initializer"></a>
 
@@ -1167,6 +1171,8 @@ public IResolvable|IvsStreamKeyTags[] InternalValue { get; }
 
 
 ### IvsStreamKeyTagsOutputReference <a name="IvsStreamKeyTagsOutputReference" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsStreamKey.IvsStreamKeyTagsOutputReference.Initializer"></a>
 

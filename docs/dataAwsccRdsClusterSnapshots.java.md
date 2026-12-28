@@ -4,7 +4,9 @@
 
 ### DataAwsccRdsClusterSnapshots <a name="DataAwsccRdsClusterSnapshots" id="@cdktn/provider-awscc.dataAwsccRdsClusterSnapshots.DataAwsccRdsClusterSnapshots"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_cluster_snapshots awscc_rds_cluster_snapshots}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_cluster_snapshots | awscc_rds_cluster_snapshots}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsClusterSnapshots.DataAwsccRdsClusterSnapshots.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccRdsClusterSnapsho
 
 The id of the existing DataAwsccRdsClusterSnapshots that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_cluster_snapshots#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_cluster_snapshots#import | import section} in the documentation of this resource for the id to use
 
 ---
 

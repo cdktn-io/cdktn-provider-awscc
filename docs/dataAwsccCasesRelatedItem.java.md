@@ -4,7 +4,9 @@
 
 ### DataAwsccCasesRelatedItem <a name="DataAwsccCasesRelatedItem" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItem"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item awscc_cases_related_item}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item | awscc_cases_related_item}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItem.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item#id DataAwsccCasesRelatedItem#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item#id | DataAwsccCasesRelatedItem#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccCasesRelatedItem 
 
 The id of the existing DataAwsccCasesRelatedItem that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -873,7 +875,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item#id DataAwsccCasesRelatedItem#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_related_item#id | DataAwsccCasesRelatedItem#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -919,6 +921,8 @@ DataAwsccCasesRelatedItemTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccCasesRelatedItemContentCommentOutputReference <a name="DataAwsccCasesRelatedItemContentCommentOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemContentCommentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemContentCommentOutputReference.Initializer"></a>
 
@@ -1191,6 +1195,8 @@ public DataAwsccCasesRelatedItemContentComment getInternalValue();
 
 ### DataAwsccCasesRelatedItemContentOutputReference <a name="DataAwsccCasesRelatedItemContentOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemContentOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemContentOutputReference.Initializer"></a>
 
 ```java
@@ -1451,6 +1457,8 @@ public DataAwsccCasesRelatedItemContent getInternalValue();
 
 ### DataAwsccCasesRelatedItemTagsList <a name="DataAwsccCasesRelatedItemTagsList" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemTagsList.Initializer"></a>
 
 ```java
@@ -1599,6 +1607,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccCasesRelatedItemTagsOutputReference <a name="DataAwsccCasesRelatedItemTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesRelatedItem.DataAwsccCasesRelatedItemTagsOutputReference.Initializer"></a>
 

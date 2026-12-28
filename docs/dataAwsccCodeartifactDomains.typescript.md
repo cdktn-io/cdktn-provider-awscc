@@ -4,7 +4,9 @@
 
 ### DataAwsccCodeartifactDomains <a name="DataAwsccCodeartifactDomains" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomains.DataAwsccCodeartifactDomains"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeartifact_domains awscc_codeartifact_domains}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeartifact_domains | awscc_codeartifact_domains}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeartifactDomains.DataAwsccCodeartifactDomains.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCodeartifactDomai
 
 The id of the existing DataAwsccCodeartifactDomains that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeartifact_domains#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeartifact_domains#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### PiPerfReports <a name="PiPerfReports" id="@cdktn/provider-awscc.piPerfReports.PiPerfReports"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports awscc_pi_perf_reports}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports | awscc_pi_perf_reports}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.piPerfReports.PiPerfReports.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The end time defined for the analysis report in ISO 8601 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#end_time PiPerfReports#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#end_time | PiPerfReports#end_time}
 
 ---
 
@@ -126,7 +128,7 @@ An immutable, AWS Region-unique identifier for a data source.
 
 Performance Insights gathers metrics from this data source. To use an Amazon RDS instance as a data source, specify its DbiResourceId value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#identifier PiPerfReports#identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#identifier | PiPerfReports#identifier}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The AWS service for which Performance Insights returns metrics. Valid values are RDS and DOCDB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#service_type PiPerfReports#service_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#service_type | PiPerfReports#service_type}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The start time defined for the analysis report in ISO 8601 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#start_time PiPerfReports#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#start_time | PiPerfReports#start_time}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#tags PiPerfReports#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#tags | PiPerfReports#tags}
 
 ---
 
@@ -714,7 +716,7 @@ The construct id used in the generated config for the PiPerfReports to import.
 
 The id of the existing PiPerfReports that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1196,7 +1198,7 @@ end_time: str
 
 The end time defined for the analysis report in ISO 8601 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#end_time PiPerfReports#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#end_time | PiPerfReports#end_time}
 
 ---
 
@@ -1212,7 +1214,7 @@ An immutable, AWS Region-unique identifier for a data source.
 
 Performance Insights gathers metrics from this data source. To use an Amazon RDS instance as a data source, specify its DbiResourceId value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#identifier PiPerfReports#identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#identifier | PiPerfReports#identifier}
 
 ---
 
@@ -1226,7 +1228,7 @@ service_type: str
 
 The AWS service for which Performance Insights returns metrics. Valid values are RDS and DOCDB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#service_type PiPerfReports#service_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#service_type | PiPerfReports#service_type}
 
 ---
 
@@ -1240,7 +1242,7 @@ start_time: str
 
 The start time defined for the analysis report in ISO 8601 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#start_time PiPerfReports#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#start_time | PiPerfReports#start_time}
 
 ---
 
@@ -1254,7 +1256,7 @@ tags: IResolvable | typing.List[PiPerfReportsTags]
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#tags PiPerfReports#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#tags | PiPerfReports#tags}
 
 ---
 
@@ -1290,7 +1292,7 @@ key: str
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#key PiPerfReports#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#key | PiPerfReports#key}
 
 ---
 
@@ -1304,13 +1306,15 @@ value: str
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#value PiPerfReports#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pi_perf_reports#value | PiPerfReports#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PiPerfReportsTagsList <a name="PiPerfReportsTagsList" id="@cdktn/provider-awscc.piPerfReports.PiPerfReportsTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.piPerfReports.PiPerfReportsTagsList.Initializer"></a>
 
@@ -1481,6 +1485,8 @@ internal_value: IResolvable | typing.List[PiPerfReportsTags]
 
 
 ### PiPerfReportsTagsOutputReference <a name="PiPerfReportsTagsOutputReference" id="@cdktn/provider-awscc.piPerfReports.PiPerfReportsTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.piPerfReports.PiPerfReportsTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### Ec2TrafficMirrorSession <a name="Ec2TrafficMirrorSession" id="@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSession"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session awscc_ec2_traffic_mirror_session}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session | awscc_ec2_traffic_mirror_session}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSession.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the Ec2TrafficMirrorSession to
 
 The id of the existing Ec2TrafficMirrorSession that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1117,7 +1119,7 @@ NetworkInterfaceId *string
 
 The ID of the source network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#network_interface_id Ec2TrafficMirrorSession#network_interface_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#network_interface_id | Ec2TrafficMirrorSession#network_interface_id}
 
 ---
 
@@ -1133,7 +1135,7 @@ The session number determines the order in which sessions are evaluated when an 
 
 The first session with a matching filter is the one that mirrors the packets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#session_number Ec2TrafficMirrorSession#session_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#session_number | Ec2TrafficMirrorSession#session_number}
 
 ---
 
@@ -1147,7 +1149,7 @@ TrafficMirrorFilterId *string
 
 The ID of a Traffic Mirror filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#traffic_mirror_filter_id Ec2TrafficMirrorSession#traffic_mirror_filter_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#traffic_mirror_filter_id | Ec2TrafficMirrorSession#traffic_mirror_filter_id}
 
 ---
 
@@ -1161,7 +1163,7 @@ TrafficMirrorTargetId *string
 
 The ID of a Traffic Mirror target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#traffic_mirror_target_id Ec2TrafficMirrorSession#traffic_mirror_target_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#traffic_mirror_target_id | Ec2TrafficMirrorSession#traffic_mirror_target_id}
 
 ---
 
@@ -1175,7 +1177,7 @@ Description *string
 
 The description of the Traffic Mirror session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#description Ec2TrafficMirrorSession#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#description | Ec2TrafficMirrorSession#description}
 
 ---
 
@@ -1189,7 +1191,7 @@ OwnerId *string
 
 The ID of the account that owns the Traffic Mirror session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#owner_id Ec2TrafficMirrorSession#owner_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#owner_id | Ec2TrafficMirrorSession#owner_id}
 
 ---
 
@@ -1203,7 +1205,7 @@ PacketLength *f64
 
 The number of bytes in each packet to mirror.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#packet_length Ec2TrafficMirrorSession#packet_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#packet_length | Ec2TrafficMirrorSession#packet_length}
 
 ---
 
@@ -1217,7 +1219,7 @@ Tags interface{}
 
 The tags assigned to the Traffic Mirror session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#tags Ec2TrafficMirrorSession#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#tags | Ec2TrafficMirrorSession#tags}
 
 ---
 
@@ -1231,7 +1233,7 @@ VirtualNetworkId *f64
 
 The VXLAN ID for the Traffic Mirror session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#virtual_network_id Ec2TrafficMirrorSession#virtual_network_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#virtual_network_id | Ec2TrafficMirrorSession#virtual_network_id}
 
 ---
 
@@ -1252,8 +1254,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/ec2/v3/ec2trafficmirrorsessi
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#key Ec2TrafficMirrorSession#key}. |
-| <code><a href="#@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#value Ec2TrafficMirrorSession#value}. |
+| <code><a href="#@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#key \| Ec2TrafficMirrorSession#key}. |
+| <code><a href="#@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#value \| Ec2TrafficMirrorSession#value}. |
 
 ---
 
@@ -1265,7 +1267,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#key Ec2TrafficMirrorSession#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#key | Ec2TrafficMirrorSession#key}.
 
 ---
 
@@ -1277,13 +1279,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#value Ec2TrafficMirrorSession#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_traffic_mirror_session#value | Ec2TrafficMirrorSession#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2TrafficMirrorSessionTagsList <a name="Ec2TrafficMirrorSessionTagsList" id="@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTagsList.Initializer"></a>
 
@@ -1444,6 +1448,8 @@ func InternalValue() interface{}
 
 
 ### Ec2TrafficMirrorSessionTagsOutputReference <a name="Ec2TrafficMirrorSessionTagsOutputReference" id="@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TrafficMirrorSession.Ec2TrafficMirrorSessionTagsOutputReference.Initializer"></a>
 

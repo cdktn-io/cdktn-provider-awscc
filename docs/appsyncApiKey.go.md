@@ -4,7 +4,9 @@
 
 ### AppsyncApiKey <a name="AppsyncApiKey" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key awscc_appsync_api_key}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key | awscc_appsync_api_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncApiKey.AppsyncApiKey.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the AppsyncApiKey to import.
 
 The id of the existing AppsyncApiKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +963,7 @@ ApiId *string
 
 Unique AWS AppSync GraphQL API ID for this API key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#api_id AppsyncApiKey#api_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#api_id | AppsyncApiKey#api_id}
 
 ---
 
@@ -975,7 +977,7 @@ Description *string
 
 Unique description of your API key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#description AppsyncApiKey#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#description | AppsyncApiKey#description}
 
 ---
 
@@ -991,7 +993,7 @@ The time after which the API key expires.
 
 The date is represented as seconds since the epoch, rounded down to the nearest hour.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#expires AppsyncApiKey#expires}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_api_key#expires | AppsyncApiKey#expires}
 
 ---
 

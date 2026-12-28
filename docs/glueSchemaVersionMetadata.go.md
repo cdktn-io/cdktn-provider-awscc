@@ -4,7 +4,9 @@
 
 ### GlueSchemaVersionMetadata <a name="GlueSchemaVersionMetadata" id="@cdktn/provider-awscc.glueSchemaVersionMetadata.GlueSchemaVersionMetadata"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata awscc_glue_schema_version_metadata}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata | awscc_glue_schema_version_metadata}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSchemaVersionMetadata.GlueSchemaVersionMetadata.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the GlueSchemaVersionMetadata 
 
 The id of the existing GlueSchemaVersionMetadata that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,7 +916,7 @@ Key *string
 
 Metadata key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#key GlueSchemaVersionMetadata#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#key | GlueSchemaVersionMetadata#key}
 
 ---
 
@@ -928,7 +930,7 @@ SchemaVersionId *string
 
 Represents the version ID associated with the schema version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#schema_version_id GlueSchemaVersionMetadata#schema_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#schema_version_id | GlueSchemaVersionMetadata#schema_version_id}
 
 ---
 
@@ -942,7 +944,7 @@ Value *string
 
 Metadata value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#value GlueSchemaVersionMetadata#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version_metadata#value | GlueSchemaVersionMetadata#value}
 
 ---
 

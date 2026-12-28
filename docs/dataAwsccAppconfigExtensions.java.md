@@ -4,7 +4,9 @@
 
 ### DataAwsccAppconfigExtensions <a name="DataAwsccAppconfigExtensions" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensions.DataAwsccAppconfigExtensions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appconfig_extensions awscc_appconfig_extensions}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appconfig_extensions | awscc_appconfig_extensions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppconfigExtensions.DataAwsccAppconfigExtensions.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccAppconfigExtensio
 
 The id of the existing DataAwsccAppconfigExtensions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appconfig_extensions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appconfig_extensions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

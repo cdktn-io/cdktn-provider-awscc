@@ -4,7 +4,9 @@
 
 ### DataAwsccConfigOrganizationConformancePacks <a name="DataAwsccConfigOrganizationConformancePacks" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePacks.DataAwsccConfigOrganizationConformancePacks"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_organization_conformance_packs awscc_config_organization_conformance_packs}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_organization_conformance_packs | awscc_config_organization_conformance_packs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigOrganizationConformancePacks.DataAwsccConfigOrganizationConformancePacks.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccConfigOrganizatio
 
 The id of the existing DataAwsccConfigOrganizationConformancePacks that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_organization_conformance_packs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_organization_conformance_packs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

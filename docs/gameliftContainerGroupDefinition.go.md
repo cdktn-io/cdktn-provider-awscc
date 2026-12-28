@@ -4,7 +4,9 @@
 
 ### GameliftContainerGroupDefinition <a name="GameliftContainerGroupDefinition" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition awscc_gamelift_container_group_definition}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition | awscc_gamelift_container_group_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinition.Initializer"></a>
 
@@ -612,7 +614,7 @@ The construct id used in the generated config for the GameliftContainerGroupDefi
 
 The id of the existing GameliftContainerGroupDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1225,7 +1227,7 @@ Name *string
 
 A descriptive label for the container group definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#name GameliftContainerGroupDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#name | GameliftContainerGroupDefinition#name}
 
 ---
 
@@ -1239,7 +1241,7 @@ OperatingSystem *string
 
 The operating system of the container group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#operating_system GameliftContainerGroupDefinition#operating_system}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#operating_system | GameliftContainerGroupDefinition#operating_system}
 
 ---
 
@@ -1253,7 +1255,7 @@ TotalMemoryLimitMebibytes *f64
 
 The total memory limit of container groups following this definition in MiB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#total_memory_limit_mebibytes GameliftContainerGroupDefinition#total_memory_limit_mebibytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#total_memory_limit_mebibytes | GameliftContainerGroupDefinition#total_memory_limit_mebibytes}
 
 ---
 
@@ -1267,7 +1269,7 @@ ContainerGroupType *string
 
 The scope of the container group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_group_type GameliftContainerGroupDefinition#container_group_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_group_type | GameliftContainerGroupDefinition#container_group_type}
 
 ---
 
@@ -1281,7 +1283,7 @@ GameServerContainerDefinition GameliftContainerGroupDefinitionGameServerContaine
 
 Specifies the information required to run game servers with this container group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#game_server_container_definition GameliftContainerGroupDefinition#game_server_container_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#game_server_container_definition | GameliftContainerGroupDefinition#game_server_container_definition}
 
 ---
 
@@ -1295,7 +1297,7 @@ SourceVersionNumber *f64
 
 A specific ContainerGroupDefinition version to be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#source_version_number GameliftContainerGroupDefinition#source_version_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#source_version_number | GameliftContainerGroupDefinition#source_version_number}
 
 ---
 
@@ -1309,7 +1311,7 @@ SupportContainerDefinitions interface{}
 
 A collection of support container definitions that define the containers in this group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#support_container_definitions GameliftContainerGroupDefinition#support_container_definitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#support_container_definitions | GameliftContainerGroupDefinition#support_container_definitions}
 
 ---
 
@@ -1323,7 +1325,7 @@ Tags interface{}
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#tags GameliftContainerGroupDefinition#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#tags | GameliftContainerGroupDefinition#tags}
 
 ---
 
@@ -1337,7 +1339,7 @@ TotalVcpuLimit *f64
 
 The total amount of virtual CPUs on the container group definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#total_vcpu_limit GameliftContainerGroupDefinition#total_vcpu_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#total_vcpu_limit | GameliftContainerGroupDefinition#total_vcpu_limit}
 
 ---
 
@@ -1351,7 +1353,7 @@ VersionDescription *string
 
 The description of this version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#version_description GameliftContainerGroupDefinition#version_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#version_description | GameliftContainerGroupDefinition#version_description}
 
 ---
 
@@ -1403,7 +1405,7 @@ ContainerName *string
 
 A descriptive label for the container definition. Container definition names must be unique with a container group definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name GameliftContainerGroupDefinition#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name | GameliftContainerGroupDefinition#container_name}
 
 ---
 
@@ -1419,7 +1421,7 @@ A list of container dependencies that determines when this container starts up a
 
 For container groups with multiple containers, dependencies let you define a startup/shutdown sequence across the containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#depends_on GameliftContainerGroupDefinition#depends_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#depends_on | GameliftContainerGroupDefinition#depends_on}
 
 ---
 
@@ -1433,7 +1435,7 @@ EnvironmentOverride interface{}
 
 The environment variables to pass to a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#environment_override GameliftContainerGroupDefinition#environment_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#environment_override | GameliftContainerGroupDefinition#environment_override}
 
 ---
 
@@ -1447,7 +1449,7 @@ ImageUri *string
 
 Specifies the image URI of this container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#image_uri GameliftContainerGroupDefinition#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#image_uri | GameliftContainerGroupDefinition#image_uri}
 
 ---
 
@@ -1461,7 +1463,7 @@ LinuxCapabilities GameliftContainerGroupDefinitionGameServerContainerDefinitionL
 
 Linux-specific modifications applied to the default Docker container configuration, such as Linux capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#linux_capabilities GameliftContainerGroupDefinition#linux_capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#linux_capabilities | GameliftContainerGroupDefinition#linux_capabilities}
 
 ---
 
@@ -1475,7 +1477,7 @@ MountPoints interface{}
 
 A list of mount point configurations to be used in a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#mount_points GameliftContainerGroupDefinition#mount_points}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#mount_points | GameliftContainerGroupDefinition#mount_points}
 
 ---
 
@@ -1489,7 +1491,7 @@ PortConfiguration GameliftContainerGroupDefinitionGameServerContainerDefinitionP
 
 Defines the ports on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#port_configuration GameliftContainerGroupDefinition#port_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#port_configuration | GameliftContainerGroupDefinition#port_configuration}
 
 ---
 
@@ -1503,7 +1505,7 @@ ResolvedImageDigest *string
 
 The digest of the container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#resolved_image_digest GameliftContainerGroupDefinition#resolved_image_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#resolved_image_digest | GameliftContainerGroupDefinition#resolved_image_digest}
 
 ---
 
@@ -1517,7 +1519,7 @@ ServerSdkVersion *string
 
 The version of the server SDK used in this container group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#server_sdk_version GameliftContainerGroupDefinition#server_sdk_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#server_sdk_version | GameliftContainerGroupDefinition#server_sdk_version}
 
 ---
 
@@ -1533,7 +1535,7 @@ The number of virtual CPUs to give to the game server container.
 
 This is required when the container group definition doesn't set TotalVcpuLimit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#vcpu GameliftContainerGroupDefinition#vcpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#vcpu | GameliftContainerGroupDefinition#vcpu}
 
 ---
 
@@ -1569,7 +1571,7 @@ Condition *string
 
 The type of dependency.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#condition GameliftContainerGroupDefinition#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#condition | GameliftContainerGroupDefinition#condition}
 
 ---
 
@@ -1583,7 +1585,7 @@ ContainerName *string
 
 A descriptive label for the container definition. The container being defined depends on this container's condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name GameliftContainerGroupDefinition#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name | GameliftContainerGroupDefinition#container_name}
 
 ---
 
@@ -1619,7 +1621,7 @@ Name *string
 
 The environment variable name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#name GameliftContainerGroupDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#name | GameliftContainerGroupDefinition#name}
 
 ---
 
@@ -1633,7 +1635,7 @@ Value *string
 
 The environment variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#value GameliftContainerGroupDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#value | GameliftContainerGroupDefinition#value}
 
 ---
 
@@ -1667,7 +1669,7 @@ Include *[]*string
 
 The list of Linux capabilities to add to the container's default configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#include GameliftContainerGroupDefinition#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#include | GameliftContainerGroupDefinition#include}
 
 ---
 
@@ -1705,7 +1707,7 @@ AccessLevel *string
 
 The access permissions for the mounted path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#access_level GameliftContainerGroupDefinition#access_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#access_level | GameliftContainerGroupDefinition#access_level}
 
 ---
 
@@ -1719,7 +1721,7 @@ ContainerPath *string
 
 The path inside the container where the mount is accessible.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_path GameliftContainerGroupDefinition#container_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_path | GameliftContainerGroupDefinition#container_path}
 
 ---
 
@@ -1733,7 +1735,7 @@ InstancePath *string
 
 The path on the host that will be mounted in the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#instance_path GameliftContainerGroupDefinition#instance_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#instance_path | GameliftContainerGroupDefinition#instance_path}
 
 ---
 
@@ -1767,7 +1769,7 @@ ContainerPortRanges interface{}
 
 Specifies one or more ranges of ports on a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_port_ranges GameliftContainerGroupDefinition#container_port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_port_ranges | GameliftContainerGroupDefinition#container_port_ranges}
 
 ---
 
@@ -1805,7 +1807,7 @@ FromPort *f64
 
 A starting value for the range of allowed port numbers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#from_port GameliftContainerGroupDefinition#from_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#from_port | GameliftContainerGroupDefinition#from_port}
 
 ---
 
@@ -1819,7 +1821,7 @@ Protocol *string
 
 Defines the protocol of these ports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#protocol GameliftContainerGroupDefinition#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#protocol | GameliftContainerGroupDefinition#protocol}
 
 ---
 
@@ -1835,7 +1837,7 @@ An ending value for the range of allowed port numbers.
 
 Port numbers are end-inclusive. This value must be equal to or greater than FromPort.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#to_port GameliftContainerGroupDefinition#to_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#to_port | GameliftContainerGroupDefinition#to_port}
 
 ---
 
@@ -1891,7 +1893,7 @@ ContainerName *string
 
 A descriptive label for the container definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name GameliftContainerGroupDefinition#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name | GameliftContainerGroupDefinition#container_name}
 
 ---
 
@@ -1907,7 +1909,7 @@ A list of container dependencies that determines when this container starts up a
 
 For container groups with multiple containers, dependencies let you define a startup/shutdown sequence across the containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#depends_on GameliftContainerGroupDefinition#depends_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#depends_on | GameliftContainerGroupDefinition#depends_on}
 
 ---
 
@@ -1921,7 +1923,7 @@ EnvironmentOverride interface{}
 
 The environment variables to pass to a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#environment_override GameliftContainerGroupDefinition#environment_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#environment_override | GameliftContainerGroupDefinition#environment_override}
 
 ---
 
@@ -1937,7 +1939,7 @@ Specifies if the container is essential.
 
 If an essential container fails a health check, then all containers in the container group will be restarted. You must specify exactly 1 essential container in a container group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#essential GameliftContainerGroupDefinition#essential}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#essential | GameliftContainerGroupDefinition#essential}
 
 ---
 
@@ -1951,7 +1953,7 @@ HealthCheck GameliftContainerGroupDefinitionSupportContainerDefinitionsHealthChe
 
 Specifies how the health of the containers will be checked.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#health_check GameliftContainerGroupDefinition#health_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#health_check | GameliftContainerGroupDefinition#health_check}
 
 ---
 
@@ -1965,7 +1967,7 @@ ImageUri *string
 
 Specifies the image URI of this container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#image_uri GameliftContainerGroupDefinition#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#image_uri | GameliftContainerGroupDefinition#image_uri}
 
 ---
 
@@ -1979,7 +1981,7 @@ LinuxCapabilities GameliftContainerGroupDefinitionSupportContainerDefinitionsLin
 
 Linux-specific modifications applied to the default Docker container configuration, such as Linux capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#linux_capabilities GameliftContainerGroupDefinition#linux_capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#linux_capabilities | GameliftContainerGroupDefinition#linux_capabilities}
 
 ---
 
@@ -1993,7 +1995,7 @@ MemoryHardLimitMebibytes *f64
 
 The total memory limit of container groups following this definition in MiB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#memory_hard_limit_mebibytes GameliftContainerGroupDefinition#memory_hard_limit_mebibytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#memory_hard_limit_mebibytes | GameliftContainerGroupDefinition#memory_hard_limit_mebibytes}
 
 ---
 
@@ -2007,7 +2009,7 @@ MountPoints interface{}
 
 A list of mount point configurations to be used in a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#mount_points GameliftContainerGroupDefinition#mount_points}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#mount_points | GameliftContainerGroupDefinition#mount_points}
 
 ---
 
@@ -2021,7 +2023,7 @@ PortConfiguration GameliftContainerGroupDefinitionSupportContainerDefinitionsPor
 
 Defines the ports on the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#port_configuration GameliftContainerGroupDefinition#port_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#port_configuration | GameliftContainerGroupDefinition#port_configuration}
 
 ---
 
@@ -2035,7 +2037,7 @@ ResolvedImageDigest *string
 
 The digest of the container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#resolved_image_digest GameliftContainerGroupDefinition#resolved_image_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#resolved_image_digest | GameliftContainerGroupDefinition#resolved_image_digest}
 
 ---
 
@@ -2049,7 +2051,7 @@ Vcpu *f64
 
 The number of virtual CPUs to give to the support group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#vcpu GameliftContainerGroupDefinition#vcpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#vcpu | GameliftContainerGroupDefinition#vcpu}
 
 ---
 
@@ -2085,7 +2087,7 @@ Condition *string
 
 The type of dependency.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#condition GameliftContainerGroupDefinition#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#condition | GameliftContainerGroupDefinition#condition}
 
 ---
 
@@ -2099,7 +2101,7 @@ ContainerName *string
 
 A descriptive label for the container definition. The container being defined depends on this container's condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name GameliftContainerGroupDefinition#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_name | GameliftContainerGroupDefinition#container_name}
 
 ---
 
@@ -2135,7 +2137,7 @@ Name *string
 
 The environment variable name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#name GameliftContainerGroupDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#name | GameliftContainerGroupDefinition#name}
 
 ---
 
@@ -2149,7 +2151,7 @@ Value *string
 
 The environment variable value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#value GameliftContainerGroupDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#value | GameliftContainerGroupDefinition#value}
 
 ---
 
@@ -2191,7 +2193,7 @@ Command *[]*string
 
 A string array representing the command that the container runs to determine if it is healthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#command GameliftContainerGroupDefinition#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#command | GameliftContainerGroupDefinition#command}
 
 ---
 
@@ -2205,7 +2207,7 @@ Interval *f64
 
 How often (in seconds) the health is checked.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#interval GameliftContainerGroupDefinition#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#interval | GameliftContainerGroupDefinition#interval}
 
 ---
 
@@ -2221,7 +2223,7 @@ How many times the process manager will retry the command after a timeout.
 
 (The first run of the command does not count as a retry.)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#retries GameliftContainerGroupDefinition#retries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#retries | GameliftContainerGroupDefinition#retries}
 
 ---
 
@@ -2235,7 +2237,7 @@ StartPeriod *f64
 
 The optional grace period (in seconds) to give a container time to boostrap before teh health check is declared failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#start_period GameliftContainerGroupDefinition#start_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#start_period | GameliftContainerGroupDefinition#start_period}
 
 ---
 
@@ -2249,7 +2251,7 @@ Timeout *f64
 
 How many seconds the process manager allows the command to run before canceling it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#timeout GameliftContainerGroupDefinition#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#timeout | GameliftContainerGroupDefinition#timeout}
 
 ---
 
@@ -2283,7 +2285,7 @@ Include *[]*string
 
 The list of Linux capabilities to add to the container's default configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#include GameliftContainerGroupDefinition#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#include | GameliftContainerGroupDefinition#include}
 
 ---
 
@@ -2321,7 +2323,7 @@ AccessLevel *string
 
 The access permissions for the mounted path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#access_level GameliftContainerGroupDefinition#access_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#access_level | GameliftContainerGroupDefinition#access_level}
 
 ---
 
@@ -2335,7 +2337,7 @@ ContainerPath *string
 
 The path inside the container where the mount is accessible.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_path GameliftContainerGroupDefinition#container_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_path | GameliftContainerGroupDefinition#container_path}
 
 ---
 
@@ -2349,7 +2351,7 @@ InstancePath *string
 
 The path on the host that will be mounted in the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#instance_path GameliftContainerGroupDefinition#instance_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#instance_path | GameliftContainerGroupDefinition#instance_path}
 
 ---
 
@@ -2383,7 +2385,7 @@ ContainerPortRanges interface{}
 
 Specifies one or more ranges of ports on a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_port_ranges GameliftContainerGroupDefinition#container_port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#container_port_ranges | GameliftContainerGroupDefinition#container_port_ranges}
 
 ---
 
@@ -2421,7 +2423,7 @@ FromPort *f64
 
 A starting value for the range of allowed port numbers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#from_port GameliftContainerGroupDefinition#from_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#from_port | GameliftContainerGroupDefinition#from_port}
 
 ---
 
@@ -2435,7 +2437,7 @@ Protocol *string
 
 Defines the protocol of these ports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#protocol GameliftContainerGroupDefinition#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#protocol | GameliftContainerGroupDefinition#protocol}
 
 ---
 
@@ -2451,7 +2453,7 @@ An ending value for the range of allowed port numbers.
 
 Port numbers are end-inclusive. This value must be equal to or greater than FromPort.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#to_port GameliftContainerGroupDefinition#to_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#to_port | GameliftContainerGroupDefinition#to_port}
 
 ---
 
@@ -2489,7 +2491,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#key GameliftContainerGroupDefinition#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#key | GameliftContainerGroupDefinition#key}
 
 ---
 
@@ -2503,13 +2505,15 @@ Value *string
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#value GameliftContainerGroupDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_container_group_definition#value | GameliftContainerGroupDefinition#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GameliftContainerGroupDefinitionGameServerContainerDefinitionOutputReference <a name="GameliftContainerGroupDefinitionGameServerContainerDefinitionOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionGameServerContainerDefinitionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionGameServerContainerDefinitionOutputReference.Initializer"></a>
 
@@ -3115,6 +3119,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnList <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnList" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnList.Initializer"></a>
 
 ```go
@@ -3274,6 +3280,8 @@ func InternalValue() interface{}
 
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnOutputReference.Initializer"></a>
 
@@ -3600,6 +3608,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideList <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideList" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideList.Initializer"></a>
 
 ```go
@@ -3759,6 +3769,8 @@ func InternalValue() interface{}
 
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideOutputReference.Initializer"></a>
 
@@ -4084,6 +4096,8 @@ func InternalValue() interface{}
 
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsHealthCheckOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsHealthCheckOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsHealthCheckOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsHealthCheckOutputReference.Initializer"></a>
 
@@ -4479,6 +4493,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesOutputReference.Initializer"></a>
 
 ```go
@@ -4757,6 +4773,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsList <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsList" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsList.Initializer"></a>
 
 ```go
@@ -4917,6 +4935,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsList <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsList" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsList.Initializer"></a>
 
 ```go
@@ -5076,6 +5096,8 @@ func InternalValue() interface{}
 
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsOutputReference.Initializer"></a>
 
@@ -5430,6 +5452,8 @@ func InternalValue() interface{}
 
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsOutputReference.Initializer"></a>
 
@@ -6124,6 +6148,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesList <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesList" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesList.Initializer"></a>
 
 ```go
@@ -6283,6 +6309,8 @@ func InternalValue() interface{}
 
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesOutputReference.Initializer"></a>
 
@@ -6638,6 +6666,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationOutputReference <a name="GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -6929,6 +6959,8 @@ func InternalValue() interface{}
 
 ### GameliftContainerGroupDefinitionTagsList <a name="GameliftContainerGroupDefinitionTagsList" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionTagsList.Initializer"></a>
 
 ```go
@@ -7088,6 +7120,8 @@ func InternalValue() interface{}
 
 
 ### GameliftContainerGroupDefinitionTagsOutputReference <a name="GameliftContainerGroupDefinitionTagsOutputReference" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftContainerGroupDefinition.GameliftContainerGroupDefinitionTagsOutputReference.Initializer"></a>
 

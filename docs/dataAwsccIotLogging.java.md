@@ -4,7 +4,9 @@
 
 ### DataAwsccIotLogging <a name="DataAwsccIotLogging" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLogging"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging awscc_iot_logging}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging | awscc_iot_logging}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLogging.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging#id DataAwsccIotLogging#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging#id | DataAwsccIotLogging#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccIotLogging to imp
 
 The id of the existing DataAwsccIotLogging that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -840,7 +842,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging#id DataAwsccIotLogging#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_logging#id | DataAwsccIotLogging#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -862,6 +864,8 @@ DataAwsccIotLoggingEventConfigurations.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccIotLoggingEventConfigurationsList <a name="DataAwsccIotLoggingEventConfigurationsList" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingEventConfigurationsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingEventConfigurationsList.Initializer"></a>
 
@@ -1011,6 +1015,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccIotLoggingEventConfigurationsOutputReference <a name="DataAwsccIotLoggingEventConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingEventConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotLogging.DataAwsccIotLoggingEventConfigurationsOutputReference.Initializer"></a>
 

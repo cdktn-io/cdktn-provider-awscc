@@ -4,7 +4,9 @@
 
 ### DataAwsccServicecatalogTagOptions <a name="DataAwsccServicecatalogTagOptions" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptions.DataAwsccServicecatalogTagOptions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_tag_options awscc_servicecatalog_tag_options}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_tag_options | awscc_servicecatalog_tag_options}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogTagOptions.DataAwsccServicecatalogTagOptions.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccServicecatalogTag
 
 The id of the existing DataAwsccServicecatalogTagOptions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_tag_options#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_tag_options#import | import section} in the documentation of this resource for the id to use
 
 ---
 

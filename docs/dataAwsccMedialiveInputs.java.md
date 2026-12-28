@@ -4,7 +4,9 @@
 
 ### DataAwsccMedialiveInputs <a name="DataAwsccMedialiveInputs" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputs"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_inputs awscc_medialive_inputs}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_inputs | awscc_medialive_inputs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInputs.DataAwsccMedialiveInputs.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccMedialiveInputs t
 
 The id of the existing DataAwsccMedialiveInputs that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_inputs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_inputs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

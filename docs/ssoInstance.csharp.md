@@ -4,7 +4,9 @@
 
 ### SsoInstance <a name="SsoInstance" id="@cdktn/provider-awscc.ssoInstance.SsoInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance awscc_sso_instance}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance | awscc_sso_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoInstance.SsoInstance.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the SsoInstance to import.
 
 The id of the existing SsoInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -877,7 +879,7 @@ new SsoInstanceConfig {
 | <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceConfig.property.name">Name</a></code> | <code>string</code> | The name you want to assign to this Identity Center (SSO) Instance. |
-| <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceTags">SsoInstanceTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#tags SsoInstance#tags}. |
+| <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceTags">SsoInstanceTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#tags \| SsoInstance#tags}. |
 
 ---
 
@@ -961,7 +963,7 @@ public string Name { get; set; }
 
 The name you want to assign to this Identity Center (SSO) Instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#name SsoInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#name | SsoInstance#name}
 
 ---
 
@@ -973,7 +975,7 @@ public IResolvable|SsoInstanceTags[] Tags { get; set; }
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceTags">SsoInstanceTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#tags SsoInstance#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#tags | SsoInstance#tags}.
 
 ---
 
@@ -994,8 +996,8 @@ new SsoInstanceTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#key SsoInstance#key}. |
-| <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#value SsoInstance#value}. |
+| <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#key \| SsoInstance#key}. |
+| <code><a href="#@cdktn/provider-awscc.ssoInstance.SsoInstanceTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#value \| SsoInstance#value}. |
 
 ---
 
@@ -1007,7 +1009,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#key SsoInstance#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#key | SsoInstance#key}.
 
 ---
 
@@ -1019,13 +1021,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#value SsoInstance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sso_instance#value | SsoInstance#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SsoInstanceTagsList <a name="SsoInstanceTagsList" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceTagsList.Initializer"></a>
 
@@ -1186,6 +1190,8 @@ public IResolvable|SsoInstanceTags[] InternalValue { get; }
 
 
 ### SsoInstanceTagsOutputReference <a name="SsoInstanceTagsOutputReference" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssoInstance.SsoInstanceTagsOutputReference.Initializer"></a>
 

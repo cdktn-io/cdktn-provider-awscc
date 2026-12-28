@@ -4,7 +4,9 @@
 
 ### GlueConnectionType <a name="GlueConnectionType" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type awscc_glue_connection_type}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type | awscc_glue_connection_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionType.Initializer"></a>
 
@@ -611,7 +613,7 @@ The construct id used in the generated config for the GlueConnectionType to impo
 
 The id of the existing GlueConnectionType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1108,7 +1110,7 @@ ConnectionType *string
 
 The name of the connection type. Must be prefixed with REST-.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#connection_type GlueConnectionType#connection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#connection_type | GlueConnectionType#connection_type}
 
 ---
 
@@ -1122,7 +1124,7 @@ RestConfiguration GlueConnectionTypeRestConfiguration
 
 Configuration for HTTP request and response handling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#rest_configuration GlueConnectionType#rest_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#rest_configuration | GlueConnectionType#rest_configuration}
 
 ---
 
@@ -1136,7 +1138,7 @@ ConnectionProperties GlueConnectionTypeConnectionProperties
 
 Configuration that defines the base URL and additional request parameters needed during connection creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#connection_properties GlueConnectionType#connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#connection_properties | GlueConnectionType#connection_properties}
 
 ---
 
@@ -1150,7 +1152,7 @@ ConnectorAuthenticationConfiguration GlueConnectionTypeConnectorAuthenticationCo
 
 Configuration that defines supported authentication types and required properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#connector_authentication_configuration GlueConnectionType#connector_authentication_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#connector_authentication_configuration | GlueConnectionType#connector_authentication_configuration}
 
 ---
 
@@ -1164,7 +1166,7 @@ Description *string
 
 A description of the connection type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#description GlueConnectionType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#description | GlueConnectionType#description}
 
 ---
 
@@ -1178,7 +1180,7 @@ IntegrationType *string
 
 The integration type for the connection. Currently only REST is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#integration_type GlueConnectionType#integration_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#integration_type | GlueConnectionType#integration_type}
 
 ---
 
@@ -1192,7 +1194,7 @@ Tags interface{}
 
 Tags to assign to the connection type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#tags GlueConnectionType#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#tags | GlueConnectionType#tags}
 
 ---
 
@@ -1228,7 +1230,7 @@ AdditionalRequestParameters interface{}
 
 Key-value pairs of additional request parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#additional_request_parameters GlueConnectionType#additional_request_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#additional_request_parameters | GlueConnectionType#additional_request_parameters}
 
 ---
 
@@ -1242,7 +1244,7 @@ Url GlueConnectionTypeConnectionPropertiesUrl
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#url GlueConnectionType#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#url | GlueConnectionType#url}
 
 ---
 
@@ -1288,7 +1290,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -1302,7 +1304,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -1316,7 +1318,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -1330,7 +1332,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -1344,7 +1346,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -1358,7 +1360,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -1372,7 +1374,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -1418,7 +1420,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -1432,7 +1434,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -1446,7 +1448,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -1460,7 +1462,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -1474,7 +1476,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -1488,7 +1490,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -1502,7 +1504,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -1542,7 +1544,7 @@ AuthenticationTypes *[]*string
 
 A list of authentication types supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authentication_types GlueConnectionType#authentication_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authentication_types | GlueConnectionType#authentication_types}
 
 ---
 
@@ -1556,7 +1558,7 @@ BasicAuthenticationProperties GlueConnectionTypeConnectorAuthenticationConfigura
 
 Basic authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#basic_authentication_properties GlueConnectionType#basic_authentication_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#basic_authentication_properties | GlueConnectionType#basic_authentication_properties}
 
 ---
 
@@ -1570,7 +1572,7 @@ CustomAuthenticationProperties GlueConnectionTypeConnectorAuthenticationConfigur
 
 Custom authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#custom_authentication_properties GlueConnectionType#custom_authentication_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#custom_authentication_properties | GlueConnectionType#custom_authentication_properties}
 
 ---
 
@@ -1584,7 +1586,7 @@ OAuth2Properties GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 
 OAuth2 configuration container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#o_auth_2_properties GlueConnectionType#o_auth_2_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#o_auth_2_properties | GlueConnectionType#o_auth_2_properties}
 
 ---
 
@@ -1620,7 +1622,7 @@ Password GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticati
 
 Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#password GlueConnectionType#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#password | GlueConnectionType#password}
 
 ---
 
@@ -1634,7 +1636,7 @@ Username GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticati
 
 Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#username GlueConnectionType#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#username | GlueConnectionType#username}
 
 ---
 
@@ -1676,7 +1678,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -1690,7 +1692,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -1704,7 +1706,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -1718,7 +1720,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -1732,7 +1734,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -1774,7 +1776,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -1788,7 +1790,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -1802,7 +1804,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -1816,7 +1818,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -1830,7 +1832,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -1850,7 +1852,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnectiontype"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationProperties.property.authenticationParameters">AuthenticationParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authentication_parameters GlueConnectionType#authentication_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationProperties.property.authenticationParameters">AuthenticationParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authentication_parameters \| GlueConnectionType#authentication_parameters}. |
 
 ---
 
@@ -1862,7 +1864,7 @@ AuthenticationParameters interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authentication_parameters GlueConnectionType#authentication_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authentication_parameters | GlueConnectionType#authentication_parameters}.
 
 ---
 
@@ -1904,7 +1906,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -1918,7 +1920,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -1932,7 +1934,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -1946,7 +1948,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -1960,7 +1962,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -2000,7 +2002,7 @@ AuthorizationCodeProperties GlueConnectionTypeConnectorAuthenticationConfigurati
 
 OAuth2 authorization code configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authorization_code_properties GlueConnectionType#authorization_code_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authorization_code_properties | GlueConnectionType#authorization_code_properties}
 
 ---
 
@@ -2014,7 +2016,7 @@ ClientCredentialsProperties GlueConnectionTypeConnectorAuthenticationConfigurati
 
 OAuth2 client credentials configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_credentials_properties GlueConnectionType#client_credentials_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_credentials_properties | GlueConnectionType#client_credentials_properties}
 
 ---
 
@@ -2028,7 +2030,7 @@ JwtBearerProperties GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2
 
 JWT bearer token configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#jwt_bearer_properties GlueConnectionType#jwt_bearer_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#jwt_bearer_properties | GlueConnectionType#jwt_bearer_properties}
 
 ---
 
@@ -2042,7 +2044,7 @@ OAuth2GrantType *string
 
 The OAuth2 grant type to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#o_auth_2_grant_type GlueConnectionType#o_auth_2_grant_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#o_auth_2_grant_type | GlueConnectionType#o_auth_2_grant_type}
 
 ---
 
@@ -2076,13 +2078,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnectiontype"
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.authorizationCodeUrl">AuthorizationCodeUrl</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl</a></code> | Defines a property configuration for connection types. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.clientId">ClientId</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId</a></code> | Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.clientSecret">ClientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret</a></code> | Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.contentType">ContentType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type GlueConnectionType#content_type}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.contentType">ContentType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type \| GlueConnectionType#content_type}. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.prompt">Prompt</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt</a></code> | Defines a property configuration for connection types. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.redirectUri">RedirectUri</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri</a></code> | Defines a property configuration for connection types. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.requestMethod">RequestMethod</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.requestMethod">RequestMethod</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method \| GlueConnectionType#request_method}. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.scope">Scope</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope</a></code> | Defines a property configuration for connection types. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.tokenUrl">TokenUrl</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl</a></code> | Defines a property configuration for connection types. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.tokenUrlParameters">TokenUrlParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters GlueConnectionType#token_url_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties.property.tokenUrlParameters">TokenUrlParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters \| GlueConnectionType#token_url_parameters}. |
 
 ---
 
@@ -2096,7 +2098,7 @@ AuthorizationCode GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pr
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authorization_code GlueConnectionType#authorization_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authorization_code | GlueConnectionType#authorization_code}
 
 ---
 
@@ -2110,7 +2112,7 @@ AuthorizationCodeUrl GlueConnectionTypeConnectorAuthenticationConfigurationOAuth
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authorization_code_url GlueConnectionType#authorization_code_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#authorization_code_url | GlueConnectionType#authorization_code_url}
 
 ---
 
@@ -2124,7 +2126,7 @@ ClientId GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesA
 
 Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_id GlueConnectionType#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_id | GlueConnectionType#client_id}
 
 ---
 
@@ -2138,7 +2140,7 @@ ClientSecret GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
 
 Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_secret GlueConnectionType#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_secret | GlueConnectionType#client_secret}
 
 ---
 
@@ -2150,7 +2152,7 @@ ContentType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type GlueConnectionType#content_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type | GlueConnectionType#content_type}.
 
 ---
 
@@ -2164,7 +2166,7 @@ Prompt GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAut
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#prompt GlueConnectionType#prompt}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#prompt | GlueConnectionType#prompt}
 
 ---
 
@@ -2178,7 +2180,7 @@ RedirectUri GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Properti
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#redirect_uri GlueConnectionType#redirect_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#redirect_uri | GlueConnectionType#redirect_uri}
 
 ---
 
@@ -2190,7 +2192,7 @@ RequestMethod *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method | GlueConnectionType#request_method}.
 
 ---
 
@@ -2204,7 +2206,7 @@ Scope GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuth
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#scope GlueConnectionType#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#scope | GlueConnectionType#scope}
 
 ---
 
@@ -2218,7 +2220,7 @@ TokenUrl GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesA
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url GlueConnectionType#token_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url | GlueConnectionType#token_url}
 
 ---
 
@@ -2230,7 +2232,7 @@ TokenUrlParameters interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters GlueConnectionType#token_url_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters | GlueConnectionType#token_url_parameters}.
 
 ---
 
@@ -2276,7 +2278,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -2290,7 +2292,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -2304,7 +2306,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -2318,7 +2320,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -2332,7 +2334,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -2346,7 +2348,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -2360,7 +2362,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -2406,7 +2408,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -2420,7 +2422,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -2434,7 +2436,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -2448,7 +2450,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -2462,7 +2464,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -2476,7 +2478,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -2490,7 +2492,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -2532,7 +2534,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -2546,7 +2548,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -2560,7 +2562,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -2574,7 +2576,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -2588,7 +2590,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -2630,7 +2632,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -2644,7 +2646,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -2658,7 +2660,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -2672,7 +2674,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -2686,7 +2688,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -2732,7 +2734,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -2746,7 +2748,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -2760,7 +2762,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -2774,7 +2776,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -2788,7 +2790,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -2802,7 +2804,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -2816,7 +2818,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -2862,7 +2864,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -2876,7 +2878,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -2890,7 +2892,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -2904,7 +2906,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -2918,7 +2920,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -2932,7 +2934,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -2946,7 +2948,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -2992,7 +2994,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -3006,7 +3008,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -3020,7 +3022,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -3034,7 +3036,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -3048,7 +3050,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -3062,7 +3064,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -3076,7 +3078,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -3122,7 +3124,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -3136,7 +3138,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -3150,7 +3152,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -3164,7 +3166,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -3178,7 +3180,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -3192,7 +3194,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -3206,7 +3208,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -3252,7 +3254,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -3266,7 +3268,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -3280,7 +3282,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -3294,7 +3296,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -3308,7 +3310,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -3322,7 +3324,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -3336,7 +3338,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -3364,11 +3366,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnectiontype"
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.clientId">ClientId</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId</a></code> | Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.clientSecret">ClientSecret</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret</a></code> | Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.contentType">ContentType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type GlueConnectionType#content_type}. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.requestMethod">RequestMethod</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.contentType">ContentType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type \| GlueConnectionType#content_type}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.requestMethod">RequestMethod</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method \| GlueConnectionType#request_method}. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.scope">Scope</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope</a></code> | Defines a property configuration for connection types. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.tokenUrl">TokenUrl</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl</a></code> | Defines a property configuration for connection types. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.tokenUrlParameters">TokenUrlParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters GlueConnectionType#token_url_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties.property.tokenUrlParameters">TokenUrlParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters \| GlueConnectionType#token_url_parameters}. |
 
 ---
 
@@ -3382,7 +3384,7 @@ ClientId GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesC
 
 Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_id GlueConnectionType#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_id | GlueConnectionType#client_id}
 
 ---
 
@@ -3396,7 +3398,7 @@ ClientSecret GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
 
 Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_secret GlueConnectionType#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#client_secret | GlueConnectionType#client_secret}
 
 ---
 
@@ -3408,7 +3410,7 @@ ContentType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type GlueConnectionType#content_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type | GlueConnectionType#content_type}.
 
 ---
 
@@ -3420,7 +3422,7 @@ RequestMethod *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method | GlueConnectionType#request_method}.
 
 ---
 
@@ -3434,7 +3436,7 @@ Scope GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClie
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#scope GlueConnectionType#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#scope | GlueConnectionType#scope}
 
 ---
 
@@ -3448,7 +3450,7 @@ TokenUrl GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesC
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url GlueConnectionType#token_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url | GlueConnectionType#token_url}
 
 ---
 
@@ -3460,7 +3462,7 @@ TokenUrlParameters interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters GlueConnectionType#token_url_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters | GlueConnectionType#token_url_parameters}.
 
 ---
 
@@ -3502,7 +3504,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -3516,7 +3518,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -3530,7 +3532,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -3544,7 +3546,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -3558,7 +3560,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -3600,7 +3602,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -3614,7 +3616,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -3628,7 +3630,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -3642,7 +3644,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -3656,7 +3658,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -3702,7 +3704,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -3716,7 +3718,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -3730,7 +3732,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -3744,7 +3746,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -3758,7 +3760,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -3772,7 +3774,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -3786,7 +3788,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -3832,7 +3834,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -3846,7 +3848,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -3860,7 +3862,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -3874,7 +3876,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -3888,7 +3890,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -3902,7 +3904,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -3916,7 +3918,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -3962,7 +3964,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -3976,7 +3978,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -3990,7 +3992,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -4004,7 +4006,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -4018,7 +4020,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -4032,7 +4034,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -4046,7 +4048,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -4070,11 +4072,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnectiontype"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.contentType">ContentType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type GlueConnectionType#content_type}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.contentType">ContentType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type \| GlueConnectionType#content_type}. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.jwtToken">JwtToken</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken</a></code> | Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.requestMethod">RequestMethod</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.requestMethod">RequestMethod</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method \| GlueConnectionType#request_method}. |
 | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.tokenUrl">TokenUrl</a></code> | <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl">GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl</a></code> | Defines a property configuration for connection types. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.tokenUrlParameters">TokenUrlParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters GlueConnectionType#token_url_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties.property.tokenUrlParameters">TokenUrlParameters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters \| GlueConnectionType#token_url_parameters}. |
 
 ---
 
@@ -4086,7 +4088,7 @@ ContentType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type GlueConnectionType#content_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_type | GlueConnectionType#content_type}.
 
 ---
 
@@ -4100,7 +4102,7 @@ JwtToken GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJ
 
 Defines a secret property configuration. SECRET-type properties cannot have DefaultValue or AllowedValues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#jwt_token GlueConnectionType#jwt_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#jwt_token | GlueConnectionType#jwt_token}
 
 ---
 
@@ -4112,7 +4114,7 @@ RequestMethod *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method | GlueConnectionType#request_method}.
 
 ---
 
@@ -4126,7 +4128,7 @@ TokenUrl GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJ
 
 Defines a property configuration for connection types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url GlueConnectionType#token_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url | GlueConnectionType#token_url}
 
 ---
 
@@ -4138,7 +4140,7 @@ TokenUrlParameters interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters GlueConnectionType#token_url_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#token_url_parameters | GlueConnectionType#token_url_parameters}.
 
 ---
 
@@ -4180,7 +4182,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -4194,7 +4196,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -4208,7 +4210,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -4222,7 +4224,7 @@ PropertyType *string
 
 The data type of this property. Must be SECRET for secret properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -4236,7 +4238,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -4282,7 +4284,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -4296,7 +4298,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -4310,7 +4312,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -4324,7 +4326,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -4338,7 +4340,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -4352,7 +4354,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -4366,7 +4368,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -4412,7 +4414,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -4426,7 +4428,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -4440,7 +4442,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -4454,7 +4456,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -4468,7 +4470,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -4482,7 +4484,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -4496,7 +4498,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -4534,7 +4536,7 @@ EntityConfigurations interface{}
 
 A map of entity configurations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#entity_configurations GlueConnectionType#entity_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#entity_configurations | GlueConnectionType#entity_configurations}
 
 ---
 
@@ -4548,7 +4550,7 @@ GlobalSourceConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfigu
 
 Configuration that defines how to make requests to endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#global_source_configuration GlueConnectionType#global_source_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#global_source_configuration | GlueConnectionType#global_source_configuration}
 
 ---
 
@@ -4562,7 +4564,7 @@ ValidationEndpointConfiguration GlueConnectionTypeRestConfigurationValidationEnd
 
 Configuration for the validation endpoint. Only supports RequestMethod and RequestPath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#validation_endpoint_configuration GlueConnectionType#validation_endpoint_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#validation_endpoint_configuration | GlueConnectionType#validation_endpoint_configuration}
 
 ---
 
@@ -4598,7 +4600,7 @@ Schema interface{}
 
 The schema definition for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#schema GlueConnectionType#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#schema | GlueConnectionType#schema}
 
 ---
 
@@ -4612,7 +4614,7 @@ SourceConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsSourc
 
 Configuration that defines how to make requests to endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#source_configuration GlueConnectionType#source_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#source_configuration | GlueConnectionType#source_configuration}
 
 ---
 
@@ -4660,7 +4662,7 @@ FieldDataType *string
 
 The data type of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#field_data_type GlueConnectionType#field_data_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#field_data_type | GlueConnectionType#field_data_type}
 
 ---
 
@@ -4674,7 +4676,7 @@ FilterOverrides GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFil
 
 Configuration that defines per-field overrides for filter behavior, allowing individual fields to customize how filter operations are applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_overrides GlueConnectionType#filter_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_overrides | GlueConnectionType#filter_overrides}
 
 ---
 
@@ -4688,7 +4690,7 @@ IsNullable interface{}
 
 Indicates whether this field can contain null values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_nullable GlueConnectionType#is_nullable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_nullable | GlueConnectionType#is_nullable}
 
 ---
 
@@ -4702,7 +4704,7 @@ IsOrderable interface{}
 
 Indicates whether this field can be used for ordering results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_orderable GlueConnectionType#is_orderable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_orderable | GlueConnectionType#is_orderable}
 
 ---
 
@@ -4716,7 +4718,7 @@ IsPartitionable interface{}
 
 Indicates whether this field can be used for partitioning queries to the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_partitionable GlueConnectionType#is_partitionable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_partitionable | GlueConnectionType#is_partitionable}
 
 ---
 
@@ -4730,7 +4732,7 @@ IsQueryable interface{}
 
 Indicates whether this field can be used in filter predicates when querying data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_queryable GlueConnectionType#is_queryable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#is_queryable | GlueConnectionType#is_queryable}
 
 ---
 
@@ -4744,7 +4746,7 @@ Name *string
 
 The name of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -4758,7 +4760,7 @@ ResponseDateFormat *string
 
 The format pattern for parsing date values from API responses. Accepts Java DateTimeFormatter patterns, EPOCH_SECONDS, or EPOCH_MILLIS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#response_date_format GlueConnectionType#response_date_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#response_date_format | GlueConnectionType#response_date_format}
 
 ---
 
@@ -4798,7 +4800,7 @@ BetweenConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsSche
 
 Configuration that defines how BETWEEN range filter operations are translated into REST API request parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#between_configuration GlueConnectionType#between_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#between_configuration | GlueConnectionType#between_configuration}
 
 ---
 
@@ -4812,7 +4814,7 @@ DateTimeFormat *string
 
 The date and time format for filter expressions on this field, overriding the global DateTimeFormat.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#date_time_format GlueConnectionType#date_time_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#date_time_format | GlueConnectionType#date_time_format}
 
 ---
 
@@ -4826,7 +4828,7 @@ FieldName *string
 
 An override for the field name to use in filter expressions, if different from the schema field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#field_name GlueConnectionType#field_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#field_name | GlueConnectionType#field_name}
 
 ---
 
@@ -4840,7 +4842,7 @@ OperatorMappings *map[string]*string
 
 A map of logical filter operators to their field-specific API representations, overriding the global operator mappings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#operator_mappings GlueConnectionType#operator_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#operator_mappings | GlueConnectionType#operator_mappings}
 
 ---
 
@@ -4878,7 +4880,7 @@ HighBoundKey *string
 
 The parameter name used for the upper bound value in a BETWEEN filter operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#high_bound_key GlueConnectionType#high_bound_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#high_bound_key | GlueConnectionType#high_bound_key}
 
 ---
 
@@ -4892,7 +4894,7 @@ LowBoundKey *string
 
 The parameter name used for the lower bound value in a BETWEEN filter operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#low_bound_key GlueConnectionType#low_bound_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#low_bound_key | GlueConnectionType#low_bound_key}
 
 ---
 
@@ -4906,7 +4908,7 @@ Template *string
 
 A template string for constructing the BETWEEN filter expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#template GlueConnectionType#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#template | GlueConnectionType#template}
 
 ---
 
@@ -4950,7 +4952,7 @@ FilterConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsSourc
 
 Configuration that defines how filter predicates are applied to REST API requests, supporting both query parameter and filter string strategies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_configuration GlueConnectionType#filter_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_configuration | GlueConnectionType#filter_configuration}
 
 ---
 
@@ -4964,7 +4966,7 @@ PaginationConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsS
 
 Configuration for handling paginated responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#pagination_configuration GlueConnectionType#pagination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#pagination_configuration | GlueConnectionType#pagination_configuration}
 
 ---
 
@@ -4978,7 +4980,7 @@ RequestMethod *string
 
 The HTTP method to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method | GlueConnectionType#request_method}
 
 ---
 
@@ -4992,7 +4994,7 @@ RequestParameters interface{}
 
 Request parameters configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_parameters GlueConnectionType#request_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_parameters | GlueConnectionType#request_parameters}
 
 ---
 
@@ -5006,7 +5008,7 @@ RequestPath *string
 
 The URL path for the REST endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_path GlueConnectionType#request_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_path | GlueConnectionType#request_path}
 
 ---
 
@@ -5020,7 +5022,7 @@ ResponseConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsSou
 
 Configuration for parsing JSON responses from REST API calls.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#response_configuration GlueConnectionType#response_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#response_configuration | GlueConnectionType#response_configuration}
 
 ---
 
@@ -5064,7 +5066,7 @@ BetweenConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsSour
 
 Configuration that defines how BETWEEN range filter operations are translated into REST API request parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#between_configuration GlueConnectionType#between_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#between_configuration | GlueConnectionType#between_configuration}
 
 ---
 
@@ -5078,7 +5080,7 @@ DateTimeFormat *string
 
 The global date and time format for filter expressions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#date_time_format GlueConnectionType#date_time_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#date_time_format | GlueConnectionType#date_time_format}
 
 ---
 
@@ -5092,7 +5094,7 @@ FilterMode *string
 
 The strategy for applying filters to requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_mode GlueConnectionType#filter_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_mode | GlueConnectionType#filter_mode}
 
 ---
 
@@ -5106,7 +5108,7 @@ FilterStringConfiguration GlueConnectionTypeRestConfigurationEntityConfiguration
 
 Configuration for constructing filter expression strings when using the FILTER_STRING filter mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_string_configuration GlueConnectionType#filter_string_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_string_configuration | GlueConnectionType#filter_string_configuration}
 
 ---
 
@@ -5120,7 +5122,7 @@ OperatorMappings *map[string]*string
 
 A map of logical filter operators to their API-specific string representations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#operator_mappings GlueConnectionType#operator_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#operator_mappings | GlueConnectionType#operator_mappings}
 
 ---
 
@@ -5134,7 +5136,7 @@ StripQuotes interface{}
 
 Indicates whether surrounding double quotes should be stripped from filter values before processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#strip_quotes GlueConnectionType#strip_quotes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#strip_quotes | GlueConnectionType#strip_quotes}
 
 ---
 
@@ -5172,7 +5174,7 @@ HighBoundKey *string
 
 The parameter name used for the upper bound value in a BETWEEN filter operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#high_bound_key GlueConnectionType#high_bound_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#high_bound_key | GlueConnectionType#high_bound_key}
 
 ---
 
@@ -5186,7 +5188,7 @@ LowBoundKey *string
 
 The parameter name used for the lower bound value in a BETWEEN filter operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#low_bound_key GlueConnectionType#low_bound_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#low_bound_key | GlueConnectionType#low_bound_key}
 
 ---
 
@@ -5200,7 +5202,7 @@ Template *string
 
 A template string for constructing the BETWEEN filter expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#template GlueConnectionType#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#template | GlueConnectionType#template}
 
 ---
 
@@ -5238,7 +5240,7 @@ QueryParameterName *string
 
 The query parameter name used to send the constructed filter expression string in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#query_parameter_name GlueConnectionType#query_parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#query_parameter_name | GlueConnectionType#query_parameter_name}
 
 ---
 
@@ -5252,7 +5254,7 @@ QuoteCharacter *string
 
 The character used to quote values when QuoteStringValues is true. Defaults to double quotes if not specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_character GlueConnectionType#quote_character}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_character | GlueConnectionType#quote_character}
 
 ---
 
@@ -5266,7 +5268,7 @@ QuoteStringValues interface{}
 
 Indicates whether string and date values should be wrapped with a quote character in the filter expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_string_values GlueConnectionType#quote_string_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_string_values | GlueConnectionType#quote_string_values}
 
 ---
 
@@ -5302,7 +5304,7 @@ CursorConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsSourc
 
 Cursor-based pagination configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#cursor_configuration GlueConnectionType#cursor_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#cursor_configuration | GlueConnectionType#cursor_configuration}
 
 ---
 
@@ -5316,7 +5318,7 @@ OffsetConfiguration GlueConnectionTypeRestConfigurationEntityConfigurationsSourc
 
 Offset-based pagination configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_configuration GlueConnectionType#offset_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_configuration | GlueConnectionType#offset_configuration}
 
 ---
 
@@ -5352,7 +5354,7 @@ LimitParameter GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConf
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter GlueConnectionType#limit_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter | GlueConnectionType#limit_parameter}
 
 ---
 
@@ -5366,7 +5368,7 @@ NextPage GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurat
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#next_page GlueConnectionType#next_page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#next_page | GlueConnectionType#next_page}
 
 ---
 
@@ -5406,7 +5408,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -5420,7 +5422,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -5434,7 +5436,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -5448,7 +5450,7 @@ Value GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -5484,7 +5486,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -5498,7 +5500,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -5538,7 +5540,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -5552,7 +5554,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -5566,7 +5568,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -5580,7 +5582,7 @@ Value GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -5616,7 +5618,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -5630,7 +5632,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -5666,7 +5668,7 @@ LimitParameter GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConf
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter GlueConnectionType#limit_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter | GlueConnectionType#limit_parameter}
 
 ---
 
@@ -5680,7 +5682,7 @@ OffsetParameter GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCon
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_parameter GlueConnectionType#offset_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_parameter | GlueConnectionType#offset_parameter}
 
 ---
 
@@ -5720,7 +5722,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -5734,7 +5736,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -5748,7 +5750,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -5762,7 +5764,7 @@ Value GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -5798,7 +5800,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -5812,7 +5814,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -5852,7 +5854,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -5866,7 +5868,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -5880,7 +5882,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -5894,7 +5896,7 @@ Value GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -5930,7 +5932,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -5944,7 +5946,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -5990,7 +5992,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -6004,7 +6006,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -6018,7 +6020,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -6032,7 +6034,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -6046,7 +6048,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -6060,7 +6062,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -6074,7 +6076,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -6110,7 +6112,7 @@ ErrorPath *string
 
 JSON path expression for error information location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#error_path GlueConnectionType#error_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#error_path | GlueConnectionType#error_path}
 
 ---
 
@@ -6124,7 +6126,7 @@ ResultPath *string
 
 JSON path expression for result data location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#result_path GlueConnectionType#result_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#result_path | GlueConnectionType#result_path}
 
 ---
 
@@ -6168,7 +6170,7 @@ FilterConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfiguration
 
 Configuration that defines how filter predicates are applied to REST API requests, supporting both query parameter and filter string strategies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_configuration GlueConnectionType#filter_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_configuration | GlueConnectionType#filter_configuration}
 
 ---
 
@@ -6182,7 +6184,7 @@ PaginationConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfigura
 
 Configuration for handling paginated responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#pagination_configuration GlueConnectionType#pagination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#pagination_configuration | GlueConnectionType#pagination_configuration}
 
 ---
 
@@ -6196,7 +6198,7 @@ RequestMethod *string
 
 The HTTP method to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method | GlueConnectionType#request_method}
 
 ---
 
@@ -6210,7 +6212,7 @@ RequestParameters interface{}
 
 Request parameters configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_parameters GlueConnectionType#request_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_parameters | GlueConnectionType#request_parameters}
 
 ---
 
@@ -6224,7 +6226,7 @@ RequestPath *string
 
 The URL path for the REST endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_path GlueConnectionType#request_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_path | GlueConnectionType#request_path}
 
 ---
 
@@ -6238,7 +6240,7 @@ ResponseConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfigurati
 
 Configuration for parsing JSON responses from REST API calls.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#response_configuration GlueConnectionType#response_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#response_configuration | GlueConnectionType#response_configuration}
 
 ---
 
@@ -6282,7 +6284,7 @@ BetweenConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfiguratio
 
 Configuration that defines how BETWEEN range filter operations are translated into REST API request parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#between_configuration GlueConnectionType#between_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#between_configuration | GlueConnectionType#between_configuration}
 
 ---
 
@@ -6296,7 +6298,7 @@ DateTimeFormat *string
 
 The global date and time format for filter expressions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#date_time_format GlueConnectionType#date_time_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#date_time_format | GlueConnectionType#date_time_format}
 
 ---
 
@@ -6310,7 +6312,7 @@ FilterMode *string
 
 The strategy for applying filters to requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_mode GlueConnectionType#filter_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_mode | GlueConnectionType#filter_mode}
 
 ---
 
@@ -6324,7 +6326,7 @@ FilterStringConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfigu
 
 Configuration for constructing filter expression strings when using the FILTER_STRING filter mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_string_configuration GlueConnectionType#filter_string_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#filter_string_configuration | GlueConnectionType#filter_string_configuration}
 
 ---
 
@@ -6338,7 +6340,7 @@ OperatorMappings *map[string]*string
 
 A map of logical filter operators to their API-specific string representations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#operator_mappings GlueConnectionType#operator_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#operator_mappings | GlueConnectionType#operator_mappings}
 
 ---
 
@@ -6352,7 +6354,7 @@ StripQuotes interface{}
 
 Indicates whether surrounding double quotes should be stripped from filter values before processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#strip_quotes GlueConnectionType#strip_quotes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#strip_quotes | GlueConnectionType#strip_quotes}
 
 ---
 
@@ -6390,7 +6392,7 @@ HighBoundKey *string
 
 The parameter name used for the upper bound value in a BETWEEN filter operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#high_bound_key GlueConnectionType#high_bound_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#high_bound_key | GlueConnectionType#high_bound_key}
 
 ---
 
@@ -6404,7 +6406,7 @@ LowBoundKey *string
 
 The parameter name used for the lower bound value in a BETWEEN filter operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#low_bound_key GlueConnectionType#low_bound_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#low_bound_key | GlueConnectionType#low_bound_key}
 
 ---
 
@@ -6418,7 +6420,7 @@ Template *string
 
 A template string for constructing the BETWEEN filter expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#template GlueConnectionType#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#template | GlueConnectionType#template}
 
 ---
 
@@ -6456,7 +6458,7 @@ QueryParameterName *string
 
 The query parameter name used to send the constructed filter expression string in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#query_parameter_name GlueConnectionType#query_parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#query_parameter_name | GlueConnectionType#query_parameter_name}
 
 ---
 
@@ -6470,7 +6472,7 @@ QuoteCharacter *string
 
 The character used to quote values when QuoteStringValues is true. Defaults to double quotes if not specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_character GlueConnectionType#quote_character}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_character | GlueConnectionType#quote_character}
 
 ---
 
@@ -6484,7 +6486,7 @@ QuoteStringValues interface{}
 
 Indicates whether string and date values should be wrapped with a quote character in the filter expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_string_values GlueConnectionType#quote_string_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#quote_string_values | GlueConnectionType#quote_string_values}
 
 ---
 
@@ -6520,7 +6522,7 @@ CursorConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfiguration
 
 Cursor-based pagination configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#cursor_configuration GlueConnectionType#cursor_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#cursor_configuration | GlueConnectionType#cursor_configuration}
 
 ---
 
@@ -6534,7 +6536,7 @@ OffsetConfiguration GlueConnectionTypeRestConfigurationGlobalSourceConfiguration
 
 Offset-based pagination configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_configuration GlueConnectionType#offset_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_configuration | GlueConnectionType#offset_configuration}
 
 ---
 
@@ -6570,7 +6572,7 @@ LimitParameter GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPagin
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter GlueConnectionType#limit_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter | GlueConnectionType#limit_parameter}
 
 ---
 
@@ -6584,7 +6586,7 @@ NextPage GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationC
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#next_page GlueConnectionType#next_page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#next_page | GlueConnectionType#next_page}
 
 ---
 
@@ -6624,7 +6626,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -6638,7 +6640,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -6652,7 +6654,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -6666,7 +6668,7 @@ Value GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConf
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -6702,7 +6704,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -6716,7 +6718,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -6756,7 +6758,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -6770,7 +6772,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -6784,7 +6786,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -6798,7 +6800,7 @@ Value GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConf
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -6834,7 +6836,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -6848,7 +6850,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -6884,7 +6886,7 @@ LimitParameter GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPagin
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter GlueConnectionType#limit_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#limit_parameter | GlueConnectionType#limit_parameter}
 
 ---
 
@@ -6898,7 +6900,7 @@ OffsetParameter GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPagi
 
 Parameter extraction configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_parameter GlueConnectionType#offset_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#offset_parameter | GlueConnectionType#offset_parameter}
 
 ---
 
@@ -6938,7 +6940,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -6952,7 +6954,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -6966,7 +6968,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -6980,7 +6982,7 @@ Value GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConf
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -7016,7 +7018,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -7030,7 +7032,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -7070,7 +7072,7 @@ DefaultValue *string
 
 The default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -7084,7 +7086,7 @@ Key *string
 
 The parameter key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}
 
 ---
 
@@ -7098,7 +7100,7 @@ PropertyLocation *string
 
 Specifies where to place the parameter in requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -7112,7 +7114,7 @@ Value GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConf
 
 Defines how to extract values from HTTP responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}
 
 ---
 
@@ -7148,7 +7150,7 @@ ContentPath *string
 
 A JSON path expression to extract a value from response body.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path GlueConnectionType#content_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#content_path | GlueConnectionType#content_path}
 
 ---
 
@@ -7162,7 +7164,7 @@ HeaderKey *string
 
 The name of an HTTP response header from which to extract the value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key GlueConnectionType#header_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#header_key | GlueConnectionType#header_key}
 
 ---
 
@@ -7208,7 +7210,7 @@ AllowedValues *[]*string
 
 A list of allowed values for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values GlueConnectionType#allowed_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#allowed_values | GlueConnectionType#allowed_values}
 
 ---
 
@@ -7222,7 +7224,7 @@ DefaultValue *string
 
 The default value for the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value GlueConnectionType#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#default_value | GlueConnectionType#default_value}
 
 ---
 
@@ -7236,7 +7238,7 @@ KeyOverride *string
 
 A key name to use when sending this property in API requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override GlueConnectionType#key_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key_override | GlueConnectionType#key_override}
 
 ---
 
@@ -7250,7 +7252,7 @@ Name *string
 
 The name of the property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name GlueConnectionType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#name | GlueConnectionType#name}
 
 ---
 
@@ -7264,7 +7266,7 @@ PropertyLocation *string
 
 Specifies where this property should be included in REST requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location GlueConnectionType#property_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_location | GlueConnectionType#property_location}
 
 ---
 
@@ -7278,7 +7280,7 @@ PropertyType *string
 
 The data type of this property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type GlueConnectionType#property_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#property_type | GlueConnectionType#property_type}
 
 ---
 
@@ -7292,7 +7294,7 @@ Required interface{}
 
 Indicates whether the property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required GlueConnectionType#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#required | GlueConnectionType#required}
 
 ---
 
@@ -7328,7 +7330,7 @@ ErrorPath *string
 
 JSON path expression for error information location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#error_path GlueConnectionType#error_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#error_path | GlueConnectionType#error_path}
 
 ---
 
@@ -7342,7 +7344,7 @@ ResultPath *string
 
 JSON path expression for result data location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#result_path GlueConnectionType#result_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#result_path | GlueConnectionType#result_path}
 
 ---
 
@@ -7378,7 +7380,7 @@ RequestMethod *string
 
 The HTTP method to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method GlueConnectionType#request_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_method | GlueConnectionType#request_method}
 
 ---
 
@@ -7392,7 +7394,7 @@ RequestPath *string
 
 The URL path for the REST endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_path GlueConnectionType#request_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#request_path | GlueConnectionType#request_path}
 
 ---
 
@@ -7413,8 +7415,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnectiontype"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}. |
-| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key \| GlueConnectionType#key}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value \| GlueConnectionType#value}. |
 
 ---
 
@@ -7426,7 +7428,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key GlueConnectionType#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#key | GlueConnectionType#key}.
 
 ---
 
@@ -7438,13 +7440,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value GlueConnectionType#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection_type#value | GlueConnectionType#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList <a name="GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList.Initializer"></a>
 
@@ -7605,6 +7609,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersOutputReference <a name="GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersOutputReference.Initializer"></a>
 
@@ -8076,6 +8082,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeConnectionPropertiesOutputReference <a name="GlueConnectionTypeConnectionPropertiesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -8408,6 +8416,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeConnectionPropertiesUrlOutputReference <a name="GlueConnectionTypeConnectionPropertiesUrlOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesUrlOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectionPropertiesUrlOutputReference.Initializer"></a>
 
@@ -8861,6 +8871,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -9193,6 +9205,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference.Initializer"></a>
 
@@ -9588,6 +9602,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersList <a name="GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersList" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersList.Initializer"></a>
 
 ```go
@@ -9747,6 +9763,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesAuthenticationParametersOutputReference.Initializer"></a>
 
@@ -10160,6 +10178,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationCustomAuthenticationPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -10450,6 +10470,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference.Initializer"></a>
 
@@ -11136,6 +11158,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -11653,6 +11677,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -12086,6 +12112,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -12489,6 +12517,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeConnectorAuthenticationConfigurationOutputReference <a name="GlueConnectionTypeConnectorAuthenticationConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeConnectorAuthenticationConfigurationOutputReference.Initializer"></a>
 
@@ -12894,6 +12924,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationEntityConfigurationsMap <a name="GlueConnectionTypeRestConfigurationEntityConfigurationsMap" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsMap.Initializer"></a>
 
 ```go
@@ -13040,6 +13072,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationEntityConfigurationsOutputReference <a name="GlueConnectionTypeRestConfigurationEntityConfigurationsOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsOutputReference.Initializer"></a>
 
@@ -13383,6 +13417,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -13718,6 +13754,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesOutputReference <a name="GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesOutputReference.Initializer"></a>
 
@@ -14097,6 +14135,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaMap <a name="GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaMap" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaMap.Initializer"></a>
 
 ```go
@@ -14243,6 +14283,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaOutputReference <a name="GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaOutputReference.Initializer"></a>
 
@@ -14747,6 +14789,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -15082,6 +15126,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationOutputReference.Initializer"></a>
 
@@ -15531,6 +15577,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationOutputReference.Initializer"></a>
 
@@ -16007,6 +16055,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference.Initializer"></a>
 
 ```go
@@ -16385,6 +16435,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueOutputReference.Initializer"></a>
 
 ```go
@@ -16691,6 +16743,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationOutputReference.Initializer"></a>
 
@@ -17025,6 +17079,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -17357,6 +17413,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOutputReference.Initializer"></a>
 
@@ -17691,6 +17749,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -17997,6 +18057,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeRestConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationOutputReference.Initializer"></a>
 
@@ -18373,6 +18435,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeRestConfigurationValidationEndpointConfigurationOutputReference <a name="GlueConnectionTypeRestConfigurationValidationEndpointConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationValidationEndpointConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeRestConfigurationValidationEndpointConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -18680,6 +18744,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionTypeTagsList <a name="GlueConnectionTypeTagsList" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTagsList.Initializer"></a>
 
 ```go
@@ -18839,6 +18905,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionTypeTagsOutputReference <a name="GlueConnectionTypeTagsOutputReference" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnectionType.GlueConnectionTypeTagsOutputReference.Initializer"></a>
 

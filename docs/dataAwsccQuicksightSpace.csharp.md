@@ -4,7 +4,9 @@
 
 ### DataAwsccQuicksightSpace <a name="DataAwsccQuicksightSpace" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_space awscc_quicksight_space}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_space | awscc_quicksight_space}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpace.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccQuicksightSpace t
 
 The id of the existing DataAwsccQuicksightSpace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_space#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_space#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,7 +854,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_space#id DataAwsccQuicksightSpace#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_space#id | DataAwsccQuicksightSpace#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -901,6 +903,8 @@ new DataAwsccQuicksightSpaceTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccQuicksightSpacePermissionsList <a name="DataAwsccQuicksightSpacePermissionsList" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpacePermissionsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpacePermissionsList.Initializer"></a>
 
@@ -1050,6 +1054,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightSpacePermissionsOutputReference <a name="DataAwsccQuicksightSpacePermissionsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpacePermissionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpacePermissionsOutputReference.Initializer"></a>
 
@@ -1340,6 +1346,8 @@ public DataAwsccQuicksightSpacePermissions InternalValue { get; }
 
 ### DataAwsccQuicksightSpaceResourcesList <a name="DataAwsccQuicksightSpaceResourcesList" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceResourcesList.Initializer"></a>
 
 ```csharp
@@ -1488,6 +1496,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightSpaceResourcesOutputReference <a name="DataAwsccQuicksightSpaceResourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceResourcesOutputReference.Initializer"></a>
 
@@ -1778,6 +1788,8 @@ public DataAwsccQuicksightSpaceResources InternalValue { get; }
 
 ### DataAwsccQuicksightSpaceTagsList <a name="DataAwsccQuicksightSpaceTagsList" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceTagsList.Initializer"></a>
 
 ```csharp
@@ -1926,6 +1938,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccQuicksightSpaceTagsOutputReference <a name="DataAwsccQuicksightSpaceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightSpace.DataAwsccQuicksightSpaceTagsOutputReference.Initializer"></a>
 

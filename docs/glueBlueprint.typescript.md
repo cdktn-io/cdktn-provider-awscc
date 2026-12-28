@@ -4,7 +4,9 @@
 
 ### GlueBlueprint <a name="GlueBlueprint" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint awscc_glue_blueprint}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint | awscc_glue_blueprint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the GlueBlueprint to import.
 
 The id of the existing GlueBlueprint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1008,7 +1010,7 @@ public readonly blueprintLocation: string;
 
 Specifies a path in Amazon S3 where the blueprint is published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#blueprint_location GlueBlueprint#blueprint_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#blueprint_location | GlueBlueprint#blueprint_location}
 
 ---
 
@@ -1022,7 +1024,7 @@ public readonly name: string;
 
 The name of the blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#name GlueBlueprint#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#name | GlueBlueprint#name}
 
 ---
 
@@ -1036,7 +1038,7 @@ public readonly description: string;
 
 A description of the blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#description GlueBlueprint#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#description | GlueBlueprint#description}
 
 ---
 
@@ -1050,7 +1052,7 @@ public readonly tags: IResolvable | GlueBlueprintTags[];
 
 The tags to be applied to this blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#tags GlueBlueprint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#tags | GlueBlueprint#tags}
 
 ---
 
@@ -1083,7 +1085,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#key GlueBlueprint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#key | GlueBlueprint#key}
 
 ---
 
@@ -1097,13 +1099,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#value GlueBlueprint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#value | GlueBlueprint#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueBlueprintTagsList <a name="GlueBlueprintTagsList" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsList.Initializer"></a>
 
@@ -1264,6 +1268,8 @@ public readonly internalValue: IResolvable | GlueBlueprintTags[];
 
 
 ### GlueBlueprintTagsOutputReference <a name="GlueBlueprintTagsOutputReference" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsOutputReference.Initializer"></a>
 

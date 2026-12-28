@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2TransitGatewayPolicyTables <a name="DataAwsccEc2TransitGatewayPolicyTables" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTables.DataAwsccEc2TransitGatewayPolicyTables"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_policy_tables awscc_ec2_transit_gateway_policy_tables}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_policy_tables | awscc_ec2_transit_gateway_policy_tables}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayPolicyTables.DataAwsccEc2TransitGatewayPolicyTables.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2TransitGateway
 
 The id of the existing DataAwsccEc2TransitGatewayPolicyTables that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_policy_tables#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_policy_tables#import | import section} in the documentation of this resource for the id to use
 
 ---
 

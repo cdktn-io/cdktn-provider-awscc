@@ -4,7 +4,9 @@
 
 ### DataAwsccXrayGroup <a name="DataAwsccXrayGroup" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group awscc_xray_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group | awscc_xray_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroup.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group#id DataAwsccXrayGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group#id | DataAwsccXrayGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccXrayGroup to impo
 
 The id of the existing DataAwsccXrayGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -895,7 +897,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group#id DataAwsccXrayGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/xray_group#id | DataAwsccXrayGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -927,6 +929,8 @@ dataAwsccXrayGroup.DataAwsccXrayGroupTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccXrayGroupInsightsConfigurationOutputReference <a name="DataAwsccXrayGroupInsightsConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupInsightsConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupInsightsConfigurationOutputReference.Initializer"></a>
 
@@ -1224,6 +1228,8 @@ internal_value: DataAwsccXrayGroupInsightsConfiguration
 
 ### DataAwsccXrayGroupTagsList <a name="DataAwsccXrayGroupTagsList" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupTagsList.Initializer"></a>
 
 ```python
@@ -1382,6 +1388,8 @@ fqn: str
 
 
 ### DataAwsccXrayGroupTagsOutputReference <a name="DataAwsccXrayGroupTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccXrayGroup.DataAwsccXrayGroupTagsOutputReference.Initializer"></a>
 

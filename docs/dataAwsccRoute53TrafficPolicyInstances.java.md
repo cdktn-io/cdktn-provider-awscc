@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53TrafficPolicyInstances <a name="DataAwsccRoute53TrafficPolicyInstances" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicyInstances.DataAwsccRoute53TrafficPolicyInstances"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_traffic_policy_instances awscc_route53_traffic_policy_instances}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_traffic_policy_instances | awscc_route53_traffic_policy_instances}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53TrafficPolicyInstances.DataAwsccRoute53TrafficPolicyInstances.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccRoute53TrafficPol
 
 The id of the existing DataAwsccRoute53TrafficPolicyInstances that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_traffic_policy_instances#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_traffic_policy_instances#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccGlueSession <a name="DataAwsccGlueSession" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSession"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/glue_session awscc_glue_session}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/glue_session | awscc_glue_session}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSession.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccGlueSession to im
 
 The id of the existing DataAwsccGlueSession that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/glue_session#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/glue_session#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -942,7 +944,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/glue_session#id DataAwsccGlueSession#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/glue_session#id | DataAwsccGlueSession#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -974,6 +976,8 @@ const dataAwsccGlueSessionTags: dataAwsccGlueSession.DataAwsccGlueSessionTags = 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccGlueSessionCommandOutputReference <a name="DataAwsccGlueSessionCommandOutputReference" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionCommandOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionCommandOutputReference.Initializer"></a>
 
@@ -1246,6 +1250,8 @@ public readonly internalValue: DataAwsccGlueSessionCommand;
 
 ### DataAwsccGlueSessionConnectionsOutputReference <a name="DataAwsccGlueSessionConnectionsOutputReference" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionConnectionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionConnectionsOutputReference.Initializer"></a>
 
 ```typescript
@@ -1506,6 +1512,8 @@ public readonly internalValue: DataAwsccGlueSessionConnections;
 
 ### DataAwsccGlueSessionTagsList <a name="DataAwsccGlueSessionTagsList" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionTagsList.Initializer"></a>
 
 ```typescript
@@ -1654,6 +1662,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccGlueSessionTagsOutputReference <a name="DataAwsccGlueSessionTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlueSession.DataAwsccGlueSessionTagsOutputReference.Initializer"></a>
 

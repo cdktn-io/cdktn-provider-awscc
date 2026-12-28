@@ -4,7 +4,9 @@
 
 ### PipesPipe <a name="PipesPipe" id="@cdktn/provider-awscc.pipesPipe.PipesPipe"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe awscc_pipes_pipe}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe | awscc_pipes_pipe}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipe.Initializer"></a>
 
@@ -646,7 +648,7 @@ The construct id used in the generated config for the PipesPipe to import.
 
 The id of the existing PipesPipe that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1235,19 +1237,19 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.roleArn">RoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#role_arn PipesPipe#role_arn}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.source">Source</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source PipesPipe#source}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.target">Target</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target PipesPipe#target}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#description PipesPipe#description}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.desiredState">DesiredState</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#desired_state PipesPipe#desired_state}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.enrichment">Enrichment</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment PipesPipe#enrichment}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.enrichmentParameters">EnrichmentParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParameters">PipesPipeEnrichmentParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment_parameters PipesPipe#enrichment_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.kmsKeyIdentifier">KmsKeyIdentifier</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kms_key_identifier PipesPipe#kms_key_identifier}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.logConfiguration">LogConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration">PipesPipeLogConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_configuration PipesPipe#log_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.sourceParameters">SourceParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters">PipesPipeSourceParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source_parameters PipesPipe#source_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags PipesPipe#tags}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.targetParameters">TargetParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters">PipesPipeTargetParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target_parameters PipesPipe#target_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.roleArn">RoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#role_arn \| PipesPipe#role_arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.source">Source</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source \| PipesPipe#source}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.target">Target</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target \| PipesPipe#target}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#description \| PipesPipe#description}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.desiredState">DesiredState</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#desired_state \| PipesPipe#desired_state}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.enrichment">Enrichment</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment \| PipesPipe#enrichment}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.enrichmentParameters">EnrichmentParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParameters">PipesPipeEnrichmentParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment_parameters \| PipesPipe#enrichment_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.kmsKeyIdentifier">KmsKeyIdentifier</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kms_key_identifier \| PipesPipe#kms_key_identifier}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.logConfiguration">LogConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration">PipesPipeLogConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_configuration \| PipesPipe#log_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name \| PipesPipe#name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.sourceParameters">SourceParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters">PipesPipeSourceParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source_parameters \| PipesPipe#source_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags \| PipesPipe#tags}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeConfig.property.targetParameters">TargetParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters">PipesPipeTargetParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target_parameters \| PipesPipe#target_parameters}. |
 
 ---
 
@@ -1329,7 +1331,7 @@ RoleArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#role_arn PipesPipe#role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#role_arn | PipesPipe#role_arn}.
 
 ---
 
@@ -1341,7 +1343,7 @@ Source *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source PipesPipe#source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source | PipesPipe#source}.
 
 ---
 
@@ -1353,7 +1355,7 @@ Target *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target PipesPipe#target}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target | PipesPipe#target}.
 
 ---
 
@@ -1365,7 +1367,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#description PipesPipe#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#description | PipesPipe#description}.
 
 ---
 
@@ -1377,7 +1379,7 @@ DesiredState *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#desired_state PipesPipe#desired_state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#desired_state | PipesPipe#desired_state}.
 
 ---
 
@@ -1389,7 +1391,7 @@ Enrichment *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment PipesPipe#enrichment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment | PipesPipe#enrichment}.
 
 ---
 
@@ -1401,7 +1403,7 @@ EnrichmentParameters PipesPipeEnrichmentParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParameters">PipesPipeEnrichmentParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment_parameters PipesPipe#enrichment_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enrichment_parameters | PipesPipe#enrichment_parameters}.
 
 ---
 
@@ -1413,7 +1415,7 @@ KmsKeyIdentifier *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kms_key_identifier PipesPipe#kms_key_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kms_key_identifier | PipesPipe#kms_key_identifier}.
 
 ---
 
@@ -1425,7 +1427,7 @@ LogConfiguration PipesPipeLogConfiguration
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration">PipesPipeLogConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_configuration PipesPipe#log_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_configuration | PipesPipe#log_configuration}.
 
 ---
 
@@ -1437,7 +1439,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name | PipesPipe#name}.
 
 ---
 
@@ -1449,7 +1451,7 @@ SourceParameters PipesPipeSourceParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters">PipesPipeSourceParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source_parameters PipesPipe#source_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source_parameters | PipesPipe#source_parameters}.
 
 ---
 
@@ -1461,7 +1463,7 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags PipesPipe#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags | PipesPipe#tags}.
 
 ---
 
@@ -1473,7 +1475,7 @@ TargetParameters PipesPipeTargetParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters">PipesPipeTargetParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target_parameters PipesPipe#target_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#target_parameters | PipesPipe#target_parameters}.
 
 ---
 
@@ -1494,8 +1496,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParameters.property.httpParameters">HttpParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters">PipesPipeEnrichmentParametersHttpParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParameters.property.inputTemplate">InputTemplate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParameters.property.httpParameters">HttpParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters">PipesPipeEnrichmentParametersHttpParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters \| PipesPipe#http_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParameters.property.inputTemplate">InputTemplate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template \| PipesPipe#input_template}. |
 
 ---
 
@@ -1507,7 +1509,7 @@ HttpParameters PipesPipeEnrichmentParametersHttpParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters">PipesPipeEnrichmentParametersHttpParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters | PipesPipe#http_parameters}.
 
 ---
 
@@ -1519,7 +1521,7 @@ InputTemplate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template | PipesPipe#input_template}.
 
 ---
 
@@ -1541,9 +1543,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters.property.headerParameters">HeaderParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters.property.pathParameterValues">PathParameterValues</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters.property.queryStringParameters">QueryStringParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters.property.headerParameters">HeaderParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters \| PipesPipe#header_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters.property.pathParameterValues">PathParameterValues</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values \| PipesPipe#path_parameter_values}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersHttpParameters.property.queryStringParameters">QueryStringParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters \| PipesPipe#query_string_parameters}. |
 
 ---
 
@@ -1555,7 +1557,7 @@ HeaderParameters *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters | PipesPipe#header_parameters}.
 
 ---
 
@@ -1567,7 +1569,7 @@ PathParameterValues *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values | PipesPipe#path_parameter_values}.
 
 ---
 
@@ -1579,7 +1581,7 @@ QueryStringParameters *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters | PipesPipe#query_string_parameters}.
 
 ---
 
@@ -1603,11 +1605,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.cloudwatchLogsLogDestination">CloudwatchLogsLogDestination</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationCloudwatchLogsLogDestination">PipesPipeLogConfigurationCloudwatchLogsLogDestination</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_log_destination PipesPipe#cloudwatch_logs_log_destination}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.firehoseLogDestination">FirehoseLogDestination</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationFirehoseLogDestination">PipesPipeLogConfigurationFirehoseLogDestination</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#firehose_log_destination PipesPipe#firehose_log_destination}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.includeExecutionData">IncludeExecutionData</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#include_execution_data PipesPipe#include_execution_data}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.level">Level</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#level PipesPipe#level}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.s3LogDestination">S3LogDestination</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination">PipesPipeLogConfigurationS3LogDestination</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#s3_log_destination PipesPipe#s3_log_destination}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.cloudwatchLogsLogDestination">CloudwatchLogsLogDestination</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationCloudwatchLogsLogDestination">PipesPipeLogConfigurationCloudwatchLogsLogDestination</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_log_destination \| PipesPipe#cloudwatch_logs_log_destination}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.firehoseLogDestination">FirehoseLogDestination</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationFirehoseLogDestination">PipesPipeLogConfigurationFirehoseLogDestination</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#firehose_log_destination \| PipesPipe#firehose_log_destination}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.includeExecutionData">IncludeExecutionData</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#include_execution_data \| PipesPipe#include_execution_data}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.level">Level</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#level \| PipesPipe#level}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfiguration.property.s3LogDestination">S3LogDestination</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination">PipesPipeLogConfigurationS3LogDestination</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#s3_log_destination \| PipesPipe#s3_log_destination}. |
 
 ---
 
@@ -1619,7 +1621,7 @@ CloudwatchLogsLogDestination PipesPipeLogConfigurationCloudwatchLogsLogDestinati
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationCloudwatchLogsLogDestination">PipesPipeLogConfigurationCloudwatchLogsLogDestination</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_log_destination PipesPipe#cloudwatch_logs_log_destination}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_log_destination | PipesPipe#cloudwatch_logs_log_destination}.
 
 ---
 
@@ -1631,7 +1633,7 @@ FirehoseLogDestination PipesPipeLogConfigurationFirehoseLogDestination
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationFirehoseLogDestination">PipesPipeLogConfigurationFirehoseLogDestination</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#firehose_log_destination PipesPipe#firehose_log_destination}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#firehose_log_destination | PipesPipe#firehose_log_destination}.
 
 ---
 
@@ -1643,7 +1645,7 @@ IncludeExecutionData *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#include_execution_data PipesPipe#include_execution_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#include_execution_data | PipesPipe#include_execution_data}.
 
 ---
 
@@ -1655,7 +1657,7 @@ Level *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#level PipesPipe#level}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#level | PipesPipe#level}.
 
 ---
 
@@ -1667,7 +1669,7 @@ S3LogDestination PipesPipeLogConfigurationS3LogDestination
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination">PipesPipeLogConfigurationS3LogDestination</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#s3_log_destination PipesPipe#s3_log_destination}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#s3_log_destination | PipesPipe#s3_log_destination}.
 
 ---
 
@@ -1687,7 +1689,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationCloudwatchLogsLogDestination.property.logGroupArn">LogGroupArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_group_arn PipesPipe#log_group_arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationCloudwatchLogsLogDestination.property.logGroupArn">LogGroupArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_group_arn \| PipesPipe#log_group_arn}. |
 
 ---
 
@@ -1699,7 +1701,7 @@ LogGroupArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_group_arn PipesPipe#log_group_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_group_arn | PipesPipe#log_group_arn}.
 
 ---
 
@@ -1719,7 +1721,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationFirehoseLogDestination.property.deliveryStreamArn">DeliveryStreamArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#delivery_stream_arn PipesPipe#delivery_stream_arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationFirehoseLogDestination.property.deliveryStreamArn">DeliveryStreamArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#delivery_stream_arn \| PipesPipe#delivery_stream_arn}. |
 
 ---
 
@@ -1731,7 +1733,7 @@ DeliveryStreamArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#delivery_stream_arn PipesPipe#delivery_stream_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#delivery_stream_arn | PipesPipe#delivery_stream_arn}.
 
 ---
 
@@ -1754,10 +1756,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.bucketName">BucketName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_name PipesPipe#bucket_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.bucketOwner">BucketOwner</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_owner PipesPipe#bucket_owner}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.outputFormat">OutputFormat</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#output_format PipesPipe#output_format}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.prefix">Prefix</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#prefix PipesPipe#prefix}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.bucketName">BucketName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_name \| PipesPipe#bucket_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.bucketOwner">BucketOwner</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_owner \| PipesPipe#bucket_owner}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.outputFormat">OutputFormat</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#output_format \| PipesPipe#output_format}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestination.property.prefix">Prefix</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#prefix \| PipesPipe#prefix}. |
 
 ---
 
@@ -1769,7 +1771,7 @@ BucketName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_name PipesPipe#bucket_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_name | PipesPipe#bucket_name}.
 
 ---
 
@@ -1781,7 +1783,7 @@ BucketOwner *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_owner PipesPipe#bucket_owner}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#bucket_owner | PipesPipe#bucket_owner}.
 
 ---
 
@@ -1793,7 +1795,7 @@ OutputFormat *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#output_format PipesPipe#output_format}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#output_format | PipesPipe#output_format}.
 
 ---
 
@@ -1805,7 +1807,7 @@ Prefix *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#prefix PipesPipe#prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#prefix | PipesPipe#prefix}.
 
 ---
 
@@ -1832,14 +1834,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.activeMqBrokerParameters">ActiveMqBrokerParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters">PipesPipeSourceParametersActiveMqBrokerParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#active_mq_broker_parameters PipesPipe#active_mq_broker_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.dynamoDbStreamParameters">DynamoDbStreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters">PipesPipeSourceParametersDynamoDbStreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dynamo_db_stream_parameters PipesPipe#dynamo_db_stream_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.filterCriteria">FilterCriteria</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteria">PipesPipeSourceParametersFilterCriteria</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filter_criteria PipesPipe#filter_criteria}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.kinesisStreamParameters">KinesisStreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters">PipesPipeSourceParametersKinesisStreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.managedStreamingKafkaParameters">ManagedStreamingKafkaParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters">PipesPipeSourceParametersManagedStreamingKafkaParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#managed_streaming_kafka_parameters PipesPipe#managed_streaming_kafka_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.rabbitMqBrokerParameters">RabbitMqBrokerParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters">PipesPipeSourceParametersRabbitMqBrokerParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#rabbit_mq_broker_parameters PipesPipe#rabbit_mq_broker_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.selfManagedKafkaParameters">SelfManagedKafkaParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters">PipesPipeSourceParametersSelfManagedKafkaParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#self_managed_kafka_parameters PipesPipe#self_managed_kafka_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.sqsQueueParameters">SqsQueueParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParameters">PipesPipeSourceParametersSqsQueueParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.activeMqBrokerParameters">ActiveMqBrokerParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters">PipesPipeSourceParametersActiveMqBrokerParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#active_mq_broker_parameters \| PipesPipe#active_mq_broker_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.dynamoDbStreamParameters">DynamoDbStreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters">PipesPipeSourceParametersDynamoDbStreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dynamo_db_stream_parameters \| PipesPipe#dynamo_db_stream_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.filterCriteria">FilterCriteria</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteria">PipesPipeSourceParametersFilterCriteria</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filter_criteria \| PipesPipe#filter_criteria}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.kinesisStreamParameters">KinesisStreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters">PipesPipeSourceParametersKinesisStreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters \| PipesPipe#kinesis_stream_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.managedStreamingKafkaParameters">ManagedStreamingKafkaParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters">PipesPipeSourceParametersManagedStreamingKafkaParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#managed_streaming_kafka_parameters \| PipesPipe#managed_streaming_kafka_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.rabbitMqBrokerParameters">RabbitMqBrokerParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters">PipesPipeSourceParametersRabbitMqBrokerParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#rabbit_mq_broker_parameters \| PipesPipe#rabbit_mq_broker_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.selfManagedKafkaParameters">SelfManagedKafkaParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters">PipesPipeSourceParametersSelfManagedKafkaParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#self_managed_kafka_parameters \| PipesPipe#self_managed_kafka_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParameters.property.sqsQueueParameters">SqsQueueParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParameters">PipesPipeSourceParametersSqsQueueParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters \| PipesPipe#sqs_queue_parameters}. |
 
 ---
 
@@ -1851,7 +1853,7 @@ ActiveMqBrokerParameters PipesPipeSourceParametersActiveMqBrokerParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters">PipesPipeSourceParametersActiveMqBrokerParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#active_mq_broker_parameters PipesPipe#active_mq_broker_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#active_mq_broker_parameters | PipesPipe#active_mq_broker_parameters}.
 
 ---
 
@@ -1863,7 +1865,7 @@ DynamoDbStreamParameters PipesPipeSourceParametersDynamoDbStreamParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters">PipesPipeSourceParametersDynamoDbStreamParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dynamo_db_stream_parameters PipesPipe#dynamo_db_stream_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dynamo_db_stream_parameters | PipesPipe#dynamo_db_stream_parameters}.
 
 ---
 
@@ -1875,7 +1877,7 @@ FilterCriteria PipesPipeSourceParametersFilterCriteria
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteria">PipesPipeSourceParametersFilterCriteria</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filter_criteria PipesPipe#filter_criteria}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filter_criteria | PipesPipe#filter_criteria}.
 
 ---
 
@@ -1887,7 +1889,7 @@ KinesisStreamParameters PipesPipeSourceParametersKinesisStreamParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters">PipesPipeSourceParametersKinesisStreamParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters | PipesPipe#kinesis_stream_parameters}.
 
 ---
 
@@ -1899,7 +1901,7 @@ ManagedStreamingKafkaParameters PipesPipeSourceParametersManagedStreamingKafkaPa
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters">PipesPipeSourceParametersManagedStreamingKafkaParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#managed_streaming_kafka_parameters PipesPipe#managed_streaming_kafka_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#managed_streaming_kafka_parameters | PipesPipe#managed_streaming_kafka_parameters}.
 
 ---
 
@@ -1911,7 +1913,7 @@ RabbitMqBrokerParameters PipesPipeSourceParametersRabbitMqBrokerParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters">PipesPipeSourceParametersRabbitMqBrokerParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#rabbit_mq_broker_parameters PipesPipe#rabbit_mq_broker_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#rabbit_mq_broker_parameters | PipesPipe#rabbit_mq_broker_parameters}.
 
 ---
 
@@ -1923,7 +1925,7 @@ SelfManagedKafkaParameters PipesPipeSourceParametersSelfManagedKafkaParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters">PipesPipeSourceParametersSelfManagedKafkaParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#self_managed_kafka_parameters PipesPipe#self_managed_kafka_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#self_managed_kafka_parameters | PipesPipe#self_managed_kafka_parameters}.
 
 ---
 
@@ -1935,7 +1937,7 @@ SqsQueueParameters PipesPipeSourceParametersSqsQueueParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParameters">PipesPipeSourceParametersSqsQueueParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters | PipesPipe#sqs_queue_parameters}.
 
 ---
 
@@ -1958,10 +1960,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParametersCredentials">PipesPipeSourceParametersActiveMqBrokerParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.queueName">QueueName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size \| PipesPipe#batch_size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParametersCredentials">PipesPipeSourceParametersActiveMqBrokerParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials \| PipesPipe#credentials}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds \| PipesPipe#maximum_batching_window_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParameters.property.queueName">QueueName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name \| PipesPipe#queue_name}. |
 
 ---
 
@@ -1973,7 +1975,7 @@ BatchSize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size | PipesPipe#batch_size}.
 
 ---
 
@@ -1985,7 +1987,7 @@ Credentials PipesPipeSourceParametersActiveMqBrokerParametersCredentials
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParametersCredentials">PipesPipeSourceParametersActiveMqBrokerParametersCredentials</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials | PipesPipe#credentials}.
 
 ---
 
@@ -1997,7 +1999,7 @@ MaximumBatchingWindowInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds | PipesPipe#maximum_batching_window_in_seconds}.
 
 ---
 
@@ -2009,7 +2011,7 @@ QueueName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name | PipesPipe#queue_name}.
 
 ---
 
@@ -2043,7 +2045,7 @@ BasicAuth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#basic_auth | PipesPipe#basic_auth}
 
 ---
 
@@ -2070,14 +2072,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.deadLetterConfig">DeadLetterConfig</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig">PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.maximumRecordAgeInSeconds">MaximumRecordAgeInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.maximumRetryAttempts">MaximumRetryAttempts</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.onPartialBatchItemFailure">OnPartialBatchItemFailure</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.parallelizationFactor">ParallelizationFactor</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size \| PipesPipe#batch_size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.deadLetterConfig">DeadLetterConfig</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig">PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config \| PipesPipe#dead_letter_config}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds \| PipesPipe#maximum_batching_window_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.maximumRecordAgeInSeconds">MaximumRecordAgeInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds \| PipesPipe#maximum_record_age_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.maximumRetryAttempts">MaximumRetryAttempts</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts \| PipesPipe#maximum_retry_attempts}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.onPartialBatchItemFailure">OnPartialBatchItemFailure</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure \| PipesPipe#on_partial_batch_item_failure}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.parallelizationFactor">ParallelizationFactor</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor \| PipesPipe#parallelization_factor}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position \| PipesPipe#starting_position}. |
 
 ---
 
@@ -2089,7 +2091,7 @@ BatchSize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size | PipesPipe#batch_size}.
 
 ---
 
@@ -2101,7 +2103,7 @@ DeadLetterConfig PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConf
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig">PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config | PipesPipe#dead_letter_config}.
 
 ---
 
@@ -2113,7 +2115,7 @@ MaximumBatchingWindowInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds | PipesPipe#maximum_batching_window_in_seconds}.
 
 ---
 
@@ -2125,7 +2127,7 @@ MaximumRecordAgeInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds | PipesPipe#maximum_record_age_in_seconds}.
 
 ---
 
@@ -2137,7 +2139,7 @@ MaximumRetryAttempts *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts | PipesPipe#maximum_retry_attempts}.
 
 ---
 
@@ -2149,7 +2151,7 @@ OnPartialBatchItemFailure *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure | PipesPipe#on_partial_batch_item_failure}.
 
 ---
 
@@ -2161,7 +2163,7 @@ ParallelizationFactor *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor | PipesPipe#parallelization_factor}.
 
 ---
 
@@ -2173,7 +2175,7 @@ StartingPosition *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position | PipesPipe#starting_position}.
 
 ---
 
@@ -2193,7 +2195,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig.property.arn">Arn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn PipesPipe#arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParametersDeadLetterConfig.property.arn">Arn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn \| PipesPipe#arn}. |
 
 ---
 
@@ -2205,7 +2207,7 @@ Arn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn PipesPipe#arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn | PipesPipe#arn}.
 
 ---
 
@@ -2225,7 +2227,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteria.property.filters">Filters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filters PipesPipe#filters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteria.property.filters">Filters</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filters \| PipesPipe#filters}. |
 
 ---
 
@@ -2237,7 +2239,7 @@ Filters interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filters PipesPipe#filters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#filters | PipesPipe#filters}.
 
 ---
 
@@ -2257,7 +2259,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaFilters.property.pattern">Pattern</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pattern PipesPipe#pattern}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaFilters.property.pattern">Pattern</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pattern \| PipesPipe#pattern}. |
 
 ---
 
@@ -2269,7 +2271,7 @@ Pattern *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pattern PipesPipe#pattern}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pattern | PipesPipe#pattern}.
 
 ---
 
@@ -2297,15 +2299,15 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.deadLetterConfig">DeadLetterConfig</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig">PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.maximumRecordAgeInSeconds">MaximumRecordAgeInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.maximumRetryAttempts">MaximumRetryAttempts</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.onPartialBatchItemFailure">OnPartialBatchItemFailure</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.parallelizationFactor">ParallelizationFactor</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.startingPositionTimestamp">StartingPositionTimestamp</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position_timestamp PipesPipe#starting_position_timestamp}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size \| PipesPipe#batch_size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.deadLetterConfig">DeadLetterConfig</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig">PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config \| PipesPipe#dead_letter_config}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds \| PipesPipe#maximum_batching_window_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.maximumRecordAgeInSeconds">MaximumRecordAgeInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds \| PipesPipe#maximum_record_age_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.maximumRetryAttempts">MaximumRetryAttempts</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts \| PipesPipe#maximum_retry_attempts}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.onPartialBatchItemFailure">OnPartialBatchItemFailure</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure \| PipesPipe#on_partial_batch_item_failure}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.parallelizationFactor">ParallelizationFactor</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor \| PipesPipe#parallelization_factor}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position \| PipesPipe#starting_position}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParameters.property.startingPositionTimestamp">StartingPositionTimestamp</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position_timestamp \| PipesPipe#starting_position_timestamp}. |
 
 ---
 
@@ -2317,7 +2319,7 @@ BatchSize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size | PipesPipe#batch_size}.
 
 ---
 
@@ -2329,7 +2331,7 @@ DeadLetterConfig PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfi
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig">PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dead_letter_config | PipesPipe#dead_letter_config}.
 
 ---
 
@@ -2341,7 +2343,7 @@ MaximumBatchingWindowInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds | PipesPipe#maximum_batching_window_in_seconds}.
 
 ---
 
@@ -2353,7 +2355,7 @@ MaximumRecordAgeInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds | PipesPipe#maximum_record_age_in_seconds}.
 
 ---
 
@@ -2365,7 +2367,7 @@ MaximumRetryAttempts *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_retry_attempts | PipesPipe#maximum_retry_attempts}.
 
 ---
 
@@ -2377,7 +2379,7 @@ OnPartialBatchItemFailure *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#on_partial_batch_item_failure | PipesPipe#on_partial_batch_item_failure}.
 
 ---
 
@@ -2389,7 +2391,7 @@ ParallelizationFactor *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parallelization_factor | PipesPipe#parallelization_factor}.
 
 ---
 
@@ -2401,7 +2403,7 @@ StartingPosition *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position | PipesPipe#starting_position}.
 
 ---
 
@@ -2413,7 +2415,7 @@ StartingPositionTimestamp *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position_timestamp PipesPipe#starting_position_timestamp}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position_timestamp | PipesPipe#starting_position_timestamp}.
 
 ---
 
@@ -2433,7 +2435,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig.property.arn">Arn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn PipesPipe#arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig.property.arn">Arn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn \| PipesPipe#arn}. |
 
 ---
 
@@ -2445,7 +2447,7 @@ Arn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn PipesPipe#arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#arn | PipesPipe#arn}.
 
 ---
 
@@ -2470,12 +2472,12 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.consumerGroupId">ConsumerGroupId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials">PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.topicName">TopicName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size \| PipesPipe#batch_size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.consumerGroupId">ConsumerGroupId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id \| PipesPipe#consumer_group_id}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials">PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials \| PipesPipe#credentials}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds \| PipesPipe#maximum_batching_window_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position \| PipesPipe#starting_position}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParameters.property.topicName">TopicName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name \| PipesPipe#topic_name}. |
 
 ---
 
@@ -2487,7 +2489,7 @@ BatchSize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size | PipesPipe#batch_size}.
 
 ---
 
@@ -2499,7 +2501,7 @@ ConsumerGroupId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id | PipesPipe#consumer_group_id}.
 
 ---
 
@@ -2511,7 +2513,7 @@ Credentials PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials">PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials | PipesPipe#credentials}.
 
 ---
 
@@ -2523,7 +2525,7 @@ MaximumBatchingWindowInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds | PipesPipe#maximum_batching_window_in_seconds}.
 
 ---
 
@@ -2535,7 +2537,7 @@ StartingPosition *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position | PipesPipe#starting_position}.
 
 ---
 
@@ -2547,7 +2549,7 @@ TopicName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name | PipesPipe#topic_name}.
 
 ---
 
@@ -2583,7 +2585,7 @@ ClientCertificateTlsAuth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#client_certificate_tls_auth PipesPipe#client_certificate_tls_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#client_certificate_tls_auth | PipesPipe#client_certificate_tls_auth}
 
 ---
 
@@ -2597,7 +2599,7 @@ SaslScram512Auth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sasl_scram_512_auth PipesPipe#sasl_scram_512_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sasl_scram_512_auth | PipesPipe#sasl_scram_512_auth}
 
 ---
 
@@ -2621,11 +2623,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParametersCredentials">PipesPipeSourceParametersRabbitMqBrokerParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.queueName">QueueName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.virtualHost">VirtualHost</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#virtual_host PipesPipe#virtual_host}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size \| PipesPipe#batch_size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParametersCredentials">PipesPipeSourceParametersRabbitMqBrokerParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials \| PipesPipe#credentials}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds \| PipesPipe#maximum_batching_window_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.queueName">QueueName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name \| PipesPipe#queue_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParameters.property.virtualHost">VirtualHost</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#virtual_host \| PipesPipe#virtual_host}. |
 
 ---
 
@@ -2637,7 +2639,7 @@ BatchSize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size | PipesPipe#batch_size}.
 
 ---
 
@@ -2649,7 +2651,7 @@ Credentials PipesPipeSourceParametersRabbitMqBrokerParametersCredentials
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParametersCredentials">PipesPipeSourceParametersRabbitMqBrokerParametersCredentials</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials | PipesPipe#credentials}.
 
 ---
 
@@ -2661,7 +2663,7 @@ MaximumBatchingWindowInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds | PipesPipe#maximum_batching_window_in_seconds}.
 
 ---
 
@@ -2673,7 +2675,7 @@ QueueName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#queue_name | PipesPipe#queue_name}.
 
 ---
 
@@ -2685,7 +2687,7 @@ VirtualHost *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#virtual_host PipesPipe#virtual_host}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#virtual_host | PipesPipe#virtual_host}.
 
 ---
 
@@ -2719,7 +2721,7 @@ BasicAuth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#basic_auth | PipesPipe#basic_auth}
 
 ---
 
@@ -2747,15 +2749,15 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.additionalBootstrapServers">AdditionalBootstrapServers</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#additional_bootstrap_servers PipesPipe#additional_bootstrap_servers}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.consumerGroupId">ConsumerGroupId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersCredentials">PipesPipeSourceParametersSelfManagedKafkaParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.additionalBootstrapServers">AdditionalBootstrapServers</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#additional_bootstrap_servers \| PipesPipe#additional_bootstrap_servers}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size \| PipesPipe#batch_size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.consumerGroupId">ConsumerGroupId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id \| PipesPipe#consumer_group_id}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.credentials">Credentials</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersCredentials">PipesPipeSourceParametersSelfManagedKafkaParametersCredentials</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials \| PipesPipe#credentials}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds \| PipesPipe#maximum_batching_window_in_seconds}. |
 | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.serverRootCaCertificate">ServerRootCaCertificate</a></code> | <code>*string</code> | Optional SecretManager ARN which stores the database credentials. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.topicName">TopicName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.vpc">Vpc</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersVpc">PipesPipeSourceParametersSelfManagedKafkaParametersVpc</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#vpc PipesPipe#vpc}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.startingPosition">StartingPosition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position \| PipesPipe#starting_position}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.topicName">TopicName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name \| PipesPipe#topic_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParameters.property.vpc">Vpc</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersVpc">PipesPipeSourceParametersSelfManagedKafkaParametersVpc</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#vpc \| PipesPipe#vpc}. |
 
 ---
 
@@ -2767,7 +2769,7 @@ AdditionalBootstrapServers *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#additional_bootstrap_servers PipesPipe#additional_bootstrap_servers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#additional_bootstrap_servers | PipesPipe#additional_bootstrap_servers}.
 
 ---
 
@@ -2779,7 +2781,7 @@ BatchSize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size | PipesPipe#batch_size}.
 
 ---
 
@@ -2791,7 +2793,7 @@ ConsumerGroupId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#consumer_group_id | PipesPipe#consumer_group_id}.
 
 ---
 
@@ -2803,7 +2805,7 @@ Credentials PipesPipeSourceParametersSelfManagedKafkaParametersCredentials
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersCredentials">PipesPipeSourceParametersSelfManagedKafkaParametersCredentials</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#credentials | PipesPipe#credentials}.
 
 ---
 
@@ -2815,7 +2817,7 @@ MaximumBatchingWindowInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds | PipesPipe#maximum_batching_window_in_seconds}.
 
 ---
 
@@ -2829,7 +2831,7 @@ ServerRootCaCertificate *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#server_root_ca_certificate PipesPipe#server_root_ca_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#server_root_ca_certificate | PipesPipe#server_root_ca_certificate}
 
 ---
 
@@ -2841,7 +2843,7 @@ StartingPosition *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#starting_position | PipesPipe#starting_position}.
 
 ---
 
@@ -2853,7 +2855,7 @@ TopicName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#topic_name | PipesPipe#topic_name}.
 
 ---
 
@@ -2865,7 +2867,7 @@ Vpc PipesPipeSourceParametersSelfManagedKafkaParametersVpc
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersVpc">PipesPipeSourceParametersSelfManagedKafkaParametersVpc</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#vpc PipesPipe#vpc}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#vpc | PipesPipe#vpc}.
 
 ---
 
@@ -2905,7 +2907,7 @@ BasicAuth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#basic_auth | PipesPipe#basic_auth}
 
 ---
 
@@ -2919,7 +2921,7 @@ ClientCertificateTlsAuth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#client_certificate_tls_auth PipesPipe#client_certificate_tls_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#client_certificate_tls_auth | PipesPipe#client_certificate_tls_auth}
 
 ---
 
@@ -2933,7 +2935,7 @@ SaslScram256Auth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sasl_scram_256_auth PipesPipe#sasl_scram_256_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sasl_scram_256_auth | PipesPipe#sasl_scram_256_auth}
 
 ---
 
@@ -2947,7 +2949,7 @@ SaslScram512Auth *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sasl_scram_512_auth PipesPipe#sasl_scram_512_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sasl_scram_512_auth | PipesPipe#sasl_scram_512_auth}
 
 ---
 
@@ -2983,7 +2985,7 @@ SecurityGroup *[]*string
 
 List of SecurityGroupId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#security_group PipesPipe#security_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#security_group | PipesPipe#security_group}
 
 ---
 
@@ -2997,7 +2999,7 @@ Subnets *[]*string
 
 List of SubnetId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#subnets PipesPipe#subnets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#subnets | PipesPipe#subnets}
 
 ---
 
@@ -3018,8 +3020,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParameters.property.batchSize">BatchSize</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size \| PipesPipe#batch_size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParameters.property.maximumBatchingWindowInSeconds">MaximumBatchingWindowInSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds \| PipesPipe#maximum_batching_window_in_seconds}. |
 
 ---
 
@@ -3031,7 +3033,7 @@ BatchSize *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_size | PipesPipe#batch_size}.
 
 ---
 
@@ -3043,7 +3045,7 @@ MaximumBatchingWindowInSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds | PipesPipe#maximum_batching_window_in_seconds}.
 
 ---
 
@@ -3075,19 +3077,19 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.batchJobParameters">BatchJobParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters">PipesPipeTargetParametersBatchJobParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_job_parameters PipesPipe#batch_job_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.cloudwatchLogsParameters">CloudwatchLogsParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParameters">PipesPipeTargetParametersCloudwatchLogsParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_parameters PipesPipe#cloudwatch_logs_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.ecsTaskParameters">EcsTaskParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters">PipesPipeTargetParametersEcsTaskParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ecs_task_parameters PipesPipe#ecs_task_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.eventBridgeEventBusParameters">EventBridgeEventBusParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters">PipesPipeTargetParametersEventBridgeEventBusParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#event_bridge_event_bus_parameters PipesPipe#event_bridge_event_bus_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.httpParameters">HttpParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters">PipesPipeTargetParametersHttpParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.inputTemplate">InputTemplate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.kinesisStreamParameters">KinesisStreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersKinesisStreamParameters">PipesPipeTargetParametersKinesisStreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.lambdaFunctionParameters">LambdaFunctionParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersLambdaFunctionParameters">PipesPipeTargetParametersLambdaFunctionParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#lambda_function_parameters PipesPipe#lambda_function_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.redshiftDataParameters">RedshiftDataParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters">PipesPipeTargetParametersRedshiftDataParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#redshift_data_parameters PipesPipe#redshift_data_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.sageMakerPipelineParameters">SageMakerPipelineParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParameters">PipesPipeTargetParametersSageMakerPipelineParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sage_maker_pipeline_parameters PipesPipe#sage_maker_pipeline_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.sqsQueueParameters">SqsQueueParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParameters">PipesPipeTargetParametersSqsQueueParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.stepFunctionStateMachineParameters">StepFunctionStateMachineParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersStepFunctionStateMachineParameters">PipesPipeTargetParametersStepFunctionStateMachineParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#step_function_state_machine_parameters PipesPipe#step_function_state_machine_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.timestreamParameters">TimestreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters">PipesPipeTargetParametersTimestreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestream_parameters PipesPipe#timestream_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.batchJobParameters">BatchJobParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters">PipesPipeTargetParametersBatchJobParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_job_parameters \| PipesPipe#batch_job_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.cloudwatchLogsParameters">CloudwatchLogsParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParameters">PipesPipeTargetParametersCloudwatchLogsParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_parameters \| PipesPipe#cloudwatch_logs_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.ecsTaskParameters">EcsTaskParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters">PipesPipeTargetParametersEcsTaskParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ecs_task_parameters \| PipesPipe#ecs_task_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.eventBridgeEventBusParameters">EventBridgeEventBusParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters">PipesPipeTargetParametersEventBridgeEventBusParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#event_bridge_event_bus_parameters \| PipesPipe#event_bridge_event_bus_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.httpParameters">HttpParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters">PipesPipeTargetParametersHttpParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters \| PipesPipe#http_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.inputTemplate">InputTemplate</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template \| PipesPipe#input_template}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.kinesisStreamParameters">KinesisStreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersKinesisStreamParameters">PipesPipeTargetParametersKinesisStreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters \| PipesPipe#kinesis_stream_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.lambdaFunctionParameters">LambdaFunctionParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersLambdaFunctionParameters">PipesPipeTargetParametersLambdaFunctionParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#lambda_function_parameters \| PipesPipe#lambda_function_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.redshiftDataParameters">RedshiftDataParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters">PipesPipeTargetParametersRedshiftDataParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#redshift_data_parameters \| PipesPipe#redshift_data_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.sageMakerPipelineParameters">SageMakerPipelineParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParameters">PipesPipeTargetParametersSageMakerPipelineParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sage_maker_pipeline_parameters \| PipesPipe#sage_maker_pipeline_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.sqsQueueParameters">SqsQueueParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParameters">PipesPipeTargetParametersSqsQueueParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters \| PipesPipe#sqs_queue_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.stepFunctionStateMachineParameters">StepFunctionStateMachineParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersStepFunctionStateMachineParameters">PipesPipeTargetParametersStepFunctionStateMachineParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#step_function_state_machine_parameters \| PipesPipe#step_function_state_machine_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParameters.property.timestreamParameters">TimestreamParameters</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters">PipesPipeTargetParametersTimestreamParameters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestream_parameters \| PipesPipe#timestream_parameters}. |
 
 ---
 
@@ -3099,7 +3101,7 @@ BatchJobParameters PipesPipeTargetParametersBatchJobParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters">PipesPipeTargetParametersBatchJobParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_job_parameters PipesPipe#batch_job_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#batch_job_parameters | PipesPipe#batch_job_parameters}.
 
 ---
 
@@ -3111,7 +3113,7 @@ CloudwatchLogsParameters PipesPipeTargetParametersCloudwatchLogsParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParameters">PipesPipeTargetParametersCloudwatchLogsParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_parameters PipesPipe#cloudwatch_logs_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cloudwatch_logs_parameters | PipesPipe#cloudwatch_logs_parameters}.
 
 ---
 
@@ -3123,7 +3125,7 @@ EcsTaskParameters PipesPipeTargetParametersEcsTaskParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters">PipesPipeTargetParametersEcsTaskParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ecs_task_parameters PipesPipe#ecs_task_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ecs_task_parameters | PipesPipe#ecs_task_parameters}.
 
 ---
 
@@ -3135,7 +3137,7 @@ EventBridgeEventBusParameters PipesPipeTargetParametersEventBridgeEventBusParame
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters">PipesPipeTargetParametersEventBridgeEventBusParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#event_bridge_event_bus_parameters PipesPipe#event_bridge_event_bus_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#event_bridge_event_bus_parameters | PipesPipe#event_bridge_event_bus_parameters}.
 
 ---
 
@@ -3147,7 +3149,7 @@ HttpParameters PipesPipeTargetParametersHttpParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters">PipesPipeTargetParametersHttpParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#http_parameters | PipesPipe#http_parameters}.
 
 ---
 
@@ -3159,7 +3161,7 @@ InputTemplate *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#input_template | PipesPipe#input_template}.
 
 ---
 
@@ -3171,7 +3173,7 @@ KinesisStreamParameters PipesPipeTargetParametersKinesisStreamParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersKinesisStreamParameters">PipesPipeTargetParametersKinesisStreamParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#kinesis_stream_parameters | PipesPipe#kinesis_stream_parameters}.
 
 ---
 
@@ -3183,7 +3185,7 @@ LambdaFunctionParameters PipesPipeTargetParametersLambdaFunctionParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersLambdaFunctionParameters">PipesPipeTargetParametersLambdaFunctionParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#lambda_function_parameters PipesPipe#lambda_function_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#lambda_function_parameters | PipesPipe#lambda_function_parameters}.
 
 ---
 
@@ -3195,7 +3197,7 @@ RedshiftDataParameters PipesPipeTargetParametersRedshiftDataParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters">PipesPipeTargetParametersRedshiftDataParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#redshift_data_parameters PipesPipe#redshift_data_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#redshift_data_parameters | PipesPipe#redshift_data_parameters}.
 
 ---
 
@@ -3207,7 +3209,7 @@ SageMakerPipelineParameters PipesPipeTargetParametersSageMakerPipelineParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParameters">PipesPipeTargetParametersSageMakerPipelineParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sage_maker_pipeline_parameters PipesPipe#sage_maker_pipeline_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sage_maker_pipeline_parameters | PipesPipe#sage_maker_pipeline_parameters}.
 
 ---
 
@@ -3219,7 +3221,7 @@ SqsQueueParameters PipesPipeTargetParametersSqsQueueParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParameters">PipesPipeTargetParametersSqsQueueParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqs_queue_parameters | PipesPipe#sqs_queue_parameters}.
 
 ---
 
@@ -3231,7 +3233,7 @@ StepFunctionStateMachineParameters PipesPipeTargetParametersStepFunctionStateMac
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersStepFunctionStateMachineParameters">PipesPipeTargetParametersStepFunctionStateMachineParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#step_function_state_machine_parameters PipesPipe#step_function_state_machine_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#step_function_state_machine_parameters | PipesPipe#step_function_state_machine_parameters}.
 
 ---
 
@@ -3243,7 +3245,7 @@ TimestreamParameters PipesPipeTargetParametersTimestreamParameters
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters">PipesPipeTargetParametersTimestreamParameters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestream_parameters PipesPipe#timestream_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestream_parameters | PipesPipe#timestream_parameters}.
 
 ---
 
@@ -3269,13 +3271,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.arrayProperties">ArrayProperties</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersArrayProperties">PipesPipeTargetParametersBatchJobParametersArrayProperties</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#array_properties PipesPipe#array_properties}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.containerOverrides">ContainerOverrides</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides">PipesPipeTargetParametersBatchJobParametersContainerOverrides</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides PipesPipe#container_overrides}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.dependsOn">DependsOn</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#depends_on PipesPipe#depends_on}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.jobDefinition">JobDefinition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_definition PipesPipe#job_definition}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.jobName">JobName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_name PipesPipe#job_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.parameters">Parameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parameters PipesPipe#parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.retryStrategy">RetryStrategy</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersRetryStrategy">PipesPipeTargetParametersBatchJobParametersRetryStrategy</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#retry_strategy PipesPipe#retry_strategy}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.arrayProperties">ArrayProperties</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersArrayProperties">PipesPipeTargetParametersBatchJobParametersArrayProperties</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#array_properties \| PipesPipe#array_properties}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.containerOverrides">ContainerOverrides</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides">PipesPipeTargetParametersBatchJobParametersContainerOverrides</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides \| PipesPipe#container_overrides}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.dependsOn">DependsOn</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#depends_on \| PipesPipe#depends_on}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.jobDefinition">JobDefinition</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_definition \| PipesPipe#job_definition}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.jobName">JobName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_name \| PipesPipe#job_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.parameters">Parameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parameters \| PipesPipe#parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParameters.property.retryStrategy">RetryStrategy</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersRetryStrategy">PipesPipeTargetParametersBatchJobParametersRetryStrategy</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#retry_strategy \| PipesPipe#retry_strategy}. |
 
 ---
 
@@ -3287,7 +3289,7 @@ ArrayProperties PipesPipeTargetParametersBatchJobParametersArrayProperties
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersArrayProperties">PipesPipeTargetParametersBatchJobParametersArrayProperties</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#array_properties PipesPipe#array_properties}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#array_properties | PipesPipe#array_properties}.
 
 ---
 
@@ -3299,7 +3301,7 @@ ContainerOverrides PipesPipeTargetParametersBatchJobParametersContainerOverrides
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides">PipesPipeTargetParametersBatchJobParametersContainerOverrides</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides PipesPipe#container_overrides}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides | PipesPipe#container_overrides}.
 
 ---
 
@@ -3311,7 +3313,7 @@ DependsOn interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#depends_on PipesPipe#depends_on}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#depends_on | PipesPipe#depends_on}.
 
 ---
 
@@ -3323,7 +3325,7 @@ JobDefinition *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_definition PipesPipe#job_definition}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_definition | PipesPipe#job_definition}.
 
 ---
 
@@ -3335,7 +3337,7 @@ JobName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_name PipesPipe#job_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_name | PipesPipe#job_name}.
 
 ---
 
@@ -3347,7 +3349,7 @@ Parameters *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parameters PipesPipe#parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#parameters | PipesPipe#parameters}.
 
 ---
 
@@ -3359,7 +3361,7 @@ RetryStrategy PipesPipeTargetParametersBatchJobParametersRetryStrategy
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersRetryStrategy">PipesPipeTargetParametersBatchJobParametersRetryStrategy</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#retry_strategy PipesPipe#retry_strategy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#retry_strategy | PipesPipe#retry_strategy}.
 
 ---
 
@@ -3379,7 +3381,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersArrayProperties.property.size">Size</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size PipesPipe#size}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersArrayProperties.property.size">Size</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size \| PipesPipe#size}. |
 
 ---
 
@@ -3391,7 +3393,7 @@ Size *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size PipesPipe#size}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size | PipesPipe#size}.
 
 ---
 
@@ -3414,10 +3416,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.command">Command</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command PipesPipe#command}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.environment">Environment</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment PipesPipe#environment}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.instanceType">InstanceType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#instance_type PipesPipe#instance_type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.resourceRequirements">ResourceRequirements</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements PipesPipe#resource_requirements}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.command">Command</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command \| PipesPipe#command}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.environment">Environment</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment \| PipesPipe#environment}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.instanceType">InstanceType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#instance_type \| PipesPipe#instance_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverrides.property.resourceRequirements">ResourceRequirements</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements \| PipesPipe#resource_requirements}. |
 
 ---
 
@@ -3429,7 +3431,7 @@ Command *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command PipesPipe#command}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command | PipesPipe#command}.
 
 ---
 
@@ -3441,7 +3443,7 @@ Environment interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment PipesPipe#environment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment | PipesPipe#environment}.
 
 ---
 
@@ -3453,7 +3455,7 @@ InstanceType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#instance_type PipesPipe#instance_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#instance_type | PipesPipe#instance_type}.
 
 ---
 
@@ -3465,7 +3467,7 @@ ResourceRequirements interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements PipesPipe#resource_requirements}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements | PipesPipe#resource_requirements}.
 
 ---
 
@@ -3486,8 +3488,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironment.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironment.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironment.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name \| PipesPipe#name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironment.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value \| PipesPipe#value}. |
 
 ---
 
@@ -3499,7 +3501,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name | PipesPipe#name}.
 
 ---
 
@@ -3511,7 +3513,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value | PipesPipe#value}.
 
 ---
 
@@ -3532,8 +3534,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirements.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirements.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirements.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type \| PipesPipe#type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirements.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value \| PipesPipe#value}. |
 
 ---
 
@@ -3545,7 +3547,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type | PipesPipe#type}.
 
 ---
 
@@ -3557,7 +3559,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value | PipesPipe#value}.
 
 ---
 
@@ -3578,8 +3580,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOn.property.jobId">JobId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_id PipesPipe#job_id}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOn.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOn.property.jobId">JobId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_id \| PipesPipe#job_id}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOn.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type \| PipesPipe#type}. |
 
 ---
 
@@ -3591,7 +3593,7 @@ JobId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_id PipesPipe#job_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#job_id | PipesPipe#job_id}.
 
 ---
 
@@ -3603,7 +3605,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type | PipesPipe#type}.
 
 ---
 
@@ -3623,7 +3625,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersRetryStrategy.property.attempts">Attempts</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#attempts PipesPipe#attempts}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersRetryStrategy.property.attempts">Attempts</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#attempts \| PipesPipe#attempts}. |
 
 ---
 
@@ -3635,7 +3637,7 @@ Attempts *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#attempts PipesPipe#attempts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#attempts | PipesPipe#attempts}.
 
 ---
 
@@ -3656,8 +3658,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParameters.property.logStreamName">LogStreamName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_stream_name PipesPipe#log_stream_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParameters.property.timestamp">Timestamp</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp PipesPipe#timestamp}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParameters.property.logStreamName">LogStreamName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_stream_name \| PipesPipe#log_stream_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParameters.property.timestamp">Timestamp</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp \| PipesPipe#timestamp}. |
 
 ---
 
@@ -3669,7 +3671,7 @@ LogStreamName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_stream_name PipesPipe#log_stream_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#log_stream_name | PipesPipe#log_stream_name}.
 
 ---
 
@@ -3681,7 +3683,7 @@ Timestamp *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp PipesPipe#timestamp}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp | PipesPipe#timestamp}.
 
 ---
 
@@ -3715,21 +3717,21 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.capacityProviderStrategy">CapacityProviderStrategy</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider_strategy PipesPipe#capacity_provider_strategy}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.enableEcsManagedTags">EnableEcsManagedTags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_ecs_managed_tags PipesPipe#enable_ecs_managed_tags}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.enableExecuteCommand">EnableExecuteCommand</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_execute_command PipesPipe#enable_execute_command}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.group">Group</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#group PipesPipe#group}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.launchType">LaunchType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#launch_type PipesPipe#launch_type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.networkConfiguration">NetworkConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration">PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#network_configuration PipesPipe#network_configuration}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.overrides">Overrides</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides">PipesPipeTargetParametersEcsTaskParametersOverrides</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#overrides PipesPipe#overrides}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.placementConstraints">PlacementConstraints</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_constraints PipesPipe#placement_constraints}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.placementStrategy">PlacementStrategy</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_strategy PipesPipe#placement_strategy}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.platformVersion">PlatformVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#platform_version PipesPipe#platform_version}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.propagateTags">PropagateTags</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#propagate_tags PipesPipe#propagate_tags}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.referenceId">ReferenceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#reference_id PipesPipe#reference_id}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.tags">Tags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags PipesPipe#tags}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.taskCount">TaskCount</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_count PipesPipe#task_count}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.taskDefinitionArn">TaskDefinitionArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_definition_arn PipesPipe#task_definition_arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.capacityProviderStrategy">CapacityProviderStrategy</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider_strategy \| PipesPipe#capacity_provider_strategy}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.enableEcsManagedTags">EnableEcsManagedTags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_ecs_managed_tags \| PipesPipe#enable_ecs_managed_tags}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.enableExecuteCommand">EnableExecuteCommand</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_execute_command \| PipesPipe#enable_execute_command}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.group">Group</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#group \| PipesPipe#group}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.launchType">LaunchType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#launch_type \| PipesPipe#launch_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.networkConfiguration">NetworkConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration">PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#network_configuration \| PipesPipe#network_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.overrides">Overrides</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides">PipesPipeTargetParametersEcsTaskParametersOverrides</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#overrides \| PipesPipe#overrides}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.placementConstraints">PlacementConstraints</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_constraints \| PipesPipe#placement_constraints}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.placementStrategy">PlacementStrategy</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_strategy \| PipesPipe#placement_strategy}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.platformVersion">PlatformVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#platform_version \| PipesPipe#platform_version}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.propagateTags">PropagateTags</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#propagate_tags \| PipesPipe#propagate_tags}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.referenceId">ReferenceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#reference_id \| PipesPipe#reference_id}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.tags">Tags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags \| PipesPipe#tags}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.taskCount">TaskCount</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_count \| PipesPipe#task_count}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParameters.property.taskDefinitionArn">TaskDefinitionArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_definition_arn \| PipesPipe#task_definition_arn}. |
 
 ---
 
@@ -3741,7 +3743,7 @@ CapacityProviderStrategy interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider_strategy PipesPipe#capacity_provider_strategy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider_strategy | PipesPipe#capacity_provider_strategy}.
 
 ---
 
@@ -3753,7 +3755,7 @@ EnableEcsManagedTags interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_ecs_managed_tags PipesPipe#enable_ecs_managed_tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_ecs_managed_tags | PipesPipe#enable_ecs_managed_tags}.
 
 ---
 
@@ -3765,7 +3767,7 @@ EnableExecuteCommand interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_execute_command PipesPipe#enable_execute_command}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#enable_execute_command | PipesPipe#enable_execute_command}.
 
 ---
 
@@ -3777,7 +3779,7 @@ Group *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#group PipesPipe#group}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#group | PipesPipe#group}.
 
 ---
 
@@ -3789,7 +3791,7 @@ LaunchType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#launch_type PipesPipe#launch_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#launch_type | PipesPipe#launch_type}.
 
 ---
 
@@ -3801,7 +3803,7 @@ NetworkConfiguration PipesPipeTargetParametersEcsTaskParametersNetworkConfigurat
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration">PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#network_configuration PipesPipe#network_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#network_configuration | PipesPipe#network_configuration}.
 
 ---
 
@@ -3813,7 +3815,7 @@ Overrides PipesPipeTargetParametersEcsTaskParametersOverrides
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides">PipesPipeTargetParametersEcsTaskParametersOverrides</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#overrides PipesPipe#overrides}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#overrides | PipesPipe#overrides}.
 
 ---
 
@@ -3825,7 +3827,7 @@ PlacementConstraints interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_constraints PipesPipe#placement_constraints}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_constraints | PipesPipe#placement_constraints}.
 
 ---
 
@@ -3837,7 +3839,7 @@ PlacementStrategy interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_strategy PipesPipe#placement_strategy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#placement_strategy | PipesPipe#placement_strategy}.
 
 ---
 
@@ -3849,7 +3851,7 @@ PlatformVersion *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#platform_version PipesPipe#platform_version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#platform_version | PipesPipe#platform_version}.
 
 ---
 
@@ -3861,7 +3863,7 @@ PropagateTags *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#propagate_tags PipesPipe#propagate_tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#propagate_tags | PipesPipe#propagate_tags}.
 
 ---
 
@@ -3873,7 +3875,7 @@ ReferenceId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#reference_id PipesPipe#reference_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#reference_id | PipesPipe#reference_id}.
 
 ---
 
@@ -3885,7 +3887,7 @@ Tags interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags PipesPipe#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#tags | PipesPipe#tags}.
 
 ---
 
@@ -3897,7 +3899,7 @@ TaskCount *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_count PipesPipe#task_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_count | PipesPipe#task_count}.
 
 ---
 
@@ -3909,7 +3911,7 @@ TaskDefinitionArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_definition_arn PipesPipe#task_definition_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_definition_arn | PipesPipe#task_definition_arn}.
 
 ---
 
@@ -3931,9 +3933,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy.property.base">Base</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#base PipesPipe#base}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy.property.capacityProvider">CapacityProvider</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider PipesPipe#capacity_provider}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy.property.weight">Weight</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#weight PipesPipe#weight}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy.property.base">Base</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#base \| PipesPipe#base}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy.property.capacityProvider">CapacityProvider</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider \| PipesPipe#capacity_provider}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy.property.weight">Weight</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#weight \| PipesPipe#weight}. |
 
 ---
 
@@ -3945,7 +3947,7 @@ Base *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#base PipesPipe#base}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#base | PipesPipe#base}.
 
 ---
 
@@ -3957,7 +3959,7 @@ CapacityProvider *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider PipesPipe#capacity_provider}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#capacity_provider | PipesPipe#capacity_provider}.
 
 ---
 
@@ -3969,7 +3971,7 @@ Weight *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#weight PipesPipe#weight}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#weight | PipesPipe#weight}.
 
 ---
 
@@ -3989,7 +3991,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration.property.awsvpcConfiguration">AwsvpcConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration">PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#awsvpc_configuration PipesPipe#awsvpc_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration.property.awsvpcConfiguration">AwsvpcConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration">PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#awsvpc_configuration \| PipesPipe#awsvpc_configuration}. |
 
 ---
 
@@ -4001,7 +4003,7 @@ AwsvpcConfiguration PipesPipeTargetParametersEcsTaskParametersNetworkConfigurati
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration">PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#awsvpc_configuration PipesPipe#awsvpc_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#awsvpc_configuration | PipesPipe#awsvpc_configuration}.
 
 ---
 
@@ -4023,9 +4025,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration.property.assignPublicIp">AssignPublicIp</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#assign_public_ip PipesPipe#assign_public_ip}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration.property.securityGroups">SecurityGroups</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#security_groups PipesPipe#security_groups}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration.property.subnets">Subnets</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#subnets PipesPipe#subnets}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration.property.assignPublicIp">AssignPublicIp</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#assign_public_ip \| PipesPipe#assign_public_ip}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration.property.securityGroups">SecurityGroups</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#security_groups \| PipesPipe#security_groups}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfiguration.property.subnets">Subnets</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#subnets \| PipesPipe#subnets}. |
 
 ---
 
@@ -4037,7 +4039,7 @@ AssignPublicIp *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#assign_public_ip PipesPipe#assign_public_ip}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#assign_public_ip | PipesPipe#assign_public_ip}.
 
 ---
 
@@ -4049,7 +4051,7 @@ SecurityGroups *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#security_groups PipesPipe#security_groups}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#security_groups | PipesPipe#security_groups}.
 
 ---
 
@@ -4061,7 +4063,7 @@ Subnets *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#subnets PipesPipe#subnets}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#subnets | PipesPipe#subnets}.
 
 ---
 
@@ -4087,13 +4089,13 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.containerOverrides">ContainerOverrides</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides PipesPipe#container_overrides}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.cpu">Cpu</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.ephemeralStorage">EphemeralStorage</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage">PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ephemeral_storage PipesPipe#ephemeral_storage}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.executionRoleArn">ExecutionRoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#execution_role_arn PipesPipe#execution_role_arn}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.inferenceAcceleratorOverrides">InferenceAcceleratorOverrides</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#inference_accelerator_overrides PipesPipe#inference_accelerator_overrides}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.memory">Memory</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory PipesPipe#memory}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.taskRoleArn">TaskRoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_role_arn PipesPipe#task_role_arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.containerOverrides">ContainerOverrides</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides \| PipesPipe#container_overrides}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.cpu">Cpu</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu \| PipesPipe#cpu}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.ephemeralStorage">EphemeralStorage</a></code> | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage">PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ephemeral_storage \| PipesPipe#ephemeral_storage}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.executionRoleArn">ExecutionRoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#execution_role_arn \| PipesPipe#execution_role_arn}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.inferenceAcceleratorOverrides">InferenceAcceleratorOverrides</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#inference_accelerator_overrides \| PipesPipe#inference_accelerator_overrides}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.memory">Memory</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory \| PipesPipe#memory}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverrides.property.taskRoleArn">TaskRoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_role_arn \| PipesPipe#task_role_arn}. |
 
 ---
 
@@ -4105,7 +4107,7 @@ ContainerOverrides interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides PipesPipe#container_overrides}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#container_overrides | PipesPipe#container_overrides}.
 
 ---
 
@@ -4117,7 +4119,7 @@ Cpu *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu | PipesPipe#cpu}.
 
 ---
 
@@ -4129,7 +4131,7 @@ EphemeralStorage PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralSto
 
 - *Type:* <a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage">PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ephemeral_storage PipesPipe#ephemeral_storage}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#ephemeral_storage | PipesPipe#ephemeral_storage}.
 
 ---
 
@@ -4141,7 +4143,7 @@ ExecutionRoleArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#execution_role_arn PipesPipe#execution_role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#execution_role_arn | PipesPipe#execution_role_arn}.
 
 ---
 
@@ -4153,7 +4155,7 @@ InferenceAcceleratorOverrides interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#inference_accelerator_overrides PipesPipe#inference_accelerator_overrides}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#inference_accelerator_overrides | PipesPipe#inference_accelerator_overrides}.
 
 ---
 
@@ -4165,7 +4167,7 @@ Memory *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory PipesPipe#memory}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory | PipesPipe#memory}.
 
 ---
 
@@ -4177,7 +4179,7 @@ TaskRoleArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_role_arn PipesPipe#task_role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#task_role_arn | PipesPipe#task_role_arn}.
 
 ---
 
@@ -4204,14 +4206,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.command">Command</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command PipesPipe#command}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.cpu">Cpu</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.environment">Environment</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment PipesPipe#environment}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.environmentFiles">EnvironmentFiles</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment_files PipesPipe#environment_files}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.memory">Memory</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory PipesPipe#memory}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.memoryReservation">MemoryReservation</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory_reservation PipesPipe#memory_reservation}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.resourceRequirements">ResourceRequirements</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements PipesPipe#resource_requirements}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.command">Command</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command \| PipesPipe#command}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.cpu">Cpu</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu \| PipesPipe#cpu}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.environment">Environment</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment \| PipesPipe#environment}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.environmentFiles">EnvironmentFiles</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment_files \| PipesPipe#environment_files}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.memory">Memory</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory \| PipesPipe#memory}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.memoryReservation">MemoryReservation</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory_reservation \| PipesPipe#memory_reservation}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name \| PipesPipe#name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrides.property.resourceRequirements">ResourceRequirements</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements \| PipesPipe#resource_requirements}. |
 
 ---
 
@@ -4223,7 +4225,7 @@ Command *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command PipesPipe#command}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#command | PipesPipe#command}.
 
 ---
 
@@ -4235,7 +4237,7 @@ Cpu *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#cpu | PipesPipe#cpu}.
 
 ---
 
@@ -4247,7 +4249,7 @@ Environment interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment PipesPipe#environment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment | PipesPipe#environment}.
 
 ---
 
@@ -4259,7 +4261,7 @@ EnvironmentFiles interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment_files PipesPipe#environment_files}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#environment_files | PipesPipe#environment_files}.
 
 ---
 
@@ -4271,7 +4273,7 @@ Memory *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory PipesPipe#memory}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory | PipesPipe#memory}.
 
 ---
 
@@ -4283,7 +4285,7 @@ MemoryReservation *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory_reservation PipesPipe#memory_reservation}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#memory_reservation | PipesPipe#memory_reservation}.
 
 ---
 
@@ -4295,7 +4297,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name | PipesPipe#name}.
 
 ---
 
@@ -4307,7 +4309,7 @@ ResourceRequirements interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements PipesPipe#resource_requirements}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resource_requirements | PipesPipe#resource_requirements}.
 
 ---
 
@@ -4328,8 +4330,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name \| PipesPipe#name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironment.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value \| PipesPipe#value}. |
 
 ---
 
@@ -4341,7 +4343,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name | PipesPipe#name}.
 
 ---
 
@@ -4353,7 +4355,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value | PipesPipe#value}.
 
 ---
 
@@ -4374,8 +4376,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type \| PipesPipe#type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesEnvironmentFiles.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value \| PipesPipe#value}. |
 
 ---
 
@@ -4387,7 +4389,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type | PipesPipe#type}.
 
 ---
 
@@ -4399,7 +4401,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value | PipesPipe#value}.
 
 ---
 
@@ -4420,8 +4422,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type \| PipesPipe#type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesResourceRequirements.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value \| PipesPipe#value}. |
 
 ---
 
@@ -4433,7 +4435,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type | PipesPipe#type}.
 
 ---
 
@@ -4445,7 +4447,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value | PipesPipe#value}.
 
 ---
 
@@ -4465,7 +4467,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage.property.sizeInGiB">SizeInGiB</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size_in_gi_b PipesPipe#size_in_gi_b}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage.property.sizeInGiB">SizeInGiB</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size_in_gi_b \| PipesPipe#size_in_gi_b}. |
 
 ---
 
@@ -4477,7 +4479,7 @@ SizeInGiB *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size_in_gi_b PipesPipe#size_in_gi_b}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#size_in_gi_b | PipesPipe#size_in_gi_b}.
 
 ---
 
@@ -4498,8 +4500,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverrides.property.deviceName">DeviceName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_name PipesPipe#device_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverrides.property.deviceType">DeviceType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_type PipesPipe#device_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverrides.property.deviceName">DeviceName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_name \| PipesPipe#device_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverrides.property.deviceType">DeviceType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_type \| PipesPipe#device_type}. |
 
 ---
 
@@ -4511,7 +4513,7 @@ DeviceName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_name PipesPipe#device_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_name | PipesPipe#device_name}.
 
 ---
 
@@ -4523,7 +4525,7 @@ DeviceType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_type PipesPipe#device_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#device_type | PipesPipe#device_type}.
 
 ---
 
@@ -4544,8 +4546,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraints.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#expression PipesPipe#expression}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraints.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraints.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#expression \| PipesPipe#expression}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraints.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type \| PipesPipe#type}. |
 
 ---
 
@@ -4557,7 +4559,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#expression PipesPipe#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#expression | PipesPipe#expression}.
 
 ---
 
@@ -4569,7 +4571,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type | PipesPipe#type}.
 
 ---
 
@@ -4590,8 +4592,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategy.property.field">Field</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#field PipesPipe#field}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategy.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategy.property.field">Field</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#field \| PipesPipe#field}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategy.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type \| PipesPipe#type}. |
 
 ---
 
@@ -4603,7 +4605,7 @@ Field *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#field PipesPipe#field}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#field | PipesPipe#field}.
 
 ---
 
@@ -4615,7 +4617,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type PipesPipe#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#type | PipesPipe#type}.
 
 ---
 
@@ -4636,8 +4638,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#key PipesPipe#key}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#key \| PipesPipe#key}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value \| PipesPipe#value}. |
 
 ---
 
@@ -4649,7 +4651,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#key PipesPipe#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#key | PipesPipe#key}.
 
 ---
 
@@ -4661,7 +4663,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value | PipesPipe#value}.
 
 ---
 
@@ -4685,11 +4687,11 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.detailType">DetailType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#detail_type PipesPipe#detail_type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.endpointId">EndpointId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#endpoint_id PipesPipe#endpoint_id}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.resources">Resources</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resources PipesPipe#resources}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.source">Source</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source PipesPipe#source}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.time">Time</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time PipesPipe#time}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.detailType">DetailType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#detail_type \| PipesPipe#detail_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.endpointId">EndpointId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#endpoint_id \| PipesPipe#endpoint_id}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.resources">Resources</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resources \| PipesPipe#resources}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.source">Source</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source \| PipesPipe#source}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParameters.property.time">Time</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time \| PipesPipe#time}. |
 
 ---
 
@@ -4701,7 +4703,7 @@ DetailType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#detail_type PipesPipe#detail_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#detail_type | PipesPipe#detail_type}.
 
 ---
 
@@ -4713,7 +4715,7 @@ EndpointId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#endpoint_id PipesPipe#endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#endpoint_id | PipesPipe#endpoint_id}.
 
 ---
 
@@ -4725,7 +4727,7 @@ Resources *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resources PipesPipe#resources}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#resources | PipesPipe#resources}.
 
 ---
 
@@ -4737,7 +4739,7 @@ Source *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source PipesPipe#source}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#source | PipesPipe#source}.
 
 ---
 
@@ -4749,7 +4751,7 @@ Time *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time PipesPipe#time}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time | PipesPipe#time}.
 
 ---
 
@@ -4771,9 +4773,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters.property.headerParameters">HeaderParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters.property.pathParameterValues">PathParameterValues</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters.property.queryStringParameters">QueryStringParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters.property.headerParameters">HeaderParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters \| PipesPipe#header_parameters}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters.property.pathParameterValues">PathParameterValues</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values \| PipesPipe#path_parameter_values}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParameters.property.queryStringParameters">QueryStringParameters</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters \| PipesPipe#query_string_parameters}. |
 
 ---
 
@@ -4785,7 +4787,7 @@ HeaderParameters *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#header_parameters | PipesPipe#header_parameters}.
 
 ---
 
@@ -4797,7 +4799,7 @@ PathParameterValues *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#path_parameter_values | PipesPipe#path_parameter_values}.
 
 ---
 
@@ -4809,7 +4811,7 @@ QueryStringParameters *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#query_string_parameters | PipesPipe#query_string_parameters}.
 
 ---
 
@@ -4829,7 +4831,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersKinesisStreamParameters.property.partitionKey">PartitionKey</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#partition_key PipesPipe#partition_key}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersKinesisStreamParameters.property.partitionKey">PartitionKey</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#partition_key \| PipesPipe#partition_key}. |
 
 ---
 
@@ -4841,7 +4843,7 @@ PartitionKey *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#partition_key PipesPipe#partition_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#partition_key | PipesPipe#partition_key}.
 
 ---
 
@@ -4861,7 +4863,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersLambdaFunctionParameters.property.invocationType">InvocationType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersLambdaFunctionParameters.property.invocationType">InvocationType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type \| PipesPipe#invocation_type}. |
 
 ---
 
@@ -4873,7 +4875,7 @@ InvocationType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type | PipesPipe#invocation_type}.
 
 ---
 
@@ -4903,7 +4905,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters.property.secretManagerArn">SecretManagerArn</a></code> | <code>*string</code> | Optional SecretManager ARN which stores the database credentials. |
 | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters.property.sqls">Sqls</a></code> | <code>*[]*string</code> | A list of SQLs. |
 | <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters.property.statementName">StatementName</a></code> | <code>*string</code> | A name for Redshift DataAPI statement which can be used as filter of ListStatement. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters.property.withEvent">WithEvent</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#with_event PipesPipe#with_event}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParameters.property.withEvent">WithEvent</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#with_event \| PipesPipe#with_event}. |
 
 ---
 
@@ -4917,7 +4919,7 @@ Database *string
 
 Redshift Database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#database PipesPipe#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#database | PipesPipe#database}
 
 ---
 
@@ -4931,7 +4933,7 @@ DbUser *string
 
 Database user name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#db_user PipesPipe#db_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#db_user | PipesPipe#db_user}
 
 ---
 
@@ -4945,7 +4947,7 @@ SecretManagerArn *string
 
 Optional SecretManager ARN which stores the database credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#secret_manager_arn PipesPipe#secret_manager_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#secret_manager_arn | PipesPipe#secret_manager_arn}
 
 ---
 
@@ -4959,7 +4961,7 @@ Sqls *[]*string
 
 A list of SQLs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqls PipesPipe#sqls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#sqls | PipesPipe#sqls}
 
 ---
 
@@ -4973,7 +4975,7 @@ StatementName *string
 
 A name for Redshift DataAPI statement which can be used as filter of ListStatement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#statement_name PipesPipe#statement_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#statement_name | PipesPipe#statement_name}
 
 ---
 
@@ -4985,7 +4987,7 @@ WithEvent interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#with_event PipesPipe#with_event}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#with_event | PipesPipe#with_event}.
 
 ---
 
@@ -5005,7 +5007,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParameters.property.pipelineParameterList">PipelineParameterList</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pipeline_parameter_list PipesPipe#pipeline_parameter_list}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParameters.property.pipelineParameterList">PipelineParameterList</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pipeline_parameter_list \| PipesPipe#pipeline_parameter_list}. |
 
 ---
 
@@ -5017,7 +5019,7 @@ PipelineParameterList interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pipeline_parameter_list PipesPipe#pipeline_parameter_list}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#pipeline_parameter_list | PipesPipe#pipeline_parameter_list}.
 
 ---
 
@@ -5038,8 +5040,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name \| PipesPipe#name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParametersPipelineParameterListStruct.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value \| PipesPipe#value}. |
 
 ---
 
@@ -5051,7 +5053,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name PipesPipe#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#name | PipesPipe#name}.
 
 ---
 
@@ -5063,7 +5065,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value PipesPipe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#value | PipesPipe#value}.
 
 ---
 
@@ -5084,8 +5086,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParameters.property.messageDeduplicationId">MessageDeduplicationId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_deduplication_id PipesPipe#message_deduplication_id}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParameters.property.messageGroupId">MessageGroupId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_group_id PipesPipe#message_group_id}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParameters.property.messageDeduplicationId">MessageDeduplicationId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_deduplication_id \| PipesPipe#message_deduplication_id}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParameters.property.messageGroupId">MessageGroupId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_group_id \| PipesPipe#message_group_id}. |
 
 ---
 
@@ -5097,7 +5099,7 @@ MessageDeduplicationId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_deduplication_id PipesPipe#message_deduplication_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_deduplication_id | PipesPipe#message_deduplication_id}.
 
 ---
 
@@ -5109,7 +5111,7 @@ MessageGroupId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_group_id PipesPipe#message_group_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#message_group_id | PipesPipe#message_group_id}.
 
 ---
 
@@ -5129,7 +5131,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersStepFunctionStateMachineParameters.property.invocationType">InvocationType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersStepFunctionStateMachineParameters.property.invocationType">InvocationType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type \| PipesPipe#invocation_type}. |
 
 ---
 
@@ -5141,7 +5143,7 @@ InvocationType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#invocation_type | PipesPipe#invocation_type}.
 
 ---
 
@@ -5168,14 +5170,14 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.dimensionMappings">DimensionMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_mappings PipesPipe#dimension_mappings}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.epochTimeUnit">EpochTimeUnit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#epoch_time_unit PipesPipe#epoch_time_unit}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.multiMeasureMappings">MultiMeasureMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_mappings PipesPipe#multi_measure_mappings}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.singleMeasureMappings">SingleMeasureMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#single_measure_mappings PipesPipe#single_measure_mappings}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.timeFieldType">TimeFieldType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_field_type PipesPipe#time_field_type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.timestampFormat">TimestampFormat</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp_format PipesPipe#timestamp_format}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.timeValue">TimeValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_value PipesPipe#time_value}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.versionValue">VersionValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#version_value PipesPipe#version_value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.dimensionMappings">DimensionMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_mappings \| PipesPipe#dimension_mappings}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.epochTimeUnit">EpochTimeUnit</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#epoch_time_unit \| PipesPipe#epoch_time_unit}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.multiMeasureMappings">MultiMeasureMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_mappings \| PipesPipe#multi_measure_mappings}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.singleMeasureMappings">SingleMeasureMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#single_measure_mappings \| PipesPipe#single_measure_mappings}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.timeFieldType">TimeFieldType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_field_type \| PipesPipe#time_field_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.timestampFormat">TimestampFormat</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp_format \| PipesPipe#timestamp_format}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.timeValue">TimeValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_value \| PipesPipe#time_value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParameters.property.versionValue">VersionValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#version_value \| PipesPipe#version_value}. |
 
 ---
 
@@ -5187,7 +5189,7 @@ DimensionMappings interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_mappings PipesPipe#dimension_mappings}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_mappings | PipesPipe#dimension_mappings}.
 
 ---
 
@@ -5199,7 +5201,7 @@ EpochTimeUnit *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#epoch_time_unit PipesPipe#epoch_time_unit}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#epoch_time_unit | PipesPipe#epoch_time_unit}.
 
 ---
 
@@ -5211,7 +5213,7 @@ MultiMeasureMappings interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_mappings PipesPipe#multi_measure_mappings}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_mappings | PipesPipe#multi_measure_mappings}.
 
 ---
 
@@ -5223,7 +5225,7 @@ SingleMeasureMappings interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#single_measure_mappings PipesPipe#single_measure_mappings}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#single_measure_mappings | PipesPipe#single_measure_mappings}.
 
 ---
 
@@ -5235,7 +5237,7 @@ TimeFieldType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_field_type PipesPipe#time_field_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_field_type | PipesPipe#time_field_type}.
 
 ---
 
@@ -5247,7 +5249,7 @@ TimestampFormat *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp_format PipesPipe#timestamp_format}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#timestamp_format | PipesPipe#timestamp_format}.
 
 ---
 
@@ -5259,7 +5261,7 @@ TimeValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_value PipesPipe#time_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#time_value | PipesPipe#time_value}.
 
 ---
 
@@ -5271,7 +5273,7 @@ VersionValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#version_value PipesPipe#version_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#version_value | PipesPipe#version_value}.
 
 ---
 
@@ -5293,9 +5295,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappings.property.dimensionName">DimensionName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_name PipesPipe#dimension_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappings.property.dimensionValue">DimensionValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value PipesPipe#dimension_value}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappings.property.dimensionValueType">DimensionValueType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value_type PipesPipe#dimension_value_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappings.property.dimensionName">DimensionName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_name \| PipesPipe#dimension_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappings.property.dimensionValue">DimensionValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value \| PipesPipe#dimension_value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappings.property.dimensionValueType">DimensionValueType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value_type \| PipesPipe#dimension_value_type}. |
 
 ---
 
@@ -5307,7 +5309,7 @@ DimensionName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_name PipesPipe#dimension_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_name | PipesPipe#dimension_name}.
 
 ---
 
@@ -5319,7 +5321,7 @@ DimensionValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value PipesPipe#dimension_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value | PipesPipe#dimension_value}.
 
 ---
 
@@ -5331,7 +5333,7 @@ DimensionValueType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value_type PipesPipe#dimension_value_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#dimension_value_type | PipesPipe#dimension_value_type}.
 
 ---
 
@@ -5352,8 +5354,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappings.property.multiMeasureAttributeMappings">MultiMeasureAttributeMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_mappings PipesPipe#multi_measure_attribute_mappings}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappings.property.multiMeasureName">MultiMeasureName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_name PipesPipe#multi_measure_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappings.property.multiMeasureAttributeMappings">MultiMeasureAttributeMappings</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_mappings \| PipesPipe#multi_measure_attribute_mappings}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappings.property.multiMeasureName">MultiMeasureName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_name \| PipesPipe#multi_measure_name}. |
 
 ---
 
@@ -5365,7 +5367,7 @@ MultiMeasureAttributeMappings interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_mappings PipesPipe#multi_measure_attribute_mappings}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_mappings | PipesPipe#multi_measure_attribute_mappings}.
 
 ---
 
@@ -5377,7 +5379,7 @@ MultiMeasureName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_name PipesPipe#multi_measure_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_name | PipesPipe#multi_measure_name}.
 
 ---
 
@@ -5399,9 +5401,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappings.property.measureValue">MeasureValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value PipesPipe#measure_value}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappings.property.measureValueType">MeasureValueType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type PipesPipe#measure_value_type}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappings.property.multiMeasureAttributeName">MultiMeasureAttributeName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_name PipesPipe#multi_measure_attribute_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappings.property.measureValue">MeasureValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value \| PipesPipe#measure_value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappings.property.measureValueType">MeasureValueType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type \| PipesPipe#measure_value_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappings.property.multiMeasureAttributeName">MultiMeasureAttributeName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_name \| PipesPipe#multi_measure_attribute_name}. |
 
 ---
 
@@ -5413,7 +5415,7 @@ MeasureValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value PipesPipe#measure_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value | PipesPipe#measure_value}.
 
 ---
 
@@ -5425,7 +5427,7 @@ MeasureValueType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type PipesPipe#measure_value_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type | PipesPipe#measure_value_type}.
 
 ---
 
@@ -5437,7 +5439,7 @@ MultiMeasureAttributeName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_name PipesPipe#multi_measure_attribute_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#multi_measure_attribute_name | PipesPipe#multi_measure_attribute_name}.
 
 ---
 
@@ -5459,9 +5461,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/pipes/v3/pipespipe"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappings.property.measureName">MeasureName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_name PipesPipe#measure_name}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappings.property.measureValue">MeasureValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value PipesPipe#measure_value}. |
-| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappings.property.measureValueType">MeasureValueType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type PipesPipe#measure_value_type}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappings.property.measureName">MeasureName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_name \| PipesPipe#measure_name}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappings.property.measureValue">MeasureValue</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value \| PipesPipe#measure_value}. |
+| <code><a href="#@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappings.property.measureValueType">MeasureValueType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type \| PipesPipe#measure_value_type}. |
 
 ---
 
@@ -5473,7 +5475,7 @@ MeasureName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_name PipesPipe#measure_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_name | PipesPipe#measure_name}.
 
 ---
 
@@ -5485,7 +5487,7 @@ MeasureValue *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value PipesPipe#measure_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value | PipesPipe#measure_value}.
 
 ---
 
@@ -5497,13 +5499,15 @@ MeasureValueType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type PipesPipe#measure_value_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pipes_pipe#measure_value_type | PipesPipe#measure_value_type}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PipesPipeEnrichmentParametersOutputReference <a name="PipesPipeEnrichmentParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeEnrichmentParametersOutputReference.Initializer"></a>
 
@@ -5825,6 +5829,8 @@ func InternalValue() interface{}
 
 ### PipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference <a name="PipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReference.Initializer"></a>
 
 ```go
@@ -6103,6 +6109,8 @@ func InternalValue() interface{}
 
 ### PipesPipeLogConfigurationFirehoseLogDestinationOutputReference <a name="PipesPipeLogConfigurationFirehoseLogDestinationOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationFirehoseLogDestinationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationFirehoseLogDestinationOutputReference.Initializer"></a>
 
 ```go
@@ -6380,6 +6388,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeLogConfigurationOutputReference <a name="PipesPipeLogConfigurationOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationOutputReference.Initializer"></a>
 
@@ -6814,6 +6824,8 @@ func InternalValue() interface{}
 
 ### PipesPipeLogConfigurationS3LogDestinationOutputReference <a name="PipesPipeLogConfigurationS3LogDestinationOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestinationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeLogConfigurationS3LogDestinationOutputReference.Initializer"></a>
 
 ```go
@@ -7179,6 +7191,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference <a name="PipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParametersCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -7456,6 +7470,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersActiveMqBrokerParametersOutputReference <a name="PipesPipeSourceParametersActiveMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersActiveMqBrokerParametersOutputReference.Initializer"></a>
 
@@ -7834,6 +7850,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersDynamoDbStreamParametersOutputReference <a name="PipesPipeSourceParametersDynamoDbStreamParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersDynamoDbStreamParametersOutputReference.Initializer"></a>
 
@@ -8329,6 +8347,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersFilterCriteriaFiltersList <a name="PipesPipeSourceParametersFilterCriteriaFiltersList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaFiltersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaFiltersList.Initializer"></a>
 
 ```go
@@ -8488,6 +8508,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersFilterCriteriaFiltersOutputReference <a name="PipesPipeSourceParametersFilterCriteriaFiltersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaFiltersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaFiltersOutputReference.Initializer"></a>
 
@@ -8785,6 +8807,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersFilterCriteriaOutputReference <a name="PipesPipeSourceParametersFilterCriteriaOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersFilterCriteriaOutputReference.Initializer"></a>
 
 ```go
@@ -9076,6 +9100,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference <a name="PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference.Initializer"></a>
 
 ```go
@@ -9353,6 +9379,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersKinesisStreamParametersOutputReference <a name="PipesPipeSourceParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
@@ -9877,6 +9905,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference <a name="PipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -10183,6 +10213,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference <a name="PipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersManagedStreamingKafkaParametersOutputReference.Initializer"></a>
 
@@ -10619,6 +10651,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersOutputReference <a name="PipesPipeSourceParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersOutputReference.Initializer"></a>
 
@@ -11205,6 +11239,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersRabbitMqBrokerParametersOutputReference <a name="PipesPipeSourceParametersRabbitMqBrokerParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersRabbitMqBrokerParametersOutputReference.Initializer"></a>
 
 ```go
@@ -11612,6 +11648,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference <a name="PipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutputReference.Initializer"></a>
 
 ```go
@@ -11976,6 +12014,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersSelfManagedKafkaParametersOutputReference <a name="PipesPipeSourceParametersSelfManagedKafkaParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersOutputReference.Initializer"></a>
 
@@ -12513,6 +12553,8 @@ func InternalValue() interface{}
 
 ### PipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference <a name="PipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReference.Initializer"></a>
 
 ```go
@@ -12819,6 +12861,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeSourceParametersSqsQueueParametersOutputReference <a name="PipesPipeSourceParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeSourceParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -13127,6 +13171,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference <a name="PipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -13405,6 +13451,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList <a name="PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList.Initializer"></a>
 
 ```go
@@ -13564,6 +13612,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference <a name="PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentOutputReference.Initializer"></a>
 
@@ -13889,6 +13939,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference <a name="PipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesOutputReference.Initializer"></a>
 
@@ -14281,6 +14333,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList <a name="PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsList.Initializer"></a>
 
 ```go
@@ -14440,6 +14494,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference <a name="PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementsOutputReference.Initializer"></a>
 
@@ -14766,6 +14822,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersBatchJobParametersDependsOnList <a name="PipesPipeTargetParametersBatchJobParametersDependsOnList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOnList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOnList.Initializer"></a>
 
 ```go
@@ -14925,6 +14983,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersBatchJobParametersDependsOnOutputReference <a name="PipesPipeTargetParametersBatchJobParametersDependsOnOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOnOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersDependsOnOutputReference.Initializer"></a>
 
@@ -15250,6 +15310,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersBatchJobParametersOutputReference <a name="PipesPipeTargetParametersBatchJobParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersOutputReference.Initializer"></a>
 
@@ -15755,6 +15817,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference <a name="PipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersBatchJobParametersRetryStrategyOutputReference.Initializer"></a>
 
 ```go
@@ -16032,6 +16096,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersCloudwatchLogsParametersOutputReference <a name="PipesPipeTargetParametersCloudwatchLogsParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersCloudwatchLogsParametersOutputReference.Initializer"></a>
 
@@ -16340,6 +16406,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList <a name="PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyList.Initializer"></a>
 
 ```go
@@ -16499,6 +16567,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyOutputReference.Initializer"></a>
 
@@ -16854,6 +16924,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsvpcConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -17190,6 +17262,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -17480,6 +17554,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOutputReference.Initializer"></a>
 
@@ -18243,6 +18319,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList <a name="PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesList.Initializer"></a>
 
 ```go
@@ -18402,6 +18480,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverridesOutputReference.Initializer"></a>
 
@@ -18941,6 +19021,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorageOutputReference.Initializer"></a>
 
 ```go
@@ -19219,6 +19301,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList <a name="PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesList.Initializer"></a>
 
 ```go
@@ -19378,6 +19462,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverridesOutputReference.Initializer"></a>
 
@@ -19703,6 +19789,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersOverridesOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersOverridesOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersOverridesOutputReference.Initializer"></a>
 
@@ -20195,6 +20283,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList <a name="PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsList.Initializer"></a>
 
 ```go
@@ -20354,6 +20444,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementConstraintsOutputReference.Initializer"></a>
 
@@ -20680,6 +20772,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersPlacementStrategyList <a name="PipesPipeTargetParametersEcsTaskParametersPlacementStrategyList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategyList.Initializer"></a>
 
 ```go
@@ -20839,6 +20933,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersPlacementStrategyOutputReference.Initializer"></a>
 
@@ -21165,6 +21261,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersEcsTaskParametersTagsList <a name="PipesPipeTargetParametersEcsTaskParametersTagsList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTagsList.Initializer"></a>
 
 ```go
@@ -21324,6 +21422,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEcsTaskParametersTagsOutputReference <a name="PipesPipeTargetParametersEcsTaskParametersTagsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEcsTaskParametersTagsOutputReference.Initializer"></a>
 
@@ -21649,6 +21749,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersEventBridgeEventBusParametersOutputReference <a name="PipesPipeTargetParametersEventBridgeEventBusParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersEventBridgeEventBusParametersOutputReference.Initializer"></a>
 
@@ -22044,6 +22146,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersHttpParametersOutputReference <a name="PipesPipeTargetParametersHttpParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersHttpParametersOutputReference.Initializer"></a>
 
 ```go
@@ -22380,6 +22484,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersKinesisStreamParametersOutputReference <a name="PipesPipeTargetParametersKinesisStreamParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersKinesisStreamParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersKinesisStreamParametersOutputReference.Initializer"></a>
 
 ```go
@@ -22658,6 +22764,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersLambdaFunctionParametersOutputReference <a name="PipesPipeTargetParametersLambdaFunctionParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersLambdaFunctionParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersLambdaFunctionParametersOutputReference.Initializer"></a>
 
 ```go
@@ -22935,6 +23043,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersOutputReference <a name="PipesPipeTargetParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersOutputReference.Initializer"></a>
 
@@ -23718,6 +23828,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersRedshiftDataParametersOutputReference <a name="PipesPipeTargetParametersRedshiftDataParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersRedshiftDataParametersOutputReference.Initializer"></a>
 
 ```go
@@ -24141,6 +24253,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersSageMakerPipelineParametersOutputReference <a name="PipesPipeTargetParametersSageMakerPipelineParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSageMakerPipelineParametersOutputReference.Initializer"></a>
 
 ```go
@@ -24431,6 +24545,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersSqsQueueParametersOutputReference <a name="PipesPipeTargetParametersSqsQueueParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersSqsQueueParametersOutputReference.Initializer"></a>
 
@@ -24739,6 +24855,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersTimestreamParametersDimensionMappingsList <a name="PipesPipeTargetParametersTimestreamParametersDimensionMappingsList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappingsList.Initializer"></a>
 
 ```go
@@ -24898,6 +25016,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference <a name="PipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersDimensionMappingsOutputReference.Initializer"></a>
 
@@ -25253,6 +25373,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList <a name="PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsList.Initializer"></a>
 
 ```go
@@ -25413,6 +25535,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList <a name="PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsList.Initializer"></a>
 
 ```go
@@ -25572,6 +25696,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference <a name="PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsMultiMeasureAttributeMappingsOutputReference.Initializer"></a>
 
@@ -25927,6 +26053,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference <a name="PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersMultiMeasureMappingsOutputReference.Initializer"></a>
 
 ```go
@@ -26264,6 +26392,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersTimestreamParametersOutputReference <a name="PipesPipeTargetParametersTimestreamParametersOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersOutputReference.Initializer"></a>
 
@@ -26785,6 +26915,8 @@ func InternalValue() interface{}
 
 ### PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList <a name="PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsList.Initializer"></a>
 
 ```go
@@ -26944,6 +27076,8 @@ func InternalValue() interface{}
 
 
 ### PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference <a name="PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pipesPipe.PipesPipeTargetParametersTimestreamParametersSingleMeasureMappingsOutputReference.Initializer"></a>
 

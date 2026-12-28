@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudfrontOriginRequestPolicies <a name="DataAwsccCloudfrontOriginRequestPolicies" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginRequestPolicies.DataAwsccCloudfrontOriginRequestPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_origin_request_policies awscc_cloudfront_origin_request_policies}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_origin_request_policies | awscc_cloudfront_origin_request_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontOriginRequestPolicies.DataAwsccCloudfrontOriginRequestPolicies.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccCloudfrontOriginR
 
 The id of the existing DataAwsccCloudfrontOriginRequestPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_origin_request_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_origin_request_policies#import | import section} in the documentation of this resource for the id to use
 
 ---
 

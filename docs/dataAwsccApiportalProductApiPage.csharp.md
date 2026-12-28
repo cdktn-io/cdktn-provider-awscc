@@ -4,7 +4,9 @@
 
 ### DataAwsccApiportalProductApiPage <a name="DataAwsccApiportalProductApiPage" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_api_page awscc_apiportal_product_api_page}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_api_page | awscc_apiportal_product_api_page}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPage.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccApiportalProductA
 
 The id of the existing DataAwsccApiportalProductApiPage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_api_page#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_api_page#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -878,7 +880,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_api_page#id DataAwsccApiportalProductApiPage#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_api_page#id | DataAwsccApiportalProductApiPage#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -940,6 +942,8 @@ new DataAwsccApiportalProductApiPageTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccApiportalProductApiPageApiIdIdentifierPartsOutputReference <a name="DataAwsccApiportalProductApiPageApiIdIdentifierPartsOutputReference" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageApiIdIdentifierPartsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageApiIdIdentifierPartsOutputReference.Initializer"></a>
 
@@ -1223,6 +1227,8 @@ public DataAwsccApiportalProductApiPageApiIdIdentifierParts InternalValue { get;
 
 ### DataAwsccApiportalProductApiPageApiIdOutputReference <a name="DataAwsccApiportalProductApiPageApiIdOutputReference" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageApiIdOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageApiIdOutputReference.Initializer"></a>
 
 ```csharp
@@ -1482,6 +1488,8 @@ public DataAwsccApiportalProductApiPageApiId InternalValue { get; }
 
 
 ### DataAwsccApiportalProductApiPageDisplayContentOutputReference <a name="DataAwsccApiportalProductApiPageDisplayContentOutputReference" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageDisplayContentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageDisplayContentOutputReference.Initializer"></a>
 
@@ -1787,6 +1795,8 @@ public DataAwsccApiportalProductApiPageDisplayContent InternalValue { get; }
 
 ### DataAwsccApiportalProductApiPageDisplayContentOverridesOutputReference <a name="DataAwsccApiportalProductApiPageDisplayContentOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageDisplayContentOverridesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageDisplayContentOverridesOutputReference.Initializer"></a>
 
 ```csharp
@@ -2069,6 +2079,8 @@ public DataAwsccApiportalProductApiPageDisplayContentOverrides InternalValue { g
 
 ### DataAwsccApiportalProductApiPageStatusExceptionOutputReference <a name="DataAwsccApiportalProductApiPageStatusExceptionOutputReference" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageStatusExceptionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageStatusExceptionOutputReference.Initializer"></a>
 
 ```csharp
@@ -2340,6 +2352,8 @@ public DataAwsccApiportalProductApiPageStatusException InternalValue { get; }
 
 ### DataAwsccApiportalProductApiPageTagsList <a name="DataAwsccApiportalProductApiPageTagsList" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageTagsList.Initializer"></a>
 
 ```csharp
@@ -2488,6 +2502,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccApiportalProductApiPageTagsOutputReference <a name="DataAwsccApiportalProductApiPageTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductApiPage.DataAwsccApiportalProductApiPageTagsOutputReference.Initializer"></a>
 

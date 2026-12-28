@@ -4,7 +4,9 @@
 
 ### AwsexternalanthropicWorkspace <a name="AwsexternalanthropicWorkspace" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace awscc_awsexternalanthropic_workspace}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace | awscc_awsexternalanthropic_workspace}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspace.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the AwsexternalanthropicWorksp
 
 The id of the existing AwsexternalanthropicWorkspace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -987,7 +989,7 @@ public string Name { get; set; }
 
 The name of the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#name AwsexternalanthropicWorkspace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#name | AwsexternalanthropicWorkspace#name}
 
 ---
 
@@ -1001,7 +1003,7 @@ public AwsexternalanthropicWorkspaceDataResidency DataResidency { get; set; }
 
 Data residency configuration for the workspace. WorkspaceGeo is immutable after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#data_residency AwsexternalanthropicWorkspace#data_residency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#data_residency | AwsexternalanthropicWorkspace#data_residency}
 
 ---
 
@@ -1015,7 +1017,7 @@ public IResolvable|AwsexternalanthropicWorkspaceTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#tags AwsexternalanthropicWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#tags | AwsexternalanthropicWorkspace#tags}
 
 ---
 
@@ -1053,7 +1055,7 @@ public string[] AllowedInferenceGeos { get; set; }
 
 Permitted inference geo values. Omit to allow all geos (the service default of 'unrestricted'); otherwise list specific geos.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#allowed_inference_geos AwsexternalanthropicWorkspace#allowed_inference_geos}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#allowed_inference_geos | AwsexternalanthropicWorkspace#allowed_inference_geos}
 
 ---
 
@@ -1069,7 +1071,7 @@ Default inference geo applied when requests omit the parameter.
 
 Defaults to 'global' if omitted. Must be a member of AllowedInferenceGeos unless AllowedInferenceGeos is omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#default_inference_geo AwsexternalanthropicWorkspace#default_inference_geo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#default_inference_geo | AwsexternalanthropicWorkspace#default_inference_geo}
 
 ---
 
@@ -1083,7 +1085,7 @@ public string WorkspaceGeo { get; set; }
 
 Geographic region for workspace data storage. Immutable after creation. Defaults to 'us' if omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#workspace_geo AwsexternalanthropicWorkspace#workspace_geo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#workspace_geo | AwsexternalanthropicWorkspace#workspace_geo}
 
 ---
 
@@ -1119,7 +1121,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#key AwsexternalanthropicWorkspace#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#key | AwsexternalanthropicWorkspace#key}
 
 ---
 
@@ -1133,13 +1135,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#value AwsexternalanthropicWorkspace#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/awsexternalanthropic_workspace#value | AwsexternalanthropicWorkspace#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AwsexternalanthropicWorkspaceDataResidencyOutputReference <a name="AwsexternalanthropicWorkspaceDataResidencyOutputReference" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspaceDataResidencyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspaceDataResidencyOutputReference.Initializer"></a>
 
@@ -1477,6 +1481,8 @@ public IResolvable|AwsexternalanthropicWorkspaceDataResidency InternalValue { ge
 
 ### AwsexternalanthropicWorkspaceTagsList <a name="AwsexternalanthropicWorkspaceTagsList" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspaceTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspaceTagsList.Initializer"></a>
 
 ```csharp
@@ -1636,6 +1642,8 @@ public IResolvable|AwsexternalanthropicWorkspaceTags[] InternalValue { get; }
 
 
 ### AwsexternalanthropicWorkspaceTagsOutputReference <a name="AwsexternalanthropicWorkspaceTagsOutputReference" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspaceTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.awsexternalanthropicWorkspace.AwsexternalanthropicWorkspaceTagsOutputReference.Initializer"></a>
 

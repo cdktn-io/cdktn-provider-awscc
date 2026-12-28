@@ -4,7 +4,9 @@
 
 ### Ec2FpgaImage <a name="Ec2FpgaImage" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image awscc_ec2_fpga_image}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image | awscc_ec2_fpga_image}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImage.Initializer"></a>
 
@@ -598,7 +600,7 @@ The construct id used in the generated config for the Ec2FpgaImage to import.
 
 The id of the existing Ec2FpgaImage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1135,7 +1137,7 @@ public string Description { get; set; }
 
 A description for the AFI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#description Ec2FpgaImage#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#description | Ec2FpgaImage#description}
 
 ---
 
@@ -1149,7 +1151,7 @@ public Ec2FpgaImageInputStorageLocation InputStorageLocation { get; set; }
 
 The location of the encrypted design checkpoint in Amazon S3. The input must be a tarball.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#input_storage_location Ec2FpgaImage#input_storage_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#input_storage_location | Ec2FpgaImage#input_storage_location}
 
 ---
 
@@ -1163,7 +1165,7 @@ public Ec2FpgaImageLogsStorageLocation LogsStorageLocation { get; set; }
 
 The location in Amazon S3 for the output logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#logs_storage_location Ec2FpgaImage#logs_storage_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#logs_storage_location | Ec2FpgaImage#logs_storage_location}
 
 ---
 
@@ -1177,7 +1179,7 @@ public string Name { get; set; }
 
 A name for the AFI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#name Ec2FpgaImage#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#name | Ec2FpgaImage#name}
 
 ---
 
@@ -1191,7 +1193,7 @@ public IResolvable|Ec2FpgaImageTags[] Tags { get; set; }
 
 The tags assigned to the FPGA image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#tags Ec2FpgaImage#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#tags | Ec2FpgaImage#tags}
 
 ---
 
@@ -1227,7 +1229,7 @@ public string Bucket { get; set; }
 
 The name of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#bucket Ec2FpgaImage#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#bucket | Ec2FpgaImage#bucket}
 
 ---
 
@@ -1241,7 +1243,7 @@ public string Key { get; set; }
 
 The key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#key Ec2FpgaImage#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#key | Ec2FpgaImage#key}
 
 ---
 
@@ -1277,7 +1279,7 @@ public string Bucket { get; set; }
 
 The name of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#bucket Ec2FpgaImage#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#bucket | Ec2FpgaImage#bucket}
 
 ---
 
@@ -1291,7 +1293,7 @@ public string Key { get; set; }
 
 The key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#key Ec2FpgaImage#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#key | Ec2FpgaImage#key}
 
 ---
 
@@ -1327,7 +1329,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#key Ec2FpgaImage#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#key | Ec2FpgaImage#key}
 
 ---
 
@@ -1341,13 +1343,15 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#value Ec2FpgaImage#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_fpga_image#value | Ec2FpgaImage#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2FpgaImageLogsStorageLocationOutputReference <a name="Ec2FpgaImageLogsStorageLocationOutputReference" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImageLogsStorageLocationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImageLogsStorageLocationOutputReference.Initializer"></a>
 
@@ -1656,6 +1660,8 @@ public IResolvable|Ec2FpgaImageLogsStorageLocation InternalValue { get; }
 
 ### Ec2FpgaImageTagsList <a name="Ec2FpgaImageTagsList" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImageTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImageTagsList.Initializer"></a>
 
 ```csharp
@@ -1815,6 +1821,8 @@ public IResolvable|Ec2FpgaImageTags[] InternalValue { get; }
 
 
 ### Ec2FpgaImageTagsOutputReference <a name="Ec2FpgaImageTagsOutputReference" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImageTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2FpgaImage.Ec2FpgaImageTagsOutputReference.Initializer"></a>
 

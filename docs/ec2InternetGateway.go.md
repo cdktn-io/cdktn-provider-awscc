@@ -4,7 +4,9 @@
 
 ### Ec2InternetGateway <a name="Ec2InternetGateway" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway awscc_ec2_internet_gateway}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway | awscc_ec2_internet_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGateway.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the Ec2InternetGateway to impo
 
 The id of the existing Ec2InternetGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -897,7 +899,7 @@ Tags interface{}
 
 Any tags to assign to the internet gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#tags Ec2InternetGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#tags | Ec2InternetGateway#tags}
 
 ---
 
@@ -933,7 +935,7 @@ Key *string
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#key Ec2InternetGateway#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#key | Ec2InternetGateway#key}
 
 ---
 
@@ -947,13 +949,15 @@ Value *string
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#value Ec2InternetGateway#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#value | Ec2InternetGateway#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2InternetGatewayTagsList <a name="Ec2InternetGatewayTagsList" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsList.Initializer"></a>
 
@@ -1114,6 +1118,8 @@ func InternalValue() interface{}
 
 
 ### Ec2InternetGatewayTagsOutputReference <a name="Ec2InternetGatewayTagsOutputReference" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsOutputReference.Initializer"></a>
 

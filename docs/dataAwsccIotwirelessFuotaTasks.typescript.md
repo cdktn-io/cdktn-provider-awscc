@@ -4,7 +4,9 @@
 
 ### DataAwsccIotwirelessFuotaTasks <a name="DataAwsccIotwirelessFuotaTasks" id="@cdktn/provider-awscc.dataAwsccIotwirelessFuotaTasks.DataAwsccIotwirelessFuotaTasks"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotwireless_fuota_tasks awscc_iotwireless_fuota_tasks}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotwireless_fuota_tasks | awscc_iotwireless_fuota_tasks}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessFuotaTasks.DataAwsccIotwirelessFuotaTasks.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccIotwirelessFuotaT
 
 The id of the existing DataAwsccIotwirelessFuotaTasks that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotwireless_fuota_tasks#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotwireless_fuota_tasks#import | import section} in the documentation of this resource for the id to use
 
 ---
 

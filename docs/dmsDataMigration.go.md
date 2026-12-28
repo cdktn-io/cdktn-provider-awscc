@@ -4,7 +4,9 @@
 
 ### DmsDataMigration <a name="DmsDataMigration" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration awscc_dms_data_migration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration | awscc_dms_data_migration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigration.Initializer"></a>
 
@@ -598,7 +600,7 @@ The construct id used in the generated config for the DmsDataMigration to import
 
 The id of the existing DmsDataMigration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1130,7 +1132,7 @@ DataMigrationType *string
 
 The property describes the type of migration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_type DmsDataMigration#data_migration_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_type | DmsDataMigration#data_migration_type}
 
 ---
 
@@ -1144,7 +1146,7 @@ MigrationProjectIdentifier *string
 
 The property describes an identifier for the migration project. It is used for describing/deleting/modifying can be name/arn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#migration_project_identifier DmsDataMigration#migration_project_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#migration_project_identifier | DmsDataMigration#migration_project_identifier}
 
 ---
 
@@ -1158,7 +1160,7 @@ ServiceAccessRoleArn *string
 
 The property describes Amazon Resource Name (ARN) of the service access role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#service_access_role_arn DmsDataMigration#service_access_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#service_access_role_arn | DmsDataMigration#service_access_role_arn}
 
 ---
 
@@ -1174,7 +1176,7 @@ DataMigrationIdentifier *string
 
 Identity is managed via the resource ARN (primaryIdentifier) and Name (additionalIdentifier).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_identifier DmsDataMigration#data_migration_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_identifier | DmsDataMigration#data_migration_identifier}
 
 ---
 
@@ -1188,7 +1190,7 @@ DataMigrationName *string
 
 The property describes a name to identify the data migration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_name DmsDataMigration#data_migration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_name | DmsDataMigration#data_migration_name}
 
 ---
 
@@ -1202,7 +1204,7 @@ DataMigrationSettings DmsDataMigrationDataMigrationSettings
 
 The property describes the settings for the data migration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_settings DmsDataMigration#data_migration_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#data_migration_settings | DmsDataMigration#data_migration_settings}
 
 ---
 
@@ -1216,7 +1218,7 @@ SourceDataSettings interface{}
 
 The property describes the settings for the data migration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#source_data_settings DmsDataMigration#source_data_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#source_data_settings | DmsDataMigration#source_data_settings}
 
 ---
 
@@ -1230,7 +1232,7 @@ Tags interface{}
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#tags DmsDataMigration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#tags | DmsDataMigration#tags}
 
 ---
 
@@ -1268,7 +1270,7 @@ CloudwatchLogsEnabled interface{}
 
 The property specifies whether to enable the CloudWatch log.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cloudwatch_logs_enabled DmsDataMigration#cloudwatch_logs_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cloudwatch_logs_enabled | DmsDataMigration#cloudwatch_logs_enabled}
 
 ---
 
@@ -1282,7 +1284,7 @@ NumberOfJobs *f64
 
 The number of parallel jobs that trigger parallel threads to unload the tables from the source, and then load them to the target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#number_of_jobs DmsDataMigration#number_of_jobs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#number_of_jobs | DmsDataMigration#number_of_jobs}
 
 ---
 
@@ -1296,7 +1298,7 @@ SelectionRules *string
 
 The property specifies the rules of selecting objects for data migration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#selection_rules DmsDataMigration#selection_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#selection_rules | DmsDataMigration#selection_rules}
 
 ---
 
@@ -1336,7 +1338,7 @@ CdcStartPosition *string
 
 The property is a point in the database engine's log that defines a time where you can begin CDC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cdc_start_position DmsDataMigration#cdc_start_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cdc_start_position | DmsDataMigration#cdc_start_position}
 
 ---
 
@@ -1352,7 +1354,7 @@ The property indicates the start time for a change data capture (CDC) operation.
 
 The value is server time in UTC format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cdc_start_time DmsDataMigration#cdc_start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cdc_start_time | DmsDataMigration#cdc_start_time}
 
 ---
 
@@ -1368,7 +1370,7 @@ The property indicates the stop time for a change data capture (CDC) operation.
 
 The value is server time in UTC format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cdc_stop_time DmsDataMigration#cdc_stop_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#cdc_stop_time | DmsDataMigration#cdc_stop_time}
 
 ---
 
@@ -1382,7 +1384,7 @@ SlotName *string
 
 The property sets the name of a previously created logical replication slot for a change data capture (CDC) load of the source instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#slot_name DmsDataMigration#slot_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#slot_name | DmsDataMigration#slot_name}
 
 ---
 
@@ -1420,7 +1422,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#key DmsDataMigration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#key | DmsDataMigration#key}
 
 ---
 
@@ -1436,13 +1438,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#value DmsDataMigration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_data_migration#value | DmsDataMigration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DmsDataMigrationDataMigrationSettingsOutputReference <a name="DmsDataMigrationDataMigrationSettingsOutputReference" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationDataMigrationSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationDataMigrationSettingsOutputReference.Initializer"></a>
 
@@ -1780,6 +1784,8 @@ func InternalValue() interface{}
 
 ### DmsDataMigrationSourceDataSettingsList <a name="DmsDataMigrationSourceDataSettingsList" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationSourceDataSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationSourceDataSettingsList.Initializer"></a>
 
 ```go
@@ -1939,6 +1945,8 @@ func InternalValue() interface{}
 
 
 ### DmsDataMigrationSourceDataSettingsOutputReference <a name="DmsDataMigrationSourceDataSettingsOutputReference" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationSourceDataSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationSourceDataSettingsOutputReference.Initializer"></a>
 
@@ -2323,6 +2331,8 @@ func InternalValue() interface{}
 
 ### DmsDataMigrationTagsList <a name="DmsDataMigrationTagsList" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationTagsList.Initializer"></a>
 
 ```go
@@ -2482,6 +2492,8 @@ func InternalValue() interface{}
 
 
 ### DmsDataMigrationTagsOutputReference <a name="DmsDataMigrationTagsOutputReference" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsDataMigration.DmsDataMigrationTagsOutputReference.Initializer"></a>
 

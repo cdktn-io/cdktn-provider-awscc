@@ -4,7 +4,9 @@
 
 ### DataAwsccIvschatLoggingConfigurations <a name="DataAwsccIvschatLoggingConfigurations" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_logging_configurations awscc_ivschat_logging_configurations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_logging_configurations | awscc_ivschat_logging_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatLoggingConfigurations.DataAwsccIvschatLoggingConfigurations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccIvschatLoggingCon
 
 The id of the existing DataAwsccIvschatLoggingConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_logging_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_logging_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

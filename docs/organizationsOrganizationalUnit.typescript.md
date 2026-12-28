@@ -4,7 +4,9 @@
 
 ### OrganizationsOrganizationalUnit <a name="OrganizationsOrganizationalUnit" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit awscc_organizations_organizational_unit}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit | awscc_organizations_organizational_unit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnit.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the OrganizationsOrganizationa
 
 The id of the existing OrganizationsOrganizationalUnit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -956,7 +958,7 @@ public readonly name: string;
 
 The friendly name of this OU.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#name OrganizationsOrganizationalUnit#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#name | OrganizationsOrganizationalUnit#name}
 
 ---
 
@@ -970,7 +972,7 @@ public readonly parentId: string;
 
 The unique identifier (ID) of the parent root or OU that you want to create the new OU in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#parent_id OrganizationsOrganizationalUnit#parent_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#parent_id | OrganizationsOrganizationalUnit#parent_id}
 
 ---
 
@@ -984,7 +986,7 @@ public readonly tags: IResolvable | OrganizationsOrganizationalUnitTags[];
 
 A list of tags that you want to attach to the newly created OU.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#tags OrganizationsOrganizationalUnit#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#tags | OrganizationsOrganizationalUnit#tags}
 
 ---
 
@@ -1017,7 +1019,7 @@ public readonly key: string;
 
 The key identifier, or name, of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#key OrganizationsOrganizationalUnit#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#key | OrganizationsOrganizationalUnit#key}
 
 ---
 
@@ -1033,13 +1035,15 @@ The string value that's associated with the key of the tag.
 
 You can set the value of a tag to an empty string, but you can't set the value of a tag to null.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#value OrganizationsOrganizationalUnit#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/organizations_organizational_unit#value | OrganizationsOrganizationalUnit#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OrganizationsOrganizationalUnitTagsList <a name="OrganizationsOrganizationalUnitTagsList" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitTagsList.Initializer"></a>
 
@@ -1200,6 +1204,8 @@ public readonly internalValue: IResolvable | OrganizationsOrganizationalUnitTags
 
 
 ### OrganizationsOrganizationalUnitTagsOutputReference <a name="OrganizationsOrganizationalUnitTagsOutputReference" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.organizationsOrganizationalUnit.OrganizationsOrganizationalUnitTagsOutputReference.Initializer"></a>
 

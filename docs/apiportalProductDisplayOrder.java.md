@@ -4,7 +4,9 @@
 
 ### ApiportalProductDisplayOrder <a name="ApiportalProductDisplayOrder" id="@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrder"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order awscc_apiportal_product_display_order}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order | awscc_apiportal_product_display_order}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrder.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The identifier of the parent Product. Singleton key for this CFN type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_id ApiportalProductDisplayOrder#product_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_id | ApiportalProductDisplayOrder#product_id}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Sectioned arrangement of ProductApiPage ARNs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#contents ApiportalProductDisplayOrder#contents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#contents | ApiportalProductDisplayOrder#contents}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 ARN of the ProductPage rendered as the overview/landing page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#overview_page_arn ApiportalProductDisplayOrder#overview_page_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#overview_page_arn | ApiportalProductDisplayOrder#overview_page_arn}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Top-level ProductPage ARNs in display order.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_page_arns ApiportalProductDisplayOrder#product_page_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_page_arns | ApiportalProductDisplayOrder#product_page_arns}
 
 ---
 
@@ -658,7 +660,7 @@ The construct id used in the generated config for the ApiportalProductDisplayOrd
 
 The id of the existing ApiportalProductDisplayOrder that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1072,7 +1074,7 @@ public java.lang.String getProductId();
 
 The identifier of the parent Product. Singleton key for this CFN type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_id ApiportalProductDisplayOrder#product_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_id | ApiportalProductDisplayOrder#product_id}
 
 ---
 
@@ -1086,7 +1088,7 @@ public IResolvable|java.util.List<ApiportalProductDisplayOrderContents> getConte
 
 Sectioned arrangement of ProductApiPage ARNs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#contents ApiportalProductDisplayOrder#contents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#contents | ApiportalProductDisplayOrder#contents}
 
 ---
 
@@ -1100,7 +1102,7 @@ public java.lang.String getOverviewPageArn();
 
 ARN of the ProductPage rendered as the overview/landing page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#overview_page_arn ApiportalProductDisplayOrder#overview_page_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#overview_page_arn | ApiportalProductDisplayOrder#overview_page_arn}
 
 ---
 
@@ -1114,7 +1116,7 @@ public java.util.List<java.lang.String> getProductPageArns();
 
 Top-level ProductPage ARNs in display order.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_page_arns ApiportalProductDisplayOrder#product_page_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_page_arns | ApiportalProductDisplayOrder#product_page_arns}
 
 ---
 
@@ -1136,7 +1138,7 @@ ApiportalProductDisplayOrderContents.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrderContents.property.productApiPageArns">productApiPageArns</a></code> | <code>java.util.List<java.lang.String></code> | Ordered ProductApiPage ARNs shown under this section. Required; use an empty list for a placeholder section. |
-| <code><a href="#@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrderContents.property.sectionName">sectionName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#section_name ApiportalProductDisplayOrder#section_name}. |
+| <code><a href="#@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrderContents.property.sectionName">sectionName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#section_name \| ApiportalProductDisplayOrder#section_name}. |
 
 ---
 
@@ -1150,7 +1152,7 @@ public java.util.List<java.lang.String> getProductApiPageArns();
 
 Ordered ProductApiPage ARNs shown under this section. Required; use an empty list for a placeholder section.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_api_page_arns ApiportalProductDisplayOrder#product_api_page_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_api_page_arns | ApiportalProductDisplayOrder#product_api_page_arns}
 
 ---
 
@@ -1162,13 +1164,15 @@ public java.lang.String getSectionName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#section_name ApiportalProductDisplayOrder#section_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#section_name | ApiportalProductDisplayOrder#section_name}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiportalProductDisplayOrderContentsList <a name="ApiportalProductDisplayOrderContentsList" id="@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrderContentsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrderContentsList.Initializer"></a>
 
@@ -1329,6 +1333,8 @@ public IResolvable|java.util.List<ApiportalProductDisplayOrderContents> getInter
 
 
 ### ApiportalProductDisplayOrderContentsOutputReference <a name="ApiportalProductDisplayOrderContentsOutputReference" id="@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrderContentsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductDisplayOrder.ApiportalProductDisplayOrderContentsOutputReference.Initializer"></a>
 

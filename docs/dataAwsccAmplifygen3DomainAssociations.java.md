@@ -4,7 +4,9 @@
 
 ### DataAwsccAmplifygen3DomainAssociations <a name="DataAwsccAmplifygen3DomainAssociations" id="@cdktn/provider-awscc.dataAwsccAmplifygen3DomainAssociations.DataAwsccAmplifygen3DomainAssociations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_domain_associations awscc_amplifygen3_domain_associations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_domain_associations | awscc_amplifygen3_domain_associations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAmplifygen3DomainAssociations.DataAwsccAmplifygen3DomainAssociations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccAmplifygen3Domain
 
 The id of the existing DataAwsccAmplifygen3DomainAssociations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_domain_associations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/amplifygen3_domain_associations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

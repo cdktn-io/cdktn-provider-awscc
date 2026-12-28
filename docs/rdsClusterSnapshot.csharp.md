@@ -4,7 +4,9 @@
 
 ### RdsClusterSnapshot <a name="RdsClusterSnapshot" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot awscc_rds_cluster_snapshot}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot | awscc_rds_cluster_snapshot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshot.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the RdsClusterSnapshot to impo
 
 The id of the existing RdsClusterSnapshot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1132,7 +1134,7 @@ public string DbClusterIdentifier { get; set; }
 
 The identifier of the DB cluster to create a snapshot for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#db_cluster_identifier RdsClusterSnapshot#db_cluster_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#db_cluster_identifier | RdsClusterSnapshot#db_cluster_identifier}
 
 ---
 
@@ -1148,7 +1150,7 @@ The identifier for the DB cluster snapshot.
 
 Must contain from 1 to 63 letters, numbers, or hyphens. First character must be a letter. Can't end with a hyphen or contain two consecutive hyphens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#db_cluster_snapshot_identifier RdsClusterSnapshot#db_cluster_snapshot_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#db_cluster_snapshot_identifier | RdsClusterSnapshot#db_cluster_snapshot_identifier}
 
 ---
 
@@ -1162,7 +1164,7 @@ public IResolvable|RdsClusterSnapshotTags[] Tags { get; set; }
 
 The tags to be assigned to the DB cluster snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#tags RdsClusterSnapshot#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#tags | RdsClusterSnapshot#tags}
 
 ---
 
@@ -1198,7 +1200,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#key RdsClusterSnapshot#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#key | RdsClusterSnapshot#key}
 
 ---
 
@@ -1212,13 +1214,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#value RdsClusterSnapshot#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_cluster_snapshot#value | RdsClusterSnapshot#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RdsClusterSnapshotTagsList <a name="RdsClusterSnapshotTagsList" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotTagsList.Initializer"></a>
 
@@ -1379,6 +1383,8 @@ public IResolvable|RdsClusterSnapshotTags[] InternalValue { get; }
 
 
 ### RdsClusterSnapshotTagsOutputReference <a name="RdsClusterSnapshotTagsOutputReference" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsClusterSnapshot.RdsClusterSnapshotTagsOutputReference.Initializer"></a>
 

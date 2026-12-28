@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudwatchDomainAccessGrantForOrganization <a name="DataAwsccCloudwatchDomainAccessGrantForOrganization" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganization"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organization awscc_cloudwatch_domain_access_grant_for_organization}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organization | awscc_cloudwatch_domain_access_grant_for_organization}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganization.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCloudwatchDomainA
 
 The id of the existing DataAwsccCloudwatchDomainAccessGrantForOrganization that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organization#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organization#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -843,7 +845,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organization#id DataAwsccCloudwatchDomainAccessGrantForOrganization#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organization#id | DataAwsccCloudwatchDomainAccessGrantForOrganization#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -886,6 +888,8 @@ const dataAwsccCloudwatchDomainAccessGrantForOrganizationTags: dataAwsccCloudwat
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccCloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference <a name="DataAwsccCloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference.Initializer"></a>
 
@@ -1169,6 +1173,8 @@ public readonly internalValue: DataAwsccCloudwatchDomainAccessGrantForOrganizati
 
 ### DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsList <a name="DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsList" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsList.Initializer"></a>
 
 ```typescript
@@ -1317,6 +1323,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsOutputReference <a name="DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganization.DataAwsccCloudwatchDomainAccessGrantForOrganizationTagsOutputReference.Initializer"></a>
 

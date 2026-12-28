@@ -4,7 +4,9 @@
 
 ### IvsPublicKey <a name="IvsPublicKey" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key awscc_ivs_public_key}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key | awscc_ivs_public_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the IvsPublicKey to import.
 
 The id of the existing IvsPublicKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -970,7 +972,7 @@ Name *string
 
 Name of the public key to be imported. The value does not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#name IvsPublicKey#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#name | IvsPublicKey#name}
 
 ---
 
@@ -984,7 +986,7 @@ PublicKeyMaterial *string
 
 The public portion of a customer-generated key pair. This field is required to create the AWS::IVS::PublicKey resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#public_key_material IvsPublicKey#public_key_material}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#public_key_material | IvsPublicKey#public_key_material}
 
 ---
 
@@ -998,7 +1000,7 @@ Tags interface{}
 
 A list of key-value pairs that contain metadata for the asset model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#tags IvsPublicKey#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#tags | IvsPublicKey#tags}
 
 ---
 
@@ -1019,8 +1021,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/ivs/v3/ivspublickey"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key IvsPublicKey#key}. |
-| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value IvsPublicKey#value}. |
+| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key \| IvsPublicKey#key}. |
+| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value \| IvsPublicKey#value}. |
 
 ---
 
@@ -1032,7 +1034,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key IvsPublicKey#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key | IvsPublicKey#key}.
 
 ---
 
@@ -1044,13 +1046,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value IvsPublicKey#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value | IvsPublicKey#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IvsPublicKeyTagsList <a name="IvsPublicKeyTagsList" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsList.Initializer"></a>
 
@@ -1211,6 +1215,8 @@ func InternalValue() interface{}
 
 
 ### IvsPublicKeyTagsOutputReference <a name="IvsPublicKeyTagsOutputReference" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsOutputReference.Initializer"></a>
 

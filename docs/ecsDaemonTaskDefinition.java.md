@@ -4,7 +4,9 @@
 
 ### EcsDaemonTaskDefinition <a name="EcsDaemonTaskDefinition" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition awscc_ecs_daemon_task_definition}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition | awscc_ecs_daemon_task_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer"></a>
 
@@ -50,7 +52,7 @@ EcsDaemonTaskDefinition.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer.parameter.ipcMode">ipcMode</a></code> | <code>java.lang.String</code> | The IPC namespace mode for the daemon. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer.parameter.memory">memory</a></code> | <code>java.lang.String</code> | The amount of memory (in MiB) used by the daemon task. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer.parameter.pidMode">pidMode</a></code> | <code>java.lang.String</code> | The PID namespace mode for the daemon. |
-| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer.parameter.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTags">EcsDaemonTaskDefinitionTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags EcsDaemonTaskDefinition#tags}. |
+| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer.parameter.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTags">EcsDaemonTaskDefinitionTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags \| EcsDaemonTaskDefinition#tags}. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer.parameter.taskRoleArn">taskRoleArn</a></code> | <code>java.lang.String</code> | The short name or full Amazon Resource Name (ARN) of the IAM role that grants containers in the daemon task permission to call Amazon Web Services APIs on your behalf. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinition.Initializer.parameter.volumes">volumes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumes">EcsDaemonTaskDefinitionVolumes</a>></code> | The list of data volume definitions for the daemon task. |
 
@@ -122,7 +124,7 @@ Must be unique amongst siblings in the same scope
 
 A list of container definitions in JSON format that describe the containers that make up the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_definitions EcsDaemonTaskDefinition#container_definitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_definitions | EcsDaemonTaskDefinition#container_definitions}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The number of CPU units used by the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#cpu EcsDaemonTaskDefinition#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#cpu | EcsDaemonTaskDefinition#cpu}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of the task execution role that grants the Amazon ECS container agent permission to make Amazon Web Services API calls on your behalf.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#execution_role_arn EcsDaemonTaskDefinition#execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#execution_role_arn | EcsDaemonTaskDefinition#execution_role_arn}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of a family that this daemon task definition is registered to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#family EcsDaemonTaskDefinition#family}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#family | EcsDaemonTaskDefinition#family}
 
 ---
 
@@ -165,7 +167,7 @@ The IPC namespace mode for the daemon.
 The valid values are `none` and `shared`. The default is `none`.
 If `none` is specified or no value is provided, the daemon runs with its own IPC namespace, isolated from other tasks. If `shared` is specified, the daemon joins the host IPC namespace, making it accessible to non-daemon tasks that use `ipcMode: "host"` or other daemons that use `ipcMode: "shared"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ipc_mode EcsDaemonTaskDefinition#ipc_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ipc_mode | EcsDaemonTaskDefinition#ipc_mode}
 
 ---
 
@@ -175,7 +177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The amount of memory (in MiB) used by the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory EcsDaemonTaskDefinition#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory | EcsDaemonTaskDefinition#memory}
 
 ---
 
@@ -188,7 +190,7 @@ The PID namespace mode for the daemon.
 The valid values are `none` and `shared`. The default is `none`.
 If `none` is specified or no value is provided, the daemon runs with its own PID namespace, isolated from other tasks. If `shared` is specified, the daemon joins the host PID namespace, making it accessible to non-daemon tasks that use `pidMode: "host"` or other daemons that use `pidMode: "shared"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#pid_mode EcsDaemonTaskDefinition#pid_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#pid_mode | EcsDaemonTaskDefinition#pid_mode}
 
 ---
 
@@ -196,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTags">EcsDaemonTaskDefinitionTags</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags EcsDaemonTaskDefinition#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags | EcsDaemonTaskDefinition#tags}.
 
 ---
 
@@ -206,7 +208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The short name or full Amazon Resource Name (ARN) of the IAM role that grants containers in the daemon task permission to call Amazon Web Services APIs on your behalf.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#task_role_arn EcsDaemonTaskDefinition#task_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#task_role_arn | EcsDaemonTaskDefinition#task_role_arn}
 
 ---
 
@@ -216,7 +218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The list of data volume definitions for the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#volumes EcsDaemonTaskDefinition#volumes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#volumes | EcsDaemonTaskDefinition#volumes}
 
 ---
 
@@ -809,7 +811,7 @@ The construct id used in the generated config for the EcsDaemonTaskDefinition to
 
 The id of the existing EcsDaemonTaskDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1292,7 +1294,7 @@ EcsDaemonTaskDefinitionConfig.builder()
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionConfig.property.ipcMode">ipcMode</a></code> | <code>java.lang.String</code> | The IPC namespace mode for the daemon. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionConfig.property.memory">memory</a></code> | <code>java.lang.String</code> | The amount of memory (in MiB) used by the daemon task. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionConfig.property.pidMode">pidMode</a></code> | <code>java.lang.String</code> | The PID namespace mode for the daemon. |
-| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionConfig.property.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTags">EcsDaemonTaskDefinitionTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags EcsDaemonTaskDefinition#tags}. |
+| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionConfig.property.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTags">EcsDaemonTaskDefinitionTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags \| EcsDaemonTaskDefinition#tags}. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionConfig.property.taskRoleArn">taskRoleArn</a></code> | <code>java.lang.String</code> | The short name or full Amazon Resource Name (ARN) of the IAM role that grants containers in the daemon task permission to call Amazon Web Services APIs on your behalf. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionConfig.property.volumes">volumes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumes">EcsDaemonTaskDefinitionVolumes</a>></code> | The list of data volume definitions for the daemon task. |
 
@@ -1378,7 +1380,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitions> g
 
 A list of container definitions in JSON format that describe the containers that make up the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_definitions EcsDaemonTaskDefinition#container_definitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_definitions | EcsDaemonTaskDefinition#container_definitions}
 
 ---
 
@@ -1392,7 +1394,7 @@ public java.lang.String getCpu();
 
 The number of CPU units used by the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#cpu EcsDaemonTaskDefinition#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#cpu | EcsDaemonTaskDefinition#cpu}
 
 ---
 
@@ -1406,7 +1408,7 @@ public java.lang.String getExecutionRoleArn();
 
 The Amazon Resource Name (ARN) of the task execution role that grants the Amazon ECS container agent permission to make Amazon Web Services API calls on your behalf.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#execution_role_arn EcsDaemonTaskDefinition#execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#execution_role_arn | EcsDaemonTaskDefinition#execution_role_arn}
 
 ---
 
@@ -1420,7 +1422,7 @@ public java.lang.String getFamily();
 
 The name of a family that this daemon task definition is registered to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#family EcsDaemonTaskDefinition#family}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#family | EcsDaemonTaskDefinition#family}
 
 ---
 
@@ -1437,7 +1439,7 @@ The IPC namespace mode for the daemon.
 The valid values are `none` and `shared`. The default is `none`.
 If `none` is specified or no value is provided, the daemon runs with its own IPC namespace, isolated from other tasks. If `shared` is specified, the daemon joins the host IPC namespace, making it accessible to non-daemon tasks that use `ipcMode: "host"` or other daemons that use `ipcMode: "shared"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ipc_mode EcsDaemonTaskDefinition#ipc_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ipc_mode | EcsDaemonTaskDefinition#ipc_mode}
 
 ---
 
@@ -1451,7 +1453,7 @@ public java.lang.String getMemory();
 
 The amount of memory (in MiB) used by the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory EcsDaemonTaskDefinition#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory | EcsDaemonTaskDefinition#memory}
 
 ---
 
@@ -1468,7 +1470,7 @@ The PID namespace mode for the daemon.
 The valid values are `none` and `shared`. The default is `none`.
 If `none` is specified or no value is provided, the daemon runs with its own PID namespace, isolated from other tasks. If `shared` is specified, the daemon joins the host PID namespace, making it accessible to non-daemon tasks that use `pidMode: "host"` or other daemons that use `pidMode: "shared"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#pid_mode EcsDaemonTaskDefinition#pid_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#pid_mode | EcsDaemonTaskDefinition#pid_mode}
 
 ---
 
@@ -1480,7 +1482,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionTags> getTags();
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTags">EcsDaemonTaskDefinitionTags</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags EcsDaemonTaskDefinition#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tags | EcsDaemonTaskDefinition#tags}.
 
 ---
 
@@ -1494,7 +1496,7 @@ public java.lang.String getTaskRoleArn();
 
 The short name or full Amazon Resource Name (ARN) of the IAM role that grants containers in the daemon task permission to call Amazon Web Services APIs on your behalf.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#task_role_arn EcsDaemonTaskDefinition#task_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#task_role_arn | EcsDaemonTaskDefinition#task_role_arn}
 
 ---
 
@@ -1508,7 +1510,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionVolumes> getVolumes();
 
 The list of data volume definitions for the daemon task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#volumes EcsDaemonTaskDefinition#volumes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#volumes | EcsDaemonTaskDefinition#volumes}
 
 ---
 
@@ -1598,7 +1600,7 @@ public java.util.List<java.lang.String> getCommand();
 
 The command that's passed to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#command EcsDaemonTaskDefinition#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#command | EcsDaemonTaskDefinition#command}
 
 ---
 
@@ -1612,7 +1614,7 @@ public java.lang.Number getCpu();
 
 The number of ``cpu`` units reserved for the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#cpu EcsDaemonTaskDefinition#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#cpu | EcsDaemonTaskDefinition#cpu}
 
 ---
 
@@ -1628,7 +1630,7 @@ The dependencies defined for container startup and shutdown.
 
 A container can contain multiple dependencies on other containers in a task definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#depends_on EcsDaemonTaskDefinition#depends_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#depends_on | EcsDaemonTaskDefinition#depends_on}
 
 ---
 
@@ -1642,7 +1644,7 @@ public java.util.List<java.lang.String> getEntryPoint();
 
 The entry point that's passed to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#entry_point EcsDaemonTaskDefinition#entry_point}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#entry_point | EcsDaemonTaskDefinition#entry_point}
 
 ---
 
@@ -1656,7 +1658,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsEnv
 
 The environment variables to pass to a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#environment EcsDaemonTaskDefinition#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#environment | EcsDaemonTaskDefinition#environment}
 
 ---
 
@@ -1670,7 +1672,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsEnv
 
 A list of files containing the environment variables to pass to a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#environment_files EcsDaemonTaskDefinition#environment_files}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#environment_files | EcsDaemonTaskDefinition#environment_files}
 
 ---
 
@@ -1684,7 +1686,7 @@ public java.lang.Boolean|IResolvable getEssential();
 
 If the ``essential`` parameter of a container is marked as ``true``, and that container fails or stops for any reason, all other containers that are part of the task are stopped.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#essential EcsDaemonTaskDefinition#essential}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#essential | EcsDaemonTaskDefinition#essential}
 
 ---
 
@@ -1698,7 +1700,7 @@ public EcsDaemonTaskDefinitionContainerDefinitionsFirelensConfiguration getFirel
 
 The FireLens configuration for the container. This is used to specify and configure a log router for container logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#firelens_configuration EcsDaemonTaskDefinition#firelens_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#firelens_configuration | EcsDaemonTaskDefinition#firelens_configuration}
 
 ---
 
@@ -1712,7 +1714,7 @@ public EcsDaemonTaskDefinitionContainerDefinitionsHealthCheck getHealthCheck();
 
 The container health check command and associated configuration parameters for the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#health_check EcsDaemonTaskDefinition#health_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#health_check | EcsDaemonTaskDefinition#health_check}
 
 ---
 
@@ -1728,7 +1730,7 @@ The image used to start the container.
 
 This string is passed directly to the Docker daemon. Images in the Docker Hub registry are available by default. Other repositories are specified with either `repository-url/image:tag` or `repository-url/image@digest`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#image EcsDaemonTaskDefinition#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#image | EcsDaemonTaskDefinition#image}
 
 ---
 
@@ -1742,7 +1744,7 @@ public java.lang.Boolean|IResolvable getInteractive();
 
 When this parameter is ``true``, you can deploy containerized applications that require ``stdin`` or a ``tty`` to be allocated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#interactive EcsDaemonTaskDefinition#interactive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#interactive | EcsDaemonTaskDefinition#interactive}
 
 ---
 
@@ -1756,7 +1758,7 @@ public EcsDaemonTaskDefinitionContainerDefinitionsLinuxParameters getLinuxParame
 
 Linux-specific modifications that are applied to the container configuration, such as Linux kernel capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#linux_parameters EcsDaemonTaskDefinition#linux_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#linux_parameters | EcsDaemonTaskDefinition#linux_parameters}
 
 ---
 
@@ -1770,7 +1772,7 @@ public EcsDaemonTaskDefinitionContainerDefinitionsLogConfiguration getLogConfigu
 
 The log configuration specification for the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_configuration EcsDaemonTaskDefinition#log_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_configuration | EcsDaemonTaskDefinition#log_configuration}
 
 ---
 
@@ -1786,7 +1788,7 @@ The amount (in MiB) of memory to present to the container.
 
 If the container attempts to exceed the memory specified here, the container is killed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory EcsDaemonTaskDefinition#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory | EcsDaemonTaskDefinition#memory}
 
 ---
 
@@ -1800,7 +1802,7 @@ public java.lang.Number getMemoryReservation();
 
 The soft limit (in MiB) of memory to reserve for the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory_reservation EcsDaemonTaskDefinition#memory_reservation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#memory_reservation | EcsDaemonTaskDefinition#memory_reservation}
 
 ---
 
@@ -1814,7 +1816,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsMou
 
 The mount points for data volumes in your container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#mount_points EcsDaemonTaskDefinition#mount_points}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#mount_points | EcsDaemonTaskDefinition#mount_points}
 
 ---
 
@@ -1828,7 +1830,7 @@ public java.lang.String getName();
 
 The name of the container. Up to 255 letters (uppercase and lowercase), numbers, underscores, and hyphens are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name EcsDaemonTaskDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name | EcsDaemonTaskDefinition#name}
 
 ---
 
@@ -1842,7 +1844,7 @@ public java.lang.Boolean|IResolvable getPrivileged();
 
 When this parameter is true, the container is given elevated privileges on the host container instance (similar to the ``root`` user).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#privileged EcsDaemonTaskDefinition#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#privileged | EcsDaemonTaskDefinition#privileged}
 
 ---
 
@@ -1856,7 +1858,7 @@ public java.lang.Boolean|IResolvable getPseudoTerminal();
 
 When this parameter is ``true``, a TTY is allocated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#pseudo_terminal EcsDaemonTaskDefinition#pseudo_terminal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#pseudo_terminal | EcsDaemonTaskDefinition#pseudo_terminal}
 
 ---
 
@@ -1870,7 +1872,7 @@ public java.lang.Boolean|IResolvable getReadonlyRootFilesystem();
 
 When this parameter is true, the container is given read-only access to its root file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#readonly_root_filesystem EcsDaemonTaskDefinition#readonly_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#readonly_root_filesystem | EcsDaemonTaskDefinition#readonly_root_filesystem}
 
 ---
 
@@ -1884,7 +1886,7 @@ public EcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentials getRepos
 
 The private repository authentication credentials to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#repository_credentials EcsDaemonTaskDefinition#repository_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#repository_credentials | EcsDaemonTaskDefinition#repository_credentials}
 
 ---
 
@@ -1900,7 +1902,7 @@ The restart policy for the container.
 
 When you set up a restart policy, Amazon ECS can restart the container without needing to replace the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#restart_policy EcsDaemonTaskDefinition#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#restart_policy | EcsDaemonTaskDefinition#restart_policy}
 
 ---
 
@@ -1914,7 +1916,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsSec
 
 The secrets to pass to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#secrets EcsDaemonTaskDefinition#secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#secrets | EcsDaemonTaskDefinition#secrets}
 
 ---
 
@@ -1928,7 +1930,7 @@ public java.lang.Number getStartTimeout();
 
 Time duration (in seconds) to wait before giving up on resolving dependencies for a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#start_timeout EcsDaemonTaskDefinition#start_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#start_timeout | EcsDaemonTaskDefinition#start_timeout}
 
 ---
 
@@ -1942,7 +1944,7 @@ public java.lang.Number getStopTimeout();
 
 Time duration (in seconds) to wait before the container is forcefully killed if it doesn't exit normally on its own.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#stop_timeout EcsDaemonTaskDefinition#stop_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#stop_timeout | EcsDaemonTaskDefinition#stop_timeout}
 
 ---
 
@@ -1956,7 +1958,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsSys
 
 A list of namespaced kernel parameters to set in the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#system_controls EcsDaemonTaskDefinition#system_controls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#system_controls | EcsDaemonTaskDefinition#system_controls}
 
 ---
 
@@ -1970,7 +1972,7 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsUli
 
 A list of ``ulimits`` to set in the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ulimits EcsDaemonTaskDefinition#ulimits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ulimits | EcsDaemonTaskDefinition#ulimits}
 
 ---
 
@@ -1984,7 +1986,7 @@ public java.lang.String getUser();
 
 The user to use inside the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#user EcsDaemonTaskDefinition#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#user | EcsDaemonTaskDefinition#user}
 
 ---
 
@@ -1998,7 +2000,7 @@ public java.lang.String getWorkingDirectory();
 
 The working directory to run commands inside the container in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#working_directory EcsDaemonTaskDefinition#working_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#working_directory | EcsDaemonTaskDefinition#working_directory}
 
 ---
 
@@ -2041,7 +2043,7 @@ The following are the available conditions and their behavior:
 * `SUCCESS` - This condition is the same as `COMPLETE`, but it also requires that the container exits with a `zero` status. This condition can't be set on an essential container.
 * `HEALTHY` - This condition validates that the dependent container passes its Docker health check before permitting other containers to start. This requires that the dependent container has health checks configured. This condition is confirmed only at task startup.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#condition EcsDaemonTaskDefinition#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#condition | EcsDaemonTaskDefinition#condition}
 
 ---
 
@@ -2055,7 +2057,7 @@ public java.lang.String getContainerName();
 
 The name of a container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_name EcsDaemonTaskDefinition#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_name | EcsDaemonTaskDefinition#container_name}
 
 ---
 
@@ -2091,7 +2093,7 @@ public java.lang.String getName();
 
 The name of the key-value pair. For environment variables, this is the name of the environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name EcsDaemonTaskDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name | EcsDaemonTaskDefinition#name}
 
 ---
 
@@ -2105,7 +2107,7 @@ public java.lang.String getValue();
 
 The value of the key-value pair. For environment variables, this is the value of the environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value EcsDaemonTaskDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value | EcsDaemonTaskDefinition#value}
 
 ---
 
@@ -2141,7 +2143,7 @@ public java.lang.String getType();
 
 The file type to use. Environment files are objects in Amazon S3. The only supported value is ``s3``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#type EcsDaemonTaskDefinition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#type | EcsDaemonTaskDefinition#type}
 
 ---
 
@@ -2155,7 +2157,7 @@ public java.lang.String getValue();
 
 The Amazon Resource Name (ARN) of the Amazon S3 object containing the environment variable file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value EcsDaemonTaskDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value | EcsDaemonTaskDefinition#value}
 
 ---
 
@@ -2194,7 +2196,7 @@ The options to use when configuring the log router.
 This field is optional and can be used to specify a custom configuration file or to add additional metadata, such as the task, task definition, cluster, and container instance details to the log event. If specified, the syntax to use is `"options":{"enable-ecs-log-metadata":"true|false","config-file-type:"s3|file","config-file-value":"arn:aws:s3:::mybucket/fluent.conf|filepath"}`. For more information, see [Creating a task definition that uses a FireLens configuration](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using_firelens.html#firelens-taskdef) in the *Amazon Elastic Container Service Developer Guide*.
 Tasks hosted on FARGATElong only support the `file` configuration file type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#options EcsDaemonTaskDefinition#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#options | EcsDaemonTaskDefinition#options}
 
 ---
 
@@ -2208,7 +2210,7 @@ public java.lang.String getType();
 
 The log router to use. The valid values are ``fluentd`` or ``fluentbit``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#type EcsDaemonTaskDefinition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#type | EcsDaemonTaskDefinition#type}
 
 ---
 
@@ -2257,7 +2259,7 @@ You don't include the double quotes and brackets when you use the AWS Management
 `CMD-SHELL, curl -f http://localhost/ || exit 1`
 An exit code of 0 indicates success, and non-zero exit code indicates failure. For more information, see `HealthCheck` in the docker container create command.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#command EcsDaemonTaskDefinition#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#command | EcsDaemonTaskDefinition#command}
 
 ---
 
@@ -2273,7 +2275,7 @@ The time period in seconds between each health check execution.
 
 You may specify between 5 and 300 seconds. The default value is 30 seconds. This value applies only when you specify a `command`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#interval EcsDaemonTaskDefinition#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#interval | EcsDaemonTaskDefinition#interval}
 
 ---
 
@@ -2289,7 +2291,7 @@ The number of times to retry a failed health check before the container is consi
 
 You may specify between 1 and 10 retries. The default value is 3. This value applies only when you specify a `command`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#retries EcsDaemonTaskDefinition#retries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#retries | EcsDaemonTaskDefinition#retries}
 
 ---
 
@@ -2306,7 +2308,7 @@ The optional grace period to provide containers time to bootstrap before failed 
 You can specify between 0 and 300 seconds. By default, the `startPeriod` is off. This value applies only when you specify a `command`.
 If a health check succeeds within the `startPeriod`, then the container is considered healthy and any subsequent failures count toward the maximum number of retries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#start_period EcsDaemonTaskDefinition#start_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#start_period | EcsDaemonTaskDefinition#start_period}
 
 ---
 
@@ -2322,7 +2324,7 @@ The time period in seconds to wait for a health check to succeed before it is co
 
 You may specify between 2 and 60 seconds. The default value is 5. This value applies only when you specify a `command`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#timeout EcsDaemonTaskDefinition#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#timeout | EcsDaemonTaskDefinition#timeout}
 
 ---
 
@@ -2364,7 +2366,7 @@ The Linux capabilities for the container that are added to or dropped from the d
 
 For tasks that use the Fargate launch type, `capabilities` is supported for all platform versions but the `add` parameter is only supported if using platform version 1.4.0 or later.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#capabilities EcsDaemonTaskDefinition#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#capabilities | EcsDaemonTaskDefinition#capabilities}
 
 ---
 
@@ -2381,7 +2383,7 @@ Any host devices to expose to the container.
 This parameter maps to `Devices` in the docker container create command and the `--device` option to docker run.
 If you're using tasks that use the Fargate launch type, the `devices` parameter isn't supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#devices EcsDaemonTaskDefinition#devices}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#devices | EcsDaemonTaskDefinition#devices}
 
 ---
 
@@ -2397,7 +2399,7 @@ Run an ``init`` process inside the container that forwards signals and reaps pro
 
 This parameter maps to the `--init` option to docker run. This parameter requires version 1.25 of the Docker Remote API or greater on your container instance. To check the Docker Remote API version on your container instance, log in to your container instance and run the following command: `sudo docker version --format '{{.Server.APIVersion}}'`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#init_process_enabled EcsDaemonTaskDefinition#init_process_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#init_process_enabled | EcsDaemonTaskDefinition#init_process_enabled}
 
 ---
 
@@ -2413,7 +2415,7 @@ The container path, mount options, and size (in MiB) of the tmpfs mount.
 
 This parameter maps to the `--tmpfs` option to docker run.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tmpfs EcsDaemonTaskDefinition#tmpfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#tmpfs | EcsDaemonTaskDefinition#tmpfs}
 
 ---
 
@@ -2453,7 +2455,7 @@ This parameter maps to `CapAdd` in the docker container create command and the `
 Tasks launched on FARGATElong only support adding the `SYS_PTRACE` kernel capability.
 Valid values: `"ALL" | "AUDIT_CONTROL" | "AUDIT_WRITE" | "BLOCK_SUSPEND" | "CHOWN" | "DAC_OVERRIDE" | "DAC_READ_SEARCH" | "FOWNER" | "FSETID" | "IPC_LOCK" | "IPC_OWNER" | "KILL" | "LEASE" | "LINUX_IMMUTABLE" | "MAC_ADMIN" | "MAC_OVERRIDE" | "MKNOD" | "NET_ADMIN" | "NET_BIND_SERVICE" | "NET_BROADCAST" | "NET_RAW" | "SETFCAP" | "SETGID" | "SETPCAP" | "SETUID" | "SYS_ADMIN" | "SYS_BOOT" | "SYS_CHROOT" | "SYS_MODULE" | "SYS_NICE" | "SYS_PACCT" | "SYS_PTRACE" | "SYS_RAWIO" | "SYS_RESOURCE" | "SYS_TIME" | "SYS_TTY_CONFIG" | "SYSLOG" | "WAKE_ALARM"`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#add EcsDaemonTaskDefinition#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#add | EcsDaemonTaskDefinition#add}
 
 ---
 
@@ -2470,7 +2472,7 @@ The Linux capabilities for the container that have been removed from the default
 This parameter maps to `CapDrop` in the docker container create command and the `--cap-drop` option to docker run.
 Valid values: `"ALL" | "AUDIT_CONTROL" | "AUDIT_WRITE" | "BLOCK_SUSPEND" | "CHOWN" | "DAC_OVERRIDE" | "DAC_READ_SEARCH" | "FOWNER" | "FSETID" | "IPC_LOCK" | "IPC_OWNER" | "KILL" | "LEASE" | "LINUX_IMMUTABLE" | "MAC_ADMIN" | "MAC_OVERRIDE" | "MKNOD" | "NET_ADMIN" | "NET_BIND_SERVICE" | "NET_BROADCAST" | "NET_RAW" | "SETFCAP" | "SETGID" | "SETPCAP" | "SETUID" | "SYS_ADMIN" | "SYS_BOOT" | "SYS_CHROOT" | "SYS_MODULE" | "SYS_NICE" | "SYS_PACCT" | "SYS_PTRACE" | "SYS_RAWIO" | "SYS_RESOURCE" | "SYS_TIME" | "SYS_TTY_CONFIG" | "SYSLOG" | "WAKE_ALARM"`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#drop EcsDaemonTaskDefinition#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#drop | EcsDaemonTaskDefinition#drop}
 
 ---
 
@@ -2508,7 +2510,7 @@ public java.lang.String getContainerPath();
 
 The path inside the container at which to expose the host device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_path EcsDaemonTaskDefinition#container_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_path | EcsDaemonTaskDefinition#container_path}
 
 ---
 
@@ -2522,7 +2524,7 @@ public java.lang.String getHostPath();
 
 The path for the device on the host container instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#host_path EcsDaemonTaskDefinition#host_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#host_path | EcsDaemonTaskDefinition#host_path}
 
 ---
 
@@ -2538,7 +2540,7 @@ The explicit permissions to provide to the container for the device.
 
 By default, the container has permissions for `read`, `write`, and `mknod` for the device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#permissions EcsDaemonTaskDefinition#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#permissions | EcsDaemonTaskDefinition#permissions}
 
 ---
 
@@ -2576,7 +2578,7 @@ public java.lang.String getContainerPath();
 
 The absolute file path where the tmpfs volume is to be mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_path EcsDaemonTaskDefinition#container_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_path | EcsDaemonTaskDefinition#container_path}
 
 ---
 
@@ -2592,7 +2594,7 @@ The list of tmpfs volume mount options.
 
 Valid values: `"defaults" | "ro" | "rw" | "suid" | "nosuid" | "dev" | "nodev" | "exec" | "noexec" | "sync" | "async" | "dirsync" | "remount" | "mand" | "nomand" | "atime" | "noatime" | "diratime" | "nodiratime" | "bind" | "rbind" | "unbindable" | "runbindable" | "private" | "rprivate" | "shared" | "rshared" | "slave" | "rslave" | "relatime" | "norelatime" | "strictatime" | "nostrictatime" | "mode" | "uid" | "gid" | "nr_inodes" | "nr_blocks" | "mpol"`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#mount_options EcsDaemonTaskDefinition#mount_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#mount_options | EcsDaemonTaskDefinition#mount_options}
 
 ---
 
@@ -2606,7 +2608,7 @@ public java.lang.Number getSize();
 
 The maximum size (in MiB) of the tmpfs volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#size EcsDaemonTaskDefinition#size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#size | EcsDaemonTaskDefinition#size}
 
 ---
 
@@ -2650,7 +2652,7 @@ For more information about using the `awslogs` log driver, see [Send Amazon ECS 
 For more information about using the `awsfirelens` log driver, see [Send Amazon ECS logs to an service or Partner](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using_firelens.html).
 If you have a custom driver that isn't listed, you can fork the Amazon ECS container agent project that's [available on GitHub](https://docs.aws.amazon.com/https://github.com/aws/amazon-ecs-agent) and customize it to work with that driver. We encourage you to submit pull requests for changes that you would like to have included. However, we don't currently provide support for running modified copies of this software.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_driver EcsDaemonTaskDefinition#log_driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_driver | EcsDaemonTaskDefinition#log_driver}
 
 ---
 
@@ -2677,7 +2679,7 @@ The options you can specify depend on the log driver. Some of the options you ca
   When you export logs to Amazon S3, you can specify the bucket using the `bucket` option. You can also specify `region`, `total_file_size`, `upload_timeout`, and `use_put_object` as options.
   This parameter requires version 1.19 of the Docker Remote API or greater on your container instance. To check the Docker Remote API version on your container instance, log in to your container instance and run the following command: `sudo docker version --format '{{.Server.APIVersion}}'`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#options EcsDaemonTaskDefinition#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#options | EcsDaemonTaskDefinition#options}
 
 ---
 
@@ -2693,7 +2695,7 @@ The secrets to pass to the log configuration.
 
 For more information, see [Specifying sensitive data](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#secret_options EcsDaemonTaskDefinition#secret_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#secret_options | EcsDaemonTaskDefinition#secret_options}
 
 ---
 
@@ -2729,7 +2731,7 @@ public java.lang.String getName();
 
 The name of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name EcsDaemonTaskDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name | EcsDaemonTaskDefinition#name}
 
 ---
 
@@ -2747,7 +2749,7 @@ The supported values are either the full ARN of the ASMlong secret or the full A
 For information about the require IAMlong permissions, see [Required IAM permissions for Amazon ECS secrets](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data-secrets.html#secrets-iam) (for Secrets Manager) or [Required IAM permissions for Amazon ECS secrets](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data-parameters.html) (for Systems Manager Parameter store) in the *Amazon Elastic Container Service Developer Guide*.
 If the SSM Parameter Store parameter exists in the same Region as the task you're launching, then you can use either the full ARN or name of the parameter. If the parameter exists in a different Region, then the full ARN must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value_from EcsDaemonTaskDefinition#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value_from | EcsDaemonTaskDefinition#value_from}
 
 ---
 
@@ -2785,7 +2787,7 @@ public java.lang.String getContainerPath();
 
 The path on the container to mount the host volume at.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_path EcsDaemonTaskDefinition#container_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#container_path | EcsDaemonTaskDefinition#container_path}
 
 ---
 
@@ -2801,7 +2803,7 @@ If this value is ``true``, the container has read-only access to the volume.
 
 If this value is `false`, then the container can write to the volume. The default value is `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#read_only EcsDaemonTaskDefinition#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#read_only | EcsDaemonTaskDefinition#read_only}
 
 ---
 
@@ -2817,7 +2819,7 @@ The name of the volume to mount.
 
 Must be a volume name referenced in the `name` parameter of task definition `volume`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#source_volume EcsDaemonTaskDefinition#source_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#source_volume | EcsDaemonTaskDefinition#source_volume}
 
 ---
 
@@ -2853,7 +2855,7 @@ The Amazon Resource Name (ARN) of the secret containing the private repository c
 
 When you use the Amazon ECS API, CLI, or AWS SDK, if the secret exists in the same Region as the task that you're launching then you can use either the full ARN or the name of the secret. When you use the AWS Management Console, you must specify the full ARN of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#credentials_parameter EcsDaemonTaskDefinition#credentials_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#credentials_parameter | EcsDaemonTaskDefinition#credentials_parameter}
 
 ---
 
@@ -2875,9 +2877,9 @@ EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy.property.enabled">enabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#enabled EcsDaemonTaskDefinition#enabled}. |
-| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy.property.ignoredExitCodes">ignoredExitCodes</a></code> | <code>java.util.List<java.lang.Number></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ignored_exit_codes EcsDaemonTaskDefinition#ignored_exit_codes}. |
-| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy.property.restartAttemptPeriod">restartAttemptPeriod</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#restart_attempt_period EcsDaemonTaskDefinition#restart_attempt_period}. |
+| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy.property.enabled">enabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#enabled \| EcsDaemonTaskDefinition#enabled}. |
+| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy.property.ignoredExitCodes">ignoredExitCodes</a></code> | <code>java.util.List<java.lang.Number></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ignored_exit_codes \| EcsDaemonTaskDefinition#ignored_exit_codes}. |
+| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy.property.restartAttemptPeriod">restartAttemptPeriod</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#restart_attempt_period \| EcsDaemonTaskDefinition#restart_attempt_period}. |
 
 ---
 
@@ -2889,7 +2891,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 - *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#enabled EcsDaemonTaskDefinition#enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#enabled | EcsDaemonTaskDefinition#enabled}.
 
 ---
 
@@ -2901,7 +2903,7 @@ public java.util.List<java.lang.Number> getIgnoredExitCodes();
 
 - *Type:* java.util.List<java.lang.Number>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ignored_exit_codes EcsDaemonTaskDefinition#ignored_exit_codes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#ignored_exit_codes | EcsDaemonTaskDefinition#ignored_exit_codes}.
 
 ---
 
@@ -2913,7 +2915,7 @@ public java.lang.Number getRestartAttemptPeriod();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#restart_attempt_period EcsDaemonTaskDefinition#restart_attempt_period}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#restart_attempt_period | EcsDaemonTaskDefinition#restart_attempt_period}.
 
 ---
 
@@ -2949,7 +2951,7 @@ public java.lang.String getName();
 
 The name of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name EcsDaemonTaskDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name | EcsDaemonTaskDefinition#name}
 
 ---
 
@@ -2967,7 +2969,7 @@ The supported values are either the full ARN of the ASMlong secret or the full A
 For information about the require IAMlong permissions, see [Required IAM permissions for Amazon ECS secrets](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data-secrets.html#secrets-iam) (for Secrets Manager) or [Required IAM permissions for Amazon ECS secrets](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data-parameters.html) (for Systems Manager Parameter store) in the *Amazon Elastic Container Service Developer Guide*.
 If the SSM Parameter Store parameter exists in the same Region as the task you're launching, then you can use either the full ARN or name of the parameter. If the parameter exists in a different Region, then the full ARN must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value_from EcsDaemonTaskDefinition#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value_from | EcsDaemonTaskDefinition#value_from}
 
 ---
 
@@ -3003,7 +3005,7 @@ public java.lang.String getNamespace();
 
 The namespaced kernel parameter to set a ``value`` for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#namespace EcsDaemonTaskDefinition#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#namespace | EcsDaemonTaskDefinition#namespace}
 
 ---
 
@@ -3021,7 +3023,7 @@ Valid IPC namespace values: `"kernel.msgmax" | "kernel.msgmnb" | "kernel.msgmni"
 Valid network namespace values: `Sysctls` that start with `"net.*"`. Only namespaced `Sysctls` that exist within the container starting with "net.* are accepted.
 All of these values are supported by Fargate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value EcsDaemonTaskDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value | EcsDaemonTaskDefinition#value}
 
 ---
 
@@ -3061,7 +3063,7 @@ The hard limit for the ``ulimit`` type.
 
 The value can be specified in bytes, seconds, or as a count, depending on the `type` of the `ulimit`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#hard_limit EcsDaemonTaskDefinition#hard_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#hard_limit | EcsDaemonTaskDefinition#hard_limit}
 
 ---
 
@@ -3075,7 +3077,7 @@ public java.lang.String getName();
 
 The ``type`` of the ``ulimit``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name EcsDaemonTaskDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name | EcsDaemonTaskDefinition#name}
 
 ---
 
@@ -3091,7 +3093,7 @@ The soft limit for the ``ulimit`` type.
 
 The value can be specified in bytes, seconds, or as a count, depending on the `type` of the `ulimit`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#soft_limit EcsDaemonTaskDefinition#soft_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#soft_limit | EcsDaemonTaskDefinition#soft_limit}
 
 ---
 
@@ -3129,7 +3131,7 @@ One part of a key-value pair that make up a tag.
 
 A `key` is a general label that acts like a category for more specific tag values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#key EcsDaemonTaskDefinition#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#key | EcsDaemonTaskDefinition#key}
 
 ---
 
@@ -3145,7 +3147,7 @@ The optional part of a key-value pair that make up a tag.
 
 A `value` acts as a descriptor within a tag category (key).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value EcsDaemonTaskDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#value | EcsDaemonTaskDefinition#value}
 
 ---
 
@@ -3168,7 +3170,7 @@ EcsDaemonTaskDefinitionVolumes.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumes.property.host">host</a></code> | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesHost">EcsDaemonTaskDefinitionVolumesHost</a></code> | This parameter is specified when you use bind mount host volumes. |
-| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumes.property.logDriverVolumeConfiguration">logDriverVolumeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration">EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_driver_volume_configuration EcsDaemonTaskDefinition#log_driver_volume_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumes.property.logDriverVolumeConfiguration">logDriverVolumeConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration">EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_driver_volume_configuration \| EcsDaemonTaskDefinition#log_driver_volume_configuration}. |
 | <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumes.property.name">name</a></code> | <code>java.lang.String</code> | The name of the volume. |
 
 ---
@@ -3186,7 +3188,7 @@ This parameter is specified when you use bind mount host volumes.
 The contents of the `host` parameter determine whether your bind mount host volume persists on the host container instance and where it's stored. If the `host` parameter is empty, then the Docker daemon assigns a host path for your data volume. However, the data isn't guaranteed to persist after the containers that are associated with it stop running.
 Windows containers can mount whole directories on the same drive as `$env:ProgramData`. Windows containers can't mount directories on a different drive, and mount point can't be across drives. For example, you can mount `C:\my\path:C:\my\path` and `D:\:D:\`, but not `D:\my\path:C:\my\path` or `D:\:C:\my\path`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#host EcsDaemonTaskDefinition#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#host | EcsDaemonTaskDefinition#host}
 
 ---
 
@@ -3198,7 +3200,7 @@ public EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration getLogDriverVo
 
 - *Type:* <a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration">EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_driver_volume_configuration EcsDaemonTaskDefinition#log_driver_volume_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#log_driver_volume_configuration | EcsDaemonTaskDefinition#log_driver_volume_configuration}.
 
 ---
 
@@ -3218,7 +3220,7 @@ For all other types of volumes, this name is referenced in the `sourceVolume` pa
 When a volume is using the `efsVolumeConfiguration`, the name is required.
 When a volume is using the `s3filesVolumeConfiguration`, the name is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name EcsDaemonTaskDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#name | EcsDaemonTaskDefinition#name}
 
 ---
 
@@ -3255,7 +3257,7 @@ When the ``host`` parameter is used, specify a ``sourcePath`` to declare the pat
 If this parameter is empty, then the Docker daemon has assigned a host path for you. If the `host` parameter contains a `sourcePath` file location, then the data volume persists at the specified location on the host container instance until you delete it manually. If the `sourcePath` value doesn't exist on the host container instance, the Docker daemon creates it. If the location does exist, the contents of the source path folder are exported.
 If you're using the Fargate launch type, the `sourcePath` parameter is not supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#source_path EcsDaemonTaskDefinition#source_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#source_path | EcsDaemonTaskDefinition#source_path}
 
 ---
 
@@ -3275,7 +3277,7 @@ EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration.property.driver">driver</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#driver EcsDaemonTaskDefinition#driver}. |
+| <code><a href="#@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration.property.driver">driver</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#driver \| EcsDaemonTaskDefinition#driver}. |
 
 ---
 
@@ -3287,13 +3289,15 @@ public java.lang.String getDriver();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#driver EcsDaemonTaskDefinition#driver}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_daemon_task_definition#driver | EcsDaemonTaskDefinition#driver}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsDependsOnList <a name="EcsDaemonTaskDefinitionContainerDefinitionsDependsOnList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsDependsOnList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsDependsOnList.Initializer"></a>
 
@@ -3454,6 +3458,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsDep
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsDependsOnOutputReference.Initializer"></a>
 
@@ -3780,6 +3786,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsDependsOn getInter
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList <a name="EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesList.Initializer"></a>
 
 ```java
@@ -3939,6 +3947,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsEnv
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFilesOutputReference.Initializer"></a>
 
@@ -4265,6 +4275,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentFiles g
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList <a name="EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentList.Initializer"></a>
 
 ```java
@@ -4424,6 +4436,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsEnv
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsEnvironmentOutputReference.Initializer"></a>
 
@@ -4750,6 +4764,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsEnvironment getInt
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -5056,6 +5072,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsFirelensConfigurat
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsHealthCheckOutputReference.Initializer"></a>
 
@@ -5451,6 +5469,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsHealthCheck getInt
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCapabilitiesOutputReference.Initializer"></a>
 
 ```java
@@ -5758,6 +5778,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersCap
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList <a name="EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesList.Initializer"></a>
 
 ```java
@@ -5917,6 +5939,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsLin
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDevicesOutputReference.Initializer"></a>
 
@@ -6271,6 +6295,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersDev
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersOutputReference.Initializer"></a>
 
@@ -6676,6 +6702,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsLinuxParameters ge
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList <a name="EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsList.Initializer"></a>
 
 ```java
@@ -6835,6 +6863,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsLin
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmpfsOutputReference.Initializer"></a>
 
@@ -7190,6 +7220,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsLinuxParametersTmp
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsList <a name="EcsDaemonTaskDefinitionContainerDefinitionsList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsList.Initializer"></a>
 
 ```java
@@ -7349,6 +7381,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitions> g
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputReference.Initializer"></a>
 
@@ -7699,6 +7733,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsLogConfiguration g
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsMountPointsList <a name="EcsDaemonTaskDefinitionContainerDefinitionsMountPointsList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsMountPointsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsMountPointsList.Initializer"></a>
 
 ```java
@@ -7858,6 +7894,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsMou
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsMountPointsOutputReference.Initializer"></a>
 
@@ -8212,6 +8250,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsMountPoints getInt
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsOutputReference.Initializer"></a>
 
@@ -9490,6 +9530,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitions getInternalValue(
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredentialsOutputReference.Initializer"></a>
 
 ```java
@@ -9767,6 +9809,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsRepositoryCredenti
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicyOutputReference.Initializer"></a>
 
@@ -10104,6 +10148,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsRestartPolicy getI
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsSecretsList <a name="EcsDaemonTaskDefinitionContainerDefinitionsSecretsList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSecretsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSecretsList.Initializer"></a>
 
 ```java
@@ -10263,6 +10309,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsSec
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSecretsOutputReference.Initializer"></a>
 
@@ -10589,6 +10637,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsSecrets getInterna
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList <a name="EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsList.Initializer"></a>
 
 ```java
@@ -10748,6 +10798,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsSys
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsSystemControlsOutputReference.Initializer"></a>
 
@@ -11074,6 +11126,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsSystemControls get
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsUlimitsList <a name="EcsDaemonTaskDefinitionContainerDefinitionsUlimitsList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsUlimitsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsUlimitsList.Initializer"></a>
 
 ```java
@@ -11233,6 +11287,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionContainerDefinitionsUli
 
 
 ### EcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference <a name="EcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionContainerDefinitionsUlimitsOutputReference.Initializer"></a>
 
@@ -11588,6 +11644,8 @@ public IResolvable|EcsDaemonTaskDefinitionContainerDefinitionsUlimits getInterna
 
 ### EcsDaemonTaskDefinitionTagsList <a name="EcsDaemonTaskDefinitionTagsList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTagsList.Initializer"></a>
 
 ```java
@@ -11747,6 +11805,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionTags> getInternalValue(
 
 
 ### EcsDaemonTaskDefinitionTagsOutputReference <a name="EcsDaemonTaskDefinitionTagsOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionTagsOutputReference.Initializer"></a>
 
@@ -12073,6 +12133,8 @@ public IResolvable|EcsDaemonTaskDefinitionTags getInternalValue();
 
 ### EcsDaemonTaskDefinitionVolumesHostOutputReference <a name="EcsDaemonTaskDefinitionVolumesHostOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesHostOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesHostOutputReference.Initializer"></a>
 
 ```java
@@ -12351,6 +12413,8 @@ public IResolvable|EcsDaemonTaskDefinitionVolumesHost getInternalValue();
 
 ### EcsDaemonTaskDefinitionVolumesList <a name="EcsDaemonTaskDefinitionVolumesList" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesList.Initializer"></a>
 
 ```java
@@ -12510,6 +12574,8 @@ public IResolvable|java.util.List<EcsDaemonTaskDefinitionVolumes> getInternalVal
 
 
 ### EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference <a name="EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfigurationOutputReference.Initializer"></a>
 
@@ -12788,6 +12854,8 @@ public IResolvable|EcsDaemonTaskDefinitionVolumesLogDriverVolumeConfiguration ge
 
 
 ### EcsDaemonTaskDefinitionVolumesOutputReference <a name="EcsDaemonTaskDefinitionVolumesOutputReference" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsDaemonTaskDefinition.EcsDaemonTaskDefinitionVolumesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccElasticloadbalancingproxyProxies <a name="DataAwsccElasticloadbalancingproxyProxies" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxies.DataAwsccElasticloadbalancingproxyProxies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticloadbalancingproxy_proxies awscc_elasticloadbalancingproxy_proxies}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticloadbalancingproxy_proxies | awscc_elasticloadbalancingproxy_proxies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticloadbalancingproxyProxies.DataAwsccElasticloadbalancingproxyProxies.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccElasticloadbalanc
 
 The id of the existing DataAwsccElasticloadbalancingproxyProxies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticloadbalancingproxy_proxies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticloadbalancingproxy_proxies#import | import section} in the documentation of this resource for the id to use
 
 ---
 

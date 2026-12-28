@@ -4,7 +4,9 @@
 
 ### WorkspacesDirectory <a name="WorkspacesDirectory" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory awscc_workspaces_directory}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory | awscc_workspaces_directory}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory.Initializer"></a>
 
@@ -774,7 +776,7 @@ The construct id used in the generated config for the WorkspacesDirectory to imp
 
 The id of the existing WorkspacesDirectory that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1573,7 +1575,7 @@ DomainName *string
 
 The name of the domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#domain_name WorkspacesDirectory#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#domain_name | WorkspacesDirectory#domain_name}
 
 ---
 
@@ -1587,7 +1589,7 @@ ServiceAccountSecretArn *string
 
 Indicates the secret ARN on the service account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#service_account_secret_arn WorkspacesDirectory#service_account_secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#service_account_secret_arn | WorkspacesDirectory#service_account_secret_arn}
 
 ---
 
@@ -1623,7 +1625,7 @@ CertificateAuthorityArn *string
 
 The Amazon Resource Name (ARN) of the Amazon Web Services Certificate Manager Private CA resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_authority_arn WorkspacesDirectory#certificate_authority_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_authority_arn | WorkspacesDirectory#certificate_authority_arn}
 
 ---
 
@@ -1637,7 +1639,7 @@ Status *string
 
 The status of the certificate-based authentication properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status WorkspacesDirectory#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status | WorkspacesDirectory#status}
 
 ---
 
@@ -1791,7 +1793,7 @@ ActiveDirectoryConfig WorkspacesDirectoryActiveDirectoryConfig
 
 Information about the Active Directory config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#active_directory_config WorkspacesDirectory#active_directory_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#active_directory_config | WorkspacesDirectory#active_directory_config}
 
 ---
 
@@ -1805,7 +1807,7 @@ CertificateBasedAuthProperties WorkspacesDirectoryCertificateBasedAuthProperties
 
 Describes the properties of the certificate-based authentication you want to use with your WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_based_auth_properties WorkspacesDirectory#certificate_based_auth_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_based_auth_properties | WorkspacesDirectory#certificate_based_auth_properties}
 
 ---
 
@@ -1819,7 +1821,7 @@ EnableSelfService interface{}
 
 Indicates whether self-service capabilities are enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_self_service WorkspacesDirectory#enable_self_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_self_service | WorkspacesDirectory#enable_self_service}
 
 ---
 
@@ -1833,7 +1835,7 @@ EndpointEncryptionMode *string
 
 Endpoint encryption mode that allows you to configure the specified directory between Standard TLS and FIPS 140-2 validated mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#endpoint_encryption_mode WorkspacesDirectory#endpoint_encryption_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#endpoint_encryption_mode | WorkspacesDirectory#endpoint_encryption_mode}
 
 ---
 
@@ -1847,7 +1849,7 @@ IdcInstanceArn *string
 
 The Amazon Resource Name (ARN) of the identity center instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#idc_instance_arn WorkspacesDirectory#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#idc_instance_arn | WorkspacesDirectory#idc_instance_arn}
 
 ---
 
@@ -1861,7 +1863,7 @@ IpGroupIds *[]*string
 
 The identifiers of the IP access control groups associated with the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#ip_group_ids WorkspacesDirectory#ip_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#ip_group_ids | WorkspacesDirectory#ip_group_ids}
 
 ---
 
@@ -1875,7 +1877,7 @@ MicrosoftEntraConfig WorkspacesDirectoryMicrosoftEntraConfig
 
 Specifies the configurations of the Microsoft Entra.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#microsoft_entra_config WorkspacesDirectory#microsoft_entra_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#microsoft_entra_config | WorkspacesDirectory#microsoft_entra_config}
 
 ---
 
@@ -1889,7 +1891,7 @@ SamlProperties WorkspacesDirectorySamlProperties
 
 Describes the enablement status, user access URL, and relay state parameter name that are used for configuring federation with an SAML 2.0 identity provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#saml_properties WorkspacesDirectory#saml_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#saml_properties | WorkspacesDirectory#saml_properties}
 
 ---
 
@@ -1903,7 +1905,7 @@ SelfservicePermissions WorkspacesDirectorySelfservicePermissions
 
 Describes the self-service permissions for a directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#selfservice_permissions WorkspacesDirectory#selfservice_permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#selfservice_permissions | WorkspacesDirectory#selfservice_permissions}
 
 ---
 
@@ -1917,7 +1919,7 @@ StreamingProperties WorkspacesDirectoryStreamingProperties
 
 Describes the streaming properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_properties WorkspacesDirectory#streaming_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_properties | WorkspacesDirectory#streaming_properties}
 
 ---
 
@@ -1931,7 +1933,7 @@ SubnetIds *[]*string
 
 The identifiers of the subnets for your virtual private cloud (VPC).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#subnet_ids WorkspacesDirectory#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#subnet_ids | WorkspacesDirectory#subnet_ids}
 
 ---
 
@@ -1945,7 +1947,7 @@ Tags interface{}
 
 The tags associated with the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tags WorkspacesDirectory#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tags | WorkspacesDirectory#tags}
 
 ---
 
@@ -1959,7 +1961,7 @@ Tenancy *string
 
 Indicates whether your WorkSpace directory is dedicated or shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenancy WorkspacesDirectory#tenancy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenancy | WorkspacesDirectory#tenancy}
 
 ---
 
@@ -1973,7 +1975,7 @@ UserIdentityType *string
 
 The type of identity management the user is using.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_identity_type WorkspacesDirectory#user_identity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_identity_type | WorkspacesDirectory#user_identity_type}
 
 ---
 
@@ -1987,7 +1989,7 @@ WorkspaceAccessProperties WorkspacesDirectoryWorkspaceAccessProperties
 
 The device types and operating systems that can be used to access a WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_access_properties WorkspacesDirectory#workspace_access_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_access_properties | WorkspacesDirectory#workspace_access_properties}
 
 ---
 
@@ -2001,7 +2003,7 @@ WorkspaceCreationProperties WorkspacesDirectoryWorkspaceCreationProperties
 
 The default values that are used to create WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_creation_properties WorkspacesDirectory#workspace_creation_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_creation_properties | WorkspacesDirectory#workspace_creation_properties}
 
 ---
 
@@ -2015,7 +2017,7 @@ WorkspaceDirectoryDescription *string
 
 Description of the directory to register.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_description WorkspacesDirectory#workspace_directory_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_description | WorkspacesDirectory#workspace_directory_description}
 
 ---
 
@@ -2029,7 +2031,7 @@ WorkspaceDirectoryName *string
 
 The name of the directory to register.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_name WorkspacesDirectory#workspace_directory_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_name | WorkspacesDirectory#workspace_directory_name}
 
 ---
 
@@ -2043,7 +2045,7 @@ WorkspaceType *string
 
 Indicates whether the directory's WorkSpace type is personal or pools.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_type WorkspacesDirectory#workspace_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_type | WorkspacesDirectory#workspace_type}
 
 ---
 
@@ -2092,7 +2094,7 @@ ApplicationConfigSecretArn *string
 
 The Amazon Resource Name (ARN) of the application config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#application_config_secret_arn WorkspacesDirectory#application_config_secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#application_config_secret_arn | WorkspacesDirectory#application_config_secret_arn}
 
 ---
 
@@ -2106,7 +2108,7 @@ TenantId *string
 
 The identifier of the tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenant_id WorkspacesDirectory#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenant_id | WorkspacesDirectory#tenant_id}
 
 ---
 
@@ -2144,7 +2146,7 @@ RelayStateParameterName *string
 
 The relay state parameter name supported by the SAML 2.0 identity provider (IdP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#relay_state_parameter_name WorkspacesDirectory#relay_state_parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#relay_state_parameter_name | WorkspacesDirectory#relay_state_parameter_name}
 
 ---
 
@@ -2158,7 +2160,7 @@ Status *string
 
 Indicates the status of SAML 2.0 authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status WorkspacesDirectory#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status | WorkspacesDirectory#status}
 
 ---
 
@@ -2172,7 +2174,7 @@ UserAccessUrl *string
 
 The SAML 2.0 identity provider (IdP) user access URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_access_url WorkspacesDirectory#user_access_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_access_url | WorkspacesDirectory#user_access_url}
 
 ---
 
@@ -2214,7 +2216,7 @@ ChangeComputeType *string
 
 Specifies whether users can change the compute type (bundle) for their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#change_compute_type WorkspacesDirectory#change_compute_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#change_compute_type | WorkspacesDirectory#change_compute_type}
 
 ---
 
@@ -2228,7 +2230,7 @@ IncreaseVolumeSize *string
 
 Specifies whether users can increase the volume size of the drives on their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#increase_volume_size WorkspacesDirectory#increase_volume_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#increase_volume_size | WorkspacesDirectory#increase_volume_size}
 
 ---
 
@@ -2242,7 +2244,7 @@ RebuildWorkspace *string
 
 Specifies whether users can rebuild the operating system of a WorkSpace to its original state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#rebuild_workspace WorkspacesDirectory#rebuild_workspace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#rebuild_workspace | WorkspacesDirectory#rebuild_workspace}
 
 ---
 
@@ -2256,7 +2258,7 @@ RestartWorkspace *string
 
 Specifies whether users can restart their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#restart_workspace WorkspacesDirectory#restart_workspace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#restart_workspace | WorkspacesDirectory#restart_workspace}
 
 ---
 
@@ -2270,7 +2272,7 @@ SwitchRunningMode *string
 
 Specifies whether users can switch the running mode of their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#switch_running_mode WorkspacesDirectory#switch_running_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#switch_running_mode | WorkspacesDirectory#switch_running_mode}
 
 ---
 
@@ -2310,7 +2312,7 @@ GlobalAccelerator WorkspacesDirectoryStreamingPropertiesGlobalAccelerator
 
 Describes the Global Accelerator for directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#global_accelerator WorkspacesDirectory#global_accelerator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#global_accelerator | WorkspacesDirectory#global_accelerator}
 
 ---
 
@@ -2324,7 +2326,7 @@ StorageConnectors interface{}
 
 Indicates the storage connector used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#storage_connectors WorkspacesDirectory#storage_connectors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#storage_connectors | WorkspacesDirectory#storage_connectors}
 
 ---
 
@@ -2338,7 +2340,7 @@ StreamingExperiencePreferredProtocol *string
 
 Indicates the type of preferred protocol for the streaming experience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_experience_preferred_protocol WorkspacesDirectory#streaming_experience_preferred_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_experience_preferred_protocol | WorkspacesDirectory#streaming_experience_preferred_protocol}
 
 ---
 
@@ -2352,7 +2354,7 @@ UserSettings interface{}
 
 Indicates the permission settings associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_settings WorkspacesDirectory#user_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_settings | WorkspacesDirectory#user_settings}
 
 ---
 
@@ -2388,7 +2390,7 @@ Mode *string
 
 Indicates if Global Accelerator for directory is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#mode WorkspacesDirectory#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#mode | WorkspacesDirectory#mode}
 
 ---
 
@@ -2402,7 +2404,7 @@ PreferredProtocol *string
 
 Indicates the preferred protocol for Global Accelerator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#preferred_protocol WorkspacesDirectory#preferred_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#preferred_protocol | WorkspacesDirectory#preferred_protocol}
 
 ---
 
@@ -2438,7 +2440,7 @@ ConnectorType *string
 
 The type of connector used to save user files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#connector_type WorkspacesDirectory#connector_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#connector_type | WorkspacesDirectory#connector_type}
 
 ---
 
@@ -2452,7 +2454,7 @@ Status *string
 
 Indicates if the storage connector is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status WorkspacesDirectory#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status | WorkspacesDirectory#status}
 
 ---
 
@@ -2490,7 +2492,7 @@ Action *string
 
 Indicates the type of action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#action WorkspacesDirectory#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#action | WorkspacesDirectory#action}
 
 ---
 
@@ -2504,7 +2506,7 @@ MaximumLength *f64
 
 Indicates the maximum character length for the specified user setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#maximum_length WorkspacesDirectory#maximum_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#maximum_length | WorkspacesDirectory#maximum_length}
 
 ---
 
@@ -2518,7 +2520,7 @@ Permission *string
 
 Indicates if the setting is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#permission WorkspacesDirectory#permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#permission | WorkspacesDirectory#permission}
 
 ---
 
@@ -2554,7 +2556,7 @@ Key *string
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#key WorkspacesDirectory#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#key | WorkspacesDirectory#key}
 
 ---
 
@@ -2568,7 +2570,7 @@ Value *string
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#value WorkspacesDirectory#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#value | WorkspacesDirectory#value}
 
 ---
 
@@ -2620,7 +2622,7 @@ AccessEndpointConfig WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointC
 
 Describes the access endpoint configuration for a WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_config WorkspacesDirectory#access_endpoint_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_config | WorkspacesDirectory#access_endpoint_config}
 
 ---
 
@@ -2634,7 +2636,7 @@ DeviceTypeAndroid *string
 
 Indicates whether users can use Android and Android-compatible Chrome OS devices to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_android WorkspacesDirectory#device_type_android}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_android | WorkspacesDirectory#device_type_android}
 
 ---
 
@@ -2648,7 +2650,7 @@ DeviceTypeChromeOs *string
 
 Indicates whether users can use Chromebooks to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_chrome_os WorkspacesDirectory#device_type_chrome_os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_chrome_os | WorkspacesDirectory#device_type_chrome_os}
 
 ---
 
@@ -2662,7 +2664,7 @@ DeviceTypeIos *string
 
 Indicates whether users can use iOS devices to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_ios WorkspacesDirectory#device_type_ios}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_ios | WorkspacesDirectory#device_type_ios}
 
 ---
 
@@ -2676,7 +2678,7 @@ DeviceTypeLinux *string
 
 Indicates whether users can use Linux clients to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_linux WorkspacesDirectory#device_type_linux}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_linux | WorkspacesDirectory#device_type_linux}
 
 ---
 
@@ -2690,7 +2692,7 @@ DeviceTypeOsx *string
 
 Indicates whether users can use macOS clients to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_osx WorkspacesDirectory#device_type_osx}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_osx | WorkspacesDirectory#device_type_osx}
 
 ---
 
@@ -2704,7 +2706,7 @@ DeviceTypeWeb *string
 
 Indicates whether users can access their WorkSpaces through a web browser.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_web WorkspacesDirectory#device_type_web}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_web | WorkspacesDirectory#device_type_web}
 
 ---
 
@@ -2718,7 +2720,7 @@ DeviceTypeWindows *string
 
 Indicates whether users can use Windows clients to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_windows WorkspacesDirectory#device_type_windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_windows | WorkspacesDirectory#device_type_windows}
 
 ---
 
@@ -2732,7 +2734,7 @@ DeviceTypeWorkSpacesThinClient *string
 
 Indicates whether users can access their WorkSpaces through a WorkSpaces Thin Client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_work_spaces_thin_client WorkspacesDirectory#device_type_work_spaces_thin_client}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_work_spaces_thin_client | WorkspacesDirectory#device_type_work_spaces_thin_client}
 
 ---
 
@@ -2746,7 +2748,7 @@ DeviceTypeZeroClient *string
 
 Indicates whether users can use zero client devices to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_zero_client WorkspacesDirectory#device_type_zero_client}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_zero_client | WorkspacesDirectory#device_type_zero_client}
 
 ---
 
@@ -2782,7 +2784,7 @@ AccessEndpoints interface{}
 
 Indicates a list of access endpoints associated with this directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoints WorkspacesDirectory#access_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoints | WorkspacesDirectory#access_endpoints}
 
 ---
 
@@ -2796,7 +2798,7 @@ InternetFallbackProtocols *[]*string
 
 Indicates a list of protocols that fallback to using the public Internet when streaming over a VPC endpoint is not available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#internet_fallback_protocols WorkspacesDirectory#internet_fallback_protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#internet_fallback_protocols | WorkspacesDirectory#internet_fallback_protocols}
 
 ---
 
@@ -2832,7 +2834,7 @@ AccessEndpointType *string
 
 Indicates the type of access endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_type WorkspacesDirectory#access_endpoint_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_type | WorkspacesDirectory#access_endpoint_type}
 
 ---
 
@@ -2846,7 +2848,7 @@ VpcEndpointId *string
 
 Indicates the VPC endpoint to use for access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#vpc_endpoint_id WorkspacesDirectory#vpc_endpoint_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#vpc_endpoint_id | WorkspacesDirectory#vpc_endpoint_id}
 
 ---
 
@@ -2890,7 +2892,7 @@ CustomSecurityGroupId *string
 
 The identifier of the default security group to apply to WorkSpaces when they are created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#custom_security_group_id WorkspacesDirectory#custom_security_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#custom_security_group_id | WorkspacesDirectory#custom_security_group_id}
 
 ---
 
@@ -2904,7 +2906,7 @@ DefaultOu *string
 
 The organizational unit (OU) in the directory for the WorkSpace machine accounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#default_ou WorkspacesDirectory#default_ou}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#default_ou | WorkspacesDirectory#default_ou}
 
 ---
 
@@ -2918,7 +2920,7 @@ EnableInternetAccess interface{}
 
 Specifies whether to automatically assign an Elastic public IP address to WorkSpaces in this directory by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_internet_access WorkspacesDirectory#enable_internet_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_internet_access | WorkspacesDirectory#enable_internet_access}
 
 ---
 
@@ -2932,7 +2934,7 @@ EnableMaintenanceMode interface{}
 
 Specifies whether maintenance mode is enabled for WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_maintenance_mode WorkspacesDirectory#enable_maintenance_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_maintenance_mode | WorkspacesDirectory#enable_maintenance_mode}
 
 ---
 
@@ -2946,7 +2948,7 @@ InstanceIamRoleArn *string
 
 Indicates the IAM role ARN of the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#instance_iam_role_arn WorkspacesDirectory#instance_iam_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#instance_iam_role_arn | WorkspacesDirectory#instance_iam_role_arn}
 
 ---
 
@@ -2960,13 +2962,15 @@ UserEnabledAsLocalAdministrator interface{}
 
 Specifies whether WorkSpace users are local administrators on their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_enabled_as_local_administrator WorkspacesDirectory#user_enabled_as_local_administrator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_enabled_as_local_administrator | WorkspacesDirectory#user_enabled_as_local_administrator}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WorkspacesDirectoryActiveDirectoryConfigOutputReference <a name="WorkspacesDirectoryActiveDirectoryConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfigOutputReference.Initializer"></a>
 
@@ -3275,6 +3279,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference <a name="WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -3582,6 +3588,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryIdcConfigOutputReference <a name="WorkspacesDirectoryIdcConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryIdcConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryIdcConfigOutputReference.Initializer"></a>
 
 ```go
@@ -3852,6 +3860,8 @@ func InternalValue() WorkspacesDirectoryIdcConfig
 
 
 ### WorkspacesDirectoryMicrosoftEntraConfigOutputReference <a name="WorkspacesDirectoryMicrosoftEntraConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfigOutputReference.Initializer"></a>
 
@@ -4159,6 +4169,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectorySamlPropertiesOutputReference <a name="WorkspacesDirectorySamlPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySamlPropertiesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySamlPropertiesOutputReference.Initializer"></a>
 
@@ -4495,6 +4507,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectorySelfservicePermissionsOutputReference <a name="WorkspacesDirectorySelfservicePermissionsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySelfservicePermissionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySelfservicePermissionsOutputReference.Initializer"></a>
 
@@ -4890,6 +4904,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference <a name="WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference.Initializer"></a>
 
 ```go
@@ -5196,6 +5212,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectoryStreamingPropertiesOutputReference <a name="WorkspacesDirectoryStreamingPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesOutputReference.Initializer"></a>
 
@@ -5601,6 +5619,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryStreamingPropertiesStorageConnectorsList <a name="WorkspacesDirectoryStreamingPropertiesStorageConnectorsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsList.Initializer"></a>
 
 ```go
@@ -5760,6 +5780,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference <a name="WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference.Initializer"></a>
 
@@ -6086,6 +6108,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryStreamingPropertiesUserSettingsList <a name="WorkspacesDirectoryStreamingPropertiesUserSettingsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsList.Initializer"></a>
 
 ```go
@@ -6245,6 +6269,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference <a name="WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference.Initializer"></a>
 
@@ -6600,6 +6626,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryTagsList <a name="WorkspacesDirectoryTagsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsList.Initializer"></a>
 
 ```go
@@ -6759,6 +6787,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectoryTagsOutputReference <a name="WorkspacesDirectoryTagsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsOutputReference.Initializer"></a>
 
@@ -7085,6 +7115,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList <a name="WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList.Initializer"></a>
 
 ```go
@@ -7244,6 +7276,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference <a name="WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference.Initializer"></a>
 
@@ -7570,6 +7604,8 @@ func InternalValue() interface{}
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference <a name="WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference.Initializer"></a>
 
 ```go
@@ -7889,6 +7925,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference <a name="WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference.Initializer"></a>
 
@@ -8441,6 +8479,8 @@ func InternalValue() interface{}
 
 
 ### WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference <a name="WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### LocationMap <a name="LocationMap" id="@cdktn/provider-awscc.locationMap.LocationMap"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map awscc_location_map}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map | awscc_location_map}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMap.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the LocationMap to import.
 
 The id of the existing LocationMap that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -965,10 +967,10 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 | <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.configuration">Configuration</a></code> | <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration">LocationMapConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#configuration LocationMap#configuration}. |
-| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.mapName">MapName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#map_name LocationMap#map_name}. |
-| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#description LocationMap#description}. |
-| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.pricingPlan">PricingPlan</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#pricing_plan LocationMap#pricing_plan}. |
+| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.configuration">Configuration</a></code> | <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration">LocationMapConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#configuration \| LocationMap#configuration}. |
+| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.mapName">MapName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#map_name \| LocationMap#map_name}. |
+| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#description \| LocationMap#description}. |
+| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.pricingPlan">PricingPlan</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#pricing_plan \| LocationMap#pricing_plan}. |
 | <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfig.property.tags">Tags</a></code> | <code>interface{}</code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -1051,7 +1053,7 @@ Configuration LocationMapConfiguration
 
 - *Type:* <a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration">LocationMapConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#configuration LocationMap#configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#configuration | LocationMap#configuration}.
 
 ---
 
@@ -1063,7 +1065,7 @@ MapName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#map_name LocationMap#map_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#map_name | LocationMap#map_name}.
 
 ---
 
@@ -1075,7 +1077,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#description LocationMap#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#description | LocationMap#description}.
 
 ---
 
@@ -1087,7 +1089,7 @@ PricingPlan *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#pricing_plan LocationMap#pricing_plan}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#pricing_plan | LocationMap#pricing_plan}.
 
 ---
 
@@ -1101,7 +1103,7 @@ Tags interface{}
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#tags LocationMap#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#tags | LocationMap#tags}
 
 ---
 
@@ -1123,9 +1125,9 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/location/v3/locationmap"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration.property.style">Style</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#style LocationMap#style}. |
-| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration.property.customLayers">CustomLayers</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#custom_layers LocationMap#custom_layers}. |
-| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration.property.politicalView">PoliticalView</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#political_view LocationMap#political_view}. |
+| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration.property.style">Style</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#style \| LocationMap#style}. |
+| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration.property.customLayers">CustomLayers</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#custom_layers \| LocationMap#custom_layers}. |
+| <code><a href="#@cdktn/provider-awscc.locationMap.LocationMapConfiguration.property.politicalView">PoliticalView</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#political_view \| LocationMap#political_view}. |
 
 ---
 
@@ -1137,7 +1139,7 @@ Style *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#style LocationMap#style}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#style | LocationMap#style}.
 
 ---
 
@@ -1149,7 +1151,7 @@ CustomLayers *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#custom_layers LocationMap#custom_layers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#custom_layers | LocationMap#custom_layers}.
 
 ---
 
@@ -1161,7 +1163,7 @@ PoliticalView *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#political_view LocationMap#political_view}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#political_view | LocationMap#political_view}.
 
 ---
 
@@ -1199,7 +1201,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#key LocationMap#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#key | LocationMap#key}
 
 ---
 
@@ -1215,13 +1217,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#value LocationMap#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/location_map#value | LocationMap#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LocationMapConfigurationOutputReference <a name="LocationMapConfigurationOutputReference" id="@cdktn/provider-awscc.locationMap.LocationMapConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMapConfigurationOutputReference.Initializer"></a>
 
@@ -1552,6 +1556,8 @@ func InternalValue() interface{}
 
 ### LocationMapTagsList <a name="LocationMapTagsList" id="@cdktn/provider-awscc.locationMap.LocationMapTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMapTagsList.Initializer"></a>
 
 ```go
@@ -1711,6 +1717,8 @@ func InternalValue() interface{}
 
 
 ### LocationMapTagsOutputReference <a name="LocationMapTagsOutputReference" id="@cdktn/provider-awscc.locationMap.LocationMapTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.locationMap.LocationMapTagsOutputReference.Initializer"></a>
 

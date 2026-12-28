@@ -4,7 +4,9 @@
 
 ### Route53ResolverOutpostResolver <a name="Route53ResolverOutpostResolver" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolver"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver awscc_route53resolver_outpost_resolver}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver | awscc_route53resolver_outpost_resolver}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolver.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the Route53ResolverOutpostReso
 
 The id of the existing Route53ResolverOutpostResolver that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1053,7 +1055,7 @@ public readonly name: string;
 
 The OutpostResolver name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#name Route53ResolverOutpostResolver#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#name | Route53ResolverOutpostResolver#name}
 
 ---
 
@@ -1067,7 +1069,7 @@ public readonly outpostArn: string;
 
 The Outpost ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#outpost_arn Route53ResolverOutpostResolver#outpost_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#outpost_arn | Route53ResolverOutpostResolver#outpost_arn}
 
 ---
 
@@ -1081,7 +1083,7 @@ public readonly preferredInstanceType: string;
 
 The OutpostResolver instance type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#preferred_instance_type Route53ResolverOutpostResolver#preferred_instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#preferred_instance_type | Route53ResolverOutpostResolver#preferred_instance_type}
 
 ---
 
@@ -1095,7 +1097,7 @@ public readonly instanceCount: number;
 
 The number of OutpostResolvers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#instance_count Route53ResolverOutpostResolver#instance_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#instance_count | Route53ResolverOutpostResolver#instance_count}
 
 ---
 
@@ -1109,7 +1111,7 @@ public readonly tags: IResolvable | Route53ResolverOutpostResolverTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#tags Route53ResolverOutpostResolver#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#tags | Route53ResolverOutpostResolver#tags}
 
 ---
 
@@ -1144,7 +1146,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#key Route53ResolverOutpostResolver#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#key | Route53ResolverOutpostResolver#key}
 
 ---
 
@@ -1160,13 +1162,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#value Route53ResolverOutpostResolver#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53resolver_outpost_resolver#value | Route53ResolverOutpostResolver#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Route53ResolverOutpostResolverTagsList <a name="Route53ResolverOutpostResolverTagsList" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverTagsList.Initializer"></a>
 
@@ -1327,6 +1331,8 @@ public readonly internalValue: IResolvable | Route53ResolverOutpostResolverTags[
 
 
 ### Route53ResolverOutpostResolverTagsOutputReference <a name="Route53ResolverOutpostResolverTagsOutputReference" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ResolverOutpostResolver.Route53ResolverOutpostResolverTagsOutputReference.Initializer"></a>
 

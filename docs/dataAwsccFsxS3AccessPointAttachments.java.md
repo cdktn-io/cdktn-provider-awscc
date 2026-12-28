@@ -4,7 +4,9 @@
 
 ### DataAwsccFsxS3AccessPointAttachments <a name="DataAwsccFsxS3AccessPointAttachments" id="@cdktn/provider-awscc.dataAwsccFsxS3AccessPointAttachments.DataAwsccFsxS3AccessPointAttachments"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_s3_access_point_attachments awscc_fsx_s3_access_point_attachments}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_s3_access_point_attachments | awscc_fsx_s3_access_point_attachments}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxS3AccessPointAttachments.DataAwsccFsxS3AccessPointAttachments.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccFsxS3AccessPointA
 
 The id of the existing DataAwsccFsxS3AccessPointAttachments that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_s3_access_point_attachments#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_s3_access_point_attachments#import | import section} in the documentation of this resource for the id to use
 
 ---
 

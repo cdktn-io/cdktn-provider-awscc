@@ -4,7 +4,9 @@
 
 ### CloudwatchDomain <a name="CloudwatchDomain" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomain"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain awscc_cloudwatch_domain}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain | awscc_cloudwatch_domain}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomain.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the CloudwatchDomain to import
 
 The id of the existing CloudwatchDomain that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1077,7 +1079,7 @@ public string[] IdentityProviders { get; set; }
 
 The identity providers configured for the domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_providers CloudwatchDomain#identity_providers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_providers | CloudwatchDomain#identity_providers}
 
 ---
 
@@ -1091,7 +1093,7 @@ public string Name { get; set; }
 
 A name that identifies the domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#name CloudwatchDomain#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#name | CloudwatchDomain#name}
 
 ---
 
@@ -1105,7 +1107,7 @@ public CloudwatchDomainIdentityProviderConfiguration IdentityProviderConfigurati
 
 Identity provider configuration for the domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_provider_configuration CloudwatchDomain#identity_provider_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_provider_configuration | CloudwatchDomain#identity_provider_configuration}
 
 ---
 
@@ -1119,7 +1121,7 @@ public IResolvable|CloudwatchDomainTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#tags CloudwatchDomain#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#tags | CloudwatchDomain#tags}
 
 ---
 
@@ -1153,7 +1155,7 @@ public CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfiguration 
 
 Identity Center configuration. Required when identityProviders includes IDC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_center_configuration CloudwatchDomain#identity_center_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_center_configuration | CloudwatchDomain#identity_center_configuration}
 
 ---
 
@@ -1187,7 +1189,7 @@ public string IdentityCenterInstanceArn { get; set; }
 
 Identity Center instance ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_center_instance_arn CloudwatchDomain#identity_center_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#identity_center_instance_arn | CloudwatchDomain#identity_center_instance_arn}
 
 ---
 
@@ -1223,7 +1225,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#key CloudwatchDomain#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#key | CloudwatchDomain#key}
 
 ---
 
@@ -1237,13 +1239,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#value CloudwatchDomain#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain#value | CloudwatchDomain#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfigurationOutputReference <a name="CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfigurationOutputReference" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationIdentityCenterConfigurationOutputReference.Initializer"></a>
 
@@ -1522,6 +1526,8 @@ public IResolvable|CloudwatchDomainIdentityProviderConfigurationIdentityCenterCo
 
 
 ### CloudwatchDomainIdentityProviderConfigurationOutputReference <a name="CloudwatchDomainIdentityProviderConfigurationOutputReference" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainIdentityProviderConfigurationOutputReference.Initializer"></a>
 
@@ -1814,6 +1820,8 @@ public IResolvable|CloudwatchDomainIdentityProviderConfiguration InternalValue {
 
 ### CloudwatchDomainTagsList <a name="CloudwatchDomainTagsList" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainTagsList.Initializer"></a>
 
 ```csharp
@@ -1973,6 +1981,8 @@ public IResolvable|CloudwatchDomainTags[] InternalValue { get; }
 
 
 ### CloudwatchDomainTagsOutputReference <a name="CloudwatchDomainTagsOutputReference" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomain.CloudwatchDomainTagsOutputReference.Initializer"></a>
 

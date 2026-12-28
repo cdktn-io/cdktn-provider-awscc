@@ -4,7 +4,9 @@
 
 ### SecurityagentPrivateConnection <a name="SecurityagentPrivateConnection" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection awscc_securityagent_private_connection}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection | awscc_securityagent_private_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnection.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the SecurityagentPrivateConnec
 
 The id of the existing SecurityagentPrivateConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly privateConnectionName: string;
 
 A unique name for the private connection within your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#private_connection_name SecurityagentPrivateConnection#private_connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#private_connection_name | SecurityagentPrivateConnection#private_connection_name}
 
 ---
 
@@ -1086,7 +1088,7 @@ public readonly certificate: string;
 
 The PEM-encoded certificate chain for the private connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#certificate SecurityagentPrivateConnection#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#certificate | SecurityagentPrivateConnection#certificate}
 
 ---
 
@@ -1100,7 +1102,7 @@ public readonly mode: SecurityagentPrivateConnectionMode;
 
 The configuration for the private connection. Specify either a service-managed or a self-managed mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#mode SecurityagentPrivateConnection#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#mode | SecurityagentPrivateConnection#mode}
 
 ---
 
@@ -1114,7 +1116,7 @@ public readonly tags: IResolvable | SecurityagentPrivateConnectionTags[];
 
 The tags attached to the private connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#tags SecurityagentPrivateConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#tags | SecurityagentPrivateConnection#tags}
 
 ---
 
@@ -1147,7 +1149,7 @@ public readonly selfManaged: SecurityagentPrivateConnectionModeSelfManaged;
 
 The configuration for a self-managed private connection, where you manage your own resource configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#self_managed SecurityagentPrivateConnection#self_managed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#self_managed | SecurityagentPrivateConnection#self_managed}
 
 ---
 
@@ -1161,7 +1163,7 @@ public readonly serviceManaged: SecurityagentPrivateConnectionModeServiceManaged
 
 The configuration for a service-managed private connection, where the service manages the resource gateway lifecycle.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#service_managed SecurityagentPrivateConnection#service_managed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#service_managed | SecurityagentPrivateConnection#service_managed}
 
 ---
 
@@ -1193,7 +1195,7 @@ public readonly resourceConfigurationId: string;
 
 The identifier or ARN of the resource configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#resource_configuration_id SecurityagentPrivateConnection#resource_configuration_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#resource_configuration_id | SecurityagentPrivateConnection#resource_configuration_id}
 
 ---
 
@@ -1232,7 +1234,7 @@ public readonly dnsResolution: string;
 
 The DNS resolution mode for the resource gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#dns_resolution SecurityagentPrivateConnection#dns_resolution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#dns_resolution | SecurityagentPrivateConnection#dns_resolution}
 
 ---
 
@@ -1246,7 +1248,7 @@ public readonly hostAddress: string;
 
 The IP address or DNS name of the target resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#host_address SecurityagentPrivateConnection#host_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#host_address | SecurityagentPrivateConnection#host_address}
 
 ---
 
@@ -1260,7 +1262,7 @@ public readonly ipAddressType: string;
 
 The IP address type of the service-managed resource gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#ip_address_type SecurityagentPrivateConnection#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#ip_address_type | SecurityagentPrivateConnection#ip_address_type}
 
 ---
 
@@ -1274,7 +1276,7 @@ public readonly ipv4AddressesPerEni: number;
 
 The number of IPv4 addresses in each elastic network interface for the service-managed resource gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#ipv_4_addresses_per_eni SecurityagentPrivateConnection#ipv_4_addresses_per_eni}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#ipv_4_addresses_per_eni | SecurityagentPrivateConnection#ipv_4_addresses_per_eni}
 
 ---
 
@@ -1288,7 +1290,7 @@ public readonly portRanges: string[];
 
 The TCP port ranges that a consumer can use to access the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#port_ranges SecurityagentPrivateConnection#port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#port_ranges | SecurityagentPrivateConnection#port_ranges}
 
 ---
 
@@ -1302,7 +1304,7 @@ public readonly securityGroupIds: string[];
 
 The security groups to attach to the service-managed resource gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#security_group_ids SecurityagentPrivateConnection#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#security_group_ids | SecurityagentPrivateConnection#security_group_ids}
 
 ---
 
@@ -1316,7 +1318,7 @@ public readonly subnetIds: string[];
 
 The subnets that the service-managed resource gateway spans.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#subnet_ids SecurityagentPrivateConnection#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#subnet_ids | SecurityagentPrivateConnection#subnet_ids}
 
 ---
 
@@ -1330,7 +1332,7 @@ public readonly vpcId: string;
 
 The VPC to create the service-managed resource gateway in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#vpc_id SecurityagentPrivateConnection#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#vpc_id | SecurityagentPrivateConnection#vpc_id}
 
 ---
 
@@ -1363,7 +1365,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#key SecurityagentPrivateConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#key | SecurityagentPrivateConnection#key}
 
 ---
 
@@ -1377,13 +1379,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#value SecurityagentPrivateConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_private_connection#value | SecurityagentPrivateConnection#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecurityagentPrivateConnectionModeOutputReference <a name="SecurityagentPrivateConnectionModeOutputReference" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionModeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionModeOutputReference.Initializer"></a>
 
@@ -1718,6 +1722,8 @@ public readonly internalValue: IResolvable | SecurityagentPrivateConnectionMode;
 
 ### SecurityagentPrivateConnectionModeSelfManagedOutputReference <a name="SecurityagentPrivateConnectionModeSelfManagedOutputReference" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionModeSelfManagedOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionModeSelfManagedOutputReference.Initializer"></a>
 
 ```typescript
@@ -1995,6 +2001,8 @@ public readonly internalValue: IResolvable | SecurityagentPrivateConnectionModeS
 
 
 ### SecurityagentPrivateConnectionModeServiceManagedOutputReference <a name="SecurityagentPrivateConnectionModeServiceManagedOutputReference" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionModeServiceManagedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionModeServiceManagedOutputReference.Initializer"></a>
 
@@ -2477,6 +2485,8 @@ public readonly internalValue: IResolvable | SecurityagentPrivateConnectionModeS
 
 ### SecurityagentPrivateConnectionTagsList <a name="SecurityagentPrivateConnectionTagsList" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionTagsList.Initializer"></a>
 
 ```typescript
@@ -2636,6 +2646,8 @@ public readonly internalValue: IResolvable | SecurityagentPrivateConnectionTags[
 
 
 ### SecurityagentPrivateConnectionTagsOutputReference <a name="SecurityagentPrivateConnectionTagsOutputReference" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentPrivateConnection.SecurityagentPrivateConnectionTagsOutputReference.Initializer"></a>
 

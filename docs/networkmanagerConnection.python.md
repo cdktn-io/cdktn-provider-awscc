@@ -4,7 +4,9 @@
 
 ### NetworkmanagerConnection <a name="NetworkmanagerConnection" id="@cdktn/provider-awscc.networkmanagerConnection.NetworkmanagerConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection awscc_networkmanager_connection}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection | awscc_networkmanager_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerConnection.NetworkmanagerConnection.Initializer"></a>
 
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the second device in the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_device_id NetworkmanagerConnection#connected_device_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_device_id | NetworkmanagerConnection#connected_device_id}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the first device in the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#device_id NetworkmanagerConnection#device_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#device_id | NetworkmanagerConnection#device_id}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the global network that the connection belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#global_network_id NetworkmanagerConnection#global_network_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#global_network_id | NetworkmanagerConnection#global_network_id}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the link for the second device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_link_id NetworkmanagerConnection#connected_link_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_link_id | NetworkmanagerConnection#connected_link_id}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#description NetworkmanagerConnection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#description | NetworkmanagerConnection#description}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the link for the first device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#link_id NetworkmanagerConnection#link_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#link_id | NetworkmanagerConnection#link_id}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags for the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#tags NetworkmanagerConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#tags | NetworkmanagerConnection#tags}
 
 ---
 
@@ -757,7 +759,7 @@ The construct id used in the generated config for the NetworkmanagerConnection t
 
 The id of the existing NetworkmanagerConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1287,7 +1289,7 @@ connected_device_id: str
 
 The ID of the second device in the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_device_id NetworkmanagerConnection#connected_device_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_device_id | NetworkmanagerConnection#connected_device_id}
 
 ---
 
@@ -1301,7 +1303,7 @@ device_id: str
 
 The ID of the first device in the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#device_id NetworkmanagerConnection#device_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#device_id | NetworkmanagerConnection#device_id}
 
 ---
 
@@ -1315,7 +1317,7 @@ global_network_id: str
 
 The ID of the global network that the connection belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#global_network_id NetworkmanagerConnection#global_network_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#global_network_id | NetworkmanagerConnection#global_network_id}
 
 ---
 
@@ -1329,7 +1331,7 @@ connected_link_id: str
 
 The ID of the link for the second device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_link_id NetworkmanagerConnection#connected_link_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#connected_link_id | NetworkmanagerConnection#connected_link_id}
 
 ---
 
@@ -1343,7 +1345,7 @@ description: str
 
 The description of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#description NetworkmanagerConnection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#description | NetworkmanagerConnection#description}
 
 ---
 
@@ -1357,7 +1359,7 @@ link_id: str
 
 The ID of the link for the first device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#link_id NetworkmanagerConnection#link_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#link_id | NetworkmanagerConnection#link_id}
 
 ---
 
@@ -1371,7 +1373,7 @@ tags: IResolvable | typing.List[NetworkmanagerConnectionTags]
 
 The tags for the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#tags NetworkmanagerConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#tags | NetworkmanagerConnection#tags}
 
 ---
 
@@ -1409,7 +1411,7 @@ The tag key.
 
 Printable ASCII with at least one non-space character and no leading or trailing space, at most 128 characters, and cannot be prefixed with aws:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#key NetworkmanagerConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#key | NetworkmanagerConnection#key}
 
 ---
 
@@ -1425,13 +1427,15 @@ The tag value.
 
 Printable ASCII with at least one non-space character and no leading or trailing space, at most 256 characters, and cannot be prefixed with aws:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#value NetworkmanagerConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_connection#value | NetworkmanagerConnection#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkmanagerConnectionTagsList <a name="NetworkmanagerConnectionTagsList" id="@cdktn/provider-awscc.networkmanagerConnection.NetworkmanagerConnectionTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerConnection.NetworkmanagerConnectionTagsList.Initializer"></a>
 
@@ -1602,6 +1606,8 @@ internal_value: IResolvable | typing.List[NetworkmanagerConnectionTags]
 
 
 ### NetworkmanagerConnectionTagsOutputReference <a name="NetworkmanagerConnectionTagsOutputReference" id="@cdktn/provider-awscc.networkmanagerConnection.NetworkmanagerConnectionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerConnection.NetworkmanagerConnectionTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2Instance <a name="DataAwsccEc2Instance" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2Instance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_instance awscc_ec2_instance}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_instance | awscc_ec2_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2Instance.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2Instance to im
 
 The id of the existing DataAwsccEc2Instance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1285,7 +1287,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_instance#id DataAwsccEc2Instance#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_instance#id | DataAwsccEc2Instance#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1568,6 +1570,8 @@ new DataAwsccEc2InstanceVolumes {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEc2InstanceBlockDeviceMappingsEbsOutputReference <a name="DataAwsccEc2InstanceBlockDeviceMappingsEbsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceBlockDeviceMappingsEbsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceBlockDeviceMappingsEbsOutputReference.Initializer"></a>
 
@@ -1895,6 +1899,8 @@ public DataAwsccEc2InstanceBlockDeviceMappingsEbs InternalValue { get; }
 
 ### DataAwsccEc2InstanceBlockDeviceMappingsList <a name="DataAwsccEc2InstanceBlockDeviceMappingsList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceBlockDeviceMappingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceBlockDeviceMappingsList.Initializer"></a>
 
 ```csharp
@@ -2043,6 +2049,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceBlockDeviceMappingsOutputReference <a name="DataAwsccEc2InstanceBlockDeviceMappingsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceBlockDeviceMappingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceBlockDeviceMappingsOutputReference.Initializer"></a>
 
@@ -2355,6 +2363,8 @@ public DataAwsccEc2InstanceBlockDeviceMappings InternalValue { get; }
 
 ### DataAwsccEc2InstanceCpuOptionsOutputReference <a name="DataAwsccEc2InstanceCpuOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceCpuOptionsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceCpuOptionsOutputReference.Initializer"></a>
 
 ```csharp
@@ -2626,6 +2636,8 @@ public DataAwsccEc2InstanceCpuOptions InternalValue { get; }
 
 ### DataAwsccEc2InstanceCreditSpecificationOutputReference <a name="DataAwsccEc2InstanceCreditSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceCreditSpecificationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceCreditSpecificationOutputReference.Initializer"></a>
 
 ```csharp
@@ -2886,6 +2898,8 @@ public DataAwsccEc2InstanceCreditSpecification InternalValue { get; }
 
 ### DataAwsccEc2InstanceElasticGpuSpecificationsList <a name="DataAwsccEc2InstanceElasticGpuSpecificationsList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticGpuSpecificationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticGpuSpecificationsList.Initializer"></a>
 
 ```csharp
@@ -3034,6 +3048,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceElasticGpuSpecificationsOutputReference <a name="DataAwsccEc2InstanceElasticGpuSpecificationsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticGpuSpecificationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticGpuSpecificationsOutputReference.Initializer"></a>
 
@@ -3313,6 +3329,8 @@ public DataAwsccEc2InstanceElasticGpuSpecifications InternalValue { get; }
 
 ### DataAwsccEc2InstanceElasticInferenceAcceleratorsList <a name="DataAwsccEc2InstanceElasticInferenceAcceleratorsList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticInferenceAcceleratorsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticInferenceAcceleratorsList.Initializer"></a>
 
 ```csharp
@@ -3461,6 +3479,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceElasticInferenceAcceleratorsOutputReference <a name="DataAwsccEc2InstanceElasticInferenceAcceleratorsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticInferenceAcceleratorsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceElasticInferenceAcceleratorsOutputReference.Initializer"></a>
 
@@ -3751,6 +3771,8 @@ public DataAwsccEc2InstanceElasticInferenceAccelerators InternalValue { get; }
 
 ### DataAwsccEc2InstanceEnclaveOptionsOutputReference <a name="DataAwsccEc2InstanceEnclaveOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceEnclaveOptionsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceEnclaveOptionsOutputReference.Initializer"></a>
 
 ```csharp
@@ -4010,6 +4032,8 @@ public DataAwsccEc2InstanceEnclaveOptions InternalValue { get; }
 
 
 ### DataAwsccEc2InstanceHibernationOptionsOutputReference <a name="DataAwsccEc2InstanceHibernationOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceHibernationOptionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceHibernationOptionsOutputReference.Initializer"></a>
 
@@ -4271,6 +4295,8 @@ public DataAwsccEc2InstanceHibernationOptions InternalValue { get; }
 
 ### DataAwsccEc2InstanceIpv6AddressesList <a name="DataAwsccEc2InstanceIpv6AddressesList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceIpv6AddressesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceIpv6AddressesList.Initializer"></a>
 
 ```csharp
@@ -4419,6 +4445,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceIpv6AddressesOutputReference <a name="DataAwsccEc2InstanceIpv6AddressesOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceIpv6AddressesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceIpv6AddressesOutputReference.Initializer"></a>
 
@@ -4697,6 +4725,8 @@ public DataAwsccEc2InstanceIpv6Addresses InternalValue { get; }
 
 
 ### DataAwsccEc2InstanceLaunchTemplateOutputReference <a name="DataAwsccEc2InstanceLaunchTemplateOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceLaunchTemplateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceLaunchTemplateOutputReference.Initializer"></a>
 
@@ -4980,6 +5010,8 @@ public DataAwsccEc2InstanceLaunchTemplate InternalValue { get; }
 
 ### DataAwsccEc2InstanceLicenseSpecificationsList <a name="DataAwsccEc2InstanceLicenseSpecificationsList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceLicenseSpecificationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceLicenseSpecificationsList.Initializer"></a>
 
 ```csharp
@@ -5128,6 +5160,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceLicenseSpecificationsOutputReference <a name="DataAwsccEc2InstanceLicenseSpecificationsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceLicenseSpecificationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceLicenseSpecificationsOutputReference.Initializer"></a>
 
@@ -5406,6 +5440,8 @@ public DataAwsccEc2InstanceLicenseSpecifications InternalValue { get; }
 
 
 ### DataAwsccEc2InstanceMetadataOptionsOutputReference <a name="DataAwsccEc2InstanceMetadataOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceMetadataOptionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceMetadataOptionsOutputReference.Initializer"></a>
 
@@ -5711,6 +5747,8 @@ public DataAwsccEc2InstanceMetadataOptions InternalValue { get; }
 
 ### DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference <a name="DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference.Initializer"></a>
 
 ```csharp
@@ -5970,6 +6008,8 @@ public DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecific
 
 
 ### DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference <a name="DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference.Initializer"></a>
 
@@ -6242,6 +6282,8 @@ public DataAwsccEc2InstanceNetworkInterfacesEnaSrdSpecification InternalValue { 
 
 ### DataAwsccEc2InstanceNetworkInterfacesList <a name="DataAwsccEc2InstanceNetworkInterfacesList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesList.Initializer"></a>
 
 ```csharp
@@ -6390,6 +6432,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceNetworkInterfacesOutputReference <a name="DataAwsccEc2InstanceNetworkInterfacesOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesOutputReference.Initializer"></a>
 
@@ -6812,6 +6856,8 @@ public DataAwsccEc2InstanceNetworkInterfaces InternalValue { get; }
 
 ### DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesList <a name="DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesList.Initializer"></a>
 
 ```csharp
@@ -6960,6 +7006,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesOutputReference <a name="DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddressesOutputReference.Initializer"></a>
 
@@ -7250,6 +7298,8 @@ public DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddresses InternalValue { g
 
 ### DataAwsccEc2InstancePrivateDnsNameOptionsOutputReference <a name="DataAwsccEc2InstancePrivateDnsNameOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstancePrivateDnsNameOptionsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstancePrivateDnsNameOptionsOutputReference.Initializer"></a>
 
 ```csharp
@@ -7532,6 +7582,8 @@ public DataAwsccEc2InstancePrivateDnsNameOptions InternalValue { get; }
 
 ### DataAwsccEc2InstanceSsmAssociationsAssociationParametersList <a name="DataAwsccEc2InstanceSsmAssociationsAssociationParametersList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsAssociationParametersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsAssociationParametersList.Initializer"></a>
 
 ```csharp
@@ -7680,6 +7732,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceSsmAssociationsAssociationParametersOutputReference <a name="DataAwsccEc2InstanceSsmAssociationsAssociationParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsAssociationParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsAssociationParametersOutputReference.Initializer"></a>
 
@@ -7970,6 +8024,8 @@ public DataAwsccEc2InstanceSsmAssociationsAssociationParameters InternalValue { 
 
 ### DataAwsccEc2InstanceSsmAssociationsList <a name="DataAwsccEc2InstanceSsmAssociationsList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsList.Initializer"></a>
 
 ```csharp
@@ -8118,6 +8174,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceSsmAssociationsOutputReference <a name="DataAwsccEc2InstanceSsmAssociationsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceSsmAssociationsOutputReference.Initializer"></a>
 
@@ -8408,6 +8466,8 @@ public DataAwsccEc2InstanceSsmAssociations InternalValue { get; }
 
 ### DataAwsccEc2InstanceStateOutputReference <a name="DataAwsccEc2InstanceStateOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceStateOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceStateOutputReference.Initializer"></a>
 
 ```csharp
@@ -8679,6 +8739,8 @@ public DataAwsccEc2InstanceState InternalValue { get; }
 
 ### DataAwsccEc2InstanceTagsList <a name="DataAwsccEc2InstanceTagsList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceTagsList.Initializer"></a>
 
 ```csharp
@@ -8827,6 +8889,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceTagsOutputReference <a name="DataAwsccEc2InstanceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceTagsOutputReference.Initializer"></a>
 
@@ -9117,6 +9181,8 @@ public DataAwsccEc2InstanceTags InternalValue { get; }
 
 ### DataAwsccEc2InstanceVolumesList <a name="DataAwsccEc2InstanceVolumesList" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceVolumesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceVolumesList.Initializer"></a>
 
 ```csharp
@@ -9265,6 +9331,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2InstanceVolumesOutputReference <a name="DataAwsccEc2InstanceVolumesOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceVolumesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2Instance.DataAwsccEc2InstanceVolumesOutputReference.Initializer"></a>
 

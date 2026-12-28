@@ -4,7 +4,9 @@
 
 ### DataAwsccAppstreamDirectoryConfigs <a name="DataAwsccAppstreamDirectoryConfigs" id="@cdktn/provider-awscc.dataAwsccAppstreamDirectoryConfigs.DataAwsccAppstreamDirectoryConfigs"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_directory_configs awscc_appstream_directory_configs}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_directory_configs | awscc_appstream_directory_configs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamDirectoryConfigs.DataAwsccAppstreamDirectoryConfigs.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccAppstreamDirector
 
 The id of the existing DataAwsccAppstreamDirectoryConfigs that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_directory_configs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_directory_configs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

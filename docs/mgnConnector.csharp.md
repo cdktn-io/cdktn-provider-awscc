@@ -4,7 +4,9 @@
 
 ### MgnConnector <a name="MgnConnector" id="@cdktn/provider-awscc.mgnConnector.MgnConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector awscc_mgn_connector}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector | awscc_mgn_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnector.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the MgnConnector to import.
 
 The id of the existing MgnConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1000,7 +1002,7 @@ public string Name { get; set; }
 
 The name of the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#name MgnConnector#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#name | MgnConnector#name}
 
 ---
 
@@ -1014,7 +1016,7 @@ public string SsmInstanceId { get; set; }
 
 The SSM instance ID associated with this connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#ssm_instance_id MgnConnector#ssm_instance_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#ssm_instance_id | MgnConnector#ssm_instance_id}
 
 ---
 
@@ -1028,7 +1030,7 @@ public MgnConnectorSsmCommandConfig SsmCommandConfig { get; set; }
 
 SSM command configuration for the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#ssm_command_config MgnConnector#ssm_command_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#ssm_command_config | MgnConnector#ssm_command_config}
 
 ---
 
@@ -1042,7 +1044,7 @@ public IResolvable|MgnConnectorTags[] Tags { get; set; }
 
 Tags to assign to the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#tags MgnConnector#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#tags | MgnConnector#tags}
 
 ---
 
@@ -1082,7 +1084,7 @@ public string CloudwatchLogGroupName { get; set; }
 
 The CloudWatch Logs group name for SSM command output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#cloudwatch_log_group_name MgnConnector#cloudwatch_log_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#cloudwatch_log_group_name | MgnConnector#cloudwatch_log_group_name}
 
 ---
 
@@ -1096,7 +1098,7 @@ public bool|IResolvable CloudwatchOutputEnabled { get; set; }
 
 Whether SSM command output is sent to CloudWatch Logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#cloudwatch_output_enabled MgnConnector#cloudwatch_output_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#cloudwatch_output_enabled | MgnConnector#cloudwatch_output_enabled}
 
 ---
 
@@ -1110,7 +1112,7 @@ public string OutputS3BucketName { get; set; }
 
 The S3 bucket name for SSM command output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#output_s3_bucket_name MgnConnector#output_s3_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#output_s3_bucket_name | MgnConnector#output_s3_bucket_name}
 
 ---
 
@@ -1124,7 +1126,7 @@ public bool|IResolvable S3OutputEnabled { get; set; }
 
 Whether SSM command output is stored in S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#s3_output_enabled MgnConnector#s3_output_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#s3_output_enabled | MgnConnector#s3_output_enabled}
 
 ---
 
@@ -1160,7 +1162,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#key MgnConnector#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#key | MgnConnector#key}
 
 ---
 
@@ -1174,13 +1176,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#value MgnConnector#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_connector#value | MgnConnector#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MgnConnectorSsmCommandConfigOutputReference <a name="MgnConnectorSsmCommandConfigOutputReference" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorSsmCommandConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorSsmCommandConfigOutputReference.Initializer"></a>
 
@@ -1547,6 +1551,8 @@ public IResolvable|MgnConnectorSsmCommandConfig InternalValue { get; }
 
 ### MgnConnectorTagsList <a name="MgnConnectorTagsList" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorTagsList.Initializer"></a>
 
 ```csharp
@@ -1706,6 +1712,8 @@ public IResolvable|MgnConnectorTags[] InternalValue { get; }
 
 
 ### MgnConnectorTagsOutputReference <a name="MgnConnectorTagsOutputReference" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnConnector.MgnConnectorTagsOutputReference.Initializer"></a>
 

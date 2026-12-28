@@ -4,7 +4,9 @@
 
 ### DataAwsccIotFleetMetrics <a name="DataAwsccIotFleetMetrics" id="@cdktn/provider-awscc.dataAwsccIotFleetMetrics.DataAwsccIotFleetMetrics"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_fleet_metrics awscc_iot_fleet_metrics}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_fleet_metrics | awscc_iot_fleet_metrics}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotFleetMetrics.DataAwsccIotFleetMetrics.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccIotFleetMetrics t
 
 The id of the existing DataAwsccIotFleetMetrics that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_fleet_metrics#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_fleet_metrics#import | import section} in the documentation of this resource for the id to use
 
 ---
 

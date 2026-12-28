@@ -4,7 +4,9 @@
 
 ### ApiportalDiscoveryEnablement <a name="ApiportalDiscoveryEnablement" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablement"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_discovery_enablement awscc_apiportal_discovery_enablement}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_discovery_enablement | awscc_apiportal_discovery_enablement}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalDiscoveryEnablement.ApiportalDiscoveryEnablement.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the ApiportalDiscoveryEnableme
 
 The id of the existing ApiportalDiscoveryEnablement that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_discovery_enablement#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_discovery_enablement#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -866,7 +868,7 @@ DiscoveryEnablementId *string
 
 The ARN of the account discovery configuration or organization discovery configuration to run discovery for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_discovery_enablement#discovery_enablement_id ApiportalDiscoveryEnablement#discovery_enablement_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_discovery_enablement#discovery_enablement_id | ApiportalDiscoveryEnablement#discovery_enablement_id}
 
 ---
 

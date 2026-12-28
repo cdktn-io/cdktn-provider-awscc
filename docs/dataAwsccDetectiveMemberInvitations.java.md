@@ -4,7 +4,9 @@
 
 ### DataAwsccDetectiveMemberInvitations <a name="DataAwsccDetectiveMemberInvitations" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitations.DataAwsccDetectiveMemberInvitations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/detective_member_invitations awscc_detective_member_invitations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/detective_member_invitations | awscc_detective_member_invitations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDetectiveMemberInvitations.DataAwsccDetectiveMemberInvitations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccDetectiveMemberIn
 
 The id of the existing DataAwsccDetectiveMemberInvitations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/detective_member_invitations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/detective_member_invitations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

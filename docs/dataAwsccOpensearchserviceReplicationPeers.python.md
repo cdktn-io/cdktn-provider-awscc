@@ -4,7 +4,9 @@
 
 ### DataAwsccOpensearchserviceReplicationPeers <a name="DataAwsccOpensearchserviceReplicationPeers" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/opensearchservice_replication_peers awscc_opensearchservice_replication_peers}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/opensearchservice_replication_peers | awscc_opensearchservice_replication_peers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOpensearchserviceReplicationPeers.DataAwsccOpensearchserviceReplicationPeers.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccOpensearchservice
 
 The id of the existing DataAwsccOpensearchserviceReplicationPeers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/opensearchservice_replication_peers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/opensearchservice_replication_peers#import | import section} in the documentation of this resource for the id to use
 
 ---
 

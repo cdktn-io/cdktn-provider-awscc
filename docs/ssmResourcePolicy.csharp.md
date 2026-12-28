@@ -4,7 +4,9 @@
 
 ### SsmResourcePolicy <a name="SsmResourcePolicy" id="@cdktn/provider-awscc.ssmResourcePolicy.SsmResourcePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy awscc_ssm_resource_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy | awscc_ssm_resource_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmResourcePolicy.SsmResourcePolicy.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the SsmResourcePolicy to impor
 
 The id of the existing SsmResourcePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,7 +914,7 @@ public string Policy { get; set; }
 
 Actual policy statement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy#policy SsmResourcePolicy#policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy#policy | SsmResourcePolicy#policy}
 
 ---
 
@@ -926,7 +928,7 @@ public string ResourceArn { get; set; }
 
 Arn of OpsItemGroup etc.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy#resource_arn SsmResourcePolicy#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_resource_policy#resource_arn | SsmResourcePolicy#resource_arn}
 
 ---
 

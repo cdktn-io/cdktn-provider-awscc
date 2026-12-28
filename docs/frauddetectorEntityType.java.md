@@ -4,7 +4,9 @@
 
 ### FrauddetectorEntityType <a name="FrauddetectorEntityType" id="@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type awscc_frauddetector_entity_type}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type | awscc_frauddetector_entity_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityType.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the entity type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#name FrauddetectorEntityType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#name | FrauddetectorEntityType#name}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The entity type description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#description FrauddetectorEntityType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#description | FrauddetectorEntityType#description}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags associated with this entity type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#tags FrauddetectorEntityType#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#tags | FrauddetectorEntityType#tags}
 
 ---
 
@@ -639,7 +641,7 @@ The construct id used in the generated config for the FrauddetectorEntityType to
 
 The id of the existing FrauddetectorEntityType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1062,7 +1064,7 @@ public java.lang.String getName();
 
 The name of the entity type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#name FrauddetectorEntityType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#name | FrauddetectorEntityType#name}
 
 ---
 
@@ -1076,7 +1078,7 @@ public java.lang.String getDescription();
 
 The entity type description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#description FrauddetectorEntityType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#description | FrauddetectorEntityType#description}
 
 ---
 
@@ -1090,7 +1092,7 @@ public IResolvable|java.util.List<FrauddetectorEntityTypeTags> getTags();
 
 Tags associated with this entity type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#tags FrauddetectorEntityType#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#tags | FrauddetectorEntityType#tags}
 
 ---
 
@@ -1111,8 +1113,8 @@ FrauddetectorEntityTypeTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#key FrauddetectorEntityType#key}. |
-| <code><a href="#@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#value FrauddetectorEntityType#value}. |
+| <code><a href="#@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#key \| FrauddetectorEntityType#key}. |
+| <code><a href="#@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#value \| FrauddetectorEntityType#value}. |
 
 ---
 
@@ -1124,7 +1126,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#key FrauddetectorEntityType#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#key | FrauddetectorEntityType#key}.
 
 ---
 
@@ -1136,13 +1138,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#value FrauddetectorEntityType#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/frauddetector_entity_type#value | FrauddetectorEntityType#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FrauddetectorEntityTypeTagsList <a name="FrauddetectorEntityTypeTagsList" id="@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTagsList.Initializer"></a>
 
@@ -1303,6 +1307,8 @@ public IResolvable|java.util.List<FrauddetectorEntityTypeTags> getInternalValue(
 
 
 ### FrauddetectorEntityTypeTagsOutputReference <a name="FrauddetectorEntityTypeTagsOutputReference" id="@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.frauddetectorEntityType.FrauddetectorEntityTypeTagsOutputReference.Initializer"></a>
 

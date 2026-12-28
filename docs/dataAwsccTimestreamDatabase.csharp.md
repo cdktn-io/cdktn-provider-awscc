@@ -4,7 +4,9 @@
 
 ### DataAwsccTimestreamDatabase <a name="DataAwsccTimestreamDatabase" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabase.DataAwsccTimestreamDatabase"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_database awscc_timestream_database}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_database | awscc_timestream_database}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabase.DataAwsccTimestreamDatabase.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccTimestreamDatabas
 
 The id of the existing DataAwsccTimestreamDatabase that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_database#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_database#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -775,7 +777,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_database#id DataAwsccTimestreamDatabase#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/timestream_database#id | DataAwsccTimestreamDatabase#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -798,6 +800,8 @@ new DataAwsccTimestreamDatabaseTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccTimestreamDatabaseTagsList <a name="DataAwsccTimestreamDatabaseTagsList" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabase.DataAwsccTimestreamDatabaseTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabase.DataAwsccTimestreamDatabaseTagsList.Initializer"></a>
 
@@ -947,6 +951,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccTimestreamDatabaseTagsOutputReference <a name="DataAwsccTimestreamDatabaseTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabase.DataAwsccTimestreamDatabaseTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTimestreamDatabase.DataAwsccTimestreamDatabaseTagsOutputReference.Initializer"></a>
 

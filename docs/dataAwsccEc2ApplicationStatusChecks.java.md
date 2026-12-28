@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2ApplicationStatusChecks <a name="DataAwsccEc2ApplicationStatusChecks" id="@cdktn/provider-awscc.dataAwsccEc2ApplicationStatusChecks.DataAwsccEc2ApplicationStatusChecks"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_application_status_checks awscc_ec2_application_status_checks}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_application_status_checks | awscc_ec2_application_status_checks}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2ApplicationStatusChecks.DataAwsccEc2ApplicationStatusChecks.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccEc2ApplicationSta
 
 The id of the existing DataAwsccEc2ApplicationStatusChecks that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_application_status_checks#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_application_status_checks#import | import section} in the documentation of this resource for the id to use
 
 ---
 

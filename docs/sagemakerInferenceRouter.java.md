@@ -4,7 +4,9 @@
 
 ### SagemakerInferenceRouter <a name="SagemakerInferenceRouter" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router awscc_sagemaker_inference_router}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router | awscc_sagemaker_inference_router}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouter.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The routing targets of the Inference Router. An update replaces the full list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#routing_targets SagemakerInferenceRouter#routing_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#routing_targets | SagemakerInferenceRouter#routing_targets}
 
 ---
 
@@ -120,7 +122,7 @@ The name of the Inference Router.
 
 Unique per account per Region, case-sensitive. If you don't specify a name, CloudFormation generates one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#inference_router_name SagemakerInferenceRouter#inference_router_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#inference_router_name | SagemakerInferenceRouter#inference_router_name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags to associate with the Inference Router.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#tags SagemakerInferenceRouter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#tags | SagemakerInferenceRouter#tags}
 
 ---
 
@@ -654,7 +656,7 @@ The construct id used in the generated config for the SagemakerInferenceRouter t
 
 The id of the existing SagemakerInferenceRouter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1088,7 +1090,7 @@ public IResolvable|java.util.List<SagemakerInferenceRouterRoutingTargets> getRou
 
 The routing targets of the Inference Router. An update replaces the full list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#routing_targets SagemakerInferenceRouter#routing_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#routing_targets | SagemakerInferenceRouter#routing_targets}
 
 ---
 
@@ -1104,7 +1106,7 @@ The name of the Inference Router.
 
 Unique per account per Region, case-sensitive. If you don't specify a name, CloudFormation generates one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#inference_router_name SagemakerInferenceRouter#inference_router_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#inference_router_name | SagemakerInferenceRouter#inference_router_name}
 
 ---
 
@@ -1118,7 +1120,7 @@ public IResolvable|java.util.List<SagemakerInferenceRouterTags> getTags();
 
 Tags to associate with the Inference Router.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#tags SagemakerInferenceRouter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#tags | SagemakerInferenceRouter#tags}
 
 ---
 
@@ -1158,7 +1160,7 @@ public IResolvable|java.util.List<SagemakerInferenceRouterRoutingTargetsDestinat
 
 The endpoints and inference components that serve this routing target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#destinations SagemakerInferenceRouter#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#destinations | SagemakerInferenceRouter#destinations}
 
 ---
 
@@ -1172,7 +1174,7 @@ public java.lang.String getName();
 
 The logical model name a caller passes at invoke time. Unique within an Inference Router.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#name SagemakerInferenceRouter#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#name | SagemakerInferenceRouter#name}
 
 ---
 
@@ -1186,7 +1188,7 @@ public SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfig getAsyncInfere
 
 Set this when the routing target's destinations are asynchronous inference endpoints. A routing target without it serves real-time requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#async_inference_config SagemakerInferenceRouter#async_inference_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#async_inference_config | SagemakerInferenceRouter#async_inference_config}
 
 ---
 
@@ -1202,7 +1204,7 @@ How the router prefers this routing target's destinations.
 
 LocalRegionFirst (the default) uses destinations in the router's Region first, then the others, each group in the order listed. InstancePoolOrder, for asynchronous routing targets only, tries destinations in order of the best instance pool they can serve from now. In both, degraded destinations are used after the others. If omitted, LocalRegionFirst is used and returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#routing_preference SagemakerInferenceRouter#routing_preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#routing_preference | SagemakerInferenceRouter#routing_preference}
 
 ---
 
@@ -1238,7 +1240,7 @@ public SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfig ge
 
 How the Inference Router submits a request to a destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#client_config SagemakerInferenceRouter#client_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#client_config | SagemakerInferenceRouter#client_config}
 
 ---
 
@@ -1252,7 +1254,7 @@ public SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfig ge
 
 Where the results of asynchronous requests are written. Every destination of the routing target writes to these paths.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#output_config SagemakerInferenceRouter#output_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#output_config | SagemakerInferenceRouter#output_config}
 
 ---
 
@@ -1288,7 +1290,7 @@ How long, in seconds, a request can wait for a destination to pick it up before 
 
 The default is 900.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#max_time_in_backlog_seconds SagemakerInferenceRouter#max_time_in_backlog_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#max_time_in_backlog_seconds | SagemakerInferenceRouter#max_time_in_backlog_seconds}
 
 ---
 
@@ -1330,7 +1332,7 @@ The AWS KMS key that encrypts the results.
 
 If any destination is in a different account or Region from the Inference Router, use a key ARN or an alias ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#kms_key_id SagemakerInferenceRouter#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#kms_key_id | SagemakerInferenceRouter#kms_key_id}
 
 ---
 
@@ -1346,7 +1348,7 @@ The SNS topics the Inference Router publishes a completion to.
 
 The notification carries the location of the result, not the result.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#notification_config SagemakerInferenceRouter#notification_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#notification_config | SagemakerInferenceRouter#notification_config}
 
 ---
 
@@ -1360,7 +1362,7 @@ public java.lang.String getS3FailurePath();
 
 The Amazon S3 location for failed requests. It can be in any Region and account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#s3_failure_path SagemakerInferenceRouter#s3_failure_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#s3_failure_path | SagemakerInferenceRouter#s3_failure_path}
 
 ---
 
@@ -1374,7 +1376,7 @@ public java.lang.String getS3OutputPath();
 
 The Amazon S3 location for successful results. It can be in any Region and account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#s3_output_path SagemakerInferenceRouter#s3_output_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#s3_output_path | SagemakerInferenceRouter#s3_output_path}
 
 ---
 
@@ -1412,7 +1414,7 @@ The ARN of a standard (not FIFO) SNS topic to notify when a request fails.
 
 It can be in any Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#error_topic SagemakerInferenceRouter#error_topic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#error_topic | SagemakerInferenceRouter#error_topic}
 
 ---
 
@@ -1428,7 +1430,7 @@ The ARN of a standard (not FIFO) SNS topic to notify when a request succeeds.
 
 It can be in any Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#success_topic SagemakerInferenceRouter#success_topic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#success_topic | SagemakerInferenceRouter#success_topic}
 
 ---
 
@@ -1464,7 +1466,7 @@ The ARN of a SageMaker endpoint or inference component that serves the routing t
 
 It can be in any Region and account within the Inference Router's partition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#resource_arn SagemakerInferenceRouter#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#resource_arn | SagemakerInferenceRouter#resource_arn}
 
 ---
 
@@ -1500,7 +1502,7 @@ public java.lang.String getKey();
 
 The tag key. Tag keys must be unique per resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#key SagemakerInferenceRouter#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#key | SagemakerInferenceRouter#key}
 
 ---
 
@@ -1514,13 +1516,15 @@ public java.lang.String getValue();
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#value SagemakerInferenceRouter#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_inference_router#value | SagemakerInferenceRouter#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfigOutputReference <a name="SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfigOutputReference" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigClientConfigOutputReference.Initializer"></a>
 
@@ -1799,6 +1803,8 @@ public IResolvable|SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigCli
 
 
 ### SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfigOutputReference <a name="SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfigOutputReference" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigNotificationConfigOutputReference.Initializer"></a>
 
@@ -2106,6 +2112,8 @@ public IResolvable|SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOut
 
 
 ### SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigOutputReference <a name="SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigOutputReference" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputConfigOutputReference.Initializer"></a>
 
@@ -2485,6 +2493,8 @@ public IResolvable|SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOut
 
 ### SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputReference <a name="SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputReference" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfigOutputReference.Initializer"></a>
 
 ```java
@@ -2818,6 +2828,8 @@ public IResolvable|SagemakerInferenceRouterRoutingTargetsAsyncInferenceConfig ge
 
 ### SagemakerInferenceRouterRoutingTargetsDestinationsList <a name="SagemakerInferenceRouterRoutingTargetsDestinationsList" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsDestinationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsDestinationsList.Initializer"></a>
 
 ```java
@@ -2977,6 +2989,8 @@ public IResolvable|java.util.List<SagemakerInferenceRouterRoutingTargetsDestinat
 
 
 ### SagemakerInferenceRouterRoutingTargetsDestinationsOutputReference <a name="SagemakerInferenceRouterRoutingTargetsDestinationsOutputReference" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsDestinationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsDestinationsOutputReference.Initializer"></a>
 
@@ -3267,6 +3281,8 @@ public IResolvable|SagemakerInferenceRouterRoutingTargetsDestinations getInterna
 
 ### SagemakerInferenceRouterRoutingTargetsList <a name="SagemakerInferenceRouterRoutingTargetsList" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsList.Initializer"></a>
 
 ```java
@@ -3426,6 +3442,8 @@ public IResolvable|java.util.List<SagemakerInferenceRouterRoutingTargets> getInt
 
 
 ### SagemakerInferenceRouterRoutingTargetsOutputReference <a name="SagemakerInferenceRouterRoutingTargetsOutputReference" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterRoutingTargetsOutputReference.Initializer"></a>
 
@@ -3822,6 +3840,8 @@ public IResolvable|SagemakerInferenceRouterRoutingTargets getInternalValue();
 
 ### SagemakerInferenceRouterTagsList <a name="SagemakerInferenceRouterTagsList" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterTagsList.Initializer"></a>
 
 ```java
@@ -3981,6 +4001,8 @@ public IResolvable|java.util.List<SagemakerInferenceRouterTags> getInternalValue
 
 
 ### SagemakerInferenceRouterTagsOutputReference <a name="SagemakerInferenceRouterTagsOutputReference" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerInferenceRouter.SagemakerInferenceRouterTagsOutputReference.Initializer"></a>
 

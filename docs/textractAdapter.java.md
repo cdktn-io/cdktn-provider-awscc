@@ -4,7 +4,9 @@
 
 ### TextractAdapter <a name="TextractAdapter" id="@cdktn/provider-awscc.textractAdapter.TextractAdapter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter awscc_textract_adapter}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter | awscc_textract_adapter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.textractAdapter.TextractAdapter.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The name to be assigned to the adapter being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#adapter_name TextractAdapter#adapter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#adapter_name | TextractAdapter#adapter_name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of feature that the adapter is being trained on. Currently, supported feature types are: QUERIES.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#feature_types TextractAdapter#feature_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#feature_types | TextractAdapter#feature_types}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Controls whether or not the adapter should automatically update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#auto_update TextractAdapter#auto_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#auto_update | TextractAdapter#auto_update}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description to be assigned to the adapter being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#description TextractAdapter#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#description | TextractAdapter#description}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of tags to be added to the adapter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#tags TextractAdapter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#tags | TextractAdapter#tags}
 
 ---
 
@@ -670,7 +672,7 @@ The construct id used in the generated config for the TextractAdapter to import.
 
 The id of the existing TextractAdapter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1141,7 +1143,7 @@ public java.lang.String getAdapterName();
 
 The name to be assigned to the adapter being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#adapter_name TextractAdapter#adapter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#adapter_name | TextractAdapter#adapter_name}
 
 ---
 
@@ -1155,7 +1157,7 @@ public java.util.List<java.lang.String> getFeatureTypes();
 
 The type of feature that the adapter is being trained on. Currently, supported feature types are: QUERIES.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#feature_types TextractAdapter#feature_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#feature_types | TextractAdapter#feature_types}
 
 ---
 
@@ -1169,7 +1171,7 @@ public java.lang.String getAutoUpdate();
 
 Controls whether or not the adapter should automatically update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#auto_update TextractAdapter#auto_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#auto_update | TextractAdapter#auto_update}
 
 ---
 
@@ -1183,7 +1185,7 @@ public java.lang.String getDescription();
 
 The description to be assigned to the adapter being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#description TextractAdapter#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#description | TextractAdapter#description}
 
 ---
 
@@ -1197,7 +1199,7 @@ public IResolvable|java.util.List<TextractAdapterTags> getTags();
 
 A list of tags to be added to the adapter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#tags TextractAdapter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#tags | TextractAdapter#tags}
 
 ---
 
@@ -1233,7 +1235,7 @@ public java.lang.String getKey();
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#key TextractAdapter#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#key | TextractAdapter#key}
 
 ---
 
@@ -1247,13 +1249,15 @@ public java.lang.String getValue();
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#value TextractAdapter#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/textract_adapter#value | TextractAdapter#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TextractAdapterTagsList <a name="TextractAdapterTagsList" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterTagsList.Initializer"></a>
 
@@ -1414,6 +1418,8 @@ public IResolvable|java.util.List<TextractAdapterTags> getInternalValue();
 
 
 ### TextractAdapterTagsOutputReference <a name="TextractAdapterTagsOutputReference" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.textractAdapter.TextractAdapterTagsOutputReference.Initializer"></a>
 

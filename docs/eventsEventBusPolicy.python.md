@@ -4,7 +4,9 @@
 
 ### EventsEventBusPolicy <a name="EventsEventBusPolicy" id="@cdktn/provider-awscc.eventsEventBusPolicy.EventsEventBusPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy awscc_events_event_bus_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy | awscc_events_event_bus_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEventBusPolicy.EventsEventBusPolicy.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 An identifier string for the external account that you are granting permissions to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement_id EventsEventBusPolicy#statement_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement_id | EventsEventBusPolicy#statement_id}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The action that you are enabling the other account to perform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#action EventsEventBusPolicy#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#action | EventsEventBusPolicy#action}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 This parameter enables you to limit the permission to accounts that fulfill a certain condition, such as being a member of a certain AWS organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#condition EventsEventBusPolicy#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#condition | EventsEventBusPolicy#condition}
 
 ---
 
@@ -148,7 +150,7 @@ The name of the event bus associated with the rule.
 
 If you omit this, the default event bus is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#event_bus_name EventsEventBusPolicy#event_bus_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#event_bus_name | EventsEventBusPolicy#event_bus_name}
 
 ---
 
@@ -160,7 +162,7 @@ The 12-digit AWS account ID that you are permitting to put events to your defaul
 
 Specify "*" to permit any account to put events to your default event bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#principal EventsEventBusPolicy#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#principal | EventsEventBusPolicy#principal}
 
 ---
 
@@ -172,7 +174,7 @@ A JSON string that describes the permission policy statement.
 
 You can include a Policy parameter in the request instead of using the StatementId, Action, Principal, or Condition parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement EventsEventBusPolicy#statement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement | EventsEventBusPolicy#statement}
 
 ---
 
@@ -616,7 +618,7 @@ def put_condition(
 
 Specifies the value for the key. Currently, this must be the ID of the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#key EventsEventBusPolicy#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#key | EventsEventBusPolicy#key}
 
 ---
 
@@ -626,7 +628,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the type of condition. Currently the only supported value is StringEquals.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#type EventsEventBusPolicy#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#type | EventsEventBusPolicy#type}
 
 ---
 
@@ -636,7 +638,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the key for the condition. Currently the only supported key is aws:PrincipalOrgID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#value EventsEventBusPolicy#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#value | EventsEventBusPolicy#value}
 
 ---
 
@@ -784,7 +786,7 @@ The construct id used in the generated config for the EventsEventBusPolicy to im
 
 The id of the existing EventsEventBusPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1156,7 +1158,7 @@ key: str
 
 Specifies the value for the key. Currently, this must be the ID of the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#key EventsEventBusPolicy#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#key | EventsEventBusPolicy#key}
 
 ---
 
@@ -1170,7 +1172,7 @@ type: str
 
 Specifies the type of condition. Currently the only supported value is StringEquals.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#type EventsEventBusPolicy#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#type | EventsEventBusPolicy#type}
 
 ---
 
@@ -1184,7 +1186,7 @@ value: str
 
 Specifies the key for the condition. Currently the only supported key is aws:PrincipalOrgID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#value EventsEventBusPolicy#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#value | EventsEventBusPolicy#value}
 
 ---
 
@@ -1312,7 +1314,7 @@ statement_id: str
 
 An identifier string for the external account that you are granting permissions to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement_id EventsEventBusPolicy#statement_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement_id | EventsEventBusPolicy#statement_id}
 
 ---
 
@@ -1326,7 +1328,7 @@ action: str
 
 The action that you are enabling the other account to perform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#action EventsEventBusPolicy#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#action | EventsEventBusPolicy#action}
 
 ---
 
@@ -1340,7 +1342,7 @@ condition: EventsEventBusPolicyCondition
 
 This parameter enables you to limit the permission to accounts that fulfill a certain condition, such as being a member of a certain AWS organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#condition EventsEventBusPolicy#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#condition | EventsEventBusPolicy#condition}
 
 ---
 
@@ -1356,7 +1358,7 @@ The name of the event bus associated with the rule.
 
 If you omit this, the default event bus is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#event_bus_name EventsEventBusPolicy#event_bus_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#event_bus_name | EventsEventBusPolicy#event_bus_name}
 
 ---
 
@@ -1372,7 +1374,7 @@ The 12-digit AWS account ID that you are permitting to put events to your defaul
 
 Specify "*" to permit any account to put events to your default event bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#principal EventsEventBusPolicy#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#principal | EventsEventBusPolicy#principal}
 
 ---
 
@@ -1388,13 +1390,15 @@ A JSON string that describes the permission policy statement.
 
 You can include a Policy parameter in the request instead of using the StatementId, Action, Principal, or Condition parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement EventsEventBusPolicy#statement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/events_event_bus_policy#statement | EventsEventBusPolicy#statement}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EventsEventBusPolicyConditionOutputReference <a name="EventsEventBusPolicyConditionOutputReference" id="@cdktn/provider-awscc.eventsEventBusPolicy.EventsEventBusPolicyConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsEventBusPolicy.EventsEventBusPolicyConditionOutputReference.Initializer"></a>
 

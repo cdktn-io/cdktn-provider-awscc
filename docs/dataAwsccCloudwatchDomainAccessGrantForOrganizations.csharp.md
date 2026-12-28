@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudwatchDomainAccessGrantForOrganizations <a name="DataAwsccCloudwatchDomainAccessGrantForOrganizations" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganizations.DataAwsccCloudwatchDomainAccessGrantForOrganizations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organizations awscc_cloudwatch_domain_access_grant_for_organizations}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organizations | awscc_cloudwatch_domain_access_grant_for_organizations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainAccessGrantForOrganizations.DataAwsccCloudwatchDomainAccessGrantForOrganizations.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCloudwatchDomainA
 
 The id of the existing DataAwsccCloudwatchDomainAccessGrantForOrganizations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organizations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_access_grant_for_organizations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

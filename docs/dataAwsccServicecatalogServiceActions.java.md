@@ -4,7 +4,9 @@
 
 ### DataAwsccServicecatalogServiceActions <a name="DataAwsccServicecatalogServiceActions" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActions.DataAwsccServicecatalogServiceActions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_service_actions awscc_servicecatalog_service_actions}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_service_actions | awscc_servicecatalog_service_actions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccServicecatalogServiceActions.DataAwsccServicecatalogServiceActions.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccServicecatalogSer
 
 The id of the existing DataAwsccServicecatalogServiceActions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_service_actions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/servicecatalog_service_actions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### MacieSession <a name="MacieSession" id="@cdktn/provider-awscc.macieSession.MacieSession"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session awscc_macie_session}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session | awscc_macie_session}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieSession.MacieSession.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the MacieSession to import.
 
 The id of the existing MacieSession that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -937,7 +939,7 @@ public string FindingPublishingFrequency { get; set; }
 
 A enumeration value that specifies how frequently finding updates are published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session#finding_publishing_frequency MacieSession#finding_publishing_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session#finding_publishing_frequency | MacieSession#finding_publishing_frequency}
 
 ---
 
@@ -951,7 +953,7 @@ public string Status { get; set; }
 
 A enumeration value that specifies the status of the Macie Session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session#status MacieSession#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_session#status | MacieSession#status}
 
 ---
 

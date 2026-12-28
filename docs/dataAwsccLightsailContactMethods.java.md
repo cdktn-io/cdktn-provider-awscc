@@ -4,7 +4,9 @@
 
 ### DataAwsccLightsailContactMethods <a name="DataAwsccLightsailContactMethods" id="@cdktn/provider-awscc.dataAwsccLightsailContactMethods.DataAwsccLightsailContactMethods"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_contact_methods awscc_lightsail_contact_methods}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_contact_methods | awscc_lightsail_contact_methods}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailContactMethods.DataAwsccLightsailContactMethods.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccLightsailContactM
 
 The id of the existing DataAwsccLightsailContactMethods that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_contact_methods#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_contact_methods#import | import section} in the documentation of this resource for the id to use
 
 ---
 

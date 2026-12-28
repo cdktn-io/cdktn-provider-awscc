@@ -4,7 +4,9 @@
 
 ### DataAwsccIvschatRoom <a name="DataAwsccIvschatRoom" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoom"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room awscc_ivschat_room}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room | awscc_ivschat_room}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoom.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room#id DataAwsccIvschatRoom#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room#id | DataAwsccIvschatRoom#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccIvschatRoom to im
 
 The id of the existing DataAwsccIvschatRoom that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -928,7 +930,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room#id DataAwsccIvschatRoom#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivschat_room#id | DataAwsccIvschatRoom#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -960,6 +962,8 @@ dataAwsccIvschatRoom.DataAwsccIvschatRoomTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccIvschatRoomMessageReviewHandlerOutputReference <a name="DataAwsccIvschatRoomMessageReviewHandlerOutputReference" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoomMessageReviewHandlerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoomMessageReviewHandlerOutputReference.Initializer"></a>
 
@@ -1257,6 +1261,8 @@ internal_value: DataAwsccIvschatRoomMessageReviewHandler
 
 ### DataAwsccIvschatRoomTagsList <a name="DataAwsccIvschatRoomTagsList" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoomTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoomTagsList.Initializer"></a>
 
 ```python
@@ -1415,6 +1421,8 @@ fqn: str
 
 
 ### DataAwsccIvschatRoomTagsOutputReference <a name="DataAwsccIvschatRoomTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoomTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvschatRoom.DataAwsccIvschatRoomTagsOutputReference.Initializer"></a>
 

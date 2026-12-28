@@ -4,7 +4,9 @@
 
 ### SesReceiptRuleSet <a name="SesReceiptRuleSet" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_rule_set awscc_ses_receipt_rule_set}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_rule_set | awscc_ses_receipt_rule_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptRuleSet.SesReceiptRuleSet.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the SesReceiptRuleSet to impor
 
 The id of the existing SesReceiptRuleSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_rule_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_rule_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -873,7 +875,7 @@ RuleSetName *string
 
 The name of the rule set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_rule_set#rule_set_name SesReceiptRuleSet#rule_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_rule_set#rule_set_name | SesReceiptRuleSet#rule_set_name}
 
 ---
 

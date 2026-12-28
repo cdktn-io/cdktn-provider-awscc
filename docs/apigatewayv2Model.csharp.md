@@ -4,7 +4,9 @@
 
 ### Apigatewayv2Model <a name="Apigatewayv2Model" id="@cdktn/provider-awscc.apigatewayv2Model.Apigatewayv2Model"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model awscc_apigatewayv2_model}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model | awscc_apigatewayv2_model}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2Model.Apigatewayv2Model.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the Apigatewayv2Model to impor
 
 The id of the existing Apigatewayv2Model that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -987,7 +989,7 @@ public string ApiId { get; set; }
 
 The API identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#api_id Apigatewayv2Model#api_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#api_id | Apigatewayv2Model#api_id}
 
 ---
 
@@ -1001,7 +1003,7 @@ public string Name { get; set; }
 
 The name of the model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#name Apigatewayv2Model#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#name | Apigatewayv2Model#name}
 
 ---
 
@@ -1015,7 +1017,7 @@ public string Schema { get; set; }
 
 The schema for the model. For application/json models, this should be JSON schema draft 4 model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#schema Apigatewayv2Model#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#schema | Apigatewayv2Model#schema}
 
 ---
 
@@ -1029,7 +1031,7 @@ public string ContentType { get; set; }
 
 The content-type for the model, for example, "application/json".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#content_type Apigatewayv2Model#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#content_type | Apigatewayv2Model#content_type}
 
 ---
 
@@ -1043,7 +1045,7 @@ public string Description { get; set; }
 
 The description of the model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#description Apigatewayv2Model#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_model#description | Apigatewayv2Model#description}
 
 ---
 

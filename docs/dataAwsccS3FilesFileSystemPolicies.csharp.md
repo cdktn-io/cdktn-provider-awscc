@@ -4,7 +4,9 @@
 
 ### DataAwsccS3FilesFileSystemPolicies <a name="DataAwsccS3FilesFileSystemPolicies" id="@cdktn/provider-awscc.dataAwsccS3FilesFileSystemPolicies.DataAwsccS3FilesFileSystemPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3files_file_system_policies awscc_s3files_file_system_policies}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3files_file_system_policies | awscc_s3files_file_system_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3FilesFileSystemPolicies.DataAwsccS3FilesFileSystemPolicies.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccS3FilesFileSystem
 
 The id of the existing DataAwsccS3FilesFileSystemPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3files_file_system_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3files_file_system_policies#import | import section} in the documentation of this resource for the id to use
 
 ---
 

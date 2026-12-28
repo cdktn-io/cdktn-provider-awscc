@@ -4,7 +4,9 @@
 
 ### AmplifyWebhook <a name="AmplifyWebhook" id="@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhook"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook awscc_amplify_webhook}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook | awscc_amplify_webhook}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhook.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The name for a branch that is part of an Amplify app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#branch_name AmplifyWebhook#branch_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#branch_name | AmplifyWebhook#branch_name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The unique ID for an Amplify app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#app_id AmplifyWebhook#app_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#app_id | AmplifyWebhook#app_id}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description for a webhook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#description AmplifyWebhook#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#description | AmplifyWebhook#description}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags for the webhook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#tags AmplifyWebhook#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#tags | AmplifyWebhook#tags}
 
 ---
 
@@ -658,7 +660,7 @@ The construct id used in the generated config for the AmplifyWebhook to import.
 
 The id of the existing AmplifyWebhook that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1105,7 +1107,7 @@ public java.lang.String getBranchName();
 
 The name for a branch that is part of an Amplify app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#branch_name AmplifyWebhook#branch_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#branch_name | AmplifyWebhook#branch_name}
 
 ---
 
@@ -1119,7 +1121,7 @@ public java.lang.String getAppId();
 
 The unique ID for an Amplify app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#app_id AmplifyWebhook#app_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#app_id | AmplifyWebhook#app_id}
 
 ---
 
@@ -1133,7 +1135,7 @@ public java.lang.String getDescription();
 
 The description for a webhook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#description AmplifyWebhook#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#description | AmplifyWebhook#description}
 
 ---
 
@@ -1147,7 +1149,7 @@ public IResolvable|java.util.List<AmplifyWebhookTags> getTags();
 
 Tags for the webhook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#tags AmplifyWebhook#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#tags | AmplifyWebhook#tags}
 
 ---
 
@@ -1168,8 +1170,8 @@ AmplifyWebhookTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#key AmplifyWebhook#key}. |
-| <code><a href="#@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#value AmplifyWebhook#value}. |
+| <code><a href="#@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#key \| AmplifyWebhook#key}. |
+| <code><a href="#@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#value \| AmplifyWebhook#value}. |
 
 ---
 
@@ -1181,7 +1183,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#key AmplifyWebhook#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#key | AmplifyWebhook#key}.
 
 ---
 
@@ -1193,13 +1195,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#value AmplifyWebhook#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplify_webhook#value | AmplifyWebhook#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AmplifyWebhookTagsList <a name="AmplifyWebhookTagsList" id="@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTagsList.Initializer"></a>
 
@@ -1360,6 +1364,8 @@ public IResolvable|java.util.List<AmplifyWebhookTags> getInternalValue();
 
 
 ### AmplifyWebhookTagsOutputReference <a name="AmplifyWebhookTagsOutputReference" id="@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifyWebhook.AmplifyWebhookTagsOutputReference.Initializer"></a>
 

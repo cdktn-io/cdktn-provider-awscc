@@ -4,7 +4,9 @@
 
 ### DirectoryserviceSimpleAd <a name="DirectoryserviceSimpleAd" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad awscc_directoryservice_simple_ad}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad | awscc_directoryservice_simple_ad}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the DirectoryserviceSimpleAd t
 
 The id of the existing DirectoryserviceSimpleAd that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1058,7 +1060,7 @@ const directoryserviceSimpleAdConfig: directoryserviceSimpleAd.DirectoryserviceS
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.enableSso">enableSso</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether to enable single sign-on for a Simple Active Directory in AWS. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.password">password</a></code> | <code>string</code> | The password for the default administrative user named Admin. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.shortName">shortName</a></code> | <code>string</code> | The NetBIOS name for your domain. |
-| <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTags">DirectoryserviceSimpleAdTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#tags DirectoryserviceSimpleAd#tags}. |
+| <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTags">DirectoryserviceSimpleAdTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#tags \| DirectoryserviceSimpleAd#tags}. |
 
 ---
 
@@ -1142,7 +1144,7 @@ public readonly name: string;
 
 The fully qualified domain name for the AWS Managed Simple AD directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#name DirectoryserviceSimpleAd#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#name | DirectoryserviceSimpleAd#name}
 
 ---
 
@@ -1156,7 +1158,7 @@ public readonly size: string;
 
 The size of the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#size DirectoryserviceSimpleAd#size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#size | DirectoryserviceSimpleAd#size}
 
 ---
 
@@ -1170,7 +1172,7 @@ public readonly vpcSettings: DirectoryserviceSimpleAdVpcSettings;
 
 VPC settings of the Simple AD directory server in AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#vpc_settings DirectoryserviceSimpleAd#vpc_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#vpc_settings | DirectoryserviceSimpleAd#vpc_settings}
 
 ---
 
@@ -1184,7 +1186,7 @@ public readonly createAlias: boolean | IResolvable;
 
 The name of the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#create_alias DirectoryserviceSimpleAd#create_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#create_alias | DirectoryserviceSimpleAd#create_alias}
 
 ---
 
@@ -1198,7 +1200,7 @@ public readonly description: string;
 
 Description for the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#description DirectoryserviceSimpleAd#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#description | DirectoryserviceSimpleAd#description}
 
 ---
 
@@ -1212,7 +1214,7 @@ public readonly enableSso: boolean | IResolvable;
 
 Whether to enable single sign-on for a Simple Active Directory in AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#enable_sso DirectoryserviceSimpleAd#enable_sso}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#enable_sso | DirectoryserviceSimpleAd#enable_sso}
 
 ---
 
@@ -1226,7 +1228,7 @@ public readonly password: string;
 
 The password for the default administrative user named Admin.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#password DirectoryserviceSimpleAd#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#password | DirectoryserviceSimpleAd#password}
 
 ---
 
@@ -1240,7 +1242,7 @@ public readonly shortName: string;
 
 The NetBIOS name for your domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#short_name DirectoryserviceSimpleAd#short_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#short_name | DirectoryserviceSimpleAd#short_name}
 
 ---
 
@@ -1252,7 +1254,7 @@ public readonly tags: IResolvable | DirectoryserviceSimpleAdTags[];
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTags">DirectoryserviceSimpleAdTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#tags DirectoryserviceSimpleAd#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#tags | DirectoryserviceSimpleAd#tags}.
 
 ---
 
@@ -1285,7 +1287,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#key DirectoryserviceSimpleAd#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#key | DirectoryserviceSimpleAd#key}
 
 ---
 
@@ -1299,7 +1301,7 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#value DirectoryserviceSimpleAd#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#value | DirectoryserviceSimpleAd#value}
 
 ---
 
@@ -1334,7 +1336,7 @@ The identifiers of the subnets for the directory servers.
 
 The two subnets must be in different Availability Zones. AWS Directory Service specifies a directory server and a DNS server in each of these subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#subnet_ids DirectoryserviceSimpleAd#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#subnet_ids | DirectoryserviceSimpleAd#subnet_ids}
 
 ---
 
@@ -1348,13 +1350,15 @@ public readonly vpcId: string;
 
 The identifier of the VPC in which to create the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#vpc_id DirectoryserviceSimpleAd#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#vpc_id | DirectoryserviceSimpleAd#vpc_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DirectoryserviceSimpleAdTagsList <a name="DirectoryserviceSimpleAdTagsList" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTagsList.Initializer"></a>
 
@@ -1515,6 +1519,8 @@ public readonly internalValue: IResolvable | DirectoryserviceSimpleAdTags[];
 
 
 ### DirectoryserviceSimpleAdTagsOutputReference <a name="DirectoryserviceSimpleAdTagsOutputReference" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTagsOutputReference.Initializer"></a>
 
@@ -1840,6 +1846,8 @@ public readonly internalValue: IResolvable | DirectoryserviceSimpleAdTags;
 
 
 ### DirectoryserviceSimpleAdVpcSettingsOutputReference <a name="DirectoryserviceSimpleAdVpcSettingsOutputReference" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdVpcSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdVpcSettingsOutputReference.Initializer"></a>
 

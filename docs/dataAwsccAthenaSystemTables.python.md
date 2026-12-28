@@ -4,7 +4,9 @@
 
 ### DataAwsccAthenaSystemTables <a name="DataAwsccAthenaSystemTables" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTables.DataAwsccAthenaSystemTables"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables awscc_athena_system_tables}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables | awscc_athena_system_tables}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTables.DataAwsccAthenaSystemTables.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables#id DataAwsccAthenaSystemTables#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables#id | DataAwsccAthenaSystemTables#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccAthenaSystemTable
 
 The id of the existing DataAwsccAthenaSystemTables that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -895,7 +897,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables#id DataAwsccAthenaSystemTables#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables#id | DataAwsccAthenaSystemTables#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -916,6 +918,8 @@ dataAwsccAthenaSystemTables.DataAwsccAthenaSystemTablesTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccAthenaSystemTablesTagsList <a name="DataAwsccAthenaSystemTablesTagsList" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTables.DataAwsccAthenaSystemTablesTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTables.DataAwsccAthenaSystemTablesTagsList.Initializer"></a>
 
@@ -1075,6 +1079,8 @@ fqn: str
 
 
 ### DataAwsccAthenaSystemTablesTagsOutputReference <a name="DataAwsccAthenaSystemTablesTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTables.DataAwsccAthenaSystemTablesTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTables.DataAwsccAthenaSystemTablesTagsOutputReference.Initializer"></a>
 

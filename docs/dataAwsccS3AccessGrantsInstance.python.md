@@ -4,7 +4,9 @@
 
 ### DataAwsccS3AccessGrantsInstance <a name="DataAwsccS3AccessGrantsInstance" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstance.DataAwsccS3AccessGrantsInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance awscc_s3_access_grants_instance}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance | awscc_s3_access_grants_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstance.DataAwsccS3AccessGrantsInstance.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance#id DataAwsccS3AccessGrantsInstance#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance#id | DataAwsccS3AccessGrantsInstance#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccS3AccessGrantsIns
 
 The id of the existing DataAwsccS3AccessGrantsInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance#id DataAwsccS3AccessGrantsInstance#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_access_grants_instance#id | DataAwsccS3AccessGrantsInstance#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -905,6 +907,8 @@ dataAwsccS3AccessGrantsInstance.DataAwsccS3AccessGrantsInstanceTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccS3AccessGrantsInstanceTagsList <a name="DataAwsccS3AccessGrantsInstanceTagsList" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstance.DataAwsccS3AccessGrantsInstanceTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstance.DataAwsccS3AccessGrantsInstanceTagsList.Initializer"></a>
 
@@ -1064,6 +1068,8 @@ fqn: str
 
 
 ### DataAwsccS3AccessGrantsInstanceTagsOutputReference <a name="DataAwsccS3AccessGrantsInstanceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstance.DataAwsccS3AccessGrantsInstanceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3AccessGrantsInstance.DataAwsccS3AccessGrantsInstanceTagsOutputReference.Initializer"></a>
 

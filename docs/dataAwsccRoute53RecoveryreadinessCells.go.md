@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53RecoveryreadinessCells <a name="DataAwsccRoute53RecoveryreadinessCells" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCells"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53recoveryreadiness_cells awscc_route53recoveryreadiness_cells}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53recoveryreadiness_cells | awscc_route53recoveryreadiness_cells}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53RecoveryreadinessCells.DataAwsccRoute53RecoveryreadinessCells.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRoute53Recoveryre
 
 The id of the existing DataAwsccRoute53RecoveryreadinessCells that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53recoveryreadiness_cells#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53recoveryreadiness_cells#import | import section} in the documentation of this resource for the id to use
 
 ---
 

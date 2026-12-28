@@ -4,7 +4,9 @@
 
 ### DataAwsccRamResourceShares <a name="DataAwsccRamResourceShares" id="@cdktn/provider-awscc.dataAwsccRamResourceShares.DataAwsccRamResourceShares"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_resource_shares awscc_ram_resource_shares}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_resource_shares | awscc_ram_resource_shares}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamResourceShares.DataAwsccRamResourceShares.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccRamResourceShares
 
 The id of the existing DataAwsccRamResourceShares that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_resource_shares#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_resource_shares#import | import section} in the documentation of this resource for the id to use
 
 ---
 

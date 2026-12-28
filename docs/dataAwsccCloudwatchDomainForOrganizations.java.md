@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudwatchDomainForOrganizations <a name="DataAwsccCloudwatchDomainForOrganizations" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organizations awscc_cloudwatch_domain_for_organizations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organizations | awscc_cloudwatch_domain_for_organizations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchDomainForOrganizations.DataAwsccCloudwatchDomainForOrganizations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccCloudwatchDomainF
 
 The id of the existing DataAwsccCloudwatchDomainForOrganizations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organizations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_domain_for_organizations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccAccountaccessEntitlement <a name="DataAwsccAccountaccessEntitlement" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlement"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accountaccess_entitlement awscc_accountaccess_entitlement}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accountaccess_entitlement | awscc_accountaccess_entitlement}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlement.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccAccountaccessEnti
 
 The id of the existing DataAwsccAccountaccessEntitlement that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accountaccess_entitlement#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accountaccess_entitlement#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -775,7 +777,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accountaccess_entitlement#id DataAwsccAccountaccessEntitlement#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/accountaccess_entitlement#id | DataAwsccAccountaccessEntitlement#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -837,6 +839,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/accountaccess/v3/dataawsccac
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccAccountaccessEntitlementEntitlementOutputReference <a name="DataAwsccAccountaccessEntitlementEntitlementOutputReference" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementOutputReference.Initializer"></a>
 
@@ -1097,6 +1101,8 @@ func InternalValue() DataAwsccAccountaccessEntitlementEntitlement
 
 
 ### DataAwsccAccountaccessEntitlementEntitlementPrincipalRoleOutputReference <a name="DataAwsccAccountaccessEntitlementEntitlementPrincipalRoleOutputReference" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRoleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRoleOutputReference.Initializer"></a>
 
@@ -1380,6 +1386,8 @@ func InternalValue() DataAwsccAccountaccessEntitlementEntitlementPrincipalRole
 
 ### DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference <a name="DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalIdentityCenterOutputReference.Initializer"></a>
 
 ```go
@@ -1650,6 +1658,8 @@ func InternalValue() DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePr
 
 
 ### DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference <a name="DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAccountaccessEntitlement.DataAwsccAccountaccessEntitlementEntitlementPrincipalRolePrincipalOutputReference.Initializer"></a>
 

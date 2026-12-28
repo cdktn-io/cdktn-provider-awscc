@@ -4,7 +4,9 @@
 
 ### RdsDbClusterParameterGroup <a name="RdsDbClusterParameterGroup" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group awscc_rds_db_cluster_parameter_group}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group | awscc_rds_db_cluster_parameter_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroup.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the RdsDbClusterParameterGroup
 
 The id of the existing RdsDbClusterParameterGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -989,7 +991,7 @@ public string Description { get; set; }
 
 The description for the DB cluster parameter group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#description RdsDbClusterParameterGroup#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#description | RdsDbClusterParameterGroup#description}
 
 ---
 
@@ -1024,7 +1026,7 @@ The following are the valid DB engine values:
 * `mysql`
 * `postgres`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#family RdsDbClusterParameterGroup#family}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#family | RdsDbClusterParameterGroup#family}
 
 ---
 
@@ -1038,7 +1040,7 @@ public string Parameters { get; set; }
 
 Provides a list of parameters for the DB cluster parameter group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#parameters RdsDbClusterParameterGroup#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#parameters | RdsDbClusterParameterGroup#parameters}
 
 ---
 
@@ -1058,7 +1060,7 @@ Constraints:
 
 This value is stored as a lowercase string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#db_cluster_parameter_group_name RdsDbClusterParameterGroup#db_cluster_parameter_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#db_cluster_parameter_group_name | RdsDbClusterParameterGroup#db_cluster_parameter_group_name}
 
 ---
 
@@ -1072,7 +1074,7 @@ public IResolvable|RdsDbClusterParameterGroupTags[] Tags { get; set; }
 
 Tags to assign to the DB cluster parameter group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#tags RdsDbClusterParameterGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#tags | RdsDbClusterParameterGroup#tags}
 
 ---
 
@@ -1110,7 +1112,7 @@ A key is the required name of the tag.
 
 The string value can be from 1 to 128 Unicode characters in length and can't be prefixed with `aws:` or `rds:`. The string can only contain only the set of Unicode letters, digits, white-space, '*', '.', ':', '/', '=', '+', '-', '@' (Java regex: "^([\p{L}\p{Z}\p{N}*.:/=+\-@]*)$").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#key RdsDbClusterParameterGroup#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#key | RdsDbClusterParameterGroup#key}
 
 ---
 
@@ -1126,13 +1128,15 @@ A value is the optional value of the tag.
 
 The string value can be from 1 to 256 Unicode characters in length and can't be prefixed with `aws:` or `rds:`. The string can only contain only the set of Unicode letters, digits, white-space, '*', '.', ':', '/', '=', '+', '-', '@' (Java regex: "^([\p{L}\p{Z}\p{N}*.:/=+\-@]*)$").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#value RdsDbClusterParameterGroup#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_cluster_parameter_group#value | RdsDbClusterParameterGroup#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RdsDbClusterParameterGroupTagsList <a name="RdsDbClusterParameterGroupTagsList" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupTagsList.Initializer"></a>
 
@@ -1293,6 +1297,8 @@ public IResolvable|RdsDbClusterParameterGroupTags[] InternalValue { get; }
 
 
 ### RdsDbClusterParameterGroupTagsOutputReference <a name="RdsDbClusterParameterGroupTagsOutputReference" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbClusterParameterGroup.RdsDbClusterParameterGroupTagsOutputReference.Initializer"></a>
 

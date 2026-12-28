@@ -4,7 +4,9 @@
 
 ### CustomerprofilesDomainObjectType <a name="CustomerprofilesDomainObjectType" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type awscc_customerprofiles_domain_object_type}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type | awscc_customerprofiles_domain_object_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectType.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the CustomerprofilesDomainObje
 
 The id of the existing CustomerprofilesDomainObjectType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1041,7 +1043,7 @@ public readonly domainName: string;
 
 The unique name of the domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#domain_name CustomerprofilesDomainObjectType#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#domain_name | CustomerprofilesDomainObjectType#domain_name}
 
 ---
 
@@ -1055,7 +1057,7 @@ public readonly fields: IResolvable | {[ key: string ]: CustomerprofilesDomainOb
 
 A map of the name and ObjectType field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#fields CustomerprofilesDomainObjectType#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#fields | CustomerprofilesDomainObjectType#fields}
 
 ---
 
@@ -1069,7 +1071,7 @@ public readonly objectTypeName: string;
 
 The name of the domain object type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#object_type_name CustomerprofilesDomainObjectType#object_type_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#object_type_name | CustomerprofilesDomainObjectType#object_type_name}
 
 ---
 
@@ -1083,7 +1085,7 @@ public readonly description: string;
 
 Description of the domain object type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#description CustomerprofilesDomainObjectType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#description | CustomerprofilesDomainObjectType#description}
 
 ---
 
@@ -1097,7 +1099,7 @@ public readonly encryptionKey: string;
 
 The default encryption key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#encryption_key CustomerprofilesDomainObjectType#encryption_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#encryption_key | CustomerprofilesDomainObjectType#encryption_key}
 
 ---
 
@@ -1111,7 +1113,7 @@ public readonly tags: IResolvable | CustomerprofilesDomainObjectTypeTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#tags CustomerprofilesDomainObjectType#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#tags | CustomerprofilesDomainObjectType#tags}
 
 ---
 
@@ -1146,7 +1148,7 @@ public readonly contentType: string;
 
 The content type of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#content_type CustomerprofilesDomainObjectType#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#content_type | CustomerprofilesDomainObjectType#content_type}
 
 ---
 
@@ -1160,7 +1162,7 @@ public readonly featureType: string;
 
 The feature type of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#feature_type CustomerprofilesDomainObjectType#feature_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#feature_type | CustomerprofilesDomainObjectType#feature_type}
 
 ---
 
@@ -1174,7 +1176,7 @@ public readonly source: string;
 
 The source field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#source CustomerprofilesDomainObjectType#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#source | CustomerprofilesDomainObjectType#source}
 
 ---
 
@@ -1188,7 +1190,7 @@ public readonly target: string;
 
 The target field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#target CustomerprofilesDomainObjectType#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#target | CustomerprofilesDomainObjectType#target}
 
 ---
 
@@ -1223,7 +1225,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#key CustomerprofilesDomainObjectType#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#key | CustomerprofilesDomainObjectType#key}
 
 ---
 
@@ -1239,13 +1241,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#value CustomerprofilesDomainObjectType#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/customerprofiles_domain_object_type#value | CustomerprofilesDomainObjectType#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CustomerprofilesDomainObjectTypeFieldsMap <a name="CustomerprofilesDomainObjectTypeFieldsMap" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeFieldsMap"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeFieldsMap.Initializer"></a>
 
@@ -1393,6 +1397,8 @@ public readonly internalValue: IResolvable | {[ key: string ]: CustomerprofilesD
 
 
 ### CustomerprofilesDomainObjectTypeFieldsOutputReference <a name="CustomerprofilesDomainObjectTypeFieldsOutputReference" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeFieldsOutputReference.Initializer"></a>
 
@@ -1768,6 +1774,8 @@ public readonly internalValue: IResolvable | CustomerprofilesDomainObjectTypeFie
 
 ### CustomerprofilesDomainObjectTypeTagsList <a name="CustomerprofilesDomainObjectTypeTagsList" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeTagsList.Initializer"></a>
 
 ```typescript
@@ -1927,6 +1935,8 @@ public readonly internalValue: IResolvable | CustomerprofilesDomainObjectTypeTag
 
 
 ### CustomerprofilesDomainObjectTypeTagsOutputReference <a name="CustomerprofilesDomainObjectTypeTagsOutputReference" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.customerprofilesDomainObjectType.CustomerprofilesDomainObjectTypeTagsOutputReference.Initializer"></a>
 

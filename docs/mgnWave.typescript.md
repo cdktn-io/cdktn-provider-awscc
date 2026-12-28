@@ -4,7 +4,9 @@
 
 ### MgnWave <a name="MgnWave" id="@cdktn/provider-awscc.mgnWave.MgnWave"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave awscc_mgn_wave}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave | awscc_mgn_wave}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWave.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the MgnWave to import.
 
 The id of the existing MgnWave that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,7 +998,7 @@ public readonly name: string;
 
 The name of the wave.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#name MgnWave#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#name | MgnWave#name}
 
 ---
 
@@ -1010,7 +1012,7 @@ public readonly description: string;
 
 A description of the wave.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#description MgnWave#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#description | MgnWave#description}
 
 ---
 
@@ -1024,7 +1026,7 @@ public readonly tags: IResolvable | MgnWaveTags[];
 
 Tags to assign to the wave.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#tags MgnWave#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#tags | MgnWave#tags}
 
 ---
 
@@ -1057,7 +1059,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#key MgnWave#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#key | MgnWave#key}
 
 ---
 
@@ -1071,7 +1073,7 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#value MgnWave#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_wave#value | MgnWave#value}
 
 ---
 
@@ -1089,6 +1091,8 @@ const mgnWaveWaveAggregatedStatus: mgnWave.MgnWaveWaveAggregatedStatus = { ... }
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MgnWaveTagsList <a name="MgnWaveTagsList" id="@cdktn/provider-awscc.mgnWave.MgnWaveTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWaveTagsList.Initializer"></a>
 
@@ -1249,6 +1253,8 @@ public readonly internalValue: IResolvable | MgnWaveTags[];
 
 
 ### MgnWaveTagsOutputReference <a name="MgnWaveTagsOutputReference" id="@cdktn/provider-awscc.mgnWave.MgnWaveTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWaveTagsOutputReference.Initializer"></a>
 
@@ -1574,6 +1580,8 @@ public readonly internalValue: IResolvable | MgnWaveTags;
 
 
 ### MgnWaveWaveAggregatedStatusOutputReference <a name="MgnWaveWaveAggregatedStatusOutputReference" id="@cdktn/provider-awscc.mgnWave.MgnWaveWaveAggregatedStatusOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnWave.MgnWaveWaveAggregatedStatusOutputReference.Initializer"></a>
 

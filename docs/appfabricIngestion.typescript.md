@@ -4,7 +4,9 @@
 
 ### AppfabricIngestion <a name="AppfabricIngestion" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion awscc_appfabric_ingestion}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion | awscc_appfabric_ingestion}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestion.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the AppfabricIngestion to impo
 
 The id of the existing AppfabricIngestion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1013,7 +1015,7 @@ public readonly app: string;
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app AppfabricIngestion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app | AppfabricIngestion#app}
 
 ---
 
@@ -1027,7 +1029,7 @@ public readonly appBundleArn: string;
 
 The Amazon Resource Name (ARN) of the app bundle for the ingestion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app_bundle_arn AppfabricIngestion#app_bundle_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app_bundle_arn | AppfabricIngestion#app_bundle_arn}
 
 ---
 
@@ -1041,7 +1043,7 @@ public readonly ingestionType: string;
 
 The type of the ingestion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#ingestion_type AppfabricIngestion#ingestion_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#ingestion_type | AppfabricIngestion#ingestion_type}
 
 ---
 
@@ -1055,7 +1057,7 @@ public readonly tenantId: string;
 
 The ID of the application tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tenant_id AppfabricIngestion#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tenant_id | AppfabricIngestion#tenant_id}
 
 ---
 
@@ -1069,7 +1071,7 @@ public readonly tags: IResolvable | AppfabricIngestionTags[];
 
 A map of the key-value pairs of the tag or tags to assign to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tags AppfabricIngestion#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tags | AppfabricIngestion#tags}
 
 ---
 
@@ -1102,7 +1104,7 @@ public readonly key: string;
 
 Tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#key AppfabricIngestion#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#key | AppfabricIngestion#key}
 
 ---
 
@@ -1116,13 +1118,15 @@ public readonly value: string;
 
 Tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#value AppfabricIngestion#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#value | AppfabricIngestion#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppfabricIngestionTagsList <a name="AppfabricIngestionTagsList" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsList.Initializer"></a>
 
@@ -1283,6 +1287,8 @@ public readonly internalValue: IResolvable | AppfabricIngestionTags[];
 
 
 ### AppfabricIngestionTagsOutputReference <a name="AppfabricIngestionTagsOutputReference" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsOutputReference.Initializer"></a>
 

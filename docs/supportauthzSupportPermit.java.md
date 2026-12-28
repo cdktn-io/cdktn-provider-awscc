@@ -4,7 +4,9 @@
 
 ### SupportauthzSupportPermit <a name="SupportauthzSupportPermit" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit awscc_supportauthz_support_permit}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit | awscc_supportauthz_support_permit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermit.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the support permit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#name SupportauthzSupportPermit#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#name | SupportauthzSupportPermit#name}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The grant definition: which actions on which resources, optionally constrained by time conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#permit SupportauthzSupportPermit#permit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#permit | SupportauthzSupportPermit#permit}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The signing key used by the permit. Exactly one key type must be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#signing_key_info SupportauthzSupportPermit#signing_key_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#signing_key_info | SupportauthzSupportPermit#signing_key_info}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An optional description of the support permit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#description SupportauthzSupportPermit#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#description | SupportauthzSupportPermit#description}
 
 ---
 
@@ -156,7 +158,7 @@ The support case display identifier associated with the permit.
 
 When provided, the permit is linked to the specified AWS Support case.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#support_case_display_id SupportauthzSupportPermit#support_case_display_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#support_case_display_id | SupportauthzSupportPermit#support_case_display_id}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#tags SupportauthzSupportPermit#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#tags | SupportauthzSupportPermit#tags}
 
 ---
 
@@ -710,7 +712,7 @@ The construct id used in the generated config for the SupportauthzSupportPermit 
 
 The id of the existing SupportauthzSupportPermit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1216,7 +1218,7 @@ public java.lang.String getName();
 
 The name of the support permit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#name SupportauthzSupportPermit#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#name | SupportauthzSupportPermit#name}
 
 ---
 
@@ -1230,7 +1232,7 @@ public SupportauthzSupportPermitPermit getPermit();
 
 The grant definition: which actions on which resources, optionally constrained by time conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#permit SupportauthzSupportPermit#permit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#permit | SupportauthzSupportPermit#permit}
 
 ---
 
@@ -1244,7 +1246,7 @@ public SupportauthzSupportPermitSigningKeyInfo getSigningKeyInfo();
 
 The signing key used by the permit. Exactly one key type must be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#signing_key_info SupportauthzSupportPermit#signing_key_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#signing_key_info | SupportauthzSupportPermit#signing_key_info}
 
 ---
 
@@ -1258,7 +1260,7 @@ public java.lang.String getDescription();
 
 An optional description of the support permit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#description SupportauthzSupportPermit#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#description | SupportauthzSupportPermit#description}
 
 ---
 
@@ -1274,7 +1276,7 @@ The support case display identifier associated with the permit.
 
 When provided, the permit is linked to the specified AWS Support case.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#support_case_display_id SupportauthzSupportPermit#support_case_display_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#support_case_display_id | SupportauthzSupportPermit#support_case_display_id}
 
 ---
 
@@ -1288,7 +1290,7 @@ public IResolvable|java.util.List<SupportauthzSupportPermitTags> getTags();
 
 A list of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#tags SupportauthzSupportPermit#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#tags | SupportauthzSupportPermit#tags}
 
 ---
 
@@ -1326,7 +1328,7 @@ public SupportauthzSupportPermitPermitActions getActions();
 
 The set of actions a support permit grants. Exactly one of AllActions or Actions must be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#actions SupportauthzSupportPermit#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#actions | SupportauthzSupportPermit#actions}
 
 ---
 
@@ -1340,7 +1342,7 @@ public SupportauthzSupportPermitPermitResources getResources();
 
 The set of resources a support permit applies to. Exactly one of AllResourcesInRegion or Resources must be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#resources SupportauthzSupportPermit#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#resources | SupportauthzSupportPermit#resources}
 
 ---
 
@@ -1354,7 +1356,7 @@ public IResolvable|java.util.List<SupportauthzSupportPermitPermitConditions> get
 
 Optional time-bound conditions (at most two).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#conditions SupportauthzSupportPermit#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#conditions | SupportauthzSupportPermit#conditions}
 
 ---
 
@@ -1390,7 +1392,7 @@ public java.util.List<java.lang.String> getActions();
 
 An explicit list of actions to grant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#actions SupportauthzSupportPermit#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#actions | SupportauthzSupportPermit#actions}
 
 ---
 
@@ -1404,7 +1406,7 @@ public java.lang.String getAllActions();
 
 Grants all actions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#all_actions SupportauthzSupportPermit#all_actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#all_actions | SupportauthzSupportPermit#all_actions}
 
 ---
 
@@ -1440,7 +1442,7 @@ public java.lang.String getAllowAfter();
 
 The permit is active only after this time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#allow_after SupportauthzSupportPermit#allow_after}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#allow_after | SupportauthzSupportPermit#allow_after}
 
 ---
 
@@ -1454,7 +1456,7 @@ public java.lang.String getAllowBefore();
 
 The permit is active only before this time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#allow_before SupportauthzSupportPermit#allow_before}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#allow_before | SupportauthzSupportPermit#allow_before}
 
 ---
 
@@ -1490,7 +1492,7 @@ public java.lang.String getAllResourcesInRegion();
 
 Applies to all resources in the region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#all_resources_in_region SupportauthzSupportPermit#all_resources_in_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#all_resources_in_region | SupportauthzSupportPermit#all_resources_in_region}
 
 ---
 
@@ -1504,7 +1506,7 @@ public java.util.List<java.lang.String> getResources();
 
 An explicit list of resource ARNs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#resources SupportauthzSupportPermit#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#resources | SupportauthzSupportPermit#resources}
 
 ---
 
@@ -1538,7 +1540,7 @@ public java.lang.String getKmsKey();
 
 The ARN of the KMS key used to sign permit grants.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#kms_key SupportauthzSupportPermit#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#kms_key | SupportauthzSupportPermit#kms_key}
 
 ---
 
@@ -1576,7 +1578,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#key SupportauthzSupportPermit#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#key | SupportauthzSupportPermit#key}
 
 ---
 
@@ -1590,13 +1592,15 @@ public java.lang.String getValue();
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#value SupportauthzSupportPermit#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/supportauthz_support_permit#value | SupportauthzSupportPermit#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SupportauthzSupportPermitPermitActionsOutputReference <a name="SupportauthzSupportPermitPermitActionsOutputReference" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitActionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitActionsOutputReference.Initializer"></a>
 
@@ -1905,6 +1909,8 @@ public IResolvable|SupportauthzSupportPermitPermitActions getInternalValue();
 
 ### SupportauthzSupportPermitPermitConditionsList <a name="SupportauthzSupportPermitPermitConditionsList" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitConditionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitConditionsList.Initializer"></a>
 
 ```java
@@ -2064,6 +2070,8 @@ public IResolvable|java.util.List<SupportauthzSupportPermitPermitConditions> get
 
 
 ### SupportauthzSupportPermitPermitConditionsOutputReference <a name="SupportauthzSupportPermitPermitConditionsOutputReference" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitConditionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitConditionsOutputReference.Initializer"></a>
 
@@ -2389,6 +2397,8 @@ public IResolvable|SupportauthzSupportPermitPermitConditions getInternalValue();
 
 
 ### SupportauthzSupportPermitPermitOutputReference <a name="SupportauthzSupportPermitPermitOutputReference" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitOutputReference.Initializer"></a>
 
@@ -2751,6 +2761,8 @@ public IResolvable|SupportauthzSupportPermitPermit getInternalValue();
 
 ### SupportauthzSupportPermitPermitResourcesOutputReference <a name="SupportauthzSupportPermitPermitResourcesOutputReference" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitResourcesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitPermitResourcesOutputReference.Initializer"></a>
 
 ```java
@@ -3058,6 +3070,8 @@ public IResolvable|SupportauthzSupportPermitPermitResources getInternalValue();
 
 ### SupportauthzSupportPermitSigningKeyInfoOutputReference <a name="SupportauthzSupportPermitSigningKeyInfoOutputReference" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitSigningKeyInfoOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitSigningKeyInfoOutputReference.Initializer"></a>
 
 ```java
@@ -3329,6 +3343,8 @@ public IResolvable|SupportauthzSupportPermitSigningKeyInfo getInternalValue();
 
 ### SupportauthzSupportPermitTagsList <a name="SupportauthzSupportPermitTagsList" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitTagsList.Initializer"></a>
 
 ```java
@@ -3488,6 +3504,8 @@ public IResolvable|java.util.List<SupportauthzSupportPermitTags> getInternalValu
 
 
 ### SupportauthzSupportPermitTagsOutputReference <a name="SupportauthzSupportPermitTagsOutputReference" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.supportauthzSupportPermit.SupportauthzSupportPermitTagsOutputReference.Initializer"></a>
 

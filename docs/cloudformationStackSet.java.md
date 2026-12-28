@@ -4,7 +4,9 @@
 
 ### CloudformationStackSet <a name="CloudformationStackSet" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set awscc_cloudformation_stack_set}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set | awscc_cloudformation_stack_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSet.Initializer"></a>
 
@@ -132,7 +134,7 @@ Must be unique amongst siblings in the same scope
 
 Describes how the IAM roles required for stack set operations are created. By default, SELF-MANAGED is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#permission_model CloudformationStackSet#permission_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#permission_model | CloudformationStackSet#permission_model}
 
 ---
 
@@ -144,7 +146,7 @@ The name to associate with the stack set.
 
 The name must be unique in the Region where you create your stack set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_set_name CloudformationStackSet#stack_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_set_name | CloudformationStackSet#stack_set_name}
 
 ---
 
@@ -156,7 +158,7 @@ The Amazon Resource Number (ARN) of the IAM role to use to create this stack set
 
 Specify an IAM role only if you are using customized administrator roles to control which users or groups can manage specific stack sets within the same administrator account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#administration_role_arn CloudformationStackSet#administration_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#administration_role_arn | CloudformationStackSet#administration_role_arn}
 
 ---
 
@@ -168,7 +170,7 @@ Describes whether StackSets automatically deploys to AWS Organizations accounts 
 
 Specify only if PermissionModel is SERVICE_MANAGED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#auto_deployment CloudformationStackSet#auto_deployment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#auto_deployment | CloudformationStackSet#auto_deployment}
 
 ---
 
@@ -180,7 +182,7 @@ Specifies the AWS account that you are acting from.
 
 By default, SELF is specified. For self-managed permissions, specify SELF; for service-managed permissions, if you are signed in to the organization's management account, specify SELF. If you are signed in to a delegated administrator account, specify DELEGATED_ADMIN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#call_as CloudformationStackSet#call_as}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#call_as | CloudformationStackSet#call_as}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 In some cases, you must explicitly acknowledge that your stack set template contains certain capabilities in order for AWS CloudFormation to create the stack set and related stack instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#capabilities CloudformationStackSet#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#capabilities | CloudformationStackSet#capabilities}
 
 ---
 
@@ -202,7 +204,7 @@ A description of the stack set.
 
 You can use the description to identify the stack set's purpose or other important information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#description CloudformationStackSet#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#description | CloudformationStackSet#description}
 
 ---
 
@@ -214,7 +216,7 @@ The name of the IAM execution role to use to create the stack set.
 
 If you do not specify an execution role, AWS CloudFormation uses the AWSCloudFormationStackSetExecutionRole role for the stack set operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#execution_role_name CloudformationStackSet#execution_role_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#execution_role_name | CloudformationStackSet#execution_role_name}
 
 ---
 
@@ -224,7 +226,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Describes whether StackSets performs non-conflicting operations concurrently and queues conflicting operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#managed_execution CloudformationStackSet#managed_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#managed_execution | CloudformationStackSet#managed_execution}
 
 ---
 
@@ -234,7 +236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The user-specified preferences for how AWS CloudFormation performs a stack set operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#operation_preferences CloudformationStackSet#operation_preferences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#operation_preferences | CloudformationStackSet#operation_preferences}
 
 ---
 
@@ -244,7 +246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The input parameters for the stack set template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameters CloudformationStackSet#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameters | CloudformationStackSet#parameters}
 
 ---
 
@@ -254,7 +256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A group of stack instances with parameters in some specific accounts and regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_instances_group CloudformationStackSet#stack_instances_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_instances_group | CloudformationStackSet#stack_instances_group}
 
 ---
 
@@ -266,7 +268,7 @@ The key-value pairs to associate with this stack set and the stacks created from
 
 AWS CloudFormation also propagates these tags to supported resources that are created in the stacks. A maximum number of 50 tags can be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#tags CloudformationStackSet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#tags | CloudformationStackSet#tags}
 
 ---
 
@@ -276,7 +278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The structure that contains the template body, with a minimum length of 1 byte and a maximum length of 51,200 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_body CloudformationStackSet#template_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_body | CloudformationStackSet#template_body}
 
 ---
 
@@ -288,7 +290,7 @@ Location of file containing the template body.
 
 The URL must point to a template (max size: 460,800 bytes) that is located in an Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_url CloudformationStackSet#template_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_url | CloudformationStackSet#template_url}
 
 ---
 
@@ -941,7 +943,7 @@ The construct id used in the generated config for the CloudformationStackSet to 
 
 The id of the existing CloudformationStackSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1524,7 +1526,7 @@ A list of StackSet ARNs that this StackSet depends on for auto-deployment operat
 
 When auto-deployment is triggered, operations will be sequenced to ensure all dependencies complete successfully before this StackSet's operation begins.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#depends_on CloudformationStackSet#depends_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#depends_on | CloudformationStackSet#depends_on}
 
 ---
 
@@ -1540,7 +1542,7 @@ If set to true, StackSets automatically deploys additional stack instances to AW
 
 If an account is removed from a target organization or OU, StackSets deletes stack instances from the account in the specified Regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#enabled CloudformationStackSet#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#enabled | CloudformationStackSet#enabled}
 
 ---
 
@@ -1556,7 +1558,7 @@ If set to true, stack resources are retained when an account is removed from a t
 
 If set to false, stack resources are deleted. Specify only if Enabled is set to True.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#retain_stacks_on_account_removal CloudformationStackSet#retain_stacks_on_account_removal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#retain_stacks_on_account_removal | CloudformationStackSet#retain_stacks_on_account_removal}
 
 ---
 
@@ -1702,7 +1704,7 @@ public java.lang.String getPermissionModel();
 
 Describes how the IAM roles required for stack set operations are created. By default, SELF-MANAGED is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#permission_model CloudformationStackSet#permission_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#permission_model | CloudformationStackSet#permission_model}
 
 ---
 
@@ -1718,7 +1720,7 @@ The name to associate with the stack set.
 
 The name must be unique in the Region where you create your stack set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_set_name CloudformationStackSet#stack_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_set_name | CloudformationStackSet#stack_set_name}
 
 ---
 
@@ -1734,7 +1736,7 @@ The Amazon Resource Number (ARN) of the IAM role to use to create this stack set
 
 Specify an IAM role only if you are using customized administrator roles to control which users or groups can manage specific stack sets within the same administrator account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#administration_role_arn CloudformationStackSet#administration_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#administration_role_arn | CloudformationStackSet#administration_role_arn}
 
 ---
 
@@ -1750,7 +1752,7 @@ Describes whether StackSets automatically deploys to AWS Organizations accounts 
 
 Specify only if PermissionModel is SERVICE_MANAGED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#auto_deployment CloudformationStackSet#auto_deployment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#auto_deployment | CloudformationStackSet#auto_deployment}
 
 ---
 
@@ -1766,7 +1768,7 @@ Specifies the AWS account that you are acting from.
 
 By default, SELF is specified. For self-managed permissions, specify SELF; for service-managed permissions, if you are signed in to the organization's management account, specify SELF. If you are signed in to a delegated administrator account, specify DELEGATED_ADMIN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#call_as CloudformationStackSet#call_as}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#call_as | CloudformationStackSet#call_as}
 
 ---
 
@@ -1780,7 +1782,7 @@ public java.util.List<java.lang.String> getCapabilities();
 
 In some cases, you must explicitly acknowledge that your stack set template contains certain capabilities in order for AWS CloudFormation to create the stack set and related stack instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#capabilities CloudformationStackSet#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#capabilities | CloudformationStackSet#capabilities}
 
 ---
 
@@ -1796,7 +1798,7 @@ A description of the stack set.
 
 You can use the description to identify the stack set's purpose or other important information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#description CloudformationStackSet#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#description | CloudformationStackSet#description}
 
 ---
 
@@ -1812,7 +1814,7 @@ The name of the IAM execution role to use to create the stack set.
 
 If you do not specify an execution role, AWS CloudFormation uses the AWSCloudFormationStackSetExecutionRole role for the stack set operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#execution_role_name CloudformationStackSet#execution_role_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#execution_role_name | CloudformationStackSet#execution_role_name}
 
 ---
 
@@ -1826,7 +1828,7 @@ public CloudformationStackSetManagedExecution getManagedExecution();
 
 Describes whether StackSets performs non-conflicting operations concurrently and queues conflicting operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#managed_execution CloudformationStackSet#managed_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#managed_execution | CloudformationStackSet#managed_execution}
 
 ---
 
@@ -1840,7 +1842,7 @@ public CloudformationStackSetOperationPreferences getOperationPreferences();
 
 The user-specified preferences for how AWS CloudFormation performs a stack set operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#operation_preferences CloudformationStackSet#operation_preferences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#operation_preferences | CloudformationStackSet#operation_preferences}
 
 ---
 
@@ -1854,7 +1856,7 @@ public IResolvable|java.util.List<CloudformationStackSetParameters> getParameter
 
 The input parameters for the stack set template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameters CloudformationStackSet#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameters | CloudformationStackSet#parameters}
 
 ---
 
@@ -1868,7 +1870,7 @@ public IResolvable|java.util.List<CloudformationStackSetStackInstancesGroup> get
 
 A group of stack instances with parameters in some specific accounts and regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_instances_group CloudformationStackSet#stack_instances_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#stack_instances_group | CloudformationStackSet#stack_instances_group}
 
 ---
 
@@ -1884,7 +1886,7 @@ The key-value pairs to associate with this stack set and the stacks created from
 
 AWS CloudFormation also propagates these tags to supported resources that are created in the stacks. A maximum number of 50 tags can be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#tags CloudformationStackSet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#tags | CloudformationStackSet#tags}
 
 ---
 
@@ -1898,7 +1900,7 @@ public java.lang.String getTemplateBody();
 
 The structure that contains the template body, with a minimum length of 1 byte and a maximum length of 51,200 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_body CloudformationStackSet#template_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_body | CloudformationStackSet#template_body}
 
 ---
 
@@ -1914,7 +1916,7 @@ Location of file containing the template body.
 
 The URL must point to a template (max size: 460,800 bytes) that is located in an Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_url CloudformationStackSet#template_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#template_url | CloudformationStackSet#template_url}
 
 ---
 
@@ -1950,7 +1952,7 @@ When true, StackSets performs non-conflicting operations concurrently and queues
 
 After conflicting operations finish, StackSets starts queued operations in request order.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#active CloudformationStackSet#active}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#active | CloudformationStackSet#active}
 
 ---
 
@@ -1977,12 +1979,12 @@ CloudformationStackSetOperationPreferences.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.concurrencyMode">concurrencyMode</a></code> | <code>java.lang.String</code> | Specifies how the concurrency level behaves during the operation execution. |
-| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.failureToleranceCount">failureToleranceCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_count CloudformationStackSet#failure_tolerance_count}. |
-| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.failureTolerancePercentage">failureTolerancePercentage</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_percentage CloudformationStackSet#failure_tolerance_percentage}. |
-| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.maxConcurrentCount">maxConcurrentCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_count CloudformationStackSet#max_concurrent_count}. |
-| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.maxConcurrentPercentage">maxConcurrentPercentage</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_percentage CloudformationStackSet#max_concurrent_percentage}. |
+| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.failureToleranceCount">failureToleranceCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_count \| CloudformationStackSet#failure_tolerance_count}. |
+| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.failureTolerancePercentage">failureTolerancePercentage</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_percentage \| CloudformationStackSet#failure_tolerance_percentage}. |
+| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.maxConcurrentCount">maxConcurrentCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_count \| CloudformationStackSet#max_concurrent_count}. |
+| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.maxConcurrentPercentage">maxConcurrentPercentage</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_percentage \| CloudformationStackSet#max_concurrent_percentage}. |
 | <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.regionConcurrencyType">regionConcurrencyType</a></code> | <code>java.lang.String</code> | The concurrency type of deploying StackSets operations in regions, could be in parallel or one region at a time. |
-| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.regionOrder">regionOrder</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#region_order CloudformationStackSet#region_order}. |
+| <code><a href="#@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferences.property.regionOrder">regionOrder</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#region_order \| CloudformationStackSet#region_order}. |
 
 ---
 
@@ -1996,7 +1998,7 @@ public java.lang.String getConcurrencyMode();
 
 Specifies how the concurrency level behaves during the operation execution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#concurrency_mode CloudformationStackSet#concurrency_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#concurrency_mode | CloudformationStackSet#concurrency_mode}
 
 ---
 
@@ -2008,7 +2010,7 @@ public java.lang.Number getFailureToleranceCount();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_count CloudformationStackSet#failure_tolerance_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_count | CloudformationStackSet#failure_tolerance_count}.
 
 ---
 
@@ -2020,7 +2022,7 @@ public java.lang.Number getFailureTolerancePercentage();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_percentage CloudformationStackSet#failure_tolerance_percentage}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#failure_tolerance_percentage | CloudformationStackSet#failure_tolerance_percentage}.
 
 ---
 
@@ -2032,7 +2034,7 @@ public java.lang.Number getMaxConcurrentCount();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_count CloudformationStackSet#max_concurrent_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_count | CloudformationStackSet#max_concurrent_count}.
 
 ---
 
@@ -2044,7 +2046,7 @@ public java.lang.Number getMaxConcurrentPercentage();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_percentage CloudformationStackSet#max_concurrent_percentage}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#max_concurrent_percentage | CloudformationStackSet#max_concurrent_percentage}.
 
 ---
 
@@ -2058,7 +2060,7 @@ public java.lang.String getRegionConcurrencyType();
 
 The concurrency type of deploying StackSets operations in regions, could be in parallel or one region at a time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#region_concurrency_type CloudformationStackSet#region_concurrency_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#region_concurrency_type | CloudformationStackSet#region_concurrency_type}
 
 ---
 
@@ -2070,7 +2072,7 @@ public java.util.List<java.lang.String> getRegionOrder();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#region_order CloudformationStackSet#region_order}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#region_order | CloudformationStackSet#region_order}.
 
 ---
 
@@ -2108,7 +2110,7 @@ The key associated with the parameter.
 
 If you don't specify a key and value for a particular parameter, AWS CloudFormation uses the default value that is specified in your template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_key CloudformationStackSet#parameter_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_key | CloudformationStackSet#parameter_key}
 
 ---
 
@@ -2122,7 +2124,7 @@ public java.lang.String getParameterValue();
 
 The input value associated with the parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_value CloudformationStackSet#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_value | CloudformationStackSet#parameter_value}
 
 ---
 
@@ -2160,7 +2162,7 @@ public CloudformationStackSetStackInstancesGroupDeploymentTargets getDeploymentT
 
 The AWS OrganizationalUnitIds or Accounts for which to create stack instances in the specified Regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#deployment_targets CloudformationStackSet#deployment_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#deployment_targets | CloudformationStackSet#deployment_targets}
 
 ---
 
@@ -2174,7 +2176,7 @@ public IResolvable|java.util.List<CloudformationStackSetStackInstancesGroupParam
 
 A list of stack set parameters whose values you want to override in the selected stack instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_overrides CloudformationStackSet#parameter_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_overrides | CloudformationStackSet#parameter_overrides}
 
 ---
 
@@ -2188,7 +2190,7 @@ public java.util.List<java.lang.String> getRegions();
 
 The names of one or more Regions where you want to create stack instances using the specified AWS account(s).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#regions CloudformationStackSet#regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#regions | CloudformationStackSet#regions}
 
 ---
 
@@ -2228,7 +2230,7 @@ public java.lang.String getAccountFilterType();
 
 The filter type you want to apply on organizational units and accounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#account_filter_type CloudformationStackSet#account_filter_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#account_filter_type | CloudformationStackSet#account_filter_type}
 
 ---
 
@@ -2242,7 +2244,7 @@ public java.util.List<java.lang.String> getAccounts();
 
 AWS accounts that you want to create stack instances in the specified Region(s) for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#accounts CloudformationStackSet#accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#accounts | CloudformationStackSet#accounts}
 
 ---
 
@@ -2256,7 +2258,7 @@ public java.lang.String getAccountsUrl();
 
 Returns the value of the AccountsUrl property. AccountsUrl is currently not supported when using Account Level Targeting (ALT).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#accounts_url CloudformationStackSet#accounts_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#accounts_url | CloudformationStackSet#accounts_url}
 
 ---
 
@@ -2270,7 +2272,7 @@ public java.util.List<java.lang.String> getOrganizationalUnitIds();
 
 The organization root ID or organizational unit (OU) IDs to which StackSets deploys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#organizational_unit_ids CloudformationStackSet#organizational_unit_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#organizational_unit_ids | CloudformationStackSet#organizational_unit_ids}
 
 ---
 
@@ -2308,7 +2310,7 @@ The key associated with the parameter.
 
 If you don't specify a key and value for a particular parameter, AWS CloudFormation uses the default value that is specified in your template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_key CloudformationStackSet#parameter_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_key | CloudformationStackSet#parameter_key}
 
 ---
 
@@ -2322,7 +2324,7 @@ public java.lang.String getParameterValue();
 
 The input value associated with the parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_value CloudformationStackSet#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#parameter_value | CloudformationStackSet#parameter_value}
 
 ---
 
@@ -2358,7 +2360,7 @@ public java.lang.String getKey();
 
 A string used to identify this tag. You can specify a maximum of 127 characters for a tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#key CloudformationStackSet#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#key | CloudformationStackSet#key}
 
 ---
 
@@ -2374,13 +2376,15 @@ A string containing the value for this tag.
 
 You can specify a maximum of 256 characters for a tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#value CloudformationStackSet#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_stack_set#value | CloudformationStackSet#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudformationStackSetAutoDeploymentOutputReference <a name="CloudformationStackSetAutoDeploymentOutputReference" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetAutoDeploymentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetAutoDeploymentOutputReference.Initializer"></a>
 
@@ -2718,6 +2722,8 @@ public IResolvable|CloudformationStackSetAutoDeployment getInternalValue();
 
 ### CloudformationStackSetManagedExecutionOutputReference <a name="CloudformationStackSetManagedExecutionOutputReference" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetManagedExecutionOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetManagedExecutionOutputReference.Initializer"></a>
 
 ```java
@@ -2995,6 +3001,8 @@ public IResolvable|CloudformationStackSetManagedExecution getInternalValue();
 
 
 ### CloudformationStackSetOperationPreferencesOutputReference <a name="CloudformationStackSetOperationPreferencesOutputReference" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferencesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetOperationPreferencesOutputReference.Initializer"></a>
 
@@ -3448,6 +3456,8 @@ public IResolvable|CloudformationStackSetOperationPreferences getInternalValue()
 
 ### CloudformationStackSetParametersList <a name="CloudformationStackSetParametersList" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetParametersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetParametersList.Initializer"></a>
 
 ```java
@@ -3607,6 +3617,8 @@ public IResolvable|java.util.List<CloudformationStackSetParameters> getInternalV
 
 
 ### CloudformationStackSetParametersOutputReference <a name="CloudformationStackSetParametersOutputReference" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetParametersOutputReference.Initializer"></a>
 
@@ -3932,6 +3944,8 @@ public IResolvable|CloudformationStackSetParameters getInternalValue();
 
 
 ### CloudformationStackSetStackInstancesGroupDeploymentTargetsOutputReference <a name="CloudformationStackSetStackInstancesGroupDeploymentTargetsOutputReference" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetStackInstancesGroupDeploymentTargetsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetStackInstancesGroupDeploymentTargetsOutputReference.Initializer"></a>
 
@@ -4298,6 +4312,8 @@ public IResolvable|CloudformationStackSetStackInstancesGroupDeploymentTargets ge
 
 ### CloudformationStackSetStackInstancesGroupList <a name="CloudformationStackSetStackInstancesGroupList" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetStackInstancesGroupList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetStackInstancesGroupList.Initializer"></a>
 
 ```java
@@ -4457,6 +4473,8 @@ public IResolvable|java.util.List<CloudformationStackSetStackInstancesGroup> get
 
 
 ### CloudformationStackSetStackInstancesGroupOutputReference <a name="CloudformationStackSetStackInstancesGroupOutputReference" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetStackInstancesGroupOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetStackInstancesGroupOutputReference.Initializer"></a>
 
@@ -4838,6 +4856,8 @@ public IResolvable|CloudformationStackSetStackInstancesGroup getInternalValue();
 
 ### CloudformationStackSetTagsList <a name="CloudformationStackSetTagsList" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetTagsList.Initializer"></a>
 
 ```java
@@ -4997,6 +5017,8 @@ public IResolvable|java.util.List<CloudformationStackSetTags> getInternalValue()
 
 
 ### CloudformationStackSetTagsOutputReference <a name="CloudformationStackSetTagsOutputReference" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationStackSet.CloudformationStackSetTagsOutputReference.Initializer"></a>
 

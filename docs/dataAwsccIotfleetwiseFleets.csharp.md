@@ -4,7 +4,9 @@
 
 ### DataAwsccIotfleetwiseFleets <a name="DataAwsccIotfleetwiseFleets" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseFleets.DataAwsccIotfleetwiseFleets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotfleetwise_fleets awscc_iotfleetwise_fleets}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotfleetwise_fleets | awscc_iotfleetwise_fleets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotfleetwiseFleets.DataAwsccIotfleetwiseFleets.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccIotfleetwiseFleet
 
 The id of the existing DataAwsccIotfleetwiseFleets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotfleetwise_fleets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotfleetwise_fleets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

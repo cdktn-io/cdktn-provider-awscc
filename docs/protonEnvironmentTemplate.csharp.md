@@ -4,7 +4,9 @@
 
 ### ProtonEnvironmentTemplate <a name="ProtonEnvironmentTemplate" id="@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template awscc_proton_environment_template}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template | awscc_proton_environment_template}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplate.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the ProtonEnvironmentTemplate 
 
 The id of the existing ProtonEnvironmentTemplate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -966,8 +968,8 @@ new ProtonEnvironmentTemplateConfig {
 | <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.description">Description</a></code> | <code>string</code> | <p>A description of the environment template.</p>. |
 | <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.displayName">DisplayName</a></code> | <code>string</code> | <p>The environment template name as displayed in the developer interface.</p>. |
 | <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.encryptionKey">EncryptionKey</a></code> | <code>string</code> | <p>A customer provided encryption key that Proton uses to encrypt data.</p>. |
-| <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#name ProtonEnvironmentTemplate#name}. |
-| <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.provisioning">Provisioning</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#provisioning ProtonEnvironmentTemplate#provisioning}. |
+| <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#name \| ProtonEnvironmentTemplate#name}. |
+| <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.provisioning">Provisioning</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#provisioning \| ProtonEnvironmentTemplate#provisioning}. |
 | <code><a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateTags">ProtonEnvironmentTemplateTags</a>[]</code> | <p>An optional list of metadata items that you can associate with the Proton environment template. |
 
 ---
@@ -1052,7 +1054,7 @@ public string Description { get; set; }
 
 <p>A description of the environment template.</p>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#description ProtonEnvironmentTemplate#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#description | ProtonEnvironmentTemplate#description}
 
 ---
 
@@ -1066,7 +1068,7 @@ public string DisplayName { get; set; }
 
 <p>The environment template name as displayed in the developer interface.</p>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#display_name ProtonEnvironmentTemplate#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#display_name | ProtonEnvironmentTemplate#display_name}
 
 ---
 
@@ -1080,7 +1082,7 @@ public string EncryptionKey { get; set; }
 
 <p>A customer provided encryption key that Proton uses to encrypt data.</p>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#encryption_key ProtonEnvironmentTemplate#encryption_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#encryption_key | ProtonEnvironmentTemplate#encryption_key}
 
 ---
 
@@ -1092,7 +1094,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#name ProtonEnvironmentTemplate#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#name | ProtonEnvironmentTemplate#name}.
 
 ---
 
@@ -1104,7 +1106,7 @@ public string Provisioning { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#provisioning ProtonEnvironmentTemplate#provisioning}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#provisioning | ProtonEnvironmentTemplate#provisioning}.
 
 ---
 
@@ -1122,7 +1124,7 @@ A tag is a key-value pair.</p>
 <p>For more information, see <a href="https://docs.aws.amazon.com/proton/latest/userguide/resources.html">Proton resources and tagging</a> in the
 <i>Proton User Guide</i>.</p>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#tags ProtonEnvironmentTemplate#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#tags | ProtonEnvironmentTemplate#tags}
 
 ---
 
@@ -1158,7 +1160,7 @@ public string Key { get; set; }
 
 <p>The key of the resource tag.</p>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#key ProtonEnvironmentTemplate#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#key | ProtonEnvironmentTemplate#key}
 
 ---
 
@@ -1172,13 +1174,15 @@ public string Value { get; set; }
 
 <p>The value of the resource tag.</p>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#value ProtonEnvironmentTemplate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/proton_environment_template#value | ProtonEnvironmentTemplate#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ProtonEnvironmentTemplateTagsList <a name="ProtonEnvironmentTemplateTagsList" id="@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateTagsList.Initializer"></a>
 
@@ -1339,6 +1343,8 @@ public IResolvable|ProtonEnvironmentTemplateTags[] InternalValue { get; }
 
 
 ### ProtonEnvironmentTemplateTagsOutputReference <a name="ProtonEnvironmentTemplateTagsOutputReference" id="@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.protonEnvironmentTemplate.ProtonEnvironmentTemplateTagsOutputReference.Initializer"></a>
 

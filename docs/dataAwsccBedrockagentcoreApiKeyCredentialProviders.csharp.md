@@ -4,7 +4,9 @@
 
 ### DataAwsccBedrockagentcoreApiKeyCredentialProviders <a name="DataAwsccBedrockagentcoreApiKeyCredentialProviders" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreApiKeyCredentialProviders.DataAwsccBedrockagentcoreApiKeyCredentialProviders"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_api_key_credential_providers awscc_bedrockagentcore_api_key_credential_providers}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_api_key_credential_providers | awscc_bedrockagentcore_api_key_credential_providers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockagentcoreApiKeyCredentialProviders.DataAwsccBedrockagentcoreApiKeyCredentialProviders.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccBedrockagentcoreA
 
 The id of the existing DataAwsccBedrockagentcoreApiKeyCredentialProviders that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_api_key_credential_providers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_api_key_credential_providers#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### OdbCloudVmCluster <a name="OdbCloudVmCluster" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster awscc_odb_cloud_vm_cluster}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster | awscc_odb_cloud_vm_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmCluster.Initializer"></a>
 
@@ -730,7 +732,7 @@ The construct id used in the generated config for the OdbCloudVmCluster to impor
 
 The id of the existing OdbCloudVmCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1741,7 +1743,7 @@ CloudExadataInfrastructureId *string
 
 The unique identifier of the Exadata infrastructure that this VM cluster belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cloud_exadata_infrastructure_id OdbCloudVmCluster#cloud_exadata_infrastructure_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cloud_exadata_infrastructure_id | OdbCloudVmCluster#cloud_exadata_infrastructure_id}
 
 ---
 
@@ -1755,7 +1757,7 @@ ClusterName *string
 
 The name of the Grid Infrastructure (GI) cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cluster_name OdbCloudVmCluster#cluster_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cluster_name | OdbCloudVmCluster#cluster_name}
 
 ---
 
@@ -1769,7 +1771,7 @@ CpuCoreCount *f64
 
 The number of CPU cores enabled on the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cpu_core_count OdbCloudVmCluster#cpu_core_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cpu_core_count | OdbCloudVmCluster#cpu_core_count}
 
 ---
 
@@ -1783,7 +1785,7 @@ DataCollectionOptions OdbCloudVmClusterDataCollectionOptions
 
 The set of diagnostic collection options enabled for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#data_collection_options OdbCloudVmCluster#data_collection_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#data_collection_options | OdbCloudVmCluster#data_collection_options}
 
 ---
 
@@ -1797,7 +1799,7 @@ DataStorageSizeInTBs *f64
 
 The size of the data disk group, in terabytes (TB), that's allocated for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#data_storage_size_in_t_bs OdbCloudVmCluster#data_storage_size_in_t_bs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#data_storage_size_in_t_bs | OdbCloudVmCluster#data_storage_size_in_t_bs}
 
 ---
 
@@ -1811,7 +1813,7 @@ DbNodes interface{}
 
 The DB nodes that are implicitly created and managed as part of this VM Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_nodes OdbCloudVmCluster#db_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_nodes | OdbCloudVmCluster#db_nodes}
 
 ---
 
@@ -1825,7 +1827,7 @@ DbNodeStorageSizeInGBs *f64
 
 The amount of local node storage, in gigabytes (GB), that's allocated for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_storage_size_in_g_bs OdbCloudVmCluster#db_node_storage_size_in_g_bs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_storage_size_in_g_bs | OdbCloudVmCluster#db_node_storage_size_in_g_bs}
 
 ---
 
@@ -1839,7 +1841,7 @@ DbServers *[]*string
 
 The list of database servers for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_servers OdbCloudVmCluster#db_servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_servers | OdbCloudVmCluster#db_servers}
 
 ---
 
@@ -1853,7 +1855,7 @@ DisplayName *string
 
 The user-friendly name for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#display_name OdbCloudVmCluster#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#display_name | OdbCloudVmCluster#display_name}
 
 ---
 
@@ -1867,7 +1869,7 @@ GiVersion *string
 
 The software version of the Oracle Grid Infrastructure (GI) for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#gi_version OdbCloudVmCluster#gi_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#gi_version | OdbCloudVmCluster#gi_version}
 
 ---
 
@@ -1881,7 +1883,7 @@ Hostname *string
 
 The host name for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#hostname OdbCloudVmCluster#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#hostname | OdbCloudVmCluster#hostname}
 
 ---
 
@@ -1895,7 +1897,7 @@ IamRoles interface{}
 
 The AWS Identity and Access Management (IAM) service roles associated with the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#iam_roles OdbCloudVmCluster#iam_roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#iam_roles | OdbCloudVmCluster#iam_roles}
 
 ---
 
@@ -1909,7 +1911,7 @@ IsLocalBackupEnabled interface{}
 
 Indicates whether database backups to local Exadata storage is enabled for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_local_backup_enabled OdbCloudVmCluster#is_local_backup_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_local_backup_enabled | OdbCloudVmCluster#is_local_backup_enabled}
 
 ---
 
@@ -1923,7 +1925,7 @@ IsSparseDiskgroupEnabled interface{}
 
 Indicates whether the VM cluster is configured with a sparse disk group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_sparse_diskgroup_enabled OdbCloudVmCluster#is_sparse_diskgroup_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_sparse_diskgroup_enabled | OdbCloudVmCluster#is_sparse_diskgroup_enabled}
 
 ---
 
@@ -1937,7 +1939,7 @@ LicenseModel *string
 
 The Oracle license model applied to the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#license_model OdbCloudVmCluster#license_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#license_model | OdbCloudVmCluster#license_model}
 
 ---
 
@@ -1951,7 +1953,7 @@ MemorySizeInGBs *f64
 
 The amount of memory, in gigabytes (GB), that's allocated for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#memory_size_in_g_bs OdbCloudVmCluster#memory_size_in_g_bs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#memory_size_in_g_bs | OdbCloudVmCluster#memory_size_in_g_bs}
 
 ---
 
@@ -1965,7 +1967,7 @@ OdbNetworkId *string
 
 The unique identifier of the ODB network for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#odb_network_id OdbCloudVmCluster#odb_network_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#odb_network_id | OdbCloudVmCluster#odb_network_id}
 
 ---
 
@@ -1979,7 +1981,7 @@ ScanListenerPortTcp *f64
 
 Property description not available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#scan_listener_port_tcp OdbCloudVmCluster#scan_listener_port_tcp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#scan_listener_port_tcp | OdbCloudVmCluster#scan_listener_port_tcp}
 
 ---
 
@@ -1993,7 +1995,7 @@ SshPublicKeys *[]*string
 
 The public key portion of one or more key pairs used for SSH access to the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#ssh_public_keys OdbCloudVmCluster#ssh_public_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#ssh_public_keys | OdbCloudVmCluster#ssh_public_keys}
 
 ---
 
@@ -2007,7 +2009,7 @@ SystemVersion *string
 
 The operating system version of the image chosen for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#system_version OdbCloudVmCluster#system_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#system_version | OdbCloudVmCluster#system_version}
 
 ---
 
@@ -2021,7 +2023,7 @@ Tags interface{}
 
 Tags to assign to the Vm Cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#tags OdbCloudVmCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#tags | OdbCloudVmCluster#tags}
 
 ---
 
@@ -2035,7 +2037,7 @@ TimeZone *string
 
 The time zone of the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#time_zone OdbCloudVmCluster#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#time_zone | OdbCloudVmCluster#time_zone}
 
 ---
 
@@ -2073,7 +2075,7 @@ IsDiagnosticsEventsEnabled interface{}
 
 Indicates whether diagnostic collection is enabled for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_diagnostics_events_enabled OdbCloudVmCluster#is_diagnostics_events_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_diagnostics_events_enabled | OdbCloudVmCluster#is_diagnostics_events_enabled}
 
 ---
 
@@ -2087,7 +2089,7 @@ IsHealthMonitoringEnabled interface{}
 
 Indicates whether health monitoring is enabled for the VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_health_monitoring_enabled OdbCloudVmCluster#is_health_monitoring_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_health_monitoring_enabled | OdbCloudVmCluster#is_health_monitoring_enabled}
 
 ---
 
@@ -2101,7 +2103,7 @@ IsIncidentLogsEnabled interface{}
 
 Indicates whether incident logs are enabled for the cloud VM cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_incident_logs_enabled OdbCloudVmCluster#is_incident_logs_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#is_incident_logs_enabled | OdbCloudVmCluster#is_incident_logs_enabled}
 
 ---
 
@@ -2149,7 +2151,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/odb/v3/odbcloudvmcluster"
 | <code><a href="#@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodes.property.memorySizeInGBs">MemorySizeInGBs</a></code> | <code>*f64</code> | The amount of memory, in gigabytes (GB), that allocated on the DB node. |
 | <code><a href="#@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodes.property.ocid">Ocid</a></code> | <code>*string</code> | The OCID of the DB node. |
 | <code><a href="#@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodes.property.status">Status</a></code> | <code>*string</code> | The current status of the DB node. |
-| <code><a href="#@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodes.property.tags">Tags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#tags OdbCloudVmCluster#tags}. |
+| <code><a href="#@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodes.property.tags">Tags</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#tags \| OdbCloudVmCluster#tags}. |
 | <code><a href="#@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodes.property.vnic2Id">Vnic2Id</a></code> | <code>*string</code> | The OCID of the second VNIC. |
 | <code><a href="#@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodes.property.vnicId">VnicId</a></code> | <code>*string</code> | The OCID of the VNIC. |
 
@@ -2165,7 +2167,7 @@ BackupIpId *string
 
 The Oracle Cloud ID (OCID) of the backup IP address that's associated with the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#backup_ip_id OdbCloudVmCluster#backup_ip_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#backup_ip_id | OdbCloudVmCluster#backup_ip_id}
 
 ---
 
@@ -2179,7 +2181,7 @@ BackupVnic2Id *string
 
 The OCID of the second backup virtual network interface card (VNIC) for the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#backup_vnic_2_id OdbCloudVmCluster#backup_vnic_2_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#backup_vnic_2_id | OdbCloudVmCluster#backup_vnic_2_id}
 
 ---
 
@@ -2193,7 +2195,7 @@ CpuCoreCount *f64
 
 The number of CPU cores enabled on the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cpu_core_count OdbCloudVmCluster#cpu_core_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#cpu_core_count | OdbCloudVmCluster#cpu_core_count}
 
 ---
 
@@ -2207,7 +2209,7 @@ DbNodeArn *string
 
 The Amazon Resource Name (ARN) of the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_arn OdbCloudVmCluster#db_node_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_arn | OdbCloudVmCluster#db_node_arn}
 
 ---
 
@@ -2221,7 +2223,7 @@ DbNodeId *string
 
 The unique identifier of the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_id OdbCloudVmCluster#db_node_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_id | OdbCloudVmCluster#db_node_id}
 
 ---
 
@@ -2235,7 +2237,7 @@ DbNodeStorageSizeInGBs *f64
 
 The amount of local node storage, in gigabytes (GB), that's allocated on the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_storage_size_in_g_bs OdbCloudVmCluster#db_node_storage_size_in_g_bs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_node_storage_size_in_g_bs | OdbCloudVmCluster#db_node_storage_size_in_g_bs}
 
 ---
 
@@ -2249,7 +2251,7 @@ DbServerId *string
 
 The unique identifier of the database server that's associated with the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_server_id OdbCloudVmCluster#db_server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_server_id | OdbCloudVmCluster#db_server_id}
 
 ---
 
@@ -2263,7 +2265,7 @@ DbSystemId *string
 
 The OCID of the DB system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_system_id OdbCloudVmCluster#db_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#db_system_id | OdbCloudVmCluster#db_system_id}
 
 ---
 
@@ -2277,7 +2279,7 @@ HostIpId *string
 
 The OCID of the host IP address that's associated with the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#host_ip_id OdbCloudVmCluster#host_ip_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#host_ip_id | OdbCloudVmCluster#host_ip_id}
 
 ---
 
@@ -2291,7 +2293,7 @@ Hostname *string
 
 The host name for the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#hostname OdbCloudVmCluster#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#hostname | OdbCloudVmCluster#hostname}
 
 ---
 
@@ -2305,7 +2307,7 @@ MemorySizeInGBs *f64
 
 The amount of memory, in gigabytes (GB), that allocated on the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#memory_size_in_g_bs OdbCloudVmCluster#memory_size_in_g_bs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#memory_size_in_g_bs | OdbCloudVmCluster#memory_size_in_g_bs}
 
 ---
 
@@ -2319,7 +2321,7 @@ Ocid *string
 
 The OCID of the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#ocid OdbCloudVmCluster#ocid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#ocid | OdbCloudVmCluster#ocid}
 
 ---
 
@@ -2333,7 +2335,7 @@ Status *string
 
 The current status of the DB node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#status OdbCloudVmCluster#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#status | OdbCloudVmCluster#status}
 
 ---
 
@@ -2345,7 +2347,7 @@ Tags interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#tags OdbCloudVmCluster#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#tags | OdbCloudVmCluster#tags}.
 
 ---
 
@@ -2359,7 +2361,7 @@ Vnic2Id *string
 
 The OCID of the second VNIC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#vnic_2_id OdbCloudVmCluster#vnic_2_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#vnic_2_id | OdbCloudVmCluster#vnic_2_id}
 
 ---
 
@@ -2373,7 +2375,7 @@ VnicId *string
 
 The OCID of the VNIC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#vnic_id OdbCloudVmCluster#vnic_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#vnic_id | OdbCloudVmCluster#vnic_id}
 
 ---
 
@@ -2409,7 +2411,9 @@ Key *string
 
 The key name of the tag.
 
-You can specify a value that's 1 to 128 Unicode characters in length and can't be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., :, /, =, +,
+You can specify a value that's 1 to 128 Unicode characters in length and can't be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., :, /, =, +, @, -, and ".
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#key | OdbCloudVmCluster#key}
 
 ---
 
@@ -2425,7 +2429,7 @@ The value for the tag.
 
 You can specify a value that's 1 to 256 characters in length. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#value OdbCloudVmCluster#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#value | OdbCloudVmCluster#value}
 
 ---
 
@@ -2463,7 +2467,7 @@ AwsIntegration *string
 
 The AWS integration configuration settings for the AWS Identity and Access Management (IAM) service role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#aws_integration OdbCloudVmCluster#aws_integration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#aws_integration | OdbCloudVmCluster#aws_integration}
 
 ---
 
@@ -2477,7 +2481,7 @@ IamRoleArn *string
 
 The Amazon Resource Name (ARN) of the AWS Identity and Access Management (IAM) service role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#iam_role_arn OdbCloudVmCluster#iam_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#iam_role_arn | OdbCloudVmCluster#iam_role_arn}
 
 ---
 
@@ -2491,7 +2495,7 @@ Status *string
 
 The current status of the AWS Identity and Access Management (IAM) service role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#status OdbCloudVmCluster#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#status | OdbCloudVmCluster#status}
 
 ---
 
@@ -2527,7 +2531,9 @@ Key *string
 
 The key name of the tag.
 
-You can specify a value that's 1 to 128 Unicode characters in length and can't be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., :, /, =, +,
+You can specify a value that's 1 to 128 Unicode characters in length and can't be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., :, /, =, +, @, -, and ".
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#key | OdbCloudVmCluster#key}
 
 ---
 
@@ -2543,13 +2549,15 @@ The value for the tag.
 
 You can specify a value that's 1 to 256 characters in length. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#value OdbCloudVmCluster#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_cloud_vm_cluster#value | OdbCloudVmCluster#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OdbCloudVmClusterDataCollectionOptionsOutputReference <a name="OdbCloudVmClusterDataCollectionOptionsOutputReference" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDataCollectionOptionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDataCollectionOptionsOutputReference.Initializer"></a>
 
@@ -2887,6 +2895,8 @@ func InternalValue() interface{}
 
 ### OdbCloudVmClusterDbNodesList <a name="OdbCloudVmClusterDbNodesList" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodesList.Initializer"></a>
 
 ```go
@@ -3046,6 +3056,8 @@ func InternalValue() interface{}
 
 
 ### OdbCloudVmClusterDbNodesOutputReference <a name="OdbCloudVmClusterDbNodesOutputReference" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterDbNodesOutputReference.Initializer"></a>
 
@@ -3791,6 +3803,8 @@ func InternalValue() interface{}
 
 ### OdbCloudVmClusterIamRolesList <a name="OdbCloudVmClusterIamRolesList" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterIamRolesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterIamRolesList.Initializer"></a>
 
 ```go
@@ -3950,6 +3964,8 @@ func InternalValue() interface{}
 
 
 ### OdbCloudVmClusterIamRolesOutputReference <a name="OdbCloudVmClusterIamRolesOutputReference" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterIamRolesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterIamRolesOutputReference.Initializer"></a>
 
@@ -4305,6 +4321,8 @@ func InternalValue() interface{}
 
 ### OdbCloudVmClusterTagsList <a name="OdbCloudVmClusterTagsList" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterTagsList.Initializer"></a>
 
 ```go
@@ -4464,6 +4482,8 @@ func InternalValue() interface{}
 
 
 ### OdbCloudVmClusterTagsOutputReference <a name="OdbCloudVmClusterTagsOutputReference" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbCloudVmCluster.OdbCloudVmClusterTagsOutputReference.Initializer"></a>
 

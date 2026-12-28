@@ -4,7 +4,9 @@
 
 ### DataAwsccComprehendFlywheels <a name="DataAwsccComprehendFlywheels" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheels.DataAwsccComprehendFlywheels"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_flywheels awscc_comprehend_flywheels}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_flywheels | awscc_comprehend_flywheels}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendFlywheels.DataAwsccComprehendFlywheels.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccComprehendFlywhee
 
 The id of the existing DataAwsccComprehendFlywheels that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_flywheels#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_flywheels#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccApprunnerVpcIngressConnections <a name="DataAwsccApprunnerVpcIngressConnections" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnections"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_vpc_ingress_connections awscc_apprunner_vpc_ingress_connections}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_vpc_ingress_connections | awscc_apprunner_vpc_ingress_connections}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApprunnerVpcIngressConnections.DataAwsccApprunnerVpcIngressConnections.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccApprunnerVpcIngre
 
 The id of the existing DataAwsccApprunnerVpcIngressConnections that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_vpc_ingress_connections#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_vpc_ingress_connections#import | import section} in the documentation of this resource for the id to use
 
 ---
 

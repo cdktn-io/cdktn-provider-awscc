@@ -4,7 +4,9 @@
 
 ### AppsyncDataSource <a name="AppsyncDataSource" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source awscc_appsync_data_source}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source | awscc_appsync_data_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer"></a>
 
@@ -55,7 +57,7 @@ AppsyncDataSource.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.eventBridgeConfig">eventBridgeConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceEventBridgeConfig">AppsyncDataSourceEventBridgeConfig</a></code> | ARN for the EventBridge bus. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.httpConfig">httpConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfig">AppsyncDataSourceHttpConfig</a></code> | Endpoints for an HTTP data source. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.lambdaConfig">lambdaConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceLambdaConfig">AppsyncDataSourceLambdaConfig</a></code> | An ARN of a Lambda function in valid ARN format. |
-| <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.metricsConfig">metricsConfig</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config AppsyncDataSource#metrics_config}. |
+| <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.metricsConfig">metricsConfig</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config \| AppsyncDataSource#metrics_config}. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.openSearchServiceConfig">openSearchServiceConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceOpenSearchServiceConfig">AppsyncDataSourceOpenSearchServiceConfig</a></code> | AWS Region and Endpoints for an Amazon OpenSearch Service domain in your account. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.relationalDatabaseConfig">relationalDatabaseConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceRelationalDatabaseConfig">AppsyncDataSourceRelationalDatabaseConfig</a></code> | Relational Database configuration of the relational database data source. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSource.Initializer.parameter.serviceRoleArn">serviceRoleArn</a></code> | <code>java.lang.String</code> | The AWS Identity and Access Management service role ARN for the data source. |
@@ -128,7 +130,7 @@ Must be unique amongst siblings in the same scope
 
 Unique AWS AppSync GraphQL API identifier where this data source will be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#api_id AppsyncDataSource#api_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#api_id | AppsyncDataSource#api_id}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Friendly name for you to identify your AppSync data source after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#name AppsyncDataSource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#name | AppsyncDataSource#name}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#type AppsyncDataSource#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#type | AppsyncDataSource#type}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#description AppsyncDataSource#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#description | AppsyncDataSource#description}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 AWS Region and TableName for an Amazon DynamoDB table in your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#dynamo_db_config AppsyncDataSource#dynamo_db_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#dynamo_db_config | AppsyncDataSource#dynamo_db_config}
 
 ---
 
@@ -180,7 +182,7 @@ AWS Region and Endpoints for an Amazon OpenSearch Service domain in your account
 
 As of September 2021, Amazon Elasticsearch Service is Amazon OpenSearch Service. This property is deprecated. For new data sources, use OpenSearchServiceConfig to specify an OpenSearch Service data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#elasticsearch_config AppsyncDataSource#elasticsearch_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#elasticsearch_config | AppsyncDataSource#elasticsearch_config}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 ARN for the EventBridge bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#event_bridge_config AppsyncDataSource#event_bridge_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#event_bridge_config | AppsyncDataSource#event_bridge_config}
 
 ---
 
@@ -200,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Endpoints for an HTTP data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#http_config AppsyncDataSource#http_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#http_config | AppsyncDataSource#http_config}
 
 ---
 
@@ -212,7 +214,7 @@ An ARN of a Lambda function in valid ARN format.
 
 This can be the ARN of a Lambda function that exists in the current account or in another account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#lambda_config AppsyncDataSource#lambda_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#lambda_config | AppsyncDataSource#lambda_config}
 
 ---
 
@@ -220,7 +222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config AppsyncDataSource#metrics_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config | AppsyncDataSource#metrics_config}.
 
 ---
 
@@ -230,7 +232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 AWS Region and Endpoints for an Amazon OpenSearch Service domain in your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#open_search_service_config AppsyncDataSource#open_search_service_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#open_search_service_config | AppsyncDataSource#open_search_service_config}
 
 ---
 
@@ -240,7 +242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Relational Database configuration of the relational database data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#relational_database_config AppsyncDataSource#relational_database_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#relational_database_config | AppsyncDataSource#relational_database_config}
 
 ---
 
@@ -252,7 +254,7 @@ The AWS Identity and Access Management service role ARN for the data source.
 
 The system assumes this role when accessing the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#service_role_arn AppsyncDataSource#service_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#service_role_arn | AppsyncDataSource#service_role_arn}
 
 ---
 
@@ -897,7 +899,7 @@ The construct id used in the generated config for the AppsyncDataSource to impor
 
 The id of the existing AppsyncDataSource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1451,7 +1453,7 @@ AppsyncDataSourceConfig.builder()
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.eventBridgeConfig">eventBridgeConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceEventBridgeConfig">AppsyncDataSourceEventBridgeConfig</a></code> | ARN for the EventBridge bus. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.httpConfig">httpConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfig">AppsyncDataSourceHttpConfig</a></code> | Endpoints for an HTTP data source. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.lambdaConfig">lambdaConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceLambdaConfig">AppsyncDataSourceLambdaConfig</a></code> | An ARN of a Lambda function in valid ARN format. |
-| <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.metricsConfig">metricsConfig</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config AppsyncDataSource#metrics_config}. |
+| <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.metricsConfig">metricsConfig</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config \| AppsyncDataSource#metrics_config}. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.openSearchServiceConfig">openSearchServiceConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceOpenSearchServiceConfig">AppsyncDataSourceOpenSearchServiceConfig</a></code> | AWS Region and Endpoints for an Amazon OpenSearch Service domain in your account. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.relationalDatabaseConfig">relationalDatabaseConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceRelationalDatabaseConfig">AppsyncDataSourceRelationalDatabaseConfig</a></code> | Relational Database configuration of the relational database data source. |
 | <code><a href="#@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceConfig.property.serviceRoleArn">serviceRoleArn</a></code> | <code>java.lang.String</code> | The AWS Identity and Access Management service role ARN for the data source. |
@@ -1538,7 +1540,7 @@ public java.lang.String getApiId();
 
 Unique AWS AppSync GraphQL API identifier where this data source will be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#api_id AppsyncDataSource#api_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#api_id | AppsyncDataSource#api_id}
 
 ---
 
@@ -1552,7 +1554,7 @@ public java.lang.String getName();
 
 Friendly name for you to identify your AppSync data source after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#name AppsyncDataSource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#name | AppsyncDataSource#name}
 
 ---
 
@@ -1566,7 +1568,7 @@ public java.lang.String getType();
 
 The type of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#type AppsyncDataSource#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#type | AppsyncDataSource#type}
 
 ---
 
@@ -1580,7 +1582,7 @@ public java.lang.String getDescription();
 
 The description of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#description AppsyncDataSource#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#description | AppsyncDataSource#description}
 
 ---
 
@@ -1594,7 +1596,7 @@ public AppsyncDataSourceDynamoDbConfig getDynamoDbConfig();
 
 AWS Region and TableName for an Amazon DynamoDB table in your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#dynamo_db_config AppsyncDataSource#dynamo_db_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#dynamo_db_config | AppsyncDataSource#dynamo_db_config}
 
 ---
 
@@ -1610,7 +1612,7 @@ AWS Region and Endpoints for an Amazon OpenSearch Service domain in your account
 
 As of September 2021, Amazon Elasticsearch Service is Amazon OpenSearch Service. This property is deprecated. For new data sources, use OpenSearchServiceConfig to specify an OpenSearch Service data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#elasticsearch_config AppsyncDataSource#elasticsearch_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#elasticsearch_config | AppsyncDataSource#elasticsearch_config}
 
 ---
 
@@ -1624,7 +1626,7 @@ public AppsyncDataSourceEventBridgeConfig getEventBridgeConfig();
 
 ARN for the EventBridge bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#event_bridge_config AppsyncDataSource#event_bridge_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#event_bridge_config | AppsyncDataSource#event_bridge_config}
 
 ---
 
@@ -1638,7 +1640,7 @@ public AppsyncDataSourceHttpConfig getHttpConfig();
 
 Endpoints for an HTTP data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#http_config AppsyncDataSource#http_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#http_config | AppsyncDataSource#http_config}
 
 ---
 
@@ -1654,7 +1656,7 @@ An ARN of a Lambda function in valid ARN format.
 
 This can be the ARN of a Lambda function that exists in the current account or in another account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#lambda_config AppsyncDataSource#lambda_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#lambda_config | AppsyncDataSource#lambda_config}
 
 ---
 
@@ -1666,7 +1668,7 @@ public java.lang.String getMetricsConfig();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config AppsyncDataSource#metrics_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#metrics_config | AppsyncDataSource#metrics_config}.
 
 ---
 
@@ -1680,7 +1682,7 @@ public AppsyncDataSourceOpenSearchServiceConfig getOpenSearchServiceConfig();
 
 AWS Region and Endpoints for an Amazon OpenSearch Service domain in your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#open_search_service_config AppsyncDataSource#open_search_service_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#open_search_service_config | AppsyncDataSource#open_search_service_config}
 
 ---
 
@@ -1694,7 +1696,7 @@ public AppsyncDataSourceRelationalDatabaseConfig getRelationalDatabaseConfig();
 
 Relational Database configuration of the relational database data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#relational_database_config AppsyncDataSource#relational_database_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#relational_database_config | AppsyncDataSource#relational_database_config}
 
 ---
 
@@ -1710,7 +1712,7 @@ The AWS Identity and Access Management service role ARN for the data source.
 
 The system assumes this role when accessing the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#service_role_arn AppsyncDataSource#service_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#service_role_arn | AppsyncDataSource#service_role_arn}
 
 ---
 
@@ -1752,7 +1754,7 @@ public java.lang.String getAwsRegion();
 
 The AWS Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region AppsyncDataSource#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region | AppsyncDataSource#aws_region}
 
 ---
 
@@ -1766,7 +1768,7 @@ public AppsyncDataSourceDynamoDbConfigDeltaSyncConfig getDeltaSyncConfig();
 
 The DeltaSyncConfig for a versioned datasource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#delta_sync_config AppsyncDataSource#delta_sync_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#delta_sync_config | AppsyncDataSource#delta_sync_config}
 
 ---
 
@@ -1780,7 +1782,7 @@ public java.lang.String getTableName();
 
 The table name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#table_name AppsyncDataSource#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#table_name | AppsyncDataSource#table_name}
 
 ---
 
@@ -1794,7 +1796,7 @@ public java.lang.Boolean|IResolvable getUseCallerCredentials();
 
 Set to TRUE to use AWS Identity and Access Management with this data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#use_caller_credentials AppsyncDataSource#use_caller_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#use_caller_credentials | AppsyncDataSource#use_caller_credentials}
 
 ---
 
@@ -1808,7 +1810,7 @@ public java.lang.Boolean|IResolvable getVersioned();
 
 Set to TRUE to use Conflict Detection and Resolution with this data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#versioned AppsyncDataSource#versioned}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#versioned | AppsyncDataSource#versioned}
 
 ---
 
@@ -1846,7 +1848,7 @@ public java.lang.String getBaseTableTtl();
 
 The number of minutes that an Item is stored in the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#base_table_ttl AppsyncDataSource#base_table_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#base_table_ttl | AppsyncDataSource#base_table_ttl}
 
 ---
 
@@ -1860,7 +1862,7 @@ public java.lang.String getDeltaSyncTableName();
 
 The Delta Sync table name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#delta_sync_table_name AppsyncDataSource#delta_sync_table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#delta_sync_table_name | AppsyncDataSource#delta_sync_table_name}
 
 ---
 
@@ -1874,7 +1876,7 @@ public java.lang.String getDeltaSyncTableTtl();
 
 The number of minutes that a Delta Sync log entry is stored in the Delta Sync table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#delta_sync_table_ttl AppsyncDataSource#delta_sync_table_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#delta_sync_table_ttl | AppsyncDataSource#delta_sync_table_ttl}
 
 ---
 
@@ -1910,7 +1912,7 @@ public java.lang.String getAwsRegion();
 
 The AWS Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region AppsyncDataSource#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region | AppsyncDataSource#aws_region}
 
 ---
 
@@ -1924,7 +1926,7 @@ public java.lang.String getEndpoint();
 
 The endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#endpoint AppsyncDataSource#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#endpoint | AppsyncDataSource#endpoint}
 
 ---
 
@@ -1958,7 +1960,7 @@ public java.lang.String getEventBusArn();
 
 ARN for the EventBridge bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#event_bus_arn AppsyncDataSource#event_bus_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#event_bus_arn | AppsyncDataSource#event_bus_arn}
 
 ---
 
@@ -1994,7 +1996,7 @@ public AppsyncDataSourceHttpConfigAuthorizationConfig getAuthorizationConfig();
 
 The authorization configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#authorization_config AppsyncDataSource#authorization_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#authorization_config | AppsyncDataSource#authorization_config}
 
 ---
 
@@ -2008,7 +2010,7 @@ public java.lang.String getEndpoint();
 
 The endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#endpoint AppsyncDataSource#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#endpoint | AppsyncDataSource#endpoint}
 
 ---
 
@@ -2044,7 +2046,7 @@ public java.lang.String getAuthorizationType();
 
 The authorization type that the HTTP endpoint requires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#authorization_type AppsyncDataSource#authorization_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#authorization_type | AppsyncDataSource#authorization_type}
 
 ---
 
@@ -2058,7 +2060,7 @@ public AppsyncDataSourceHttpConfigAuthorizationConfigAwsIamConfig getAwsIamConfi
 
 The AWS Identity and Access Management settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_iam_config AppsyncDataSource#aws_iam_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_iam_config | AppsyncDataSource#aws_iam_config}
 
 ---
 
@@ -2094,7 +2096,7 @@ public java.lang.String getSigningRegion();
 
 The signing Region for AWS Identity and Access Management authorization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#signing_region AppsyncDataSource#signing_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#signing_region | AppsyncDataSource#signing_region}
 
 ---
 
@@ -2108,7 +2110,7 @@ public java.lang.String getSigningServiceName();
 
 The signing service name for AWS Identity and Access Management authorization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#signing_service_name AppsyncDataSource#signing_service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#signing_service_name | AppsyncDataSource#signing_service_name}
 
 ---
 
@@ -2142,7 +2144,7 @@ public java.lang.String getLambdaFunctionArn();
 
 The ARN for the Lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#lambda_function_arn AppsyncDataSource#lambda_function_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#lambda_function_arn | AppsyncDataSource#lambda_function_arn}
 
 ---
 
@@ -2178,7 +2180,7 @@ public java.lang.String getAwsRegion();
 
 The AWS Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region AppsyncDataSource#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region | AppsyncDataSource#aws_region}
 
 ---
 
@@ -2192,7 +2194,7 @@ public java.lang.String getEndpoint();
 
 The endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#endpoint AppsyncDataSource#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#endpoint | AppsyncDataSource#endpoint}
 
 ---
 
@@ -2228,7 +2230,7 @@ public AppsyncDataSourceRelationalDatabaseConfigRdsHttpEndpointConfig getRdsHttp
 
 Information about the Amazon RDS resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#rds_http_endpoint_config AppsyncDataSource#rds_http_endpoint_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#rds_http_endpoint_config | AppsyncDataSource#rds_http_endpoint_config}
 
 ---
 
@@ -2242,7 +2244,7 @@ public java.lang.String getRelationalDatabaseSourceType();
 
 The type of relational data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#relational_database_source_type AppsyncDataSource#relational_database_source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#relational_database_source_type | AppsyncDataSource#relational_database_source_type}
 
 ---
 
@@ -2284,7 +2286,7 @@ public java.lang.String getAwsRegion();
 
 AWS Region for RDS HTTP endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region AppsyncDataSource#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_region | AppsyncDataSource#aws_region}
 
 ---
 
@@ -2298,7 +2300,7 @@ public java.lang.String getAwsSecretStoreArn();
 
 The ARN for database credentials stored in AWS Secrets Manager.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_secret_store_arn AppsyncDataSource#aws_secret_store_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#aws_secret_store_arn | AppsyncDataSource#aws_secret_store_arn}
 
 ---
 
@@ -2312,7 +2314,7 @@ public java.lang.String getDatabaseName();
 
 Logical database name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#database_name AppsyncDataSource#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#database_name | AppsyncDataSource#database_name}
 
 ---
 
@@ -2326,7 +2328,7 @@ public java.lang.String getDbClusterIdentifier();
 
 Amazon RDS cluster Amazon Resource Name (ARN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#db_cluster_identifier AppsyncDataSource#db_cluster_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#db_cluster_identifier | AppsyncDataSource#db_cluster_identifier}
 
 ---
 
@@ -2340,13 +2342,15 @@ public java.lang.String getSchema();
 
 Logical schema name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#schema AppsyncDataSource#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_data_source#schema | AppsyncDataSource#schema}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppsyncDataSourceDynamoDbConfigDeltaSyncConfigOutputReference <a name="AppsyncDataSourceDynamoDbConfigDeltaSyncConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceDynamoDbConfigDeltaSyncConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceDynamoDbConfigDeltaSyncConfigOutputReference.Initializer"></a>
 
@@ -2683,6 +2687,8 @@ public IResolvable|AppsyncDataSourceDynamoDbConfigDeltaSyncConfig getInternalVal
 
 
 ### AppsyncDataSourceDynamoDbConfigOutputReference <a name="AppsyncDataSourceDynamoDbConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceDynamoDbConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceDynamoDbConfigOutputReference.Initializer"></a>
 
@@ -3091,6 +3097,8 @@ public IResolvable|AppsyncDataSourceDynamoDbConfig getInternalValue();
 
 ### AppsyncDataSourceElasticsearchConfigOutputReference <a name="AppsyncDataSourceElasticsearchConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceElasticsearchConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceElasticsearchConfigOutputReference.Initializer"></a>
 
 ```java
@@ -3398,6 +3406,8 @@ public IResolvable|AppsyncDataSourceElasticsearchConfig getInternalValue();
 
 ### AppsyncDataSourceEventBridgeConfigOutputReference <a name="AppsyncDataSourceEventBridgeConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceEventBridgeConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceEventBridgeConfigOutputReference.Initializer"></a>
 
 ```java
@@ -3675,6 +3685,8 @@ public IResolvable|AppsyncDataSourceEventBridgeConfig getInternalValue();
 
 
 ### AppsyncDataSourceHttpConfigAuthorizationConfigAwsIamConfigOutputReference <a name="AppsyncDataSourceHttpConfigAuthorizationConfigAwsIamConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfigAuthorizationConfigAwsIamConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfigAuthorizationConfigAwsIamConfigOutputReference.Initializer"></a>
 
@@ -3982,6 +3994,8 @@ public IResolvable|AppsyncDataSourceHttpConfigAuthorizationConfigAwsIamConfig ge
 
 
 ### AppsyncDataSourceHttpConfigAuthorizationConfigOutputReference <a name="AppsyncDataSourceHttpConfigAuthorizationConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfigAuthorizationConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfigAuthorizationConfigOutputReference.Initializer"></a>
 
@@ -4303,6 +4317,8 @@ public IResolvable|AppsyncDataSourceHttpConfigAuthorizationConfig getInternalVal
 
 ### AppsyncDataSourceHttpConfigOutputReference <a name="AppsyncDataSourceHttpConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceHttpConfigOutputReference.Initializer"></a>
 
 ```java
@@ -4623,6 +4639,8 @@ public IResolvable|AppsyncDataSourceHttpConfig getInternalValue();
 
 ### AppsyncDataSourceLambdaConfigOutputReference <a name="AppsyncDataSourceLambdaConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceLambdaConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceLambdaConfigOutputReference.Initializer"></a>
 
 ```java
@@ -4900,6 +4918,8 @@ public IResolvable|AppsyncDataSourceLambdaConfig getInternalValue();
 
 
 ### AppsyncDataSourceRelationalDatabaseConfigOutputReference <a name="AppsyncDataSourceRelationalDatabaseConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceRelationalDatabaseConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceRelationalDatabaseConfigOutputReference.Initializer"></a>
 
@@ -5220,6 +5240,8 @@ public IResolvable|AppsyncDataSourceRelationalDatabaseConfig getInternalValue();
 
 
 ### AppsyncDataSourceRelationalDatabaseConfigRdsHttpEndpointConfigOutputReference <a name="AppsyncDataSourceRelationalDatabaseConfigRdsHttpEndpointConfigOutputReference" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceRelationalDatabaseConfigRdsHttpEndpointConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncDataSource.AppsyncDataSourceRelationalDatabaseConfigRdsHttpEndpointConfigOutputReference.Initializer"></a>
 

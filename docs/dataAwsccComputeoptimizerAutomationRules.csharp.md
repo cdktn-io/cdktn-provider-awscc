@@ -4,7 +4,9 @@
 
 ### DataAwsccComputeoptimizerAutomationRules <a name="DataAwsccComputeoptimizerAutomationRules" id="@cdktn/provider-awscc.dataAwsccComputeoptimizerAutomationRules.DataAwsccComputeoptimizerAutomationRules"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/computeoptimizer_automation_rules awscc_computeoptimizer_automation_rules}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/computeoptimizer_automation_rules | awscc_computeoptimizer_automation_rules}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComputeoptimizerAutomationRules.DataAwsccComputeoptimizerAutomationRules.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccComputeoptimizerA
 
 The id of the existing DataAwsccComputeoptimizerAutomationRules that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/computeoptimizer_automation_rules#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/computeoptimizer_automation_rules#import | import section} in the documentation of this resource for the id to use
 
 ---
 

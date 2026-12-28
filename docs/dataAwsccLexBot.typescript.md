@@ -4,7 +4,9 @@
 
 ### DataAwsccLexBot <a name="DataAwsccLexBot" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lex_bot awscc_lex_bot}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lex_bot | awscc_lex_bot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBot.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccLexBot to import.
 
 The id of the existing DataAwsccLexBot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lex_bot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lex_bot#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -3241,7 +3243,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lex_bot#id DataAwsccLexBot#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lex_bot#id | DataAwsccLexBot#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3416,6 +3418,8 @@ const dataAwsccLexBotTestBotAliasTags: dataAwsccLexBot.DataAwsccLexBotTestBotAli
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccLexBotBotFileS3LocationOutputReference <a name="DataAwsccLexBotBotFileS3LocationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotFileS3LocationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotFileS3LocationOutputReference.Initializer"></a>
 
@@ -3699,6 +3703,8 @@ public readonly internalValue: DataAwsccLexBotBotFileS3Location;
 
 ### DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsList <a name="DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsList.Initializer"></a>
 
 ```typescript
@@ -3847,6 +3853,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsOutputReference <a name="DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesCustomVocabularyCustomVocabularyItemsOutputReference.Initializer"></a>
 
@@ -4137,6 +4145,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesCustomVocabularyCustomVo
 
 ### DataAwsccLexBotBotLocalesCustomVocabularyOutputReference <a name="DataAwsccLexBotBotLocalesCustomVocabularyOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesCustomVocabularyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesCustomVocabularyOutputReference.Initializer"></a>
 
 ```typescript
@@ -4397,6 +4407,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesCustomVocabulary;
 
 ### DataAwsccLexBotBotLocalesIntentsDialogCodeHookOutputReference <a name="DataAwsccLexBotBotLocalesIntentsDialogCodeHookOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsDialogCodeHookOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsDialogCodeHookOutputReference.Initializer"></a>
 
 ```typescript
@@ -4656,6 +4668,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsDialogCodeHook;
 
 
 ### DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationOutputReference.Initializer"></a>
 
@@ -4950,6 +4964,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHo
 
 ### DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationStartResponseOutputReference <a name="DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationStartResponseOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationStartResponseOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationStartResponseOutputReference.Initializer"></a>
 
 ```typescript
@@ -5231,6 +5247,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHo
 
 
 ### DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationUpdateResponseOutputReference <a name="DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationUpdateResponseOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationUpdateResponseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookFulfillmentUpdatesSpecificationUpdateResponseOutputReference.Initializer"></a>
 
@@ -5514,6 +5532,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHo
 
 ### DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookOutputReference <a name="DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookOutputReference.Initializer"></a>
 
 ```typescript
@@ -5795,6 +5815,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHo
 
 
 ### DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookPostFulfillmentStatusSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookPostFulfillmentStatusSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookPostFulfillmentStatusSpecificationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHookPostFulfillmentStatusSpecificationOutputReference.Initializer"></a>
 
@@ -6078,6 +6100,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsFulfillmentCodeHo
 
 ### DataAwsccLexBotBotLocalesIntentsInputContextsList <a name="DataAwsccLexBotBotLocalesIntentsInputContextsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsInputContextsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsInputContextsList.Initializer"></a>
 
 ```typescript
@@ -6226,6 +6250,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsInputContextsOutputReference <a name="DataAwsccLexBotBotLocalesIntentsInputContextsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsInputContextsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsInputContextsOutputReference.Initializer"></a>
 
@@ -6505,6 +6531,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsInputContexts;
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsList <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsList.Initializer"></a>
 
 ```typescript
@@ -6653,6 +6681,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardButtonsOutputReference.Initializer"></a>
 
@@ -6942,6 +6972,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentClosingSett
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageImageResponseCardOutputReference.Initializer"></a>
 
@@ -7236,6 +7268,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentClosingSett
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListMessageOutputReference.Initializer"></a>
 
 ```typescript
@@ -7529,6 +7563,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentClosingSett
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructList <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructList.Initializer"></a>
 
 ```typescript
@@ -7677,6 +7713,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListStructOutputReference.Initializer"></a>
 
@@ -7967,6 +8005,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentClosingSett
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsList <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsList.Initializer"></a>
 
 ```typescript
@@ -8115,6 +8155,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseMessageGroupsListVariationsOutputReference.Initializer"></a>
 
@@ -8427,6 +8469,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentClosingSett
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingClosingResponseOutputReference.Initializer"></a>
 
 ```typescript
@@ -8698,6 +8742,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentClosingSett
 
 ### DataAwsccLexBotBotLocalesIntentsIntentClosingSettingOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentClosingSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentClosingSettingOutputReference.Initializer"></a>
 
 ```typescript
@@ -8968,6 +9014,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentClosingSett
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingOutputReference.Initializer"></a>
 
@@ -9250,6 +9298,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationOutputReference.Initializer"></a>
 
@@ -9555,6 +9605,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAllowedInputTypesOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAllowedInputTypesOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAllowedInputTypesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAllowedInputTypesOutputReference.Initializer"></a>
 
 ```typescript
@@ -9826,6 +9878,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationAudioSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationAudioSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationAudioSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationAudioSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -10096,6 +10150,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationDtmfSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationDtmfSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationDtmfSpecificationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationDtmfSpecificationOutputReference.Initializer"></a>
 
@@ -10390,6 +10446,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationAudioAndDtmfInputSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -10672,6 +10730,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationMap <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationMap" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationMap.Initializer"></a>
 
 ```typescript
@@ -10807,6 +10867,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationOutputReference.Initializer"></a>
 
@@ -11110,6 +11172,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 ### DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationTextInputSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationTextInputSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationTextInputSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsIntentConfirmationSettingPromptSpecificationPromptAttemptsSpecificationTextInputSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -11369,6 +11433,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsIntentConfirmatio
 
 
 ### DataAwsccLexBotBotLocalesIntentsKendraConfigurationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsKendraConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsKendraConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsKendraConfigurationOutputReference.Initializer"></a>
 
@@ -11652,6 +11718,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsKendraConfigurati
 
 ### DataAwsccLexBotBotLocalesIntentsList <a name="DataAwsccLexBotBotLocalesIntentsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsList.Initializer"></a>
 
 ```typescript
@@ -11801,6 +11869,8 @@ public readonly fqn: string;
 
 ### DataAwsccLexBotBotLocalesIntentsOutputContextsList <a name="DataAwsccLexBotBotLocalesIntentsOutputContextsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsOutputContextsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsOutputContextsList.Initializer"></a>
 
 ```typescript
@@ -11949,6 +12019,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsOutputContextsOutputReference <a name="DataAwsccLexBotBotLocalesIntentsOutputContextsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsOutputContextsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsOutputContextsOutputReference.Initializer"></a>
 
@@ -12249,6 +12321,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsOutputContexts;
 
 
 ### DataAwsccLexBotBotLocalesIntentsOutputReference <a name="DataAwsccLexBotBotLocalesIntentsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsOutputReference.Initializer"></a>
 
@@ -12660,6 +12734,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntents;
 
 ### DataAwsccLexBotBotLocalesIntentsSampleUtterancesList <a name="DataAwsccLexBotBotLocalesIntentsSampleUtterancesList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSampleUtterancesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSampleUtterancesList.Initializer"></a>
 
 ```typescript
@@ -12808,6 +12884,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsSampleUtterancesOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSampleUtterancesOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSampleUtterancesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSampleUtterancesOutputReference.Initializer"></a>
 
@@ -13087,6 +13165,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSampleUtterances;
 
 ### DataAwsccLexBotBotLocalesIntentsSlotPrioritiesList <a name="DataAwsccLexBotBotLocalesIntentsSlotPrioritiesList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotPrioritiesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotPrioritiesList.Initializer"></a>
 
 ```typescript
@@ -13235,6 +13315,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsSlotPrioritiesOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotPrioritiesOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotPrioritiesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotPrioritiesOutputReference.Initializer"></a>
 
@@ -13525,6 +13607,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotPriorities;
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsList <a name="DataAwsccLexBotBotLocalesIntentsSlotsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsList.Initializer"></a>
 
 ```typescript
@@ -13673,6 +13757,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsMultipleValuesSettingOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsMultipleValuesSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsMultipleValuesSettingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsMultipleValuesSettingOutputReference.Initializer"></a>
 
@@ -13934,6 +14020,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotsMultipleValu
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsObfuscationSettingOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsObfuscationSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsObfuscationSettingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsObfuscationSettingOutputReference.Initializer"></a>
 
 ```typescript
@@ -14193,6 +14281,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotsObfuscationS
 
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsOutputReference.Initializer"></a>
 
@@ -14527,6 +14617,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlots;
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructList <a name="DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructList.Initializer"></a>
 
 ```typescript
@@ -14675,6 +14767,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationDefaultValueListStructOutputReference.Initializer"></a>
 
@@ -14954,6 +15048,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotsValueElicita
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingDefaultValueSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -15213,6 +15309,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotsValueElicita
 
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingOutputReference.Initializer"></a>
 
@@ -15518,6 +15616,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotsValueElicita
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -15810,6 +15910,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotsValueElicita
 
 
 ### DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationStillWaitingResponseOutputReference <a name="DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationStillWaitingResponseOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationStillWaitingResponseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesIntentsSlotsValueElicitationSettingWaitAndContinueSpecificationStillWaitingResponseOutputReference.Initializer"></a>
 
@@ -16104,6 +16206,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesIntentsSlotsValueElicita
 
 ### DataAwsccLexBotBotLocalesList <a name="DataAwsccLexBotBotLocalesList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesList.Initializer"></a>
 
 ```typescript
@@ -16252,6 +16356,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesOutputReference <a name="DataAwsccLexBotBotLocalesOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesOutputReference.Initializer"></a>
 
@@ -16597,6 +16703,8 @@ public readonly internalValue: DataAwsccLexBotBotLocales;
 
 ### DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingOutputReference.Initializer"></a>
 
 ```typescript
@@ -16856,6 +16964,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesExternalSourceS
 
 
 ### DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingSourceOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingSourceOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingSourceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingGrammarSlotTypeSettingSourceOutputReference.Initializer"></a>
 
@@ -17139,6 +17249,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesExternalSourceS
 
 ### DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesExternalSourceSettingOutputReference.Initializer"></a>
 
 ```typescript
@@ -17399,6 +17511,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesExternalSourceS
 
 ### DataAwsccLexBotBotLocalesSlotTypesList <a name="DataAwsccLexBotBotLocalesSlotTypesList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesList.Initializer"></a>
 
 ```typescript
@@ -17547,6 +17661,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesSlotTypesOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesOutputReference.Initializer"></a>
 
@@ -17881,6 +17997,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypes;
 
 ### DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesList <a name="DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesList.Initializer"></a>
 
 ```typescript
@@ -18029,6 +18147,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesOutputReference.Initializer"></a>
 
@@ -18319,6 +18439,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesSlotTypeValues;
 
 ### DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSampleValueOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSampleValueOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSampleValueOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSampleValueOutputReference.Initializer"></a>
 
 ```typescript
@@ -18579,6 +18701,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesS
 
 ### DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsList <a name="DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsList.Initializer"></a>
 
 ```typescript
@@ -18727,6 +18851,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesSynonymsOutputReference.Initializer"></a>
 
@@ -19006,6 +19132,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesSlotTypeValuesS
 
 ### DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingAdvancedRecognitionSettingOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingAdvancedRecognitionSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingAdvancedRecognitionSettingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingAdvancedRecognitionSettingOutputReference.Initializer"></a>
 
 ```typescript
@@ -19265,6 +19393,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesValueSelectionS
 
 
 ### DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingOutputReference.Initializer"></a>
 
@@ -19548,6 +19678,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesValueSelectionS
 
 ### DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingRegexFilterOutputReference <a name="DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingRegexFilterOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingRegexFilterOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesSlotTypesValueSelectionSettingRegexFilterOutputReference.Initializer"></a>
 
 ```typescript
@@ -19807,6 +19939,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesSlotTypesValueSelectionS
 
 
 ### DataAwsccLexBotBotLocalesVoiceSettingsOutputReference <a name="DataAwsccLexBotBotLocalesVoiceSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesVoiceSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotLocalesVoiceSettingsOutputReference.Initializer"></a>
 
@@ -20079,6 +20213,8 @@ public readonly internalValue: DataAwsccLexBotBotLocalesVoiceSettings;
 
 ### DataAwsccLexBotBotTagsList <a name="DataAwsccLexBotBotTagsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotTagsList.Initializer"></a>
 
 ```typescript
@@ -20227,6 +20363,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotBotTagsOutputReference <a name="DataAwsccLexBotBotTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotBotTagsOutputReference.Initializer"></a>
 
@@ -20517,6 +20655,8 @@ public readonly internalValue: DataAwsccLexBotBotTags;
 
 ### DataAwsccLexBotDataPrivacyOutputReference <a name="DataAwsccLexBotDataPrivacyOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotDataPrivacyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotDataPrivacyOutputReference.Initializer"></a>
 
 ```typescript
@@ -20776,6 +20916,8 @@ public readonly internalValue: DataAwsccLexBotDataPrivacy;
 
 
 ### DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHookOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHookOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHookOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationLambdaCodeHookOutputReference.Initializer"></a>
 
@@ -21048,6 +21190,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsBotAliasLocale
 
 ### DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingCodeHookSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -21307,6 +21451,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsBotAliasLocale
 
 
 ### DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsBotAliasLocaleSettingOutputReference.Initializer"></a>
 
@@ -21579,6 +21725,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsBotAliasLocale
 
 ### DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsList <a name="DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsList.Initializer"></a>
 
 ```typescript
@@ -21727,6 +21875,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsBotAliasLocaleSettingsOutputReference.Initializer"></a>
 
@@ -22017,6 +22167,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsBotAliasLocale
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationOutputReference.Initializer"></a>
 
 ```typescript
@@ -22276,6 +22428,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsConversationLo
 
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationS3BucketOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationS3BucketOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationS3BucketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsDestinationS3BucketOutputReference.Initializer"></a>
 
@@ -22559,6 +22713,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsConversationLo
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsList <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsList.Initializer"></a>
 
 ```typescript
@@ -22707,6 +22863,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsAudioLogSettingsOutputReference.Initializer"></a>
 
@@ -22997,6 +23155,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsConversationLo
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsOutputReference.Initializer"></a>
 
 ```typescript
@@ -23267,6 +23427,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsConversationLo
 
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationCloudwatchOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationCloudwatchOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationCloudwatchOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationCloudwatchOutputReference.Initializer"></a>
 
@@ -23539,6 +23701,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsConversationLo
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsDestinationOutputReference.Initializer"></a>
 
 ```typescript
@@ -23799,6 +23963,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsConversationLo
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsList <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsList" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsList.Initializer"></a>
 
 ```typescript
@@ -23947,6 +24113,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsConversationLogSettingsTextLogSettingsOutputReference.Initializer"></a>
 
@@ -24236,6 +24404,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettingsConversationLo
 
 
 ### DataAwsccLexBotTestBotAliasSettingsOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsOutputReference.Initializer"></a>
 
@@ -24529,6 +24699,8 @@ public readonly internalValue: DataAwsccLexBotTestBotAliasSettings;
 
 
 ### DataAwsccLexBotTestBotAliasSettingsSentimentAnalysisSettingsOutputReference <a name="DataAwsccLexBotTestBotAliasSettingsSentimentAnalysisSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsSentimentAnalysisSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLexBot.DataAwsccLexBotTestBotAliasSettingsSentimentAnalysisSettingsOutputReference.Initializer"></a>
 

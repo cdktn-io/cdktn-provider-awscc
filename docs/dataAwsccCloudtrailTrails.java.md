@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudtrailTrails <a name="DataAwsccCloudtrailTrails" id="@cdktn/provider-awscc.dataAwsccCloudtrailTrails.DataAwsccCloudtrailTrails"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudtrail_trails awscc_cloudtrail_trails}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudtrail_trails | awscc_cloudtrail_trails}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudtrailTrails.DataAwsccCloudtrailTrails.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccCloudtrailTrails 
 
 The id of the existing DataAwsccCloudtrailTrails that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudtrail_trails#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudtrail_trails#import | import section} in the documentation of this resource for the id to use
 
 ---
 

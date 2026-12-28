@@ -4,7 +4,9 @@
 
 ### DataAwsccComprehendDocumentClassifiers <a name="DataAwsccComprehendDocumentClassifiers" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_document_classifiers awscc_comprehend_document_classifiers}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_document_classifiers | awscc_comprehend_document_classifiers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendDocumentClassifiers.DataAwsccComprehendDocumentClassifiers.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccComprehendDocumen
 
 The id of the existing DataAwsccComprehendDocumentClassifiers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_document_classifiers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_document_classifiers#import | import section} in the documentation of this resource for the id to use
 
 ---
 

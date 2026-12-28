@@ -4,7 +4,9 @@
 
 ### ApsResourcePolicy <a name="ApsResourcePolicy" id="@cdktn/provider-awscc.apsResourcePolicy.ApsResourcePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy awscc_aps_resource_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy | awscc_aps_resource_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsResourcePolicy.ApsResourcePolicy.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the ApsResourcePolicy to impor
 
 The id of the existing ApsResourcePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ PolicyDocument *string
 
 The JSON to use as the Resource-based Policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy#policy_document ApsResourcePolicy#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy#policy_document | ApsResourcePolicy#policy_document}
 
 ---
 
@@ -904,7 +906,7 @@ WorkspaceArn *string
 
 The Arn of an APS Workspace that the PolicyDocument will be attached to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy#workspace_arn ApsResourcePolicy#workspace_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_resource_policy#workspace_arn | ApsResourcePolicy#workspace_arn}
 
 ---
 

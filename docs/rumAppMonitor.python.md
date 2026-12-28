@@ -4,7 +4,9 @@
 
 ### RumAppMonitor <a name="RumAppMonitor" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor awscc_rum_app_monitor}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor | awscc_rum_app_monitor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer"></a>
 
@@ -52,7 +54,7 @@ rumAppMonitor.RumAppMonitor(
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer.parameter.deobfuscationConfiguration">deobfuscation_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfiguration">RumAppMonitorDeobfuscationConfiguration</a></code> | A structure that contains the configuration for how an app monitor can deobfuscate stack traces. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer.parameter.domain">domain</a></code> | <code>str</code> | The top-level internet domain name for which your application has administrative authority. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer.parameter.domainList">domain_list</a></code> | <code>typing.List[str]</code> | The top-level internet domain names for which your application has administrative authority. |
-| <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer.parameter.platform">platform</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform RumAppMonitor#platform}. |
+| <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer.parameter.platform">platform</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform \| RumAppMonitor#platform}. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer.parameter.resourcePolicy">resource_policy</a></code> | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorResourcePolicy">RumAppMonitorResourcePolicy</a></code> | A structure that defines resource policy attached to your app monitor. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitor.Initializer.parameter.tags">tags</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTags">RumAppMonitorTags</a>]</code> | Assigns one or more tags (key-value pairs) to the app monitor. |
 
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 A name for the app monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#name RumAppMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#name | RumAppMonitor#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 AppMonitor configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#app_monitor_configuration RumAppMonitor#app_monitor_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#app_monitor_configuration | RumAppMonitor#app_monitor_configuration}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 AppMonitor custom events configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#custom_events RumAppMonitor#custom_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#custom_events | RumAppMonitor#custom_events}
 
 ---
 
@@ -156,7 +158,7 @@ Data collected by RUM is kept by RUM for 30 days and then deleted.
 
 This parameter specifies whether RUM sends a copy of this telemetry data to CWLlong in your account. This enables you to keep the telemetry data for more than 30 days, but it does incur CWLlong charges. If you omit this parameter, the default is false
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#cw_log_enabled RumAppMonitor#cw_log_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#cw_log_enabled | RumAppMonitor#cw_log_enabled}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A structure that contains the configuration for how an app monitor can deobfuscate stack traces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#deobfuscation_configuration RumAppMonitor#deobfuscation_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#deobfuscation_configuration | RumAppMonitor#deobfuscation_configuration}
 
 ---
 
@@ -178,7 +180,7 @@ The top-level internet domain name for which your application has administrative
 
 The CreateAppMonitor requires either the domain or the domain list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain RumAppMonitor#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain | RumAppMonitor#domain}
 
 ---
 
@@ -190,7 +192,7 @@ The top-level internet domain names for which your application has administrativ
 
 The CreateAppMonitor requires either the domain or the domain list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain_list RumAppMonitor#domain_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain_list | RumAppMonitor#domain_list}
 
 ---
 
@@ -198,7 +200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform RumAppMonitor#platform}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform | RumAppMonitor#platform}.
 
 ---
 
@@ -208,7 +210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A structure that defines resource policy attached to your app monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#resource_policy RumAppMonitor#resource_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#resource_policy | RumAppMonitor#resource_policy}
 
 ---
 
@@ -220,7 +222,7 @@ Assigns one or more tags (key-value pairs) to the app monitor.
 
 Tags can help you organize and categorize your resources. You can also use them to scope user permissions by granting a user permission to access or change only resources with certain tag values. Tags don't have any semantic meaning to AWS and are interpreted strictly as strings of characters.You can associate as many as 50 tags with an app monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#tags RumAppMonitor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#tags | RumAppMonitor#tags}
 
 ---
 
@@ -681,7 +683,7 @@ If you set this to true, the RUM web client sets two cookies, a session cookie a
 
 The cookies allow the RUM web client to collect data relating to the number of users an application has and the behavior of the application across a sequence of events. Cookies are stored in the top-level domain of the current page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#allow_cookies RumAppMonitor#allow_cookies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#allow_cookies | RumAppMonitor#allow_cookies}
 
 ---
 
@@ -693,7 +695,7 @@ If you set this to true, RUM enables xray tracing for the user sessions that RUM
 
 RUM adds an xray trace header to allowed HTTP requests. It also records an xray segment for allowed HTTP requests. You can see traces and segments from these user sessions in the xray console and the CW ServiceLens console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#enable_x_ray RumAppMonitor#enable_x_ray}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#enable_x_ray | RumAppMonitor#enable_x_ray}
 
 ---
 
@@ -705,7 +707,7 @@ A list of URLs in your website or application to exclude from RUM data collectio
 
 You can't include both ExcludedPages and IncludedPages in the same operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#excluded_pages RumAppMonitor#excluded_pages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#excluded_pages | RumAppMonitor#excluded_pages}
 
 ---
 
@@ -715,7 +717,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of pages in the RUM console that are to be displayed with a favorite icon.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#favorite_pages RumAppMonitor#favorite_pages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#favorite_pages | RumAppMonitor#favorite_pages}
 
 ---
 
@@ -725,7 +727,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the guest IAM role that is attached to the identity pool that is used to authorize the sending of data to RUM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#guest_role_arn RumAppMonitor#guest_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#guest_role_arn | RumAppMonitor#guest_role_arn}
 
 ---
 
@@ -735,7 +737,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the identity pool that is used to authorize the sending of data to RUM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#identity_pool_id RumAppMonitor#identity_pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#identity_pool_id | RumAppMonitor#identity_pool_id}
 
 ---
 
@@ -747,7 +749,7 @@ If this app monitor is to collect data from only certain pages in your applicati
 
 You can't include both ExcludedPages and IncludedPages in the same operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#included_pages RumAppMonitor#included_pages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#included_pages | RumAppMonitor#included_pages}
 
 ---
 
@@ -757,7 +759,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of structures which define the destinations and the metrics that you want to send.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#metric_destinations RumAppMonitor#metric_destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#metric_destinations | RumAppMonitor#metric_destinations}
 
 ---
 
@@ -769,7 +771,7 @@ Specifies the percentage of user sessions to use for RUM data collection.
 
 Choosing a higher percentage gives you more data but also incurs more costs. The number you specify is the percentage of user sessions that will be used. If you omit this parameter, the default of 10 is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#session_sample_rate RumAppMonitor#session_sample_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#session_sample_rate | RumAppMonitor#session_sample_rate}
 
 ---
 
@@ -779,7 +781,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array that lists the types of telemetry data that this app monitor is to collect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#telemetries RumAppMonitor#telemetries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#telemetries | RumAppMonitor#telemetries}
 
 ---
 
@@ -797,7 +799,7 @@ def put_custom_events(
 
 Indicates whether AppMonitor accepts custom events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status RumAppMonitor#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status | RumAppMonitor#status}
 
 ---
 
@@ -815,7 +817,7 @@ def put_deobfuscation_configuration(
 
 A structure that contains the configuration for how an app monitor can unminify JavaScript error stack traces using source maps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#java_script_source_maps RumAppMonitor#java_script_source_maps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#java_script_source_maps | RumAppMonitor#java_script_source_maps}
 
 ---
 
@@ -834,7 +836,7 @@ def put_resource_policy(
 
 The JSON to use as the resource policy. The document can be up to 4 KB in size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_document RumAppMonitor#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_document | RumAppMonitor#policy_document}
 
 ---
 
@@ -848,7 +850,7 @@ You can provide the revision ID of your existing policy to make mutating request
 
 When you assign a policy revision ID, then later requests about that policy will be rejected with an InvalidPolicyRevisionIdException error if they don't provide the correct current revision ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_revision_id RumAppMonitor#policy_revision_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_revision_id | RumAppMonitor#policy_revision_id}
 
 ---
 
@@ -1034,7 +1036,7 @@ The construct id used in the generated config for the RumAppMonitor to import.
 
 The id of the existing RumAppMonitor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1521,7 +1523,7 @@ If you set this to true, the RUM web client sets two cookies, a session cookie a
 
 The cookies allow the RUM web client to collect data relating to the number of users an application has and the behavior of the application across a sequence of events. Cookies are stored in the top-level domain of the current page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#allow_cookies RumAppMonitor#allow_cookies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#allow_cookies | RumAppMonitor#allow_cookies}
 
 ---
 
@@ -1537,7 +1539,7 @@ If you set this to true, RUM enables xray tracing for the user sessions that RUM
 
 RUM adds an xray trace header to allowed HTTP requests. It also records an xray segment for allowed HTTP requests. You can see traces and segments from these user sessions in the xray console and the CW ServiceLens console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#enable_x_ray RumAppMonitor#enable_x_ray}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#enable_x_ray | RumAppMonitor#enable_x_ray}
 
 ---
 
@@ -1553,7 +1555,7 @@ A list of URLs in your website or application to exclude from RUM data collectio
 
 You can't include both ExcludedPages and IncludedPages in the same operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#excluded_pages RumAppMonitor#excluded_pages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#excluded_pages | RumAppMonitor#excluded_pages}
 
 ---
 
@@ -1567,7 +1569,7 @@ favorite_pages: typing.List[str]
 
 A list of pages in the RUM console that are to be displayed with a favorite icon.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#favorite_pages RumAppMonitor#favorite_pages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#favorite_pages | RumAppMonitor#favorite_pages}
 
 ---
 
@@ -1581,7 +1583,7 @@ guest_role_arn: str
 
 The ARN of the guest IAM role that is attached to the identity pool that is used to authorize the sending of data to RUM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#guest_role_arn RumAppMonitor#guest_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#guest_role_arn | RumAppMonitor#guest_role_arn}
 
 ---
 
@@ -1595,7 +1597,7 @@ identity_pool_id: str
 
 The ID of the identity pool that is used to authorize the sending of data to RUM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#identity_pool_id RumAppMonitor#identity_pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#identity_pool_id | RumAppMonitor#identity_pool_id}
 
 ---
 
@@ -1611,7 +1613,7 @@ If this app monitor is to collect data from only certain pages in your applicati
 
 You can't include both ExcludedPages and IncludedPages in the same operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#included_pages RumAppMonitor#included_pages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#included_pages | RumAppMonitor#included_pages}
 
 ---
 
@@ -1625,7 +1627,7 @@ metric_destinations: IResolvable | typing.List[RumAppMonitorAppMonitorConfigurat
 
 An array of structures which define the destinations and the metrics that you want to send.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#metric_destinations RumAppMonitor#metric_destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#metric_destinations | RumAppMonitor#metric_destinations}
 
 ---
 
@@ -1641,7 +1643,7 @@ Specifies the percentage of user sessions to use for RUM data collection.
 
 Choosing a higher percentage gives you more data but also incurs more costs. The number you specify is the percentage of user sessions that will be used. If you omit this parameter, the default of 10 is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#session_sample_rate RumAppMonitor#session_sample_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#session_sample_rate | RumAppMonitor#session_sample_rate}
 
 ---
 
@@ -1655,7 +1657,7 @@ telemetries: typing.List[str]
 
 An array that lists the types of telemetry data that this app monitor is to collect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#telemetries RumAppMonitor#telemetries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#telemetries | RumAppMonitor#telemetries}
 
 ---
 
@@ -1697,7 +1699,7 @@ Defines the destination to send the metrics to.
 
 Valid values are CloudWatch and Evidently. Note: Evidently has been discontinued and is no longer supported - requests with Evidently will be rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#destination RumAppMonitor#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#destination | RumAppMonitor#destination}
 
 ---
 
@@ -1715,7 +1717,7 @@ If Destination is CloudWatch, do not use this parameter.
 
 This parameter specifies the ARN of the Evidently experiment that will receive the extended metrics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#destination_arn RumAppMonitor#destination_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#destination_arn | RumAppMonitor#destination_arn}
 
 ---
 
@@ -1733,7 +1735,7 @@ If Destination is CloudWatch, do not use this parameter.
 
 This parameter specifies the ARN of an IAM role that RUM will assume to write to the Evidently experiment that you are sending metrics to. This role must have permission to write to that experiment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#iam_role_arn RumAppMonitor#iam_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#iam_role_arn | RumAppMonitor#iam_role_arn}
 
 ---
 
@@ -1747,7 +1749,7 @@ metric_definitions: IResolvable | typing.List[RumAppMonitorAppMonitorConfigurati
 
 An array of structures which define the metrics that you want to send.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#metric_definitions RumAppMonitor#metric_definitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#metric_definitions | RumAppMonitor#metric_definitions}
 
 ---
 
@@ -1807,7 +1809,7 @@ This field is a map of field paths to dimension names. It defines the dimensions
 
 All dimensions listed in this field must also be included in EventPattern.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#dimension_keys RumAppMonitor#dimension_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#dimension_keys | RumAppMonitor#dimension_keys}
 
 ---
 
@@ -1835,7 +1837,7 @@ Example event patterns:
 
 If the metrics destination' is CloudWatch and the event also matches a value in DimensionKeys, then the metric is published with the specified dimensions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#event_pattern RumAppMonitor#event_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#event_pattern | RumAppMonitor#event_pattern}
 
 ---
 
@@ -1917,7 +1919,7 @@ SpanPayloadSize
 
 LogEventPayloadSize
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#name RumAppMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#name | RumAppMonitor#name}
 
 ---
 
@@ -1931,7 +1933,7 @@ namespace: str
 
 The namespace used by CloudWatch Metrics for the metric that is defined in this structure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#namespace RumAppMonitor#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#namespace | RumAppMonitor#namespace}
 
 ---
 
@@ -1947,7 +1949,7 @@ The CloudWatch metric unit to use for this metric.
 
 If you omit this field, the metric is recorded with no unit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#unit_label RumAppMonitor#unit_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#unit_label | RumAppMonitor#unit_label}
 
 ---
 
@@ -1965,7 +1967,7 @@ If you omit this field, a hardcoded value of 1 is pushed as the metric value. Th
 
 If this metric is sent to Evidently, this field will be passed to Evidently raw and Evidently will handle data extraction from the event. Note: Evidently has been discontinued.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#value_key RumAppMonitor#value_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#value_key | RumAppMonitor#value_key}
 
 ---
 
@@ -2015,7 +2017,7 @@ rumAppMonitor.RumAppMonitorConfig(
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.property.deobfuscationConfiguration">deobfuscation_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfiguration">RumAppMonitorDeobfuscationConfiguration</a></code> | A structure that contains the configuration for how an app monitor can deobfuscate stack traces. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.property.domain">domain</a></code> | <code>str</code> | The top-level internet domain name for which your application has administrative authority. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.property.domainList">domain_list</a></code> | <code>typing.List[str]</code> | The top-level internet domain names for which your application has administrative authority. |
-| <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.property.platform">platform</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform RumAppMonitor#platform}. |
+| <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.property.platform">platform</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform \| RumAppMonitor#platform}. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.property.resourcePolicy">resource_policy</a></code> | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorResourcePolicy">RumAppMonitorResourcePolicy</a></code> | A structure that defines resource policy attached to your app monitor. |
 | <code><a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTags">RumAppMonitorTags</a>]</code> | Assigns one or more tags (key-value pairs) to the app monitor. |
 
@@ -2101,7 +2103,7 @@ name: str
 
 A name for the app monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#name RumAppMonitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#name | RumAppMonitor#name}
 
 ---
 
@@ -2115,7 +2117,7 @@ app_monitor_configuration: RumAppMonitorAppMonitorConfiguration
 
 AppMonitor configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#app_monitor_configuration RumAppMonitor#app_monitor_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#app_monitor_configuration | RumAppMonitor#app_monitor_configuration}
 
 ---
 
@@ -2129,7 +2131,7 @@ custom_events: RumAppMonitorCustomEvents
 
 AppMonitor custom events configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#custom_events RumAppMonitor#custom_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#custom_events | RumAppMonitor#custom_events}
 
 ---
 
@@ -2145,7 +2147,7 @@ Data collected by RUM is kept by RUM for 30 days and then deleted.
 
 This parameter specifies whether RUM sends a copy of this telemetry data to CWLlong in your account. This enables you to keep the telemetry data for more than 30 days, but it does incur CWLlong charges. If you omit this parameter, the default is false
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#cw_log_enabled RumAppMonitor#cw_log_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#cw_log_enabled | RumAppMonitor#cw_log_enabled}
 
 ---
 
@@ -2159,7 +2161,7 @@ deobfuscation_configuration: RumAppMonitorDeobfuscationConfiguration
 
 A structure that contains the configuration for how an app monitor can deobfuscate stack traces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#deobfuscation_configuration RumAppMonitor#deobfuscation_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#deobfuscation_configuration | RumAppMonitor#deobfuscation_configuration}
 
 ---
 
@@ -2175,7 +2177,7 @@ The top-level internet domain name for which your application has administrative
 
 The CreateAppMonitor requires either the domain or the domain list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain RumAppMonitor#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain | RumAppMonitor#domain}
 
 ---
 
@@ -2191,7 +2193,7 @@ The top-level internet domain names for which your application has administrativ
 
 The CreateAppMonitor requires either the domain or the domain list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain_list RumAppMonitor#domain_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#domain_list | RumAppMonitor#domain_list}
 
 ---
 
@@ -2203,7 +2205,7 @@ platform: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform RumAppMonitor#platform}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#platform | RumAppMonitor#platform}.
 
 ---
 
@@ -2217,7 +2219,7 @@ resource_policy: RumAppMonitorResourcePolicy
 
 A structure that defines resource policy attached to your app monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#resource_policy RumAppMonitor#resource_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#resource_policy | RumAppMonitor#resource_policy}
 
 ---
 
@@ -2233,7 +2235,7 @@ Assigns one or more tags (key-value pairs) to the app monitor.
 
 Tags can help you organize and categorize your resources. You can also use them to scope user permissions by granting a user permission to access or change only resources with certain tag values. Tags don't have any semantic meaning to AWS and are interpreted strictly as strings of characters.You can associate as many as 50 tags with an app monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#tags RumAppMonitor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#tags | RumAppMonitor#tags}
 
 ---
 
@@ -2267,7 +2269,7 @@ status: str
 
 Indicates whether AppMonitor accepts custom events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status RumAppMonitor#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status | RumAppMonitor#status}
 
 ---
 
@@ -2301,7 +2303,7 @@ java_script_source_maps: RumAppMonitorDeobfuscationConfigurationJavaScriptSource
 
 A structure that contains the configuration for how an app monitor can unminify JavaScript error stack traces using source maps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#java_script_source_maps RumAppMonitor#java_script_source_maps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#java_script_source_maps | RumAppMonitor#java_script_source_maps}
 
 ---
 
@@ -2339,7 +2341,7 @@ The S3Uri of the bucket or folder that stores the source map files.
 
 It is required if status is ENABLED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#s3_uri RumAppMonitor#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#s3_uri | RumAppMonitor#s3_uri}
 
 ---
 
@@ -2355,7 +2357,7 @@ Specifies whether JavaScript error stack traces should be unminified for this ap
 
 The default is for JavaScript error stack trace unminification to be DISABLED
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status RumAppMonitor#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status | RumAppMonitor#status}
 
 ---
 
@@ -2391,7 +2393,7 @@ policy_document: str
 
 The JSON to use as the resource policy. The document can be up to 4 KB in size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_document RumAppMonitor#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_document | RumAppMonitor#policy_document}
 
 ---
 
@@ -2409,7 +2411,7 @@ You can provide the revision ID of your existing policy to make mutating request
 
 When you assign a policy revision ID, then later requests about that policy will be rejected with an InvalidPolicyRevisionIdException error if they don't provide the correct current revision ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_revision_id RumAppMonitor#policy_revision_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#policy_revision_id | RumAppMonitor#policy_revision_id}
 
 ---
 
@@ -2447,7 +2449,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#key RumAppMonitor#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#key | RumAppMonitor#key}
 
 ---
 
@@ -2463,13 +2465,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#value RumAppMonitor#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#value | RumAppMonitor#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RumAppMonitorAppMonitorConfigurationMetricDestinationsList <a name="RumAppMonitorAppMonitorConfigurationMetricDestinationsList" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsList.Initializer"></a>
 
@@ -2641,6 +2645,8 @@ internal_value: IResolvable | typing.List[RumAppMonitorAppMonitorConfigurationMe
 
 ### RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsList <a name="RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsList" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsList.Initializer"></a>
 
 ```python
@@ -2810,6 +2816,8 @@ internal_value: IResolvable | typing.List[RumAppMonitorAppMonitorConfigurationMe
 
 
 ### RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsOutputReference <a name="RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsMetricDefinitionsOutputReference.Initializer"></a>
 
@@ -3279,6 +3287,8 @@ internal_value: IResolvable | RumAppMonitorAppMonitorConfigurationMetricDestinat
 
 ### RumAppMonitorAppMonitorConfigurationMetricDestinationsOutputReference <a name="RumAppMonitorAppMonitorConfigurationMetricDestinationsOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationMetricDestinationsOutputReference.Initializer"></a>
 
 ```python
@@ -3703,6 +3713,8 @@ internal_value: IResolvable | RumAppMonitorAppMonitorConfigurationMetricDestinat
 
 
 ### RumAppMonitorAppMonitorConfigurationOutputReference <a name="RumAppMonitorAppMonitorConfigurationOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorAppMonitorConfigurationOutputReference.Initializer"></a>
 
@@ -4283,6 +4295,8 @@ internal_value: IResolvable | RumAppMonitorAppMonitorConfiguration
 
 ### RumAppMonitorCustomEventsOutputReference <a name="RumAppMonitorCustomEventsOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorCustomEventsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorCustomEventsOutputReference.Initializer"></a>
 
 ```python
@@ -4585,6 +4599,8 @@ internal_value: IResolvable | RumAppMonitorCustomEvents
 
 
 ### RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMapsOutputReference <a name="RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMapsOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMapsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationJavaScriptSourceMapsOutputReference.Initializer"></a>
 
@@ -4918,6 +4934,8 @@ internal_value: IResolvable | RumAppMonitorDeobfuscationConfigurationJavaScriptS
 
 ### RumAppMonitorDeobfuscationConfigurationOutputReference <a name="RumAppMonitorDeobfuscationConfigurationOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorDeobfuscationConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -5163,7 +5181,7 @@ The S3Uri of the bucket or folder that stores the source map files.
 
 It is required if status is ENABLED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#s3_uri RumAppMonitor#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#s3_uri | RumAppMonitor#s3_uri}
 
 ---
 
@@ -5175,7 +5193,7 @@ Specifies whether JavaScript error stack traces should be unminified for this ap
 
 The default is for JavaScript error stack trace unminification to be DISABLED
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status RumAppMonitor#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rum_app_monitor#status | RumAppMonitor#status}
 
 ---
 
@@ -5254,6 +5272,8 @@ internal_value: IResolvable | RumAppMonitorDeobfuscationConfiguration
 
 
 ### RumAppMonitorResourcePolicyOutputReference <a name="RumAppMonitorResourcePolicyOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorResourcePolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorResourcePolicyOutputReference.Initializer"></a>
 
@@ -5587,6 +5607,8 @@ internal_value: IResolvable | RumAppMonitorResourcePolicy
 
 ### RumAppMonitorTagsList <a name="RumAppMonitorTagsList" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTagsList.Initializer"></a>
 
 ```python
@@ -5756,6 +5778,8 @@ internal_value: IResolvable | typing.List[RumAppMonitorTags]
 
 
 ### RumAppMonitorTagsOutputReference <a name="RumAppMonitorTagsOutputReference" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rumAppMonitor.RumAppMonitorTagsOutputReference.Initializer"></a>
 

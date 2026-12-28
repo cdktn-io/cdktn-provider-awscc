@@ -4,7 +4,9 @@
 
 ### RdsOptionGroup <a name="RdsOptionGroup" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group awscc_rds_option_group}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group | awscc_rds_option_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroup.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the RdsOptionGroup to import.
 
 The id of the existing RdsOptionGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1047,7 +1049,7 @@ Valid Values:
 * `sqlserver-ex`
 * `sqlserver-web`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#engine_name RdsOptionGroup#engine_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#engine_name | RdsOptionGroup#engine_name}
 
 ---
 
@@ -1061,7 +1063,7 @@ public string MajorEngineVersion { get; set; }
 
 Specifies the major version of the engine that this option group should be associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#major_engine_version RdsOptionGroup#major_engine_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#major_engine_version | RdsOptionGroup#major_engine_version}
 
 ---
 
@@ -1075,7 +1077,7 @@ public string OptionGroupDescription { get; set; }
 
 The description of the option group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_group_description RdsOptionGroup#option_group_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_group_description | RdsOptionGroup#option_group_description}
 
 ---
 
@@ -1089,7 +1091,7 @@ public IResolvable|RdsOptionGroupOptionConfigurations[] OptionConfigurations { g
 
 A list of all available options for an option group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_configurations RdsOptionGroup#option_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_configurations | RdsOptionGroup#option_configurations}
 
 ---
 
@@ -1113,7 +1115,7 @@ Example: `myoptiongroup`
 If you don't specify a value for `OptionGroupName` property, a name is automatically created for the option group.
 This value is stored as a lowercase string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_group_name RdsOptionGroup#option_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_group_name | RdsOptionGroup#option_group_name}
 
 ---
 
@@ -1127,7 +1129,7 @@ public IResolvable|RdsOptionGroupTags[] Tags { get; set; }
 
 Tags to assign to the option group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#tags RdsOptionGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#tags | RdsOptionGroup#tags}
 
 ---
 
@@ -1171,7 +1173,7 @@ public string[] DbSecurityGroupMemberships { get; set; }
 
 A list of DB security groups used for this option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#db_security_group_memberships RdsOptionGroup#db_security_group_memberships}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#db_security_group_memberships | RdsOptionGroup#db_security_group_memberships}
 
 ---
 
@@ -1185,7 +1187,7 @@ public string OptionName { get; set; }
 
 The configuration of options to include in a group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_name RdsOptionGroup#option_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_name | RdsOptionGroup#option_name}
 
 ---
 
@@ -1199,7 +1201,7 @@ public IResolvable|RdsOptionGroupOptionConfigurationsOptionSettings[] OptionSett
 
 The option settings to include in an option group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_settings RdsOptionGroup#option_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_settings | RdsOptionGroup#option_settings}
 
 ---
 
@@ -1213,7 +1215,7 @@ public string OptionVersion { get; set; }
 
 The version for the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_version RdsOptionGroup#option_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#option_version | RdsOptionGroup#option_version}
 
 ---
 
@@ -1227,7 +1229,7 @@ public double Port { get; set; }
 
 The optional port for the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#port RdsOptionGroup#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#port | RdsOptionGroup#port}
 
 ---
 
@@ -1241,7 +1243,7 @@ public string[] VpcSecurityGroupMemberships { get; set; }
 
 A list of VPC security group names used for this option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#vpc_security_group_memberships RdsOptionGroup#vpc_security_group_memberships}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#vpc_security_group_memberships | RdsOptionGroup#vpc_security_group_memberships}
 
 ---
 
@@ -1277,7 +1279,7 @@ public string Name { get; set; }
 
 The name of the option that has settings that you can set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#name RdsOptionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#name | RdsOptionGroup#name}
 
 ---
 
@@ -1291,7 +1293,7 @@ public string Value { get; set; }
 
 The current value of the option setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#value RdsOptionGroup#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#value | RdsOptionGroup#value}
 
 ---
 
@@ -1329,7 +1331,7 @@ A key is the required name of the tag.
 
 The string value can be from 1 to 128 Unicode characters in length and can't be prefixed with `aws:` or `rds:`. The string can only contain only the set of Unicode letters, digits, white-space, '*', '.', ':', '/', '=', '+', '-', '@' (Java regex: "^([\p{L}\p{Z}\p{N}*.:/=+\-@]*)$").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#key RdsOptionGroup#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#key | RdsOptionGroup#key}
 
 ---
 
@@ -1345,13 +1347,15 @@ A value is the optional value of the tag.
 
 The string value can be from 1 to 256 Unicode characters in length and can't be prefixed with `aws:` or `rds:`. The string can only contain only the set of Unicode letters, digits, white-space, '*', '.', ':', '/', '=', '+', '-', '@' (Java regex: "^([\p{L}\p{Z}\p{N}*.:/=+\-@]*)$").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#value RdsOptionGroup#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_option_group#value | RdsOptionGroup#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RdsOptionGroupOptionConfigurationsList <a name="RdsOptionGroupOptionConfigurationsList" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsList.Initializer"></a>
 
@@ -1513,6 +1517,8 @@ public IResolvable|RdsOptionGroupOptionConfigurations[] InternalValue { get; }
 
 ### RdsOptionGroupOptionConfigurationsOptionSettingsList <a name="RdsOptionGroupOptionConfigurationsOptionSettingsList" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsOptionSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsOptionSettingsList.Initializer"></a>
 
 ```csharp
@@ -1672,6 +1678,8 @@ public IResolvable|RdsOptionGroupOptionConfigurationsOptionSettings[] InternalVa
 
 
 ### RdsOptionGroupOptionConfigurationsOptionSettingsOutputReference <a name="RdsOptionGroupOptionConfigurationsOptionSettingsOutputReference" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsOptionSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsOptionSettingsOutputReference.Initializer"></a>
 
@@ -1997,6 +2005,8 @@ public IResolvable|RdsOptionGroupOptionConfigurationsOptionSettings InternalValu
 
 
 ### RdsOptionGroupOptionConfigurationsOutputReference <a name="RdsOptionGroupOptionConfigurationsOutputReference" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupOptionConfigurationsOutputReference.Initializer"></a>
 
@@ -2452,6 +2462,8 @@ public IResolvable|RdsOptionGroupOptionConfigurations InternalValue { get; }
 
 ### RdsOptionGroupTagsList <a name="RdsOptionGroupTagsList" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupTagsList.Initializer"></a>
 
 ```csharp
@@ -2611,6 +2623,8 @@ public IResolvable|RdsOptionGroupTags[] InternalValue { get; }
 
 
 ### RdsOptionGroupTagsOutputReference <a name="RdsOptionGroupTagsOutputReference" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsOptionGroup.RdsOptionGroupTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### OdbOdbNetwork <a name="OdbOdbNetwork" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetwork"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network awscc_odb_odb_network}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network | awscc_odb_odb_network}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetwork.Initializer"></a>
 
@@ -656,7 +658,7 @@ The construct id used in the generated config for the OdbOdbNetwork to import.
 
 The id of the existing OdbOdbNetwork that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1459,7 +1461,7 @@ AvailabilityZone *string
 
 The AWS Availability Zone (AZ) where the ODB network is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#availability_zone OdbOdbNetwork#availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#availability_zone | OdbOdbNetwork#availability_zone}
 
 ---
 
@@ -1473,7 +1475,7 @@ AvailabilityZoneId *string
 
 The AZ ID of the AZ where the ODB network is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#availability_zone_id OdbOdbNetwork#availability_zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#availability_zone_id | OdbOdbNetwork#availability_zone_id}
 
 ---
 
@@ -1487,7 +1489,7 @@ BackupSubnetCidr *string
 
 The CIDR range of the backup subnet in the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#backup_subnet_cidr OdbOdbNetwork#backup_subnet_cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#backup_subnet_cidr | OdbOdbNetwork#backup_subnet_cidr}
 
 ---
 
@@ -1501,7 +1503,7 @@ ClientSubnetCidr *string
 
 The CIDR range of the client subnet in the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#client_subnet_cidr OdbOdbNetwork#client_subnet_cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#client_subnet_cidr | OdbOdbNetwork#client_subnet_cidr}
 
 ---
 
@@ -1515,7 +1517,7 @@ CrossRegionS3RestoreSources *[]*string
 
 The cross-Region Amazon S3 restore sources for the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#cross_region_s3_restore_sources OdbOdbNetwork#cross_region_s3_restore_sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#cross_region_s3_restore_sources | OdbOdbNetwork#cross_region_s3_restore_sources}
 
 ---
 
@@ -1529,7 +1531,7 @@ CustomDomainName *string
 
 The domain name to use for the resources in the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#custom_domain_name OdbOdbNetwork#custom_domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#custom_domain_name | OdbOdbNetwork#custom_domain_name}
 
 ---
 
@@ -1543,7 +1545,7 @@ DefaultDnsPrefix *string
 
 The DNS prefix to the default DNS domain name. The default DNS domain name is oraclevcn.com.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#default_dns_prefix OdbOdbNetwork#default_dns_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#default_dns_prefix | OdbOdbNetwork#default_dns_prefix}
 
 ---
 
@@ -1557,7 +1559,7 @@ DeleteAssociatedResources interface{}
 
 Specifies whether to delete associated OCI networking resources along with the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#delete_associated_resources OdbOdbNetwork#delete_associated_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#delete_associated_resources | OdbOdbNetwork#delete_associated_resources}
 
 ---
 
@@ -1571,7 +1573,7 @@ DisplayName *string
 
 The user-friendly name of the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#display_name OdbOdbNetwork#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#display_name | OdbOdbNetwork#display_name}
 
 ---
 
@@ -1585,7 +1587,7 @@ KmsAccess *string
 
 The AWS Key Management Service (KMS) access configuration for the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#kms_access OdbOdbNetwork#kms_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#kms_access | OdbOdbNetwork#kms_access}
 
 ---
 
@@ -1599,7 +1601,7 @@ KmsPolicyDocument *string
 
 The AWS Key Management Service (KMS) policy document that defines permissions for key usage within the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#kms_policy_document OdbOdbNetwork#kms_policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#kms_policy_document | OdbOdbNetwork#kms_policy_document}
 
 ---
 
@@ -1613,7 +1615,7 @@ S3Access *string
 
 Specifies the configuration for Amazon S3 access from the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#s3_access OdbOdbNetwork#s3_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#s3_access | OdbOdbNetwork#s3_access}
 
 ---
 
@@ -1627,7 +1629,7 @@ S3PolicyDocument *string
 
 Specifies the endpoint policy for Amazon S3 access from the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#s3_policy_document OdbOdbNetwork#s3_policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#s3_policy_document | OdbOdbNetwork#s3_policy_document}
 
 ---
 
@@ -1641,7 +1643,7 @@ StsAccess *string
 
 The AWS Security Token Service (STS) access configuration for the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#sts_access OdbOdbNetwork#sts_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#sts_access | OdbOdbNetwork#sts_access}
 
 ---
 
@@ -1655,7 +1657,7 @@ StsPolicyDocument *string
 
 The AWS Security Token Service (STS) policy document that defines permissions for token service usage within the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#sts_policy_document OdbOdbNetwork#sts_policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#sts_policy_document | OdbOdbNetwork#sts_policy_document}
 
 ---
 
@@ -1669,7 +1671,7 @@ Tags interface{}
 
 Tags to assign to the Odb Network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#tags OdbOdbNetwork#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#tags | OdbOdbNetwork#tags}
 
 ---
 
@@ -1683,7 +1685,7 @@ ZeroEtlAccess *string
 
 Specifies the configuration for Zero-ETL access from the ODB network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#zero_etl_access OdbOdbNetwork#zero_etl_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#zero_etl_access | OdbOdbNetwork#zero_etl_access}
 
 ---
 
@@ -1823,7 +1825,9 @@ Key *string
 
 The key name of the tag.
 
-You can specify a value that's 1 to 128 Unicode characters in length and can't be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., :, /, =, +,
+You can specify a value that's 1 to 128 Unicode characters in length and can't be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., :, /, =, +, @, -, and ".
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#key | OdbOdbNetwork#key}
 
 ---
 
@@ -1839,13 +1843,15 @@ The value for the tag.
 
 You can specify a value that's 1 to 256 characters in length. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#value OdbOdbNetwork#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/odb_odb_network#value | OdbOdbNetwork#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessList <a name="OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessList" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessList.Initializer"></a>
 
@@ -1995,6 +2001,8 @@ func Fqn() *string
 
 
 ### OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessOutputReference <a name="OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAccessOutputReference.Initializer"></a>
 
@@ -2296,6 +2304,8 @@ func InternalValue() OdbOdbNetworkManagedServicesCrossRegionS3RestoreSourcesAcce
 
 ### OdbOdbNetworkManagedServicesKmsAccessOutputReference <a name="OdbOdbNetworkManagedServicesKmsAccessOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesKmsAccessOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesKmsAccessOutputReference.Initializer"></a>
 
 ```go
@@ -2589,6 +2599,8 @@ func InternalValue() OdbOdbNetworkManagedServicesKmsAccess
 
 ### OdbOdbNetworkManagedServicesManagedS3BackupAccessOutputReference <a name="OdbOdbNetworkManagedServicesManagedS3BackupAccessOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesManagedS3BackupAccessOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesManagedS3BackupAccessOutputReference.Initializer"></a>
 
 ```go
@@ -2859,6 +2871,8 @@ func InternalValue() OdbOdbNetworkManagedServicesManagedS3BackupAccess
 
 
 ### OdbOdbNetworkManagedServicesOutputReference <a name="OdbOdbNetworkManagedServicesOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesOutputReference.Initializer"></a>
 
@@ -3219,6 +3233,8 @@ func InternalValue() OdbOdbNetworkManagedServices
 
 ### OdbOdbNetworkManagedServicesS3AccessOutputReference <a name="OdbOdbNetworkManagedServicesS3AccessOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesS3AccessOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesS3AccessOutputReference.Initializer"></a>
 
 ```go
@@ -3512,6 +3528,8 @@ func InternalValue() OdbOdbNetworkManagedServicesS3Access
 
 ### OdbOdbNetworkManagedServicesServiceNetworkEndpointOutputReference <a name="OdbOdbNetworkManagedServicesServiceNetworkEndpointOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesServiceNetworkEndpointOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesServiceNetworkEndpointOutputReference.Initializer"></a>
 
 ```go
@@ -3782,6 +3800,8 @@ func InternalValue() OdbOdbNetworkManagedServicesServiceNetworkEndpoint
 
 
 ### OdbOdbNetworkManagedServicesStsAccessOutputReference <a name="OdbOdbNetworkManagedServicesStsAccessOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesStsAccessOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesStsAccessOutputReference.Initializer"></a>
 
@@ -4076,6 +4096,8 @@ func InternalValue() OdbOdbNetworkManagedServicesStsAccess
 
 ### OdbOdbNetworkManagedServicesZeroEtlAccessOutputReference <a name="OdbOdbNetworkManagedServicesZeroEtlAccessOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesZeroEtlAccessOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkManagedServicesZeroEtlAccessOutputReference.Initializer"></a>
 
 ```go
@@ -4347,6 +4369,8 @@ func InternalValue() OdbOdbNetworkManagedServicesZeroEtlAccess
 
 ### OdbOdbNetworkTagsList <a name="OdbOdbNetworkTagsList" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkTagsList.Initializer"></a>
 
 ```go
@@ -4506,6 +4530,8 @@ func InternalValue() interface{}
 
 
 ### OdbOdbNetworkTagsOutputReference <a name="OdbOdbNetworkTagsOutputReference" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.odbOdbNetwork.OdbOdbNetworkTagsOutputReference.Initializer"></a>
 

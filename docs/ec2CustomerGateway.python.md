@@ -4,7 +4,9 @@
 
 ### Ec2CustomerGateway <a name="Ec2CustomerGateway" id="@cdktn/provider-awscc.ec2CustomerGateway.Ec2CustomerGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway awscc_ec2_customer_gateway}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway | awscc_ec2_customer_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CustomerGateway.Ec2CustomerGateway.Initializer"></a>
 
@@ -120,7 +122,7 @@ The IP address for the customer gateway device's outside interface.
 
 The address must be static. If `OutsideIpAddressType` in your VPN connection options is set to `PrivateIpv4`, you can use an RFC6598 or RFC1918 private IPv4 address. If `OutsideIpAddressType` is set to `Ipv6`, you can use an IPv6 address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#ip_address Ec2CustomerGateway#ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#ip_address | Ec2CustomerGateway#ip_address}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of VPN connection that this customer gateway supports (``ipsec.1``).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#type Ec2CustomerGateway#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#type | Ec2CustomerGateway#type}
 
 ---
 
@@ -144,7 +146,7 @@ You must specify either `BgpAsn` or `BgpAsnExtended` when creating the customer 
 Default: 65000
 Valid values: `1` to `2,147,483,647`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn Ec2CustomerGateway#bgp_asn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn | Ec2CustomerGateway#bgp_asn}
 
 ---
 
@@ -157,7 +159,7 @@ For customer gateway devices that support BGP, specify the device's ASN.
 You must specify either `BgpAsn` or `BgpAsnExtended` when creating the customer gateway. If the ASN is larger than `2,147,483,647`, you must use `BgpAsnExtended`.
 Valid values: `2,147,483,648` to `4,294,967,295`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn_extended Ec2CustomerGateway#bgp_asn_extended}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn_extended | Ec2CustomerGateway#bgp_asn_extended}
 
 ---
 
@@ -167,7 +169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) for the customer gateway certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#certificate_arn Ec2CustomerGateway#certificate_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#certificate_arn | Ec2CustomerGateway#certificate_arn}
 
 ---
 
@@ -177,7 +179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of customer gateway device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#device_name Ec2CustomerGateway#device_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#device_name | Ec2CustomerGateway#device_name}
 
 ---
 
@@ -187,7 +189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 One or more tags for the customer gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#tags Ec2CustomerGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#tags | Ec2CustomerGateway#tags}
 
 ---
 
@@ -773,7 +775,7 @@ The construct id used in the generated config for the Ec2CustomerGateway to impo
 
 The id of the existing Ec2CustomerGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1272,7 +1274,7 @@ The IP address for the customer gateway device's outside interface.
 
 The address must be static. If `OutsideIpAddressType` in your VPN connection options is set to `PrivateIpv4`, you can use an RFC6598 or RFC1918 private IPv4 address. If `OutsideIpAddressType` is set to `Ipv6`, you can use an IPv6 address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#ip_address Ec2CustomerGateway#ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#ip_address | Ec2CustomerGateway#ip_address}
 
 ---
 
@@ -1286,7 +1288,7 @@ type: str
 
 The type of VPN connection that this customer gateway supports (``ipsec.1``).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#type Ec2CustomerGateway#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#type | Ec2CustomerGateway#type}
 
 ---
 
@@ -1304,7 +1306,7 @@ You must specify either `BgpAsn` or `BgpAsnExtended` when creating the customer 
 Default: 65000
 Valid values: `1` to `2,147,483,647`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn Ec2CustomerGateway#bgp_asn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn | Ec2CustomerGateway#bgp_asn}
 
 ---
 
@@ -1321,7 +1323,7 @@ For customer gateway devices that support BGP, specify the device's ASN.
 You must specify either `BgpAsn` or `BgpAsnExtended` when creating the customer gateway. If the ASN is larger than `2,147,483,647`, you must use `BgpAsnExtended`.
 Valid values: `2,147,483,648` to `4,294,967,295`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn_extended Ec2CustomerGateway#bgp_asn_extended}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#bgp_asn_extended | Ec2CustomerGateway#bgp_asn_extended}
 
 ---
 
@@ -1335,7 +1337,7 @@ certificate_arn: str
 
 The Amazon Resource Name (ARN) for the customer gateway certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#certificate_arn Ec2CustomerGateway#certificate_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#certificate_arn | Ec2CustomerGateway#certificate_arn}
 
 ---
 
@@ -1349,7 +1351,7 @@ device_name: str
 
 The name of customer gateway device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#device_name Ec2CustomerGateway#device_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#device_name | Ec2CustomerGateway#device_name}
 
 ---
 
@@ -1363,7 +1365,7 @@ tags: IResolvable | typing.List[Ec2CustomerGatewayTags]
 
 One or more tags for the customer gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#tags Ec2CustomerGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#tags | Ec2CustomerGateway#tags}
 
 ---
 
@@ -1399,7 +1401,7 @@ key: str
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#key Ec2CustomerGateway#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#key | Ec2CustomerGateway#key}
 
 ---
 
@@ -1413,13 +1415,15 @@ value: str
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#value Ec2CustomerGateway#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_customer_gateway#value | Ec2CustomerGateway#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2CustomerGatewayTagsList <a name="Ec2CustomerGatewayTagsList" id="@cdktn/provider-awscc.ec2CustomerGateway.Ec2CustomerGatewayTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CustomerGateway.Ec2CustomerGatewayTagsList.Initializer"></a>
 
@@ -1590,6 +1594,8 @@ internal_value: IResolvable | typing.List[Ec2CustomerGatewayTags]
 
 
 ### Ec2CustomerGatewayTagsOutputReference <a name="Ec2CustomerGatewayTagsOutputReference" id="@cdktn/provider-awscc.ec2CustomerGateway.Ec2CustomerGatewayTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2CustomerGateway.Ec2CustomerGatewayTagsOutputReference.Initializer"></a>
 

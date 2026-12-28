@@ -4,7 +4,9 @@
 
 ### DataAwsccBatchSchedulingPolicies <a name="DataAwsccBatchSchedulingPolicies" id="@cdktn/provider-awscc.dataAwsccBatchSchedulingPolicies.DataAwsccBatchSchedulingPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_scheduling_policies awscc_batch_scheduling_policies}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_scheduling_policies | awscc_batch_scheduling_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBatchSchedulingPolicies.DataAwsccBatchSchedulingPolicies.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccBatchSchedulingPo
 
 The id of the existing DataAwsccBatchSchedulingPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_scheduling_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/batch_scheduling_policies#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### AppsyncFunctionConfiguration <a name="AppsyncFunctionConfiguration" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration awscc_appsync_function_configuration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration | awscc_appsync_function_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfiguration.Initializer"></a>
 
@@ -627,7 +629,7 @@ The construct id used in the generated config for the AppsyncFunctionConfigurati
 
 The id of the existing AppsyncFunctionConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1281,7 +1283,7 @@ public readonly apiId: string;
 
 The AWS AppSync GraphQL API that you want to attach using this function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#api_id AppsyncFunctionConfiguration#api_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#api_id | AppsyncFunctionConfiguration#api_id}
 
 ---
 
@@ -1295,7 +1297,7 @@ public readonly dataSourceName: string;
 
 The name of data source this function will attach.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#data_source_name AppsyncFunctionConfiguration#data_source_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#data_source_name | AppsyncFunctionConfiguration#data_source_name}
 
 ---
 
@@ -1309,7 +1311,7 @@ public readonly name: string;
 
 The name of the function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#name AppsyncFunctionConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#name | AppsyncFunctionConfiguration#name}
 
 ---
 
@@ -1325,7 +1327,7 @@ The resolver code that contains the request and response functions.
 
 When code is used, the runtime is required. The runtime value must be APPSYNC_JS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#code AppsyncFunctionConfiguration#code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#code | AppsyncFunctionConfiguration#code}
 
 ---
 
@@ -1339,7 +1341,7 @@ public readonly codeS3Location: string;
 
 The Amazon S3 endpoint (where the code is located??).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#code_s3_location AppsyncFunctionConfiguration#code_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#code_s3_location | AppsyncFunctionConfiguration#code_s3_location}
 
 ---
 
@@ -1353,7 +1355,7 @@ public readonly description: string;
 
 The function description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#description AppsyncFunctionConfiguration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#description | AppsyncFunctionConfiguration#description}
 
 ---
 
@@ -1367,7 +1369,7 @@ public readonly functionVersion: string;
 
 The version of the request mapping template. Currently, only the 2018-05-29 version of the template is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#function_version AppsyncFunctionConfiguration#function_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#function_version | AppsyncFunctionConfiguration#function_version}
 
 ---
 
@@ -1381,7 +1383,7 @@ public readonly maxBatchSize: number;
 
 The maximum number of resolver request inputs that will be sent to a single AWS Lambda function in a BatchInvoke operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#max_batch_size AppsyncFunctionConfiguration#max_batch_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#max_batch_size | AppsyncFunctionConfiguration#max_batch_size}
 
 ---
 
@@ -1395,7 +1397,7 @@ public readonly requestMappingTemplate: string;
 
 The Function request mapping template. Functions support only the 2018-05-29 version of the request mapping template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#request_mapping_template AppsyncFunctionConfiguration#request_mapping_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#request_mapping_template | AppsyncFunctionConfiguration#request_mapping_template}
 
 ---
 
@@ -1411,7 +1413,7 @@ Describes a Sync configuration for a resolver.
 
 Contains information on which Conflict Detection, as well as Resolution strategy, should be performed when the resolver is invoked.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#request_mapping_template_s3_location AppsyncFunctionConfiguration#request_mapping_template_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#request_mapping_template_s3_location | AppsyncFunctionConfiguration#request_mapping_template_s3_location}
 
 ---
 
@@ -1425,7 +1427,7 @@ public readonly responseMappingTemplate: string;
 
 The Function response mapping template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#response_mapping_template AppsyncFunctionConfiguration#response_mapping_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#response_mapping_template | AppsyncFunctionConfiguration#response_mapping_template}
 
 ---
 
@@ -1441,7 +1443,7 @@ The location of a response mapping template in an Amazon S3 bucket.
 
 Use this if you want to provision with a template file in Amazon S3 rather than embedding it in your CloudFormation template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#response_mapping_template_s3_location AppsyncFunctionConfiguration#response_mapping_template_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#response_mapping_template_s3_location | AppsyncFunctionConfiguration#response_mapping_template_s3_location}
 
 ---
 
@@ -1457,7 +1459,7 @@ Describes a runtime used by an AWS AppSync pipeline resolver or AWS AppSync func
 
 Specifies the name and version of the runtime to use. Note that if a runtime is specified, code must also be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#runtime AppsyncFunctionConfiguration#runtime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#runtime | AppsyncFunctionConfiguration#runtime}
 
 ---
 
@@ -1473,7 +1475,7 @@ Describes a Sync configuration for a resolver.
 
 Specifies which Conflict Detection strategy and Resolution strategy to use when the resolver is invoked.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#sync_config AppsyncFunctionConfiguration#sync_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#sync_config | AppsyncFunctionConfiguration#sync_config}
 
 ---
 
@@ -1506,7 +1508,7 @@ public readonly name: string;
 
 The name of the runtime to use. Currently, the only allowed value is APPSYNC_JS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#name AppsyncFunctionConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#name | AppsyncFunctionConfiguration#name}
 
 ---
 
@@ -1520,7 +1522,7 @@ public readonly runtimeVersion: string;
 
 The version of the runtime to use. Currently, the only allowed version is 1.0.0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#runtime_version AppsyncFunctionConfiguration#runtime_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#runtime_version | AppsyncFunctionConfiguration#runtime_version}
 
 ---
 
@@ -1554,7 +1556,7 @@ public readonly conflictDetection: string;
 
 The Conflict Detection strategy to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#conflict_detection AppsyncFunctionConfiguration#conflict_detection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#conflict_detection | AppsyncFunctionConfiguration#conflict_detection}
 
 ---
 
@@ -1568,7 +1570,7 @@ public readonly conflictHandler: string;
 
 The Conflict Resolution strategy to perform in the event of a conflict.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#conflict_handler AppsyncFunctionConfiguration#conflict_handler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#conflict_handler | AppsyncFunctionConfiguration#conflict_handler}
 
 ---
 
@@ -1582,7 +1584,7 @@ public readonly lambdaConflictHandlerConfig: AppsyncFunctionConfigurationSyncCon
 
 The LambdaConflictHandlerConfig when configuring LAMBDA as the Conflict Handler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#lambda_conflict_handler_config AppsyncFunctionConfiguration#lambda_conflict_handler_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#lambda_conflict_handler_config | AppsyncFunctionConfiguration#lambda_conflict_handler_config}
 
 ---
 
@@ -1614,13 +1616,15 @@ public readonly lambdaConflictHandlerArn: string;
 
 The Amazon Resource Name (ARN) for the Lambda function to use as the Conflict Handler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#lambda_conflict_handler_arn AppsyncFunctionConfiguration#lambda_conflict_handler_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_function_configuration#lambda_conflict_handler_arn | AppsyncFunctionConfiguration#lambda_conflict_handler_arn}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppsyncFunctionConfigurationRuntimeOutputReference <a name="AppsyncFunctionConfigurationRuntimeOutputReference" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationRuntimeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationRuntimeOutputReference.Initializer"></a>
 
@@ -1929,6 +1933,8 @@ public readonly internalValue: IResolvable | AppsyncFunctionConfigurationRuntime
 
 ### AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference <a name="AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigLambdaConflictHandlerConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -2206,6 +2212,8 @@ public readonly internalValue: IResolvable | AppsyncFunctionConfigurationSyncCon
 
 
 ### AppsyncFunctionConfigurationSyncConfigOutputReference <a name="AppsyncFunctionConfigurationSyncConfigOutputReference" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncFunctionConfiguration.AppsyncFunctionConfigurationSyncConfigOutputReference.Initializer"></a>
 

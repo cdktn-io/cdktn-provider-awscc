@@ -4,7 +4,9 @@
 
 ### TransferWorkflow <a name="TransferWorkflow" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflow"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow awscc_transfer_workflow}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow | awscc_transfer_workflow}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflow.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Specifies the details for the steps that are in the specified workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#steps TransferWorkflow#steps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#steps | TransferWorkflow#steps}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A textual description for the workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#description TransferWorkflow#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#description | TransferWorkflow#description}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the steps (actions) to take if any errors are encountered during execution of the workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#on_exception_steps TransferWorkflow#on_exception_steps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#on_exception_steps | TransferWorkflow#on_exception_steps}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the log destinations for the workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#structured_log_destinations TransferWorkflow#structured_log_destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#structured_log_destinations | TransferWorkflow#structured_log_destinations}
 
 ---
 
@@ -154,7 +156,7 @@ Key-value pairs that can be used to group and search for workflows.
 
 Tags are metadata attached to workflows for any purpose.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags TransferWorkflow#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags | TransferWorkflow#tags}
 
 ---
 
@@ -705,7 +707,7 @@ The construct id used in the generated config for the TransferWorkflow to import
 
 The id of the existing TransferWorkflow that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1165,7 +1167,7 @@ public IResolvable|java.util.List<TransferWorkflowSteps> getSteps();
 
 Specifies the details for the steps that are in the specified workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#steps TransferWorkflow#steps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#steps | TransferWorkflow#steps}
 
 ---
 
@@ -1179,7 +1181,7 @@ public java.lang.String getDescription();
 
 A textual description for the workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#description TransferWorkflow#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#description | TransferWorkflow#description}
 
 ---
 
@@ -1193,7 +1195,7 @@ public IResolvable|java.util.List<TransferWorkflowOnExceptionSteps> getOnExcepti
 
 Specifies the steps (actions) to take if any errors are encountered during execution of the workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#on_exception_steps TransferWorkflow#on_exception_steps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#on_exception_steps | TransferWorkflow#on_exception_steps}
 
 ---
 
@@ -1207,7 +1209,7 @@ public java.util.List<java.lang.String> getStructuredLogDestinations();
 
 Specifies the log destinations for the workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#structured_log_destinations TransferWorkflow#structured_log_destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#structured_log_destinations | TransferWorkflow#structured_log_destinations}
 
 ---
 
@@ -1223,7 +1225,7 @@ Key-value pairs that can be used to group and search for workflows.
 
 Tags are metadata attached to workflows for any purpose.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags TransferWorkflow#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags | TransferWorkflow#tags}
 
 ---
 
@@ -1253,7 +1255,7 @@ TransferWorkflowOnExceptionSteps.builder()
 | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionSteps.property.decryptStepDetails">decryptStepDetails</a></code> | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionStepsDecryptStepDetails">TransferWorkflowOnExceptionStepsDecryptStepDetails</a></code> | Details for a step that performs a file decryption. |
 | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionSteps.property.deleteStepDetails">deleteStepDetails</a></code> | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionStepsDeleteStepDetails">TransferWorkflowOnExceptionStepsDeleteStepDetails</a></code> | Details for a step that deletes the file. |
 | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionSteps.property.tagStepDetails">tagStepDetails</a></code> | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionStepsTagStepDetails">TransferWorkflowOnExceptionStepsTagStepDetails</a></code> | Details for a step that creates one or more tags. |
-| <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionSteps.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type TransferWorkflow#type}. |
+| <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowOnExceptionSteps.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type \| TransferWorkflow#type}. |
 
 ---
 
@@ -1267,7 +1269,7 @@ public TransferWorkflowOnExceptionStepsCopyStepDetails getCopyStepDetails();
 
 Details for a step that performs a file copy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#copy_step_details TransferWorkflow#copy_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#copy_step_details | TransferWorkflow#copy_step_details}
 
 ---
 
@@ -1281,7 +1283,7 @@ public TransferWorkflowOnExceptionStepsCustomStepDetails getCustomStepDetails();
 
 Details for a step that invokes a lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#custom_step_details TransferWorkflow#custom_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#custom_step_details | TransferWorkflow#custom_step_details}
 
 ---
 
@@ -1295,7 +1297,7 @@ public TransferWorkflowOnExceptionStepsDecryptStepDetails getDecryptStepDetails(
 
 Details for a step that performs a file decryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#decrypt_step_details TransferWorkflow#decrypt_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#decrypt_step_details | TransferWorkflow#decrypt_step_details}
 
 ---
 
@@ -1309,7 +1311,7 @@ public TransferWorkflowOnExceptionStepsDeleteStepDetails getDeleteStepDetails();
 
 Details for a step that deletes the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#delete_step_details TransferWorkflow#delete_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#delete_step_details | TransferWorkflow#delete_step_details}
 
 ---
 
@@ -1323,7 +1325,7 @@ public TransferWorkflowOnExceptionStepsTagStepDetails getTagStepDetails();
 
 Details for a step that creates one or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tag_step_details TransferWorkflow#tag_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tag_step_details | TransferWorkflow#tag_step_details}
 
 ---
 
@@ -1335,7 +1337,7 @@ public java.lang.String getType();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type TransferWorkflow#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type | TransferWorkflow#type}.
 
 ---
 
@@ -1375,7 +1377,7 @@ public TransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocation ge
 
 Specifies the location for the file being copied. Only applicable for the Copy type of workflow steps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location TransferWorkflow#destination_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location | TransferWorkflow#destination_file_location}
 
 ---
 
@@ -1389,7 +1391,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -1405,7 +1407,7 @@ A flag that indicates whether or not to overwrite an existing file of the same n
 
 The default is FALSE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing TransferWorkflow#overwrite_existing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing | TransferWorkflow#overwrite_existing}
 
 ---
 
@@ -1419,7 +1421,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -1453,7 +1455,7 @@ public TransferWorkflowOnExceptionStepsCopyStepDetailsDestinationFileLocationS3F
 
 Specifies the details for a S3 file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location TransferWorkflow#s3_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location | TransferWorkflow#s3_file_location}
 
 ---
 
@@ -1489,7 +1491,7 @@ public java.lang.String getBucket();
 
 Specifies the S3 bucket that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket TransferWorkflow#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket | TransferWorkflow#bucket}
 
 ---
 
@@ -1505,7 +1507,7 @@ The name assigned to the file when it was created in S3.
 
 You use the object key to retrieve the object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key TransferWorkflow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key | TransferWorkflow#key}
 
 ---
 
@@ -1545,7 +1547,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -1559,7 +1561,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -1573,7 +1575,7 @@ public java.lang.String getTarget();
 
 The ARN for the lambda function that is being called.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#target TransferWorkflow#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#target | TransferWorkflow#target}
 
 ---
 
@@ -1587,7 +1589,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Timeout, in seconds, for the step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#timeout_seconds TransferWorkflow#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#timeout_seconds | TransferWorkflow#timeout_seconds}
 
 ---
 
@@ -1629,7 +1631,7 @@ public TransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation
 
 Specifies the location for the file being decrypted. Only applicable for the Decrypt type of workflow steps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location TransferWorkflow#destination_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location | TransferWorkflow#destination_file_location}
 
 ---
 
@@ -1643,7 +1645,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -1659,7 +1661,7 @@ A flag that indicates whether or not to overwrite an existing file of the same n
 
 The default is FALSE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing TransferWorkflow#overwrite_existing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing | TransferWorkflow#overwrite_existing}
 
 ---
 
@@ -1673,7 +1675,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -1687,7 +1689,7 @@ public java.lang.String getType();
 
 Specifies which encryption method to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type TransferWorkflow#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type | TransferWorkflow#type}
 
 ---
 
@@ -1723,7 +1725,7 @@ public TransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation
 
 Specifies the details for an EFS file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#efs_file_location TransferWorkflow#efs_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#efs_file_location | TransferWorkflow#efs_file_location}
 
 ---
 
@@ -1737,7 +1739,7 @@ public TransferWorkflowOnExceptionStepsDecryptStepDetailsDestinationFileLocation
 
 Specifies the details for a S3 file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location TransferWorkflow#s3_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location | TransferWorkflow#s3_file_location}
 
 ---
 
@@ -1773,7 +1775,7 @@ public java.lang.String getFileSystemId();
 
 Specifies the EFS filesystem that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#file_system_id TransferWorkflow#file_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#file_system_id | TransferWorkflow#file_system_id}
 
 ---
 
@@ -1789,7 +1791,7 @@ The name assigned to the file when it was created in EFS.
 
 You use the object path to retrieve the object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#path TransferWorkflow#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#path | TransferWorkflow#path}
 
 ---
 
@@ -1825,7 +1827,7 @@ public java.lang.String getBucket();
 
 Specifies the S3 bucket that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket TransferWorkflow#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket | TransferWorkflow#bucket}
 
 ---
 
@@ -1841,7 +1843,7 @@ The name assigned to the file when it was created in S3.
 
 You use the object key to retrieve the object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key TransferWorkflow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key | TransferWorkflow#key}
 
 ---
 
@@ -1877,7 +1879,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -1891,7 +1893,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -1929,7 +1931,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -1943,7 +1945,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -1957,7 +1959,7 @@ public IResolvable|java.util.List<TransferWorkflowOnExceptionStepsTagStepDetails
 
 Array that contains from 1 to 10 key/value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags TransferWorkflow#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags | TransferWorkflow#tags}
 
 ---
 
@@ -1993,7 +1995,7 @@ public java.lang.String getKey();
 
 The name assigned to the tag that you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key TransferWorkflow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key | TransferWorkflow#key}
 
 ---
 
@@ -2007,7 +2009,7 @@ public java.lang.String getValue();
 
 The value that corresponds to the key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#value TransferWorkflow#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#value | TransferWorkflow#value}
 
 ---
 
@@ -2037,7 +2039,7 @@ TransferWorkflowSteps.builder()
 | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowSteps.property.decryptStepDetails">decryptStepDetails</a></code> | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDecryptStepDetails">TransferWorkflowStepsDecryptStepDetails</a></code> | Details for a step that performs a file decryption. |
 | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowSteps.property.deleteStepDetails">deleteStepDetails</a></code> | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDeleteStepDetails">TransferWorkflowStepsDeleteStepDetails</a></code> | Details for a step that deletes the file. |
 | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowSteps.property.tagStepDetails">tagStepDetails</a></code> | <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsTagStepDetails">TransferWorkflowStepsTagStepDetails</a></code> | Details for a step that creates one or more tags. |
-| <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowSteps.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type TransferWorkflow#type}. |
+| <code><a href="#@cdktn/provider-awscc.transferWorkflow.TransferWorkflowSteps.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type \| TransferWorkflow#type}. |
 
 ---
 
@@ -2051,7 +2053,7 @@ public TransferWorkflowStepsCopyStepDetails getCopyStepDetails();
 
 Details for a step that performs a file copy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#copy_step_details TransferWorkflow#copy_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#copy_step_details | TransferWorkflow#copy_step_details}
 
 ---
 
@@ -2065,7 +2067,7 @@ public TransferWorkflowStepsCustomStepDetails getCustomStepDetails();
 
 Details for a step that invokes a lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#custom_step_details TransferWorkflow#custom_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#custom_step_details | TransferWorkflow#custom_step_details}
 
 ---
 
@@ -2079,7 +2081,7 @@ public TransferWorkflowStepsDecryptStepDetails getDecryptStepDetails();
 
 Details for a step that performs a file decryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#decrypt_step_details TransferWorkflow#decrypt_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#decrypt_step_details | TransferWorkflow#decrypt_step_details}
 
 ---
 
@@ -2093,7 +2095,7 @@ public TransferWorkflowStepsDeleteStepDetails getDeleteStepDetails();
 
 Details for a step that deletes the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#delete_step_details TransferWorkflow#delete_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#delete_step_details | TransferWorkflow#delete_step_details}
 
 ---
 
@@ -2107,7 +2109,7 @@ public TransferWorkflowStepsTagStepDetails getTagStepDetails();
 
 Details for a step that creates one or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tag_step_details TransferWorkflow#tag_step_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tag_step_details | TransferWorkflow#tag_step_details}
 
 ---
 
@@ -2119,7 +2121,7 @@ public java.lang.String getType();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type TransferWorkflow#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type | TransferWorkflow#type}.
 
 ---
 
@@ -2159,7 +2161,7 @@ public TransferWorkflowStepsCopyStepDetailsDestinationFileLocation getDestinatio
 
 Specifies the location for the file being copied. Only applicable for the Copy type of workflow steps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location TransferWorkflow#destination_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location | TransferWorkflow#destination_file_location}
 
 ---
 
@@ -2173,7 +2175,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -2189,7 +2191,7 @@ A flag that indicates whether or not to overwrite an existing file of the same n
 
 The default is FALSE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing TransferWorkflow#overwrite_existing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing | TransferWorkflow#overwrite_existing}
 
 ---
 
@@ -2203,7 +2205,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -2237,7 +2239,7 @@ public TransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocation
 
 Specifies the details for a S3 file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location TransferWorkflow#s3_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location | TransferWorkflow#s3_file_location}
 
 ---
 
@@ -2273,7 +2275,7 @@ public java.lang.String getBucket();
 
 Specifies the S3 bucket that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket TransferWorkflow#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket | TransferWorkflow#bucket}
 
 ---
 
@@ -2289,7 +2291,7 @@ The name assigned to the file when it was created in S3.
 
 You use the object key to retrieve the object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key TransferWorkflow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key | TransferWorkflow#key}
 
 ---
 
@@ -2329,7 +2331,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -2343,7 +2345,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -2357,7 +2359,7 @@ public java.lang.String getTarget();
 
 The ARN for the lambda function that is being called.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#target TransferWorkflow#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#target | TransferWorkflow#target}
 
 ---
 
@@ -2371,7 +2373,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Timeout, in seconds, for the step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#timeout_seconds TransferWorkflow#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#timeout_seconds | TransferWorkflow#timeout_seconds}
 
 ---
 
@@ -2413,7 +2415,7 @@ public TransferWorkflowStepsDecryptStepDetailsDestinationFileLocation getDestina
 
 Specifies the location for the file being decrypted. Only applicable for the Decrypt type of workflow steps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location TransferWorkflow#destination_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#destination_file_location | TransferWorkflow#destination_file_location}
 
 ---
 
@@ -2427,7 +2429,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -2443,7 +2445,7 @@ A flag that indicates whether or not to overwrite an existing file of the same n
 
 The default is FALSE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing TransferWorkflow#overwrite_existing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#overwrite_existing | TransferWorkflow#overwrite_existing}
 
 ---
 
@@ -2457,7 +2459,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -2471,7 +2473,7 @@ public java.lang.String getType();
 
 Specifies which encryption method to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type TransferWorkflow#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#type | TransferWorkflow#type}
 
 ---
 
@@ -2507,7 +2509,7 @@ public TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationEfsFileLoca
 
 Specifies the details for an EFS file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#efs_file_location TransferWorkflow#efs_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#efs_file_location | TransferWorkflow#efs_file_location}
 
 ---
 
@@ -2521,7 +2523,7 @@ public TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationS3FileLocat
 
 Specifies the details for a S3 file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location TransferWorkflow#s3_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#s3_file_location | TransferWorkflow#s3_file_location}
 
 ---
 
@@ -2557,7 +2559,7 @@ public java.lang.String getFileSystemId();
 
 Specifies the EFS filesystem that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#file_system_id TransferWorkflow#file_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#file_system_id | TransferWorkflow#file_system_id}
 
 ---
 
@@ -2573,7 +2575,7 @@ The name assigned to the file when it was created in EFS.
 
 You use the object path to retrieve the object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#path TransferWorkflow#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#path | TransferWorkflow#path}
 
 ---
 
@@ -2609,7 +2611,7 @@ public java.lang.String getBucket();
 
 Specifies the S3 bucket that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket TransferWorkflow#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#bucket | TransferWorkflow#bucket}
 
 ---
 
@@ -2625,7 +2627,7 @@ The name assigned to the file when it was created in S3.
 
 You use the object key to retrieve the object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key TransferWorkflow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key | TransferWorkflow#key}
 
 ---
 
@@ -2661,7 +2663,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -2675,7 +2677,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -2713,7 +2715,7 @@ public java.lang.String getName();
 
 The name of the step, used as an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name TransferWorkflow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#name | TransferWorkflow#name}
 
 ---
 
@@ -2727,7 +2729,7 @@ public java.lang.String getSourceFileLocation();
 
 Specifies which file to use as input to the workflow step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location TransferWorkflow#source_file_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#source_file_location | TransferWorkflow#source_file_location}
 
 ---
 
@@ -2741,7 +2743,7 @@ public IResolvable|java.util.List<TransferWorkflowStepsTagStepDetailsTags> getTa
 
 Array that contains from 1 to 10 key/value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags TransferWorkflow#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#tags | TransferWorkflow#tags}
 
 ---
 
@@ -2777,7 +2779,7 @@ public java.lang.String getKey();
 
 The name assigned to the tag that you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key TransferWorkflow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key | TransferWorkflow#key}
 
 ---
 
@@ -2791,7 +2793,7 @@ public java.lang.String getValue();
 
 The value that corresponds to the key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#value TransferWorkflow#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#value | TransferWorkflow#value}
 
 ---
 
@@ -2827,7 +2829,7 @@ public java.lang.String getKey();
 
 The name assigned to the tag that you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key TransferWorkflow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#key | TransferWorkflow#key}
 
 ---
 
@@ -2841,13 +2843,15 @@ public java.lang.String getValue();
 
 Contains one or more values that you assigned to the key name you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#value TransferWorkflow#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_workflow#value | TransferWorkflow#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TransferWorkflowStepsCopyStepDetailsDestinationFileLocationOutputReference <a name="TransferWorkflowStepsCopyStepDetailsDestinationFileLocationOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCopyStepDetailsDestinationFileLocationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCopyStepDetailsDestinationFileLocationOutputReference.Initializer"></a>
 
@@ -3139,6 +3143,8 @@ public IResolvable|TransferWorkflowStepsCopyStepDetailsDestinationFileLocation g
 
 
 ### TransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationOutputReference <a name="TransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3FileLocationOutputReference.Initializer"></a>
 
@@ -3446,6 +3452,8 @@ public IResolvable|TransferWorkflowStepsCopyStepDetailsDestinationFileLocationS3
 
 
 ### TransferWorkflowStepsCopyStepDetailsOutputReference <a name="TransferWorkflowStepsCopyStepDetailsOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCopyStepDetailsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCopyStepDetailsOutputReference.Initializer"></a>
 
@@ -3825,6 +3833,8 @@ public IResolvable|TransferWorkflowStepsCopyStepDetails getInternalValue();
 
 ### TransferWorkflowStepsCustomStepDetailsOutputReference <a name="TransferWorkflowStepsCustomStepDetailsOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCustomStepDetailsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsCustomStepDetailsOutputReference.Initializer"></a>
 
 ```java
@@ -4190,6 +4200,8 @@ public IResolvable|TransferWorkflowStepsCustomStepDetails getInternalValue();
 
 ### TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationOutputReference <a name="TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationEfsFileLocationOutputReference.Initializer"></a>
 
 ```java
@@ -4496,6 +4508,8 @@ public IResolvable|TransferWorkflowStepsDecryptStepDetailsDestinationFileLocatio
 
 
 ### TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationOutputReference <a name="TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDecryptStepDetailsDestinationFileLocationOutputReference.Initializer"></a>
 
@@ -4829,6 +4843,8 @@ public IResolvable|TransferWorkflowStepsDecryptStepDetailsDestinationFileLocatio
 
 
 ### TransferWorkflowStepsDecryptStepDetailsOutputReference <a name="TransferWorkflowStepsDecryptStepDetailsOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDecryptStepDetailsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDecryptStepDetailsOutputReference.Initializer"></a>
 
@@ -5237,6 +5253,8 @@ public IResolvable|TransferWorkflowStepsDecryptStepDetails getInternalValue();
 
 ### TransferWorkflowStepsDeleteStepDetailsOutputReference <a name="TransferWorkflowStepsDeleteStepDetailsOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDeleteStepDetailsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsDeleteStepDetailsOutputReference.Initializer"></a>
 
 ```java
@@ -5544,6 +5562,8 @@ public IResolvable|TransferWorkflowStepsDeleteStepDetails getInternalValue();
 
 ### TransferWorkflowStepsList <a name="TransferWorkflowStepsList" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsList.Initializer"></a>
 
 ```java
@@ -5703,6 +5723,8 @@ public IResolvable|java.util.List<TransferWorkflowSteps> getInternalValue();
 
 
 ### TransferWorkflowStepsOutputReference <a name="TransferWorkflowStepsOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsOutputReference.Initializer"></a>
 
@@ -6210,6 +6232,8 @@ public IResolvable|TransferWorkflowSteps getInternalValue();
 
 ### TransferWorkflowStepsTagStepDetailsOutputReference <a name="TransferWorkflowStepsTagStepDetailsOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsTagStepDetailsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowStepsTagStepDetailsOutputReference.Initializer"></a>
 
 ```java
@@ -6559,6 +6583,8 @@ public IResolvable|TransferWorkflowStepsTagStepDetails getInternalValue();
 
 ### TransferWorkflowTagsList <a name="TransferWorkflowTagsList" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowTagsList.Initializer"></a>
 
 ```java
@@ -6718,6 +6744,8 @@ public IResolvable|java.util.List<TransferWorkflowTags> getInternalValue();
 
 
 ### TransferWorkflowTagsOutputReference <a name="TransferWorkflowTagsOutputReference" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferWorkflow.TransferWorkflowTagsOutputReference.Initializer"></a>
 

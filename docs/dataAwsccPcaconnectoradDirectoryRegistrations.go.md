@@ -4,7 +4,9 @@
 
 ### DataAwsccPcaconnectoradDirectoryRegistrations <a name="DataAwsccPcaconnectoradDirectoryRegistrations" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pcaconnectorad_directory_registrations awscc_pcaconnectorad_directory_registrations}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pcaconnectorad_directory_registrations | awscc_pcaconnectorad_directory_registrations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPcaconnectoradDirectoryRegistrations.DataAwsccPcaconnectoradDirectoryRegistrations.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccPcaconnectoradDir
 
 The id of the existing DataAwsccPcaconnectoradDirectoryRegistrations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pcaconnectorad_directory_registrations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/pcaconnectorad_directory_registrations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### MediaconvertPreset <a name="MediaconvertPreset" id="@cdktn/provider-awscc.mediaconvertPreset.MediaconvertPreset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset awscc_mediaconvert_preset}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset | awscc_mediaconvert_preset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mediaconvertPreset.MediaconvertPreset.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the MediaconvertPreset to impo
 
 The id of the existing MediaconvertPreset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -917,7 +919,7 @@ new MediaconvertPresetConfig {
 | <code><a href="#@cdktn/provider-awscc.mediaconvertPreset.MediaconvertPresetConfig.property.category">Category</a></code> | <code>string</code> | The new category for the preset, if you are changing it. |
 | <code><a href="#@cdktn/provider-awscc.mediaconvertPreset.MediaconvertPresetConfig.property.description">Description</a></code> | <code>string</code> | The new description for the preset, if you are changing it. |
 | <code><a href="#@cdktn/provider-awscc.mediaconvertPreset.MediaconvertPresetConfig.property.name">Name</a></code> | <code>string</code> | The name of the preset that you are modifying. |
-| <code><a href="#@cdktn/provider-awscc.mediaconvertPreset.MediaconvertPresetConfig.property.tags">Tags</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#tags MediaconvertPreset#tags}. |
+| <code><a href="#@cdktn/provider-awscc.mediaconvertPreset.MediaconvertPresetConfig.property.tags">Tags</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#tags \| MediaconvertPreset#tags}. |
 
 ---
 
@@ -1003,7 +1005,7 @@ Specify, in JSON format, the transcoding job settings for this output preset.
 
 This specification must conform to the AWS Elemental MediaConvert job validation. For information about forming this specification, see the Remarks section later in this topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#settings_json MediaconvertPreset#settings_json}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#settings_json | MediaconvertPreset#settings_json}
 
 ---
 
@@ -1017,7 +1019,7 @@ public string Category { get; set; }
 
 The new category for the preset, if you are changing it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#category MediaconvertPreset#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#category | MediaconvertPreset#category}
 
 ---
 
@@ -1031,7 +1033,7 @@ public string Description { get; set; }
 
 The new description for the preset, if you are changing it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#description MediaconvertPreset#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#description | MediaconvertPreset#description}
 
 ---
 
@@ -1045,7 +1047,7 @@ public string Name { get; set; }
 
 The name of the preset that you are modifying.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#name MediaconvertPreset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#name | MediaconvertPreset#name}
 
 ---
 
@@ -1057,7 +1059,7 @@ public string Tags { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#tags MediaconvertPreset#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mediaconvert_preset#tags | MediaconvertPreset#tags}.
 
 ---
 

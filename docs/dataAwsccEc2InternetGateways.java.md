@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2InternetGateways <a name="DataAwsccEc2InternetGateways" id="@cdktn/provider-awscc.dataAwsccEc2InternetGateways.DataAwsccEc2InternetGateways"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_internet_gateways awscc_ec2_internet_gateways}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_internet_gateways | awscc_ec2_internet_gateways}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2InternetGateways.DataAwsccEc2InternetGateways.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccEc2InternetGatewa
 
 The id of the existing DataAwsccEc2InternetGateways that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_internet_gateways#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_internet_gateways#import | import section} in the documentation of this resource for the id to use
 
 ---
 

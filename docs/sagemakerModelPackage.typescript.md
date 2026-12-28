@@ -4,7 +4,9 @@
 
 ### SagemakerModelPackage <a name="SagemakerModelPackage" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package awscc_sagemaker_model_package}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package | awscc_sagemaker_model_package}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackage.Initializer"></a>
 
@@ -862,7 +864,7 @@ The construct id used in the generated config for the SagemakerModelPackage to i
 
 The id of the existing SagemakerModelPackage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1718,7 +1720,7 @@ public readonly containers: IResolvable | SagemakerModelPackageAdditionalInferen
 
 The Amazon ECR registry path of the Docker image that contains the inference code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#containers SagemakerModelPackage#containers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#containers | SagemakerModelPackage#containers}
 
 ---
 
@@ -1732,7 +1734,7 @@ public readonly description: string;
 
 A description of the additional Inference specification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#description SagemakerModelPackage#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#description | SagemakerModelPackage#description}
 
 ---
 
@@ -1748,7 +1750,7 @@ A unique name to identify the additional inference specification.
 
 The name must be unique within the list of your additional inference specifications for a particular model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#name SagemakerModelPackage#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#name | SagemakerModelPackage#name}
 
 ---
 
@@ -1762,7 +1764,7 @@ public readonly supportedContentTypes: string[];
 
 The supported MIME types for the input data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_content_types SagemakerModelPackage#supported_content_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_content_types | SagemakerModelPackage#supported_content_types}
 
 ---
 
@@ -1776,7 +1778,7 @@ public readonly supportedRealtimeInferenceInstanceTypes: string[];
 
 A list of the instance types that are used to generate inferences in real-time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_realtime_inference_instance_types SagemakerModelPackage#supported_realtime_inference_instance_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_realtime_inference_instance_types | SagemakerModelPackage#supported_realtime_inference_instance_types}
 
 ---
 
@@ -1790,7 +1792,7 @@ public readonly supportedResponseMimeTypes: string[];
 
 The supported MIME types for the output data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_response_mime_types SagemakerModelPackage#supported_response_mime_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_response_mime_types | SagemakerModelPackage#supported_response_mime_types}
 
 ---
 
@@ -1804,7 +1806,7 @@ public readonly supportedTransformInstanceTypes: string[];
 
 A list of the instance types on which a transformation job can be run or on which an endpoint can be deployed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_transform_instance_types SagemakerModelPackage#supported_transform_instance_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_transform_instance_types | SagemakerModelPackage#supported_transform_instance_types}
 
 ---
 
@@ -1830,7 +1832,7 @@ const sagemakerModelPackageAdditionalInferenceSpecificationsContainers: sagemake
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainers.property.imageDigest">imageDigest</a></code> | <code>string</code> | An MD5 hash of the training algorithm that identifies the Docker image used for training. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainers.property.modelDataSource">modelDataSource</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelDataSource">SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelDataSource</a></code> | Specifies the location of ML model data to deploy during endpoint creation. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainers.property.modelDataUrl">modelDataUrl</a></code> | <code>string</code> | A structure with Model Input details. |
-| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainers.property.modelInput">modelInput</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelInput">SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input SagemakerModelPackage#model_input}. |
+| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainers.property.modelInput">modelInput</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelInput">SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input \| SagemakerModelPackage#model_input}. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainers.property.nearestModelName">nearestModelName</a></code> | <code>string</code> | The name of a pre-trained machine learning benchmarked by Amazon SageMaker Inference Recommender model that matches your model. |
 
 ---
@@ -1845,7 +1847,7 @@ public readonly containerHostname: string;
 
 The DNS host name for the Docker container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#container_hostname SagemakerModelPackage#container_hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#container_hostname | SagemakerModelPackage#container_hostname}
 
 ---
 
@@ -1859,7 +1861,7 @@ public readonly environment: {[ key: string ]: string};
 
 Sets the environment variables in the Docker container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment SagemakerModelPackage#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment | SagemakerModelPackage#environment}
 
 ---
 
@@ -1873,7 +1875,7 @@ public readonly framework: string;
 
 The machine learning framework of the model package container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework SagemakerModelPackage#framework}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework | SagemakerModelPackage#framework}
 
 ---
 
@@ -1887,7 +1889,7 @@ public readonly frameworkVersion: string;
 
 The framework version of the Model Package Container Image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework_version SagemakerModelPackage#framework_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework_version | SagemakerModelPackage#framework_version}
 
 ---
 
@@ -1901,7 +1903,7 @@ public readonly image: string;
 
 The Amazon EC2 Container Registry (Amazon ECR) path where inference code is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image SagemakerModelPackage#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image | SagemakerModelPackage#image}
 
 ---
 
@@ -1915,7 +1917,7 @@ public readonly imageDigest: string;
 
 An MD5 hash of the training algorithm that identifies the Docker image used for training.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image_digest SagemakerModelPackage#image_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image_digest | SagemakerModelPackage#image_digest}
 
 ---
 
@@ -1929,7 +1931,7 @@ public readonly modelDataSource: SagemakerModelPackageAdditionalInferenceSpecifi
 
 Specifies the location of ML model data to deploy during endpoint creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_source SagemakerModelPackage#model_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_source | SagemakerModelPackage#model_data_source}
 
 ---
 
@@ -1943,7 +1945,7 @@ public readonly modelDataUrl: string;
 
 A structure with Model Input details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url SagemakerModelPackage#model_data_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url | SagemakerModelPackage#model_data_url}
 
 ---
 
@@ -1955,7 +1957,7 @@ public readonly modelInput: SagemakerModelPackageAdditionalInferenceSpecificatio
 
 - *Type:* <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelInput">SagemakerModelPackageAdditionalInferenceSpecificationsContainersModelInput</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input SagemakerModelPackage#model_input}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input | SagemakerModelPackage#model_input}.
 
 ---
 
@@ -1969,7 +1971,7 @@ public readonly nearestModelName: string;
 
 The name of a pre-trained machine learning benchmarked by Amazon SageMaker Inference Recommender model that matches your model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#nearest_model_name SagemakerModelPackage#nearest_model_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#nearest_model_name | SagemakerModelPackage#nearest_model_name}
 
 ---
 
@@ -2001,7 +2003,7 @@ public readonly s3DataSource: SagemakerModelPackageAdditionalInferenceSpecificat
 
 Specifies the S3 location of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source SagemakerModelPackage#s3_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source | SagemakerModelPackage#s3_data_source}
 
 ---
 
@@ -2036,7 +2038,7 @@ public readonly compressionType: string;
 
 Specifies how the ML model data is prepared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type SagemakerModelPackage#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type | SagemakerModelPackage#compression_type}
 
 ---
 
@@ -2050,7 +2052,7 @@ public readonly modelAccessConfig: SagemakerModelPackageAdditionalInferenceSpeci
 
 Specifies the access configuration file for the ML model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_access_config SagemakerModelPackage#model_access_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_access_config | SagemakerModelPackage#model_access_config}
 
 ---
 
@@ -2064,7 +2066,7 @@ public readonly s3DataType: string;
 
 Specifies the type of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type SagemakerModelPackage#s3_data_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type | SagemakerModelPackage#s3_data_type}
 
 ---
 
@@ -2078,7 +2080,7 @@ public readonly s3Uri: string;
 
 Specifies the S3 path of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -2110,7 +2112,7 @@ public readonly acceptEula: boolean | IResolvable;
 
 Specifies agreement to the model end-user license agreement (EULA).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept_eula SagemakerModelPackage#accept_eula}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept_eula | SagemakerModelPackage#accept_eula}
 
 ---
 
@@ -2142,7 +2144,7 @@ public readonly dataInputConfig: string;
 
 The input configuration object for the model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_input_config SagemakerModelPackage#data_input_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_input_config | SagemakerModelPackage#data_input_config}
 
 ---
 
@@ -2180,7 +2182,7 @@ public readonly containers: IResolvable | SagemakerModelPackageAdditionalInferen
 
 The Amazon ECR registry path of the Docker image that contains the inference code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#containers SagemakerModelPackage#containers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#containers | SagemakerModelPackage#containers}
 
 ---
 
@@ -2194,7 +2196,7 @@ public readonly description: string;
 
 A description of the additional Inference specification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#description SagemakerModelPackage#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#description | SagemakerModelPackage#description}
 
 ---
 
@@ -2210,7 +2212,7 @@ A unique name to identify the additional inference specification.
 
 The name must be unique within the list of your additional inference specifications for a particular model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#name SagemakerModelPackage#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#name | SagemakerModelPackage#name}
 
 ---
 
@@ -2224,7 +2226,7 @@ public readonly supportedContentTypes: string[];
 
 The supported MIME types for the input data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_content_types SagemakerModelPackage#supported_content_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_content_types | SagemakerModelPackage#supported_content_types}
 
 ---
 
@@ -2238,7 +2240,7 @@ public readonly supportedRealtimeInferenceInstanceTypes: string[];
 
 A list of the instance types that are used to generate inferences in real-time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_realtime_inference_instance_types SagemakerModelPackage#supported_realtime_inference_instance_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_realtime_inference_instance_types | SagemakerModelPackage#supported_realtime_inference_instance_types}
 
 ---
 
@@ -2252,7 +2254,7 @@ public readonly supportedResponseMimeTypes: string[];
 
 The supported MIME types for the output data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_response_mime_types SagemakerModelPackage#supported_response_mime_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_response_mime_types | SagemakerModelPackage#supported_response_mime_types}
 
 ---
 
@@ -2266,7 +2268,7 @@ public readonly supportedTransformInstanceTypes: string[];
 
 A list of the instance types on which a transformation job can be run or on which an endpoint can be deployed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_transform_instance_types SagemakerModelPackage#supported_transform_instance_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_transform_instance_types | SagemakerModelPackage#supported_transform_instance_types}
 
 ---
 
@@ -2292,7 +2294,7 @@ const sagemakerModelPackageAdditionalInferenceSpecificationsToAddContainers: sag
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainers.property.imageDigest">imageDigest</a></code> | <code>string</code> | An MD5 hash of the training algorithm that identifies the Docker image used for training. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainers.property.modelDataSource">modelDataSource</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelDataSource">SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelDataSource</a></code> | Specifies the location of ML model data to deploy during endpoint creation. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainers.property.modelDataUrl">modelDataUrl</a></code> | <code>string</code> | A structure with Model Input details. |
-| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainers.property.modelInput">modelInput</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelInput">SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input SagemakerModelPackage#model_input}. |
+| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainers.property.modelInput">modelInput</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelInput">SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input \| SagemakerModelPackage#model_input}. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainers.property.nearestModelName">nearestModelName</a></code> | <code>string</code> | The name of a pre-trained machine learning benchmarked by Amazon SageMaker Inference Recommender model that matches your model. |
 
 ---
@@ -2307,7 +2309,7 @@ public readonly containerHostname: string;
 
 The DNS host name for the Docker container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#container_hostname SagemakerModelPackage#container_hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#container_hostname | SagemakerModelPackage#container_hostname}
 
 ---
 
@@ -2321,7 +2323,7 @@ public readonly environment: {[ key: string ]: string};
 
 Sets the environment variables in the Docker container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment SagemakerModelPackage#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment | SagemakerModelPackage#environment}
 
 ---
 
@@ -2335,7 +2337,7 @@ public readonly framework: string;
 
 The machine learning framework of the model package container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework SagemakerModelPackage#framework}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework | SagemakerModelPackage#framework}
 
 ---
 
@@ -2349,7 +2351,7 @@ public readonly frameworkVersion: string;
 
 The framework version of the Model Package Container Image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework_version SagemakerModelPackage#framework_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework_version | SagemakerModelPackage#framework_version}
 
 ---
 
@@ -2363,7 +2365,7 @@ public readonly image: string;
 
 The Amazon EC2 Container Registry (Amazon ECR) path where inference code is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image SagemakerModelPackage#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image | SagemakerModelPackage#image}
 
 ---
 
@@ -2377,7 +2379,7 @@ public readonly imageDigest: string;
 
 An MD5 hash of the training algorithm that identifies the Docker image used for training.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image_digest SagemakerModelPackage#image_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image_digest | SagemakerModelPackage#image_digest}
 
 ---
 
@@ -2391,7 +2393,7 @@ public readonly modelDataSource: SagemakerModelPackageAdditionalInferenceSpecifi
 
 Specifies the location of ML model data to deploy during endpoint creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_source SagemakerModelPackage#model_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_source | SagemakerModelPackage#model_data_source}
 
 ---
 
@@ -2405,7 +2407,7 @@ public readonly modelDataUrl: string;
 
 A structure with Model Input details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url SagemakerModelPackage#model_data_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url | SagemakerModelPackage#model_data_url}
 
 ---
 
@@ -2417,7 +2419,7 @@ public readonly modelInput: SagemakerModelPackageAdditionalInferenceSpecificatio
 
 - *Type:* <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelInput">SagemakerModelPackageAdditionalInferenceSpecificationsToAddContainersModelInput</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input SagemakerModelPackage#model_input}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input | SagemakerModelPackage#model_input}.
 
 ---
 
@@ -2431,7 +2433,7 @@ public readonly nearestModelName: string;
 
 The name of a pre-trained machine learning benchmarked by Amazon SageMaker Inference Recommender model that matches your model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#nearest_model_name SagemakerModelPackage#nearest_model_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#nearest_model_name | SagemakerModelPackage#nearest_model_name}
 
 ---
 
@@ -2463,7 +2465,7 @@ public readonly s3DataSource: SagemakerModelPackageAdditionalInferenceSpecificat
 
 Specifies the S3 location of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source SagemakerModelPackage#s3_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source | SagemakerModelPackage#s3_data_source}
 
 ---
 
@@ -2498,7 +2500,7 @@ public readonly compressionType: string;
 
 Specifies how the ML model data is prepared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type SagemakerModelPackage#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type | SagemakerModelPackage#compression_type}
 
 ---
 
@@ -2512,7 +2514,7 @@ public readonly modelAccessConfig: SagemakerModelPackageAdditionalInferenceSpeci
 
 Specifies the access configuration file for the ML model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_access_config SagemakerModelPackage#model_access_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_access_config | SagemakerModelPackage#model_access_config}
 
 ---
 
@@ -2526,7 +2528,7 @@ public readonly s3DataType: string;
 
 Specifies the type of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type SagemakerModelPackage#s3_data_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type | SagemakerModelPackage#s3_data_type}
 
 ---
 
@@ -2540,7 +2542,7 @@ public readonly s3Uri: string;
 
 Specifies the S3 path of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -2572,7 +2574,7 @@ public readonly acceptEula: boolean | IResolvable;
 
 Specifies agreement to the model end-user license agreement (EULA).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept_eula SagemakerModelPackage#accept_eula}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept_eula | SagemakerModelPackage#accept_eula}
 
 ---
 
@@ -2604,7 +2606,7 @@ public readonly dataInputConfig: string;
 
 The input configuration object for the model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_input_config SagemakerModelPackage#data_input_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_input_config | SagemakerModelPackage#data_input_config}
 
 ---
 
@@ -2738,7 +2740,7 @@ public readonly additionalInferenceSpecifications: IResolvable | SagemakerModelP
 
 An array of additional Inference Specification objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#additional_inference_specifications SagemakerModelPackage#additional_inference_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#additional_inference_specifications | SagemakerModelPackage#additional_inference_specifications}
 
 ---
 
@@ -2752,7 +2754,7 @@ public readonly additionalInferenceSpecificationsToAdd: IResolvable | SagemakerM
 
 An array of additional Inference Specification objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#additional_inference_specifications_to_add SagemakerModelPackage#additional_inference_specifications_to_add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#additional_inference_specifications_to_add | SagemakerModelPackage#additional_inference_specifications_to_add}
 
 ---
 
@@ -2766,7 +2768,7 @@ public readonly approvalDescription: string;
 
 A description provided for the model approval.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#approval_description SagemakerModelPackage#approval_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#approval_description | SagemakerModelPackage#approval_description}
 
 ---
 
@@ -2780,7 +2782,7 @@ public readonly certifyForMarketplace: boolean | IResolvable;
 
 Whether to certify the model package for listing on AWS Marketplace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#certify_for_marketplace SagemakerModelPackage#certify_for_marketplace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#certify_for_marketplace | SagemakerModelPackage#certify_for_marketplace}
 
 ---
 
@@ -2794,7 +2796,7 @@ public readonly clientToken: string;
 
 A unique token that guarantees that the call to this API is idempotent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#client_token SagemakerModelPackage#client_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#client_token | SagemakerModelPackage#client_token}
 
 ---
 
@@ -2808,7 +2810,7 @@ public readonly customerMetadataProperties: {[ key: string ]: string};
 
 The metadata properties associated with the model package versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#customer_metadata_properties SagemakerModelPackage#customer_metadata_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#customer_metadata_properties | SagemakerModelPackage#customer_metadata_properties}
 
 ---
 
@@ -2822,7 +2824,7 @@ public readonly domain: string;
 
 The machine learning domain of the model package you specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#domain SagemakerModelPackage#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#domain | SagemakerModelPackage#domain}
 
 ---
 
@@ -2836,7 +2838,7 @@ public readonly driftCheckBaselines: SagemakerModelPackageDriftCheckBaselines;
 
 Represents the drift check baselines that can be used when the model monitor is set using the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#drift_check_baselines SagemakerModelPackage#drift_check_baselines}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#drift_check_baselines | SagemakerModelPackage#drift_check_baselines}
 
 ---
 
@@ -2850,7 +2852,7 @@ public readonly inferenceSpecification: SagemakerModelPackageInferenceSpecificat
 
 Details about inference jobs that can be run with models based on this model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#inference_specification SagemakerModelPackage#inference_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#inference_specification | SagemakerModelPackage#inference_specification}
 
 ---
 
@@ -2864,7 +2866,7 @@ public readonly metadataProperties: SagemakerModelPackageMetadataProperties;
 
 Metadata properties of the tracking entity, trial, or trial component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#metadata_properties SagemakerModelPackage#metadata_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#metadata_properties | SagemakerModelPackage#metadata_properties}
 
 ---
 
@@ -2878,7 +2880,7 @@ public readonly modelApprovalStatus: string;
 
 The approval status of the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_approval_status SagemakerModelPackage#model_approval_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_approval_status | SagemakerModelPackage#model_approval_status}
 
 ---
 
@@ -2892,7 +2894,7 @@ public readonly modelCard: SagemakerModelPackageModelCard;
 
 The model card associated with the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_card SagemakerModelPackage#model_card}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_card | SagemakerModelPackage#model_card}
 
 ---
 
@@ -2906,7 +2908,7 @@ public readonly modelMetrics: SagemakerModelPackageModelMetrics;
 
 A structure that contains model metrics reports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_metrics SagemakerModelPackage#model_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_metrics | SagemakerModelPackage#model_metrics}
 
 ---
 
@@ -2920,7 +2922,7 @@ public readonly modelPackageDescription: string;
 
 The description of the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_description SagemakerModelPackage#model_package_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_description | SagemakerModelPackage#model_package_description}
 
 ---
 
@@ -2934,7 +2936,7 @@ public readonly modelPackageGroupName: string;
 
 The name of the model package group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_group_name SagemakerModelPackage#model_package_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_group_name | SagemakerModelPackage#model_package_group_name}
 
 ---
 
@@ -2948,7 +2950,7 @@ public readonly modelPackageName: string;
 
 The name or arn of the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_name SagemakerModelPackage#model_package_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_name | SagemakerModelPackage#model_package_name}
 
 ---
 
@@ -2962,7 +2964,7 @@ public readonly modelPackageStatusDetails: SagemakerModelPackageModelPackageStat
 
 Details about the current status of the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_status_details SagemakerModelPackage#model_package_status_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_status_details | SagemakerModelPackage#model_package_status_details}
 
 ---
 
@@ -2976,7 +2978,7 @@ public readonly modelPackageVersion: number;
 
 The version of the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_version SagemakerModelPackage#model_package_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_package_version | SagemakerModelPackage#model_package_version}
 
 ---
 
@@ -2990,7 +2992,7 @@ public readonly samplePayloadUrl: string;
 
 The Amazon Simple Storage Service (Amazon S3) path where the sample payload are stored pointing to single gzip compressed tar archive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#sample_payload_url SagemakerModelPackage#sample_payload_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#sample_payload_url | SagemakerModelPackage#sample_payload_url}
 
 ---
 
@@ -3004,7 +3006,7 @@ public readonly securityConfig: SagemakerModelPackageSecurityConfig;
 
 An optional AWS Key Management Service key to encrypt, decrypt, and re-encrypt model package information for regulated workloads with highly sensitive data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#security_config SagemakerModelPackage#security_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#security_config | SagemakerModelPackage#security_config}
 
 ---
 
@@ -3018,7 +3020,7 @@ public readonly skipModelValidation: string;
 
 Indicates if you want to skip model validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#skip_model_validation SagemakerModelPackage#skip_model_validation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#skip_model_validation | SagemakerModelPackage#skip_model_validation}
 
 ---
 
@@ -3032,7 +3034,7 @@ public readonly sourceAlgorithmSpecification: SagemakerModelPackageSourceAlgorit
 
 Details about the algorithm that was used to create the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#source_algorithm_specification SagemakerModelPackage#source_algorithm_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#source_algorithm_specification | SagemakerModelPackage#source_algorithm_specification}
 
 ---
 
@@ -3046,7 +3048,7 @@ public readonly sourceUri: string;
 
 The URI of the source for the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#source_uri SagemakerModelPackage#source_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#source_uri | SagemakerModelPackage#source_uri}
 
 ---
 
@@ -3060,7 +3062,7 @@ public readonly tags: IResolvable | SagemakerModelPackageTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#tags SagemakerModelPackage#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#tags | SagemakerModelPackage#tags}
 
 ---
 
@@ -3074,7 +3076,7 @@ public readonly task: string;
 
 The machine learning task your model package accomplishes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#task SagemakerModelPackage#task}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#task | SagemakerModelPackage#task}
 
 ---
 
@@ -3088,7 +3090,7 @@ public readonly validationSpecification: SagemakerModelPackageValidationSpecific
 
 Specifies configurations for one or more transform jobs that Amazon SageMaker runs to test the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_specification SagemakerModelPackage#validation_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_specification | SagemakerModelPackage#validation_specification}
 
 ---
 
@@ -3123,7 +3125,7 @@ public readonly bias: SagemakerModelPackageDriftCheckBaselinesBias;
 
 Represents the drift check bias baselines that can be used when the model monitor is set using the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#bias SagemakerModelPackage#bias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#bias | SagemakerModelPackage#bias}
 
 ---
 
@@ -3137,7 +3139,7 @@ public readonly explainability: SagemakerModelPackageDriftCheckBaselinesExplaina
 
 Contains explainability metrics for a model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#explainability SagemakerModelPackage#explainability}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#explainability | SagemakerModelPackage#explainability}
 
 ---
 
@@ -3151,7 +3153,7 @@ public readonly modelDataQuality: SagemakerModelPackageDriftCheckBaselinesModelD
 
 Represents the drift check data quality baselines that can be used when the model monitor is set using the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_quality SagemakerModelPackage#model_data_quality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_quality | SagemakerModelPackage#model_data_quality}
 
 ---
 
@@ -3165,7 +3167,7 @@ public readonly modelQuality: SagemakerModelPackageDriftCheckBaselinesModelQuali
 
 Represents the drift check model quality baselines that can be used when the model monitor is set using the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_quality SagemakerModelPackage#model_quality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_quality | SagemakerModelPackage#model_quality}
 
 ---
 
@@ -3199,7 +3201,7 @@ public readonly configFile: SagemakerModelPackageDriftCheckBaselinesBiasConfigFi
 
 Represents a File Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#config_file SagemakerModelPackage#config_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#config_file | SagemakerModelPackage#config_file}
 
 ---
 
@@ -3213,7 +3215,7 @@ public readonly postTrainingConstraints: SagemakerModelPackageDriftCheckBaseline
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#post_training_constraints SagemakerModelPackage#post_training_constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#post_training_constraints | SagemakerModelPackage#post_training_constraints}
 
 ---
 
@@ -3227,7 +3229,7 @@ public readonly preTrainingConstraints: SagemakerModelPackageDriftCheckBaselines
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#pre_training_constraints SagemakerModelPackage#pre_training_constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#pre_training_constraints | SagemakerModelPackage#pre_training_constraints}
 
 ---
 
@@ -3261,7 +3263,7 @@ public readonly contentDigest: string;
 
 The digest of the file source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3275,7 +3277,7 @@ public readonly contentType: string;
 
 The type of content stored in the file source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3289,7 +3291,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the file source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3323,7 +3325,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3337,7 +3339,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3351,7 +3353,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3385,7 +3387,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3399,7 +3401,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3413,7 +3415,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3446,7 +3448,7 @@ public readonly configFile: SagemakerModelPackageDriftCheckBaselinesExplainabili
 
 Represents a File Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#config_file SagemakerModelPackage#config_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#config_file | SagemakerModelPackage#config_file}
 
 ---
 
@@ -3460,7 +3462,7 @@ public readonly constraints: SagemakerModelPackageDriftCheckBaselinesExplainabil
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints SagemakerModelPackage#constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints | SagemakerModelPackage#constraints}
 
 ---
 
@@ -3494,7 +3496,7 @@ public readonly contentDigest: string;
 
 The digest of the file source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3508,7 +3510,7 @@ public readonly contentType: string;
 
 The type of content stored in the file source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3522,7 +3524,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the file source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3556,7 +3558,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3570,7 +3572,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3584,7 +3586,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3617,7 +3619,7 @@ public readonly constraints: SagemakerModelPackageDriftCheckBaselinesModelDataQu
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints SagemakerModelPackage#constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints | SagemakerModelPackage#constraints}
 
 ---
 
@@ -3631,7 +3633,7 @@ public readonly statistics: SagemakerModelPackageDriftCheckBaselinesModelDataQua
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics SagemakerModelPackage#statistics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics | SagemakerModelPackage#statistics}
 
 ---
 
@@ -3665,7 +3667,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3679,7 +3681,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3693,7 +3695,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3727,7 +3729,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3741,7 +3743,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3755,7 +3757,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3788,7 +3790,7 @@ public readonly constraints: SagemakerModelPackageDriftCheckBaselinesModelQualit
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints SagemakerModelPackage#constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints | SagemakerModelPackage#constraints}
 
 ---
 
@@ -3802,7 +3804,7 @@ public readonly statistics: SagemakerModelPackageDriftCheckBaselinesModelQuality
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics SagemakerModelPackage#statistics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics | SagemakerModelPackage#statistics}
 
 ---
 
@@ -3836,7 +3838,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3850,7 +3852,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3864,7 +3866,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3898,7 +3900,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -3912,7 +3914,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -3926,7 +3928,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -3962,7 +3964,7 @@ public readonly containers: IResolvable | SagemakerModelPackageInferenceSpecific
 
 The Amazon ECR registry path of the Docker image that contains the inference code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#containers SagemakerModelPackage#containers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#containers | SagemakerModelPackage#containers}
 
 ---
 
@@ -3976,7 +3978,7 @@ public readonly supportedContentTypes: string[];
 
 The supported MIME types for the input data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_content_types SagemakerModelPackage#supported_content_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_content_types | SagemakerModelPackage#supported_content_types}
 
 ---
 
@@ -3990,7 +3992,7 @@ public readonly supportedRealtimeInferenceInstanceTypes: string[];
 
 A list of the instance types that are used to generate inferences in real-time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_realtime_inference_instance_types SagemakerModelPackage#supported_realtime_inference_instance_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_realtime_inference_instance_types | SagemakerModelPackage#supported_realtime_inference_instance_types}
 
 ---
 
@@ -4004,7 +4006,7 @@ public readonly supportedResponseMimeTypes: string[];
 
 The supported MIME types for the output data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_response_mime_types SagemakerModelPackage#supported_response_mime_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_response_mime_types | SagemakerModelPackage#supported_response_mime_types}
 
 ---
 
@@ -4018,7 +4020,7 @@ public readonly supportedTransformInstanceTypes: string[];
 
 A list of the instance types on which a transformation job can be run or on which an endpoint can be deployed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_transform_instance_types SagemakerModelPackage#supported_transform_instance_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#supported_transform_instance_types | SagemakerModelPackage#supported_transform_instance_types}
 
 ---
 
@@ -4044,7 +4046,7 @@ const sagemakerModelPackageInferenceSpecificationContainers: sagemakerModelPacka
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainers.property.imageDigest">imageDigest</a></code> | <code>string</code> | An MD5 hash of the training algorithm that identifies the Docker image used for training. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainers.property.modelDataSource">modelDataSource</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelDataSource">SagemakerModelPackageInferenceSpecificationContainersModelDataSource</a></code> | Specifies the location of ML model data to deploy during endpoint creation. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainers.property.modelDataUrl">modelDataUrl</a></code> | <code>string</code> | A structure with Model Input details. |
-| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainers.property.modelInput">modelInput</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelInput">SagemakerModelPackageInferenceSpecificationContainersModelInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input SagemakerModelPackage#model_input}. |
+| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainers.property.modelInput">modelInput</a></code> | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelInput">SagemakerModelPackageInferenceSpecificationContainersModelInput</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input \| SagemakerModelPackage#model_input}. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainers.property.nearestModelName">nearestModelName</a></code> | <code>string</code> | The name of a pre-trained machine learning benchmarked by Amazon SageMaker Inference Recommender model that matches your model. |
 
 ---
@@ -4059,7 +4061,7 @@ public readonly containerHostname: string;
 
 The DNS host name for the Docker container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#container_hostname SagemakerModelPackage#container_hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#container_hostname | SagemakerModelPackage#container_hostname}
 
 ---
 
@@ -4073,7 +4075,7 @@ public readonly environment: {[ key: string ]: string};
 
 Sets the environment variables in the Docker container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment SagemakerModelPackage#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment | SagemakerModelPackage#environment}
 
 ---
 
@@ -4087,7 +4089,7 @@ public readonly framework: string;
 
 The machine learning framework of the model package container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework SagemakerModelPackage#framework}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework | SagemakerModelPackage#framework}
 
 ---
 
@@ -4101,7 +4103,7 @@ public readonly frameworkVersion: string;
 
 The framework version of the Model Package Container Image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework_version SagemakerModelPackage#framework_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#framework_version | SagemakerModelPackage#framework_version}
 
 ---
 
@@ -4115,7 +4117,7 @@ public readonly image: string;
 
 The Amazon EC2 Container Registry (Amazon ECR) path where inference code is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image SagemakerModelPackage#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image | SagemakerModelPackage#image}
 
 ---
 
@@ -4129,7 +4131,7 @@ public readonly imageDigest: string;
 
 An MD5 hash of the training algorithm that identifies the Docker image used for training.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image_digest SagemakerModelPackage#image_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#image_digest | SagemakerModelPackage#image_digest}
 
 ---
 
@@ -4143,7 +4145,7 @@ public readonly modelDataSource: SagemakerModelPackageInferenceSpecificationCont
 
 Specifies the location of ML model data to deploy during endpoint creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_source SagemakerModelPackage#model_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_source | SagemakerModelPackage#model_data_source}
 
 ---
 
@@ -4157,7 +4159,7 @@ public readonly modelDataUrl: string;
 
 A structure with Model Input details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url SagemakerModelPackage#model_data_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url | SagemakerModelPackage#model_data_url}
 
 ---
 
@@ -4169,7 +4171,7 @@ public readonly modelInput: SagemakerModelPackageInferenceSpecificationContainer
 
 - *Type:* <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelInput">SagemakerModelPackageInferenceSpecificationContainersModelInput</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input SagemakerModelPackage#model_input}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_input | SagemakerModelPackage#model_input}.
 
 ---
 
@@ -4183,7 +4185,7 @@ public readonly nearestModelName: string;
 
 The name of a pre-trained machine learning benchmarked by Amazon SageMaker Inference Recommender model that matches your model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#nearest_model_name SagemakerModelPackage#nearest_model_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#nearest_model_name | SagemakerModelPackage#nearest_model_name}
 
 ---
 
@@ -4215,7 +4217,7 @@ public readonly s3DataSource: SagemakerModelPackageInferenceSpecificationContain
 
 Specifies the S3 location of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source SagemakerModelPackage#s3_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source | SagemakerModelPackage#s3_data_source}
 
 ---
 
@@ -4250,7 +4252,7 @@ public readonly compressionType: string;
 
 Specifies how the ML model data is prepared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type SagemakerModelPackage#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type | SagemakerModelPackage#compression_type}
 
 ---
 
@@ -4264,7 +4266,7 @@ public readonly modelAccessConfig: SagemakerModelPackageInferenceSpecificationCo
 
 Specifies the access configuration file for the ML model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_access_config SagemakerModelPackage#model_access_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_access_config | SagemakerModelPackage#model_access_config}
 
 ---
 
@@ -4278,7 +4280,7 @@ public readonly s3DataType: string;
 
 Specifies the type of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type SagemakerModelPackage#s3_data_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type | SagemakerModelPackage#s3_data_type}
 
 ---
 
@@ -4292,7 +4294,7 @@ public readonly s3Uri: string;
 
 Specifies the S3 path of ML model data to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -4324,7 +4326,7 @@ public readonly acceptEula: boolean | IResolvable;
 
 Specifies agreement to the model end-user license agreement (EULA).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept_eula SagemakerModelPackage#accept_eula}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept_eula | SagemakerModelPackage#accept_eula}
 
 ---
 
@@ -4356,7 +4358,7 @@ public readonly dataInputConfig: string;
 
 The input configuration object for the model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_input_config SagemakerModelPackage#data_input_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_input_config | SagemakerModelPackage#data_input_config}
 
 ---
 
@@ -4391,7 +4393,7 @@ public readonly commitId: string;
 
 The commit ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#commit_id SagemakerModelPackage#commit_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#commit_id | SagemakerModelPackage#commit_id}
 
 ---
 
@@ -4405,7 +4407,7 @@ public readonly generatedBy: string;
 
 The entity this entity was generated by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#generated_by SagemakerModelPackage#generated_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#generated_by | SagemakerModelPackage#generated_by}
 
 ---
 
@@ -4419,7 +4421,7 @@ public readonly projectId: string;
 
 The project ID metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#project_id SagemakerModelPackage#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#project_id | SagemakerModelPackage#project_id}
 
 ---
 
@@ -4433,7 +4435,7 @@ public readonly repository: string;
 
 The repository metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#repository SagemakerModelPackage#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#repository | SagemakerModelPackage#repository}
 
 ---
 
@@ -4466,7 +4468,7 @@ public readonly modelCardContent: string;
 
 The content of the model card.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_card_content SagemakerModelPackage#model_card_content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_card_content | SagemakerModelPackage#model_card_content}
 
 ---
 
@@ -4480,7 +4482,7 @@ public readonly modelCardStatus: string;
 
 The approval status of the model card within your organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_card_status SagemakerModelPackage#model_card_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_card_status | SagemakerModelPackage#model_card_status}
 
 ---
 
@@ -4515,7 +4517,7 @@ public readonly bias: SagemakerModelPackageModelMetricsBias;
 
 Contains bias metrics for a model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#bias SagemakerModelPackage#bias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#bias | SagemakerModelPackage#bias}
 
 ---
 
@@ -4529,7 +4531,7 @@ public readonly explainability: SagemakerModelPackageModelMetricsExplainability;
 
 Contains explainability metrics for a model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#explainability SagemakerModelPackage#explainability}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#explainability | SagemakerModelPackage#explainability}
 
 ---
 
@@ -4543,7 +4545,7 @@ public readonly modelDataQuality: SagemakerModelPackageModelMetricsModelDataQual
 
 Metrics that measure the quality of the input data for a model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_quality SagemakerModelPackage#model_data_quality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_quality | SagemakerModelPackage#model_data_quality}
 
 ---
 
@@ -4557,7 +4559,7 @@ public readonly modelQuality: SagemakerModelPackageModelMetricsModelQuality;
 
 Metrics that measure the quality of a model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_quality SagemakerModelPackage#model_quality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_quality | SagemakerModelPackage#model_quality}
 
 ---
 
@@ -4591,7 +4593,7 @@ public readonly postTrainingReport: SagemakerModelPackageModelMetricsBiasPostTra
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#post_training_report SagemakerModelPackage#post_training_report}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#post_training_report | SagemakerModelPackage#post_training_report}
 
 ---
 
@@ -4605,7 +4607,7 @@ public readonly preTrainingReport: SagemakerModelPackageModelMetricsBiasPreTrain
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#pre_training_report SagemakerModelPackage#pre_training_report}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#pre_training_report | SagemakerModelPackage#pre_training_report}
 
 ---
 
@@ -4619,7 +4621,7 @@ public readonly report: SagemakerModelPackageModelMetricsBiasReport;
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#report SagemakerModelPackage#report}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#report | SagemakerModelPackage#report}
 
 ---
 
@@ -4653,7 +4655,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -4667,7 +4669,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -4681,7 +4683,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -4715,7 +4717,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -4729,7 +4731,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -4743,7 +4745,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -4777,7 +4779,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -4791,7 +4793,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -4805,7 +4807,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -4837,7 +4839,7 @@ public readonly report: SagemakerModelPackageModelMetricsExplainabilityReport;
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#report SagemakerModelPackage#report}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#report | SagemakerModelPackage#report}
 
 ---
 
@@ -4871,7 +4873,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -4885,7 +4887,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -4899,7 +4901,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -4932,7 +4934,7 @@ public readonly constraints: SagemakerModelPackageModelMetricsModelDataQualityCo
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints SagemakerModelPackage#constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints | SagemakerModelPackage#constraints}
 
 ---
 
@@ -4946,7 +4948,7 @@ public readonly statistics: SagemakerModelPackageModelMetricsModelDataQualitySta
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics SagemakerModelPackage#statistics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics | SagemakerModelPackage#statistics}
 
 ---
 
@@ -4980,7 +4982,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -4994,7 +4996,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -5008,7 +5010,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -5042,7 +5044,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -5056,7 +5058,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -5070,7 +5072,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -5103,7 +5105,7 @@ public readonly constraints: SagemakerModelPackageModelMetricsModelQualityConstr
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints SagemakerModelPackage#constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#constraints | SagemakerModelPackage#constraints}
 
 ---
 
@@ -5117,7 +5119,7 @@ public readonly statistics: SagemakerModelPackageModelMetricsModelQualityStatist
 
 Represents a Metric Source Object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics SagemakerModelPackage#statistics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#statistics | SagemakerModelPackage#statistics}
 
 ---
 
@@ -5151,7 +5153,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -5165,7 +5167,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -5179,7 +5181,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -5213,7 +5215,7 @@ public readonly contentDigest: string;
 
 The digest of the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest SagemakerModelPackage#content_digest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_digest | SagemakerModelPackage#content_digest}
 
 ---
 
@@ -5227,7 +5229,7 @@ public readonly contentType: string;
 
 The type of content stored in the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -5241,7 +5243,7 @@ public readonly s3Uri: string;
 
 The Amazon S3 URI for the metric source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -5259,7 +5261,7 @@ const sagemakerModelPackageModelPackageStatusDetails: sagemakerModelPackage.Sage
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetails.property.validationStatuses">validationStatuses</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsValidationStatuses">SagemakerModelPackageModelPackageStatusDetailsValidationStatuses</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_statuses SagemakerModelPackage#validation_statuses}. |
+| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetails.property.validationStatuses">validationStatuses</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsValidationStatuses">SagemakerModelPackageModelPackageStatusDetailsValidationStatuses</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_statuses \| SagemakerModelPackage#validation_statuses}. |
 
 ---
 
@@ -5271,7 +5273,7 @@ public readonly validationStatuses: IResolvable | SagemakerModelPackageModelPack
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsValidationStatuses">SagemakerModelPackageModelPackageStatusDetailsValidationStatuses</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_statuses SagemakerModelPackage#validation_statuses}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_statuses | SagemakerModelPackage#validation_statuses}.
 
 ---
 
@@ -5305,7 +5307,7 @@ public readonly failureReason: string;
 
 If the overall status is Failed, the reason for the failure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#failure_reason SagemakerModelPackage#failure_reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#failure_reason | SagemakerModelPackage#failure_reason}
 
 ---
 
@@ -5319,7 +5321,7 @@ public readonly name: string;
 
 The name of the model package for which the overall status is being reported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#name SagemakerModelPackage#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#name | SagemakerModelPackage#name}
 
 ---
 
@@ -5333,7 +5335,7 @@ public readonly status: string;
 
 The current status.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#status SagemakerModelPackage#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#status | SagemakerModelPackage#status}
 
 ---
 
@@ -5365,7 +5367,7 @@ public readonly kmsKeyId: string;
 
 The AWS KMS Key ID (KMSKeyId) used for encryption of model package information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#kms_key_id SagemakerModelPackage#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#kms_key_id | SagemakerModelPackage#kms_key_id}
 
 ---
 
@@ -5397,7 +5399,7 @@ public readonly sourceAlgorithms: IResolvable | SagemakerModelPackageSourceAlgor
 
 A list of algorithms that were used to create a model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#source_algorithms SagemakerModelPackage#source_algorithms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#source_algorithms | SagemakerModelPackage#source_algorithms}
 
 ---
 
@@ -5432,7 +5434,7 @@ The name of an algorithm that was used to create the model package.
 
 The algorithm must be either an algorithm resource in your Amazon SageMaker account or an algorithm in AWS Marketplace that you are subscribed to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#algorithm_name SagemakerModelPackage#algorithm_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#algorithm_name | SagemakerModelPackage#algorithm_name}
 
 ---
 
@@ -5448,7 +5450,7 @@ The Amazon S3 path where the model artifacts, which result from model training, 
 
 This path must point to a single gzip compressed tar archive (.tar.gz suffix).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url SagemakerModelPackage#model_data_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#model_data_url | SagemakerModelPackage#model_data_url}
 
 ---
 
@@ -5483,7 +5485,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 127 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#key SagemakerModelPackage#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#key | SagemakerModelPackage#key}
 
 ---
 
@@ -5499,7 +5501,7 @@ The value for the tag.
 
 You can specify a value that is 1 to 255 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#value SagemakerModelPackage#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#value | SagemakerModelPackage#value}
 
 ---
 
@@ -5517,7 +5519,7 @@ const sagemakerModelPackageValidationSpecification: sagemakerModelPackage.Sagema
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecification.property.validationProfiles">validationProfiles</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfiles">SagemakerModelPackageValidationSpecificationValidationProfiles</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_profiles SagemakerModelPackage#validation_profiles}. |
+| <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecification.property.validationProfiles">validationProfiles</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfiles">SagemakerModelPackageValidationSpecificationValidationProfiles</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_profiles \| SagemakerModelPackage#validation_profiles}. |
 | <code><a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecification.property.validationRole">validationRole</a></code> | <code>string</code> | The IAM roles to be used for the validation of the model package. |
 
 ---
@@ -5530,7 +5532,7 @@ public readonly validationProfiles: IResolvable | SagemakerModelPackageValidatio
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfiles">SagemakerModelPackageValidationSpecificationValidationProfiles</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_profiles SagemakerModelPackage#validation_profiles}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_profiles | SagemakerModelPackage#validation_profiles}.
 
 ---
 
@@ -5544,7 +5546,7 @@ public readonly validationRole: string;
 
 The IAM roles to be used for the validation of the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_role SagemakerModelPackage#validation_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#validation_role | SagemakerModelPackage#validation_role}
 
 ---
 
@@ -5577,7 +5579,7 @@ public readonly profileName: string;
 
 The name of the profile for the model package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#profile_name SagemakerModelPackage#profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#profile_name | SagemakerModelPackage#profile_name}
 
 ---
 
@@ -5591,7 +5593,7 @@ public readonly transformJobDefinition: SagemakerModelPackageValidationSpecifica
 
 Defines the input needed to run a transform job using the inference specification specified in the algorithm.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_job_definition SagemakerModelPackage#transform_job_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_job_definition | SagemakerModelPackage#transform_job_definition}
 
 ---
 
@@ -5629,7 +5631,7 @@ public readonly batchStrategy: string;
 
 A string that determines the number of records included in a single mini-batch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#batch_strategy SagemakerModelPackage#batch_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#batch_strategy | SagemakerModelPackage#batch_strategy}
 
 ---
 
@@ -5643,7 +5645,7 @@ public readonly environment: {[ key: string ]: string};
 
 Sets the environment variables in the Docker container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment SagemakerModelPackage#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#environment | SagemakerModelPackage#environment}
 
 ---
 
@@ -5659,7 +5661,7 @@ The maximum number of parallel requests that can be sent to each instance in a t
 
 The default value is 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#max_concurrent_transforms SagemakerModelPackage#max_concurrent_transforms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#max_concurrent_transforms | SagemakerModelPackage#max_concurrent_transforms}
 
 ---
 
@@ -5673,7 +5675,7 @@ public readonly maxPayloadInMb: number;
 
 The maximum payload size allowed, in MB. A payload is the data portion of a record (without metadata).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#max_payload_in_mb SagemakerModelPackage#max_payload_in_mb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#max_payload_in_mb | SagemakerModelPackage#max_payload_in_mb}
 
 ---
 
@@ -5687,7 +5689,7 @@ public readonly transformInput: SagemakerModelPackageValidationSpecificationVali
 
 Describes the input source of a transform job and the way the transform job consumes it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_input SagemakerModelPackage#transform_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_input | SagemakerModelPackage#transform_input}
 
 ---
 
@@ -5701,7 +5703,7 @@ public readonly transformOutput: SagemakerModelPackageValidationSpecificationVal
 
 Describes the results of a transform job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_output SagemakerModelPackage#transform_output}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_output | SagemakerModelPackage#transform_output}
 
 ---
 
@@ -5715,7 +5717,7 @@ public readonly transformResources: SagemakerModelPackageValidationSpecification
 
 Describes the resources, including ML instance types and ML instance count, to use for transform job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_resources SagemakerModelPackage#transform_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#transform_resources | SagemakerModelPackage#transform_resources}
 
 ---
 
@@ -5752,7 +5754,7 @@ If your transform data is compressed, specify the compression type.
 
 Amazon SageMaker automatically decompresses the data for the transform job accordingly. The default value is None.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type SagemakerModelPackage#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#compression_type | SagemakerModelPackage#compression_type}
 
 ---
 
@@ -5768,7 +5770,7 @@ The multipurpose internet mail extension (MIME) type of the data.
 
 Amazon SageMaker uses the MIME type with each http call to transfer data to the transform job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type SagemakerModelPackage#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#content_type | SagemakerModelPackage#content_type}
 
 ---
 
@@ -5782,7 +5784,7 @@ public readonly dataSource: SagemakerModelPackageValidationSpecificationValidati
 
 Describes the input source of a transform job and the way the transform job consumes it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_source SagemakerModelPackage#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#data_source | SagemakerModelPackage#data_source}
 
 ---
 
@@ -5796,7 +5798,7 @@ public readonly splitType: string;
 
 The method to use to split the transform job's data files into smaller batches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#split_type SagemakerModelPackage#split_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#split_type | SagemakerModelPackage#split_type}
 
 ---
 
@@ -5828,7 +5830,7 @@ public readonly s3DataSource: SagemakerModelPackageValidationSpecificationValida
 
 Describes the S3 data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source SagemakerModelPackage#s3_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_source | SagemakerModelPackage#s3_data_source}
 
 ---
 
@@ -5861,7 +5863,7 @@ public readonly s3DataType: string;
 
 The S3 Data Source Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type SagemakerModelPackage#s3_data_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_data_type | SagemakerModelPackage#s3_data_type}
 
 ---
 
@@ -5875,7 +5877,7 @@ public readonly s3Uri: string;
 
 Depending on the value specified for the S3DataType, identifies either a key name prefix or a manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri SagemakerModelPackage#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_uri | SagemakerModelPackage#s3_uri}
 
 ---
 
@@ -5912,7 +5914,7 @@ The MIME type used to specify the output data.
 
 Amazon SageMaker uses the MIME type with each http call to transfer data from the transform job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept SagemakerModelPackage#accept}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#accept | SagemakerModelPackage#accept}
 
 ---
 
@@ -5926,7 +5928,7 @@ public readonly assembleWith: string;
 
 Defines how to assemble the results of the transform job as a single S3 object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#assemble_with SagemakerModelPackage#assemble_with}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#assemble_with | SagemakerModelPackage#assemble_with}
 
 ---
 
@@ -5940,7 +5942,7 @@ public readonly kmsKeyId: string;
 
 The AWS Key Management Service (AWS KMS) key that Amazon SageMaker uses to encrypt the model artifacts at rest using Amazon S3 server-side encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#kms_key_id SagemakerModelPackage#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#kms_key_id | SagemakerModelPackage#kms_key_id}
 
 ---
 
@@ -5954,7 +5956,7 @@ public readonly s3OutputPath: string;
 
 The Amazon S3 path where you want Amazon SageMaker to store the results of the transform job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_output_path SagemakerModelPackage#s3_output_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#s3_output_path | SagemakerModelPackage#s3_output_path}
 
 ---
 
@@ -5990,7 +5992,7 @@ The number of ML compute instances to use in the transform job.
 
 For distributed transform jobs, specify a value greater than 1. The default value is 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#instance_count SagemakerModelPackage#instance_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#instance_count | SagemakerModelPackage#instance_count}
 
 ---
 
@@ -6004,7 +6006,7 @@ public readonly instanceType: string;
 
 The ML compute instance type for the transform job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#instance_type SagemakerModelPackage#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#instance_type | SagemakerModelPackage#instance_type}
 
 ---
 
@@ -6018,13 +6020,15 @@ public readonly volumeKmsKeyId: string;
 
 The AWS Key Management Service (AWS KMS) key that Amazon SageMaker uses to encrypt model data on the storage volume attached to the ML compute instance(s) that run the batch transform job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#volume_kms_key_id SagemakerModelPackage#volume_kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_model_package#volume_kms_key_id | SagemakerModelPackage#volume_kms_key_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SagemakerModelPackageAdditionalInferenceSpecificationsList <a name="SagemakerModelPackageAdditionalInferenceSpecificationsList" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsList.Initializer"></a>
 
@@ -6185,6 +6189,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageAdditionalInfe
 
 
 ### SagemakerModelPackageAdditionalInferenceSpecificationsOutputReference <a name="SagemakerModelPackageAdditionalInferenceSpecificationsOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageAdditionalInferenceSpecificationsOutputReference.Initializer"></a>
 
@@ -6669,6 +6675,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageAdditionalInfe
 
 ### SagemakerModelPackageDriftCheckBaselinesBiasOutputReference <a name="SagemakerModelPackageDriftCheckBaselinesBiasOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageDriftCheckBaselinesBiasOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageDriftCheckBaselinesBiasOutputReference.Initializer"></a>
 
 ```typescript
@@ -7044,6 +7052,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageDriftCheckBase
 
 ### SagemakerModelPackageDriftCheckBaselinesExplainabilityOutputReference <a name="SagemakerModelPackageDriftCheckBaselinesExplainabilityOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageDriftCheckBaselinesExplainabilityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageDriftCheckBaselinesExplainabilityOutputReference.Initializer"></a>
 
 ```typescript
@@ -7376,6 +7386,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageDriftCheckBase
 
 
 ### SagemakerModelPackageDriftCheckBaselinesOutputReference <a name="SagemakerModelPackageDriftCheckBaselinesOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageDriftCheckBaselinesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageDriftCheckBaselinesOutputReference.Initializer"></a>
 
@@ -7794,6 +7806,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageDriftCheckBase
 
 ### SagemakerModelPackageInferenceSpecificationContainersList <a name="SagemakerModelPackageInferenceSpecificationContainersList" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersList.Initializer"></a>
 
 ```typescript
@@ -7953,6 +7967,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageInferenceSpeci
 
 
 ### SagemakerModelPackageInferenceSpecificationContainersModelDataSourceOutputReference <a name="SagemakerModelPackageInferenceSpecificationContainersModelDataSourceOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelDataSourceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelDataSourceOutputReference.Initializer"></a>
 
@@ -8245,6 +8261,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageInferenceSpeci
 
 ### SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceModelAccessConfigOutputReference <a name="SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceModelAccessConfigOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceModelAccessConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceModelAccessConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -8522,6 +8540,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageInferenceSpeci
 
 
 ### SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceOutputReference <a name="SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelDataSourceS3DataSourceOutputReference.Initializer"></a>
 
@@ -8901,6 +8921,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageInferenceSpeci
 
 ### SagemakerModelPackageInferenceSpecificationContainersModelInputOutputReference <a name="SagemakerModelPackageInferenceSpecificationContainersModelInputOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelInputOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersModelInputOutputReference.Initializer"></a>
 
 ```typescript
@@ -9178,6 +9200,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageInferenceSpeci
 
 
 ### SagemakerModelPackageInferenceSpecificationContainersOutputReference <a name="SagemakerModelPackageInferenceSpecificationContainersOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationContainersOutputReference.Initializer"></a>
 
@@ -9762,6 +9786,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageInferenceSpeci
 
 ### SagemakerModelPackageInferenceSpecificationOutputReference <a name="SagemakerModelPackageInferenceSpecificationOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageInferenceSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -10169,6 +10195,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageInferenceSpeci
 
 ### SagemakerModelPackageMetadataPropertiesOutputReference <a name="SagemakerModelPackageMetadataPropertiesOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageMetadataPropertiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageMetadataPropertiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -10534,6 +10562,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageMetadataProper
 
 ### SagemakerModelPackageModelCardOutputReference <a name="SagemakerModelPackageModelCardOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelCardOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelCardOutputReference.Initializer"></a>
 
 ```typescript
@@ -10840,6 +10870,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelCard;
 
 
 ### SagemakerModelPackageModelMetricsBiasOutputReference <a name="SagemakerModelPackageModelMetricsBiasOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsBiasOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsBiasOutputReference.Initializer"></a>
 
@@ -11216,6 +11248,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelMetricsBi
 
 ### SagemakerModelPackageModelMetricsBiasReportOutputReference <a name="SagemakerModelPackageModelMetricsBiasReportOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsBiasReportOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsBiasReportOutputReference.Initializer"></a>
 
 ```typescript
@@ -11552,6 +11586,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelMetricsBi
 
 ### SagemakerModelPackageModelMetricsExplainabilityOutputReference <a name="SagemakerModelPackageModelMetricsExplainabilityOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsExplainabilityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsExplainabilityOutputReference.Initializer"></a>
 
 ```typescript
@@ -11842,6 +11878,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelMetricsEx
 
 
 ### SagemakerModelPackageModelMetricsModelQualityOutputReference <a name="SagemakerModelPackageModelMetricsModelQualityOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsModelQualityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsModelQualityOutputReference.Initializer"></a>
 
@@ -12175,6 +12213,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelMetricsMo
 
 
 ### SagemakerModelPackageModelMetricsOutputReference <a name="SagemakerModelPackageModelMetricsOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelMetricsOutputReference.Initializer"></a>
 
@@ -12593,6 +12633,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelMetrics;
 
 ### SagemakerModelPackageModelPackageStatusDetailsOutputReference <a name="SagemakerModelPackageModelPackageStatusDetailsOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsOutputReference.Initializer"></a>
 
 ```typescript
@@ -12884,6 +12926,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelPackageSt
 
 ### SagemakerModelPackageModelPackageStatusDetailsValidationStatusesList <a name="SagemakerModelPackageModelPackageStatusDetailsValidationStatusesList" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsValidationStatusesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsValidationStatusesList.Initializer"></a>
 
 ```typescript
@@ -13043,6 +13087,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelPackageSt
 
 
 ### SagemakerModelPackageModelPackageStatusDetailsValidationStatusesOutputReference <a name="SagemakerModelPackageModelPackageStatusDetailsValidationStatusesOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsValidationStatusesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageModelPackageStatusDetailsValidationStatusesOutputReference.Initializer"></a>
 
@@ -13398,6 +13444,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageModelPackageSt
 
 ### SagemakerModelPackageSecurityConfigOutputReference <a name="SagemakerModelPackageSecurityConfigOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSecurityConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSecurityConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -13675,6 +13723,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageSecurityConfig
 
 
 ### SagemakerModelPackageSourceAlgorithmSpecificationOutputReference <a name="SagemakerModelPackageSourceAlgorithmSpecificationOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSourceAlgorithmSpecificationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSourceAlgorithmSpecificationOutputReference.Initializer"></a>
 
@@ -13967,6 +14017,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageSourceAlgorith
 
 ### SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsList <a name="SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsList" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsList.Initializer"></a>
 
 ```typescript
@@ -14126,6 +14178,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageSourceAlgorith
 
 
 ### SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsOutputReference <a name="SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageSourceAlgorithmSpecificationSourceAlgorithmsOutputReference.Initializer"></a>
 
@@ -14452,6 +14506,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageSourceAlgorith
 
 ### SagemakerModelPackageTagsList <a name="SagemakerModelPackageTagsList" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageTagsList.Initializer"></a>
 
 ```typescript
@@ -14611,6 +14667,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageTags[];
 
 
 ### SagemakerModelPackageTagsOutputReference <a name="SagemakerModelPackageTagsOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageTagsOutputReference.Initializer"></a>
 
@@ -14937,6 +14995,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageTags;
 
 ### SagemakerModelPackageValidationSpecificationOutputReference <a name="SagemakerModelPackageValidationSpecificationOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -15257,6 +15317,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesList <a name="SagemakerModelPackageValidationSpecificationValidationProfilesList" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesList.Initializer"></a>
 
 ```typescript
@@ -15416,6 +15478,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesOutputReference <a name="SagemakerModelPackageValidationSpecificationValidationProfilesOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesOutputReference.Initializer"></a>
 
@@ -15754,6 +15818,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionOutputReference <a name="SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionOutputReference.Initializer"></a>
 
@@ -16246,6 +16312,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceOutputReference <a name="SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceOutputReference.Initializer"></a>
 
 ```typescript
@@ -16536,6 +16604,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceS3DataSourceOutputReference <a name="SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceS3DataSourceOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceS3DataSourceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputDataSourceS3DataSourceOutputReference.Initializer"></a>
 
@@ -16843,6 +16913,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputOutputReference <a name="SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformInputOutputReference.Initializer"></a>
 
@@ -17222,6 +17294,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformOutputOutputReference <a name="SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformOutputOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformOutputOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformOutputOutputReference.Initializer"></a>
 
 ```typescript
@@ -17586,6 +17660,8 @@ public readonly internalValue: IResolvable | SagemakerModelPackageValidationSpec
 
 
 ### SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformResourcesOutputReference <a name="SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformResourcesOutputReference" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerModelPackage.SagemakerModelPackageValidationSpecificationValidationProfilesTransformJobDefinitionTransformResourcesOutputReference.Initializer"></a>
 

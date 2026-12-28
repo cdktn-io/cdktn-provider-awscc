@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2LocalGatewayVirtualInterfaceGroups <a name="DataAwsccEc2LocalGatewayVirtualInterfaceGroups" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterfaceGroups.DataAwsccEc2LocalGatewayVirtualInterfaceGroups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_local_gateway_virtual_interface_groups awscc_ec2_local_gateway_virtual_interface_groups}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_local_gateway_virtual_interface_groups | awscc_ec2_local_gateway_virtual_interface_groups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2LocalGatewayVirtualInterfaceGroups.DataAwsccEc2LocalGatewayVirtualInterfaceGroups.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2LocalGatewayVi
 
 The id of the existing DataAwsccEc2LocalGatewayVirtualInterfaceGroups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_local_gateway_virtual_interface_groups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_local_gateway_virtual_interface_groups#import | import section} in the documentation of this resource for the id to use
 
 ---
 

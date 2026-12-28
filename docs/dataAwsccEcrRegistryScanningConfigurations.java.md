@@ -4,7 +4,9 @@
 
 ### DataAwsccEcrRegistryScanningConfigurations <a name="DataAwsccEcrRegistryScanningConfigurations" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfigurations.DataAwsccEcrRegistryScanningConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_registry_scanning_configurations awscc_ecr_registry_scanning_configurations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_registry_scanning_configurations | awscc_ecr_registry_scanning_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcrRegistryScanningConfigurations.DataAwsccEcrRegistryScanningConfigurations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccEcrRegistryScanni
 
 The id of the existing DataAwsccEcrRegistryScanningConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_registry_scanning_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecr_registry_scanning_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

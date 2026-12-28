@@ -4,7 +4,9 @@
 
 ### Ec2VerifiedAccessEndpoint <a name="Ec2VerifiedAccessEndpoint" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint awscc_ec2_verified_access_endpoint}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint | awscc_ec2_verified_access_endpoint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpoint.Initializer"></a>
 
@@ -693,7 +695,7 @@ The construct id used in the generated config for the Ec2VerifiedAccessEndpoint 
 
 The id of the existing Ec2VerifiedAccessEndpoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1359,7 +1361,7 @@ public readonly cidr: string;
 
 The IP address range, in CIDR notation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#cidr Ec2VerifiedAccessEndpoint#cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#cidr | Ec2VerifiedAccessEndpoint#cidr}
 
 ---
 
@@ -1373,7 +1375,7 @@ public readonly portRanges: IResolvable | Ec2VerifiedAccessEndpointCidrOptionsPo
 
 The list of port range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port_ranges Ec2VerifiedAccessEndpoint#port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port_ranges | Ec2VerifiedAccessEndpoint#port_ranges}
 
 ---
 
@@ -1387,7 +1389,7 @@ public readonly protocol: string;
 
 The IP protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol Ec2VerifiedAccessEndpoint#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol | Ec2VerifiedAccessEndpoint#protocol}
 
 ---
 
@@ -1401,7 +1403,7 @@ public readonly subnetIds: string[];
 
 The IDs of the subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#subnet_ids Ec2VerifiedAccessEndpoint#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#subnet_ids | Ec2VerifiedAccessEndpoint#subnet_ids}
 
 ---
 
@@ -1434,7 +1436,7 @@ public readonly fromPort: number;
 
 The first port in the range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#from_port Ec2VerifiedAccessEndpoint#from_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#from_port | Ec2VerifiedAccessEndpoint#from_port}
 
 ---
 
@@ -1448,7 +1450,7 @@ public readonly toPort: number;
 
 The last port in the range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#to_port Ec2VerifiedAccessEndpoint#to_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#to_port | Ec2VerifiedAccessEndpoint#to_port}
 
 ---
 
@@ -1572,7 +1574,7 @@ public readonly attachmentType: string;
 
 The type of attachment used to provide connectivity between the AWS Verified Access endpoint and the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#attachment_type Ec2VerifiedAccessEndpoint#attachment_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#attachment_type | Ec2VerifiedAccessEndpoint#attachment_type}
 
 ---
 
@@ -1588,7 +1590,7 @@ The type of AWS Verified Access endpoint.
 
 Incoming application requests will be sent to an IP address, load balancer or a network interface depending on the endpoint type specified.The type of AWS Verified Access endpoint. Incoming application requests will be sent to an IP address, load balancer or a network interface depending on the endpoint type specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#endpoint_type Ec2VerifiedAccessEndpoint#endpoint_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#endpoint_type | Ec2VerifiedAccessEndpoint#endpoint_type}
 
 ---
 
@@ -1602,7 +1604,7 @@ public readonly verifiedAccessGroupId: string;
 
 The ID of the AWS Verified Access group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#verified_access_group_id Ec2VerifiedAccessEndpoint#verified_access_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#verified_access_group_id | Ec2VerifiedAccessEndpoint#verified_access_group_id}
 
 ---
 
@@ -1616,7 +1618,7 @@ public readonly applicationDomain: string;
 
 The DNS name for users to reach your application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#application_domain Ec2VerifiedAccessEndpoint#application_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#application_domain | Ec2VerifiedAccessEndpoint#application_domain}
 
 ---
 
@@ -1630,7 +1632,7 @@ public readonly cidrOptions: Ec2VerifiedAccessEndpointCidrOptions;
 
 The options for cidr type endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#cidr_options Ec2VerifiedAccessEndpoint#cidr_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#cidr_options | Ec2VerifiedAccessEndpoint#cidr_options}
 
 ---
 
@@ -1644,7 +1646,7 @@ public readonly description: string;
 
 A description for the AWS Verified Access endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#description Ec2VerifiedAccessEndpoint#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#description | Ec2VerifiedAccessEndpoint#description}
 
 ---
 
@@ -1658,7 +1660,7 @@ public readonly domainCertificateArn: string;
 
 The ARN of a public TLS/SSL certificate imported into or created with ACM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#domain_certificate_arn Ec2VerifiedAccessEndpoint#domain_certificate_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#domain_certificate_arn | Ec2VerifiedAccessEndpoint#domain_certificate_arn}
 
 ---
 
@@ -1672,7 +1674,7 @@ public readonly endpointDomainPrefix: string;
 
 A custom identifier that gets prepended to a DNS name that is generated for the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#endpoint_domain_prefix Ec2VerifiedAccessEndpoint#endpoint_domain_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#endpoint_domain_prefix | Ec2VerifiedAccessEndpoint#endpoint_domain_prefix}
 
 ---
 
@@ -1686,7 +1688,7 @@ public readonly loadBalancerOptions: Ec2VerifiedAccessEndpointLoadBalancerOption
 
 The load balancer details if creating the AWS Verified Access endpoint as load-balancer type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#load_balancer_options Ec2VerifiedAccessEndpoint#load_balancer_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#load_balancer_options | Ec2VerifiedAccessEndpoint#load_balancer_options}
 
 ---
 
@@ -1700,7 +1702,7 @@ public readonly networkInterfaceOptions: Ec2VerifiedAccessEndpointNetworkInterfa
 
 The options for network-interface type endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#network_interface_options Ec2VerifiedAccessEndpoint#network_interface_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#network_interface_options | Ec2VerifiedAccessEndpoint#network_interface_options}
 
 ---
 
@@ -1714,7 +1716,7 @@ public readonly policyDocument: string;
 
 The AWS Verified Access policy document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#policy_document Ec2VerifiedAccessEndpoint#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#policy_document | Ec2VerifiedAccessEndpoint#policy_document}
 
 ---
 
@@ -1728,7 +1730,7 @@ public readonly policyEnabled: boolean | IResolvable;
 
 The status of the Verified Access policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#policy_enabled Ec2VerifiedAccessEndpoint#policy_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#policy_enabled | Ec2VerifiedAccessEndpoint#policy_enabled}
 
 ---
 
@@ -1742,7 +1744,7 @@ public readonly rdsOptions: Ec2VerifiedAccessEndpointRdsOptions;
 
 The options for rds type endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_options Ec2VerifiedAccessEndpoint#rds_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_options | Ec2VerifiedAccessEndpoint#rds_options}
 
 ---
 
@@ -1756,7 +1758,7 @@ public readonly securityGroupIds: string[];
 
 The IDs of the security groups for the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#security_group_ids Ec2VerifiedAccessEndpoint#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#security_group_ids | Ec2VerifiedAccessEndpoint#security_group_ids}
 
 ---
 
@@ -1770,7 +1772,7 @@ public readonly sseSpecification: Ec2VerifiedAccessEndpointSseSpecification;
 
 The configuration options for customer provided KMS encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#sse_specification Ec2VerifiedAccessEndpoint#sse_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#sse_specification | Ec2VerifiedAccessEndpoint#sse_specification}
 
 ---
 
@@ -1784,7 +1786,7 @@ public readonly tags: IResolvable | Ec2VerifiedAccessEndpointTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#tags Ec2VerifiedAccessEndpoint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#tags | Ec2VerifiedAccessEndpoint#tags}
 
 ---
 
@@ -1820,7 +1822,7 @@ public readonly loadBalancerArn: string;
 
 The ARN of the load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#load_balancer_arn Ec2VerifiedAccessEndpoint#load_balancer_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#load_balancer_arn | Ec2VerifiedAccessEndpoint#load_balancer_arn}
 
 ---
 
@@ -1834,7 +1836,7 @@ public readonly port: number;
 
 The IP port number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port Ec2VerifiedAccessEndpoint#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port | Ec2VerifiedAccessEndpoint#port}
 
 ---
 
@@ -1848,7 +1850,7 @@ public readonly portRanges: IResolvable | Ec2VerifiedAccessEndpointLoadBalancerO
 
 The list of port range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port_ranges Ec2VerifiedAccessEndpoint#port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port_ranges | Ec2VerifiedAccessEndpoint#port_ranges}
 
 ---
 
@@ -1862,7 +1864,7 @@ public readonly protocol: string;
 
 The IP protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol Ec2VerifiedAccessEndpoint#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol | Ec2VerifiedAccessEndpoint#protocol}
 
 ---
 
@@ -1876,7 +1878,7 @@ public readonly subnetIds: string[];
 
 The IDs of the subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#subnet_ids Ec2VerifiedAccessEndpoint#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#subnet_ids | Ec2VerifiedAccessEndpoint#subnet_ids}
 
 ---
 
@@ -1909,7 +1911,7 @@ public readonly fromPort: number;
 
 The first port in the range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#from_port Ec2VerifiedAccessEndpoint#from_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#from_port | Ec2VerifiedAccessEndpoint#from_port}
 
 ---
 
@@ -1923,7 +1925,7 @@ public readonly toPort: number;
 
 The last port in the range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#to_port Ec2VerifiedAccessEndpoint#to_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#to_port | Ec2VerifiedAccessEndpoint#to_port}
 
 ---
 
@@ -1958,7 +1960,7 @@ public readonly networkInterfaceId: string;
 
 The ID of the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#network_interface_id Ec2VerifiedAccessEndpoint#network_interface_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#network_interface_id | Ec2VerifiedAccessEndpoint#network_interface_id}
 
 ---
 
@@ -1972,7 +1974,7 @@ public readonly port: number;
 
 The IP port number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port Ec2VerifiedAccessEndpoint#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port | Ec2VerifiedAccessEndpoint#port}
 
 ---
 
@@ -1986,7 +1988,7 @@ public readonly portRanges: IResolvable | Ec2VerifiedAccessEndpointNetworkInterf
 
 The list of port ranges.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port_ranges Ec2VerifiedAccessEndpoint#port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port_ranges | Ec2VerifiedAccessEndpoint#port_ranges}
 
 ---
 
@@ -2000,7 +2002,7 @@ public readonly protocol: string;
 
 The IP protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol Ec2VerifiedAccessEndpoint#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol | Ec2VerifiedAccessEndpoint#protocol}
 
 ---
 
@@ -2033,7 +2035,7 @@ public readonly fromPort: number;
 
 The first port in the range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#from_port Ec2VerifiedAccessEndpoint#from_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#from_port | Ec2VerifiedAccessEndpoint#from_port}
 
 ---
 
@@ -2047,7 +2049,7 @@ public readonly toPort: number;
 
 The last port in the range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#to_port Ec2VerifiedAccessEndpoint#to_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#to_port | Ec2VerifiedAccessEndpoint#to_port}
 
 ---
 
@@ -2085,7 +2087,7 @@ public readonly port: number;
 
 The IP port number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port Ec2VerifiedAccessEndpoint#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#port | Ec2VerifiedAccessEndpoint#port}
 
 ---
 
@@ -2099,7 +2101,7 @@ public readonly protocol: string;
 
 The IP protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol Ec2VerifiedAccessEndpoint#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#protocol | Ec2VerifiedAccessEndpoint#protocol}
 
 ---
 
@@ -2113,7 +2115,7 @@ public readonly rdsDbClusterArn: string;
 
 The ARN of the RDS DB cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_db_cluster_arn Ec2VerifiedAccessEndpoint#rds_db_cluster_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_db_cluster_arn | Ec2VerifiedAccessEndpoint#rds_db_cluster_arn}
 
 ---
 
@@ -2127,7 +2129,7 @@ public readonly rdsDbInstanceArn: string;
 
 The ARN of the RDS DB instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_db_instance_arn Ec2VerifiedAccessEndpoint#rds_db_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_db_instance_arn | Ec2VerifiedAccessEndpoint#rds_db_instance_arn}
 
 ---
 
@@ -2141,7 +2143,7 @@ public readonly rdsDbProxyArn: string;
 
 The ARN of the RDS DB proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_db_proxy_arn Ec2VerifiedAccessEndpoint#rds_db_proxy_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_db_proxy_arn | Ec2VerifiedAccessEndpoint#rds_db_proxy_arn}
 
 ---
 
@@ -2155,7 +2157,7 @@ public readonly rdsEndpoint: string;
 
 The RDS endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_endpoint Ec2VerifiedAccessEndpoint#rds_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#rds_endpoint | Ec2VerifiedAccessEndpoint#rds_endpoint}
 
 ---
 
@@ -2169,7 +2171,7 @@ public readonly subnetIds: string[];
 
 The IDs of the subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#subnet_ids Ec2VerifiedAccessEndpoint#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#subnet_ids | Ec2VerifiedAccessEndpoint#subnet_ids}
 
 ---
 
@@ -2202,7 +2204,7 @@ public readonly customerManagedKeyEnabled: boolean | IResolvable;
 
 Whether to encrypt the policy with the provided key or disable encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#customer_managed_key_enabled Ec2VerifiedAccessEndpoint#customer_managed_key_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#customer_managed_key_enabled | Ec2VerifiedAccessEndpoint#customer_managed_key_enabled}
 
 ---
 
@@ -2216,7 +2218,7 @@ public readonly kmsKeyArn: string;
 
 KMS Key Arn used to encrypt the group policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#kms_key_arn Ec2VerifiedAccessEndpoint#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#kms_key_arn | Ec2VerifiedAccessEndpoint#kms_key_arn}
 
 ---
 
@@ -2251,7 +2253,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#key Ec2VerifiedAccessEndpoint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#key | Ec2VerifiedAccessEndpoint#key}
 
 ---
 
@@ -2267,13 +2269,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#value Ec2VerifiedAccessEndpoint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_verified_access_endpoint#value | Ec2VerifiedAccessEndpoint#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2VerifiedAccessEndpointCidrOptionsOutputReference <a name="Ec2VerifiedAccessEndpointCidrOptionsOutputReference" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointCidrOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointCidrOptionsOutputReference.Initializer"></a>
 
@@ -2653,6 +2657,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointCidrOption
 
 ### Ec2VerifiedAccessEndpointCidrOptionsPortRangesList <a name="Ec2VerifiedAccessEndpointCidrOptionsPortRangesList" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointCidrOptionsPortRangesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointCidrOptionsPortRangesList.Initializer"></a>
 
 ```typescript
@@ -2812,6 +2818,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointCidrOption
 
 
 ### Ec2VerifiedAccessEndpointCidrOptionsPortRangesOutputReference <a name="Ec2VerifiedAccessEndpointCidrOptionsPortRangesOutputReference" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointCidrOptionsPortRangesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointCidrOptionsPortRangesOutputReference.Initializer"></a>
 
@@ -3137,6 +3145,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointCidrOption
 
 
 ### Ec2VerifiedAccessEndpointLoadBalancerOptionsOutputReference <a name="Ec2VerifiedAccessEndpointLoadBalancerOptionsOutputReference" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointLoadBalancerOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointLoadBalancerOptionsOutputReference.Initializer"></a>
 
@@ -3545,6 +3555,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointLoadBalanc
 
 ### Ec2VerifiedAccessEndpointNetworkInterfaceOptionsOutputReference <a name="Ec2VerifiedAccessEndpointNetworkInterfaceOptionsOutputReference" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointNetworkInterfaceOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointNetworkInterfaceOptionsOutputReference.Initializer"></a>
 
 ```typescript
@@ -3922,6 +3934,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointNetworkInt
 
 
 ### Ec2VerifiedAccessEndpointRdsOptionsOutputReference <a name="Ec2VerifiedAccessEndpointRdsOptionsOutputReference" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointRdsOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointRdsOptionsOutputReference.Initializer"></a>
 
@@ -4375,6 +4389,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointRdsOptions
 
 ### Ec2VerifiedAccessEndpointSseSpecificationOutputReference <a name="Ec2VerifiedAccessEndpointSseSpecificationOutputReference" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointSseSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointSseSpecificationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4682,6 +4698,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointSseSpecifi
 
 ### Ec2VerifiedAccessEndpointTagsList <a name="Ec2VerifiedAccessEndpointTagsList" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointTagsList.Initializer"></a>
 
 ```typescript
@@ -4841,6 +4859,8 @@ public readonly internalValue: IResolvable | Ec2VerifiedAccessEndpointTags[];
 
 
 ### Ec2VerifiedAccessEndpointTagsOutputReference <a name="Ec2VerifiedAccessEndpointTagsOutputReference" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VerifiedAccessEndpoint.Ec2VerifiedAccessEndpointTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccBackupRestoreTestingPlans <a name="DataAwsccBackupRestoreTestingPlans" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingPlans.DataAwsccBackupRestoreTestingPlans"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_restore_testing_plans awscc_backup_restore_testing_plans}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_restore_testing_plans | awscc_backup_restore_testing_plans}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupRestoreTestingPlans.DataAwsccBackupRestoreTestingPlans.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccBackupRestoreTest
 
 The id of the existing DataAwsccBackupRestoreTestingPlans that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_restore_testing_plans#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_restore_testing_plans#import | import section} in the documentation of this resource for the id to use
 
 ---
 

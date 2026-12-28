@@ -4,7 +4,9 @@
 
 ### StoragegatewayTape <a name="StoragegatewayTape" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape awscc_storagegateway_tape}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape | awscc_storagegateway_tape}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the StoragegatewayTape to impo
 
 The id of the existing StoragegatewayTape that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1117,7 +1119,7 @@ public readonly gatewayArn: string;
 
 The Amazon Resource Name (ARN) of the Tape Gateway that hosts the virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#gateway_arn StoragegatewayTape#gateway_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#gateway_arn | StoragegatewayTape#gateway_arn}
 
 ---
 
@@ -1131,7 +1133,7 @@ public readonly tapeSizeInBytes: number;
 
 The size, in bytes, of the virtual tape that you want to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_size_in_bytes StoragegatewayTape#tape_size_in_bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_size_in_bytes | StoragegatewayTape#tape_size_in_bytes}
 
 ---
 
@@ -1147,7 +1149,7 @@ Set to true to use Amazon S3 server-side encryption with your own KMS key, or fa
 
 Optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_encrypted StoragegatewayTape#kms_encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_encrypted | StoragegatewayTape#kms_encrypted}
 
 ---
 
@@ -1163,7 +1165,7 @@ The Amazon Resource Name (ARN) of a symmetric customer master key (CMK) used for
 
 This value must be set if KMSEncrypted is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_key StoragegatewayTape#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_key | StoragegatewayTape#kms_key}
 
 ---
 
@@ -1179,7 +1181,7 @@ The ID of the pool that you want to add your tape to for archiving.
 
 Tapes in this pool are archived in the S3 storage class that is associated with the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#pool_id StoragegatewayTape#pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#pool_id | StoragegatewayTape#pool_id}
 
 ---
 
@@ -1193,7 +1195,7 @@ public readonly tags: IResolvable | StoragegatewayTapeTags[];
 
 A list of up to 50 tags to assign to the virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tags StoragegatewayTape#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tags | StoragegatewayTape#tags}
 
 ---
 
@@ -1209,7 +1211,7 @@ The barcode that you want to assign to the virtual tape.
 
 Barcodes cannot be reused, even after a tape is deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_barcode StoragegatewayTape#tape_barcode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_barcode | StoragegatewayTape#tape_barcode}
 
 ---
 
@@ -1223,7 +1225,7 @@ public readonly worm: boolean | IResolvable;
 
 Set to true to create a write-once-read-many (WORM) virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#worm StoragegatewayTape#worm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#worm | StoragegatewayTape#worm}
 
 ---
 
@@ -1256,7 +1258,7 @@ public readonly key: string;
 
 The tag key. Cannot be prefixed with aws:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#key StoragegatewayTape#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#key | StoragegatewayTape#key}
 
 ---
 
@@ -1270,13 +1272,15 @@ public readonly value: string;
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#value StoragegatewayTape#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#value | StoragegatewayTape#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StoragegatewayTapeTagsList <a name="StoragegatewayTapeTagsList" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTapeTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTapeTagsList.Initializer"></a>
 
@@ -1437,6 +1441,8 @@ public readonly internalValue: IResolvable | StoragegatewayTapeTags[];
 
 
 ### StoragegatewayTapeTagsOutputReference <a name="StoragegatewayTapeTagsOutputReference" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTapeTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTapeTagsOutputReference.Initializer"></a>
 

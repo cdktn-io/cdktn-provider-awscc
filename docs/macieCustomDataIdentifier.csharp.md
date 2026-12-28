@@ -4,7 +4,9 @@
 
 ### MacieCustomDataIdentifier <a name="MacieCustomDataIdentifier" id="@cdktn/provider-awscc.macieCustomDataIdentifier.MacieCustomDataIdentifier"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier awscc_macie_custom_data_identifier}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier | awscc_macie_custom_data_identifier}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieCustomDataIdentifier.MacieCustomDataIdentifier.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the MacieCustomDataIdentifier 
 
 The id of the existing MacieCustomDataIdentifier that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1080,7 +1082,7 @@ public string Name { get; set; }
 
 Name of custom data identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#name MacieCustomDataIdentifier#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#name | MacieCustomDataIdentifier#name}
 
 ---
 
@@ -1094,7 +1096,7 @@ public string Regex { get; set; }
 
 Regular expression for custom data identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#regex MacieCustomDataIdentifier#regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#regex | MacieCustomDataIdentifier#regex}
 
 ---
 
@@ -1108,7 +1110,7 @@ public string Description { get; set; }
 
 Description of custom data identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#description MacieCustomDataIdentifier#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#description | MacieCustomDataIdentifier#description}
 
 ---
 
@@ -1122,7 +1124,7 @@ public string[] IgnoreWords { get; set; }
 
 Words to be ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#ignore_words MacieCustomDataIdentifier#ignore_words}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#ignore_words | MacieCustomDataIdentifier#ignore_words}
 
 ---
 
@@ -1136,7 +1138,7 @@ public string[] Keywords { get; set; }
 
 Keywords to be matched against.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#keywords MacieCustomDataIdentifier#keywords}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#keywords | MacieCustomDataIdentifier#keywords}
 
 ---
 
@@ -1150,7 +1152,7 @@ public double MaximumMatchDistance { get; set; }
 
 Maximum match distance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#maximum_match_distance MacieCustomDataIdentifier#maximum_match_distance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#maximum_match_distance | MacieCustomDataIdentifier#maximum_match_distance}
 
 ---
 
@@ -1164,7 +1166,7 @@ public IResolvable|MacieCustomDataIdentifierTags[] Tags { get; set; }
 
 A collection of tags associated with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#tags MacieCustomDataIdentifier#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#tags | MacieCustomDataIdentifier#tags}
 
 ---
 
@@ -1200,7 +1202,7 @@ public string Key { get; set; }
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#key MacieCustomDataIdentifier#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#key | MacieCustomDataIdentifier#key}
 
 ---
 
@@ -1214,13 +1216,15 @@ public string Value { get; set; }
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#value MacieCustomDataIdentifier#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/macie_custom_data_identifier#value | MacieCustomDataIdentifier#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MacieCustomDataIdentifierTagsList <a name="MacieCustomDataIdentifierTagsList" id="@cdktn/provider-awscc.macieCustomDataIdentifier.MacieCustomDataIdentifierTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieCustomDataIdentifier.MacieCustomDataIdentifierTagsList.Initializer"></a>
 
@@ -1381,6 +1385,8 @@ public IResolvable|MacieCustomDataIdentifierTags[] InternalValue { get; }
 
 
 ### MacieCustomDataIdentifierTagsOutputReference <a name="MacieCustomDataIdentifierTagsOutputReference" id="@cdktn/provider-awscc.macieCustomDataIdentifier.MacieCustomDataIdentifierTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.macieCustomDataIdentifier.MacieCustomDataIdentifierTagsOutputReference.Initializer"></a>
 

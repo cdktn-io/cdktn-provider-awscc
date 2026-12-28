@@ -4,7 +4,9 @@
 
 ### DataAwsccFrauddetectorEntityTypes <a name="DataAwsccFrauddetectorEntityTypes" id="@cdktn/provider-awscc.dataAwsccFrauddetectorEntityTypes.DataAwsccFrauddetectorEntityTypes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_entity_types awscc_frauddetector_entity_types}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_entity_types | awscc_frauddetector_entity_types}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFrauddetectorEntityTypes.DataAwsccFrauddetectorEntityTypes.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccFrauddetectorEnti
 
 The id of the existing DataAwsccFrauddetectorEntityTypes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_entity_types#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_entity_types#import | import section} in the documentation of this resource for the id to use
 
 ---
 

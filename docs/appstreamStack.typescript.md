@@ -4,7 +4,9 @@
 
 ### AppstreamStack <a name="AppstreamStack" id="@cdktn/provider-awscc.appstreamStack.AppstreamStack"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack awscc_appstream_stack}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack | awscc_appstream_stack}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStack.Initializer"></a>
 
@@ -747,7 +749,7 @@ The construct id used in the generated config for the AppstreamStack to import.
 
 The id of the existing AppstreamStack that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1356,7 +1358,7 @@ public readonly endpointType: string;
 
 The type of interface endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#endpoint_type AppstreamStack#endpoint_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#endpoint_type | AppstreamStack#endpoint_type}
 
 ---
 
@@ -1370,7 +1372,7 @@ public readonly vpceId: string;
 
 The identifier (ID) of the VPC in which the interface endpoint is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#vpce_id AppstreamStack#vpce_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#vpce_id | AppstreamStack#vpce_id}
 
 ---
 
@@ -1411,7 +1413,7 @@ The Amazon Resource Name (ARN) of the customer managed symmetric encryption KMS 
 
 The key must be in the same Region as the stack, and ReplaySessionEnabled must be true. To remove the key, use AttributesToDelete with the AGENT_ACCESS_CONFIG_KMS_KEY_ARN value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#kms_key_arn AppstreamStack#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#kms_key_arn | AppstreamStack#kms_key_arn}
 
 ---
 
@@ -1427,7 +1429,7 @@ Indicates whether Replay Session is enabled for agent sessions.
 
 WorkSpaces Applications delivers a video combining session screenshots, a transcript, and a report for each session. Requires the COMPUTER_VISION agent action. Setting this attribute to false also removes the KmsKeyArn value from the stack.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#replay_session_enabled AppstreamStack#replay_session_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#replay_session_enabled | AppstreamStack#replay_session_enabled}
 
 ---
 
@@ -1443,7 +1445,7 @@ The Amazon Resource Name (ARN) of the Amazon S3 bucket where agent screenshots a
 
 Required when ScreenshotsUploadEnabled or ReplaySessionEnabled is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#s3_bucket_arn AppstreamStack#s3_bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#s3_bucket_arn | AppstreamStack#s3_bucket_arn}
 
 ---
 
@@ -1457,7 +1459,7 @@ public readonly screenImageFormat: string;
 
 The image format for agent screen captures.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#screen_image_format AppstreamStack#screen_image_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#screen_image_format | AppstreamStack#screen_image_format}
 
 ---
 
@@ -1471,7 +1473,7 @@ public readonly screenResolution: string;
 
 The screen resolution for the agent streaming environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#screen_resolution AppstreamStack#screen_resolution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#screen_resolution | AppstreamStack#screen_resolution}
 
 ---
 
@@ -1485,7 +1487,7 @@ public readonly screenshotsUploadEnabled: boolean | IResolvable;
 
 Indicates whether screenshot uploads to Amazon S3 are enabled for agent sessions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#screenshots_upload_enabled AppstreamStack#screenshots_upload_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#screenshots_upload_enabled | AppstreamStack#screenshots_upload_enabled}
 
 ---
 
@@ -1501,7 +1503,7 @@ The list of agent access settings that define permissions for each agent action.
 
 You must specify at least one setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#settings AppstreamStack#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#settings | AppstreamStack#settings}
 
 ---
 
@@ -1517,7 +1519,7 @@ The user control mode for agent sessions.
 
 This setting determines how users can interact with agent sessions. Valid values are VIEW_ONLY, VIEW_STOP, and DISABLED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#user_control_mode AppstreamStack#user_control_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#user_control_mode | AppstreamStack#user_control_mode}
 
 ---
 
@@ -1552,7 +1554,7 @@ The agent action to configure.
 
 Valid values are COMPUTER_VISION, COMPUTER_INPUT, and FORWARD_MCP_TOOLS. COMPUTER_VISION allows agents to take screenshots of the desktop. COMPUTER_INPUT allows agents to click, type, and scroll on the desktop and requires COMPUTER_VISION to also be enabled. FORWARD_MCP_TOOLS allows agents to interact with applications and the desktop operating system through direct MCP calls rather than using computer use tools. Forwards MCP tools configured on the WorkSpaces application session to the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#agent_action AppstreamStack#agent_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#agent_action | AppstreamStack#agent_action}
 
 ---
 
@@ -1566,7 +1568,7 @@ public readonly permission: string;
 
 Whether the agent action is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#permission AppstreamStack#permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#permission | AppstreamStack#permission}
 
 ---
 
@@ -1599,7 +1601,7 @@ public readonly enabled: boolean | IResolvable;
 
 Enables or disables persistent application settings for users during their streaming sessions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#enabled AppstreamStack#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#enabled | AppstreamStack#enabled}
 
 ---
 
@@ -1615,7 +1617,7 @@ The path prefix for the S3 bucket where users' persistent application settings a
 
 You can allow the same persistent application settings to be used across multiple stacks by specifying the same settings group for each stack.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#settings_group AppstreamStack#settings_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#settings_group | AppstreamStack#settings_group}
 
 ---
 
@@ -1742,7 +1744,7 @@ The list of virtual private cloud (VPC) interface endpoint objects.
 
 Users of the stack can connect to AppStream 2.0 only through the specified endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#access_endpoints AppstreamStack#access_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#access_endpoints | AppstreamStack#access_endpoints}
 
 ---
 
@@ -1756,7 +1758,7 @@ public readonly agentAccessConfig: AppstreamStackAgentAccessConfig;
 
 The configuration for agent access on the stack. If specified, agent access is enabled for the stack.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#agent_access_config AppstreamStack#agent_access_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#agent_access_config | AppstreamStack#agent_access_config}
 
 ---
 
@@ -1772,7 +1774,7 @@ The persistent application settings for users of the stack.
 
 When these settings are enabled, changes that users make to applications and Windows settings are automatically saved after each session and applied to the next session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#application_settings AppstreamStack#application_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#application_settings | AppstreamStack#application_settings}
 
 ---
 
@@ -1786,7 +1788,7 @@ public readonly attributesToDelete: string[];
 
 The stack attributes to delete.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#attributes_to_delete AppstreamStack#attributes_to_delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#attributes_to_delete | AppstreamStack#attributes_to_delete}
 
 ---
 
@@ -1802,7 +1804,7 @@ The content redirection settings for the stack.
 
 These settings control URL redirection between the streaming session and the local device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#content_redirection AppstreamStack#content_redirection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#content_redirection | AppstreamStack#content_redirection}
 
 ---
 
@@ -1816,7 +1818,7 @@ public readonly deleteStorageConnectors: boolean | IResolvable;
 
 This parameter has been deprecated. Deletes the storage connectors currently enabled for the stack.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#delete_storage_connectors AppstreamStack#delete_storage_connectors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#delete_storage_connectors | AppstreamStack#delete_storage_connectors}
 
 ---
 
@@ -1830,7 +1832,7 @@ public readonly description: string;
 
 The description to display.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#description AppstreamStack#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#description | AppstreamStack#description}
 
 ---
 
@@ -1844,7 +1846,7 @@ public readonly displayName: string;
 
 The stack name to display.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#display_name AppstreamStack#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#display_name | AppstreamStack#display_name}
 
 ---
 
@@ -1858,7 +1860,7 @@ public readonly embedHostDomains: string[];
 
 The domains where AppStream 2.0 streaming sessions can be embedded in an iframe. You must approve the domains that you want to host embedded AppStream 2.0 streaming sessions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#embed_host_domains AppstreamStack#embed_host_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#embed_host_domains | AppstreamStack#embed_host_domains}
 
 ---
 
@@ -1874,7 +1876,7 @@ The URL that users are redirected to after they click the Send Feedback link.
 
 If no URL is specified, no Send Feedback link is displayed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#feedback_url AppstreamStack#feedback_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#feedback_url | AppstreamStack#feedback_url}
 
 ---
 
@@ -1888,7 +1890,7 @@ public readonly name: string;
 
 The name of the stack.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#name AppstreamStack#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#name | AppstreamStack#name}
 
 ---
 
@@ -1902,7 +1904,7 @@ public readonly redirectUrl: string;
 
 The URL that users are redirected to after their streaming session ends.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#redirect_url AppstreamStack#redirect_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#redirect_url | AppstreamStack#redirect_url}
 
 ---
 
@@ -1916,7 +1918,7 @@ public readonly storageConnectorAuthentication: string;
 
 Controls whether stored OneDrive and Google Drive authentication is retained between streaming sessions. Valid values: FORCE_REAUTHENTICATION | REUSE_CREDENTIALS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#storage_connector_authentication AppstreamStack#storage_connector_authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#storage_connector_authentication | AppstreamStack#storage_connector_authentication}
 
 ---
 
@@ -1930,7 +1932,7 @@ public readonly storageConnectors: IResolvable | AppstreamStackStorageConnectors
 
 The storage connectors to enable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#storage_connectors AppstreamStack#storage_connectors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#storage_connectors | AppstreamStack#storage_connectors}
 
 ---
 
@@ -1946,7 +1948,7 @@ The streaming protocol that you want your stack to prefer.
 
 This can be UDP or TCP. Currently, UDP is only supported in the Windows native client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#streaming_experience_settings AppstreamStack#streaming_experience_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#streaming_experience_settings | AppstreamStack#streaming_experience_settings}
 
 ---
 
@@ -1960,7 +1962,7 @@ public readonly tags: IResolvable | AppstreamStackTags[];
 
 An array of key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#tags AppstreamStack#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#tags | AppstreamStack#tags}
 
 ---
 
@@ -1974,7 +1976,7 @@ public readonly userSettings: IResolvable | AppstreamStackUserSettings[];
 
 The actions that are enabled or disabled for users during their streaming sessions. By default, these actions are enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#user_settings AppstreamStack#user_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#user_settings | AppstreamStack#user_settings}
 
 ---
 
@@ -2006,7 +2008,7 @@ public readonly hostToClient: AppstreamStackContentRedirectionHostToClient;
 
 The URL redirection configuration from the streaming session host to the client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#host_to_client AppstreamStack#host_to_client}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#host_to_client | AppstreamStack#host_to_client}
 
 ---
 
@@ -2040,7 +2042,7 @@ public readonly allowedUrls: string[];
 
 The URLs that are allowed for redirection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#allowed_urls AppstreamStack#allowed_urls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#allowed_urls | AppstreamStack#allowed_urls}
 
 ---
 
@@ -2054,7 +2056,7 @@ public readonly deniedUrls: string[];
 
 The URLs that are denied for redirection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#denied_urls AppstreamStack#denied_urls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#denied_urls | AppstreamStack#denied_urls}
 
 ---
 
@@ -2068,7 +2070,7 @@ public readonly enabled: boolean | IResolvable;
 
 Specifies whether URL redirection is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#enabled AppstreamStack#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#enabled | AppstreamStack#enabled}
 
 ---
 
@@ -2102,7 +2104,7 @@ public readonly connectorType: string;
 
 The type of storage connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#connector_type AppstreamStack#connector_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#connector_type | AppstreamStack#connector_type}
 
 ---
 
@@ -2116,7 +2118,7 @@ public readonly domains: string[];
 
 The names of the domains for the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#domains AppstreamStack#domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#domains | AppstreamStack#domains}
 
 ---
 
@@ -2130,7 +2132,7 @@ public readonly resourceIdentifier: string;
 
 The ARN of the storage connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#resource_identifier AppstreamStack#resource_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#resource_identifier | AppstreamStack#resource_identifier}
 
 ---
 
@@ -2162,7 +2164,7 @@ public readonly preferredProtocol: string;
 
 The preferred protocol that you want to use while streaming your application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#preferred_protocol AppstreamStack#preferred_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#preferred_protocol | AppstreamStack#preferred_protocol}
 
 ---
 
@@ -2195,7 +2197,7 @@ public readonly key: string;
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#key AppstreamStack#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#key | AppstreamStack#key}
 
 ---
 
@@ -2209,7 +2211,7 @@ public readonly value: string;
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#value AppstreamStack#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#value | AppstreamStack#value}
 
 ---
 
@@ -2243,7 +2245,7 @@ public readonly action: string;
 
 The action that is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#action AppstreamStack#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#action | AppstreamStack#action}
 
 ---
 
@@ -2259,7 +2261,7 @@ Specifies the number of characters that can be copied by end users from the loca
 
 This can be specified only for the CLIPBOARD_COPY_FROM_LOCAL_DEVICE and CLIPBOARD_COPY_TO_LOCAL_DEVICE actions. This defaults to 20,971,520 (20 MB) when unspecified and the permission is ENABLED. This can't be specified when the permission is DISABLED. The value can be between 1 and 20,971,520 (20 MB).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#maximum_length AppstreamStack#maximum_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#maximum_length | AppstreamStack#maximum_length}
 
 ---
 
@@ -2273,13 +2275,15 @@ public readonly permission: string;
 
 Indicates whether the action is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#permission AppstreamStack#permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appstream_stack#permission | AppstreamStack#permission}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppstreamStackAccessEndpointsList <a name="AppstreamStackAccessEndpointsList" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAccessEndpointsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAccessEndpointsList.Initializer"></a>
 
@@ -2440,6 +2444,8 @@ public readonly internalValue: IResolvable | AppstreamStackAccessEndpoints[];
 
 
 ### AppstreamStackAccessEndpointsOutputReference <a name="AppstreamStackAccessEndpointsOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAccessEndpointsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAccessEndpointsOutputReference.Initializer"></a>
 
@@ -2765,6 +2771,8 @@ public readonly internalValue: IResolvable | AppstreamStackAccessEndpoints;
 
 
 ### AppstreamStackAgentAccessConfigOutputReference <a name="AppstreamStackAgentAccessConfigOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigOutputReference.Initializer"></a>
 
@@ -3260,6 +3268,8 @@ public readonly internalValue: IResolvable | AppstreamStackAgentAccessConfig;
 
 ### AppstreamStackAgentAccessConfigSettingsList <a name="AppstreamStackAgentAccessConfigSettingsList" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigSettingsList.Initializer"></a>
 
 ```typescript
@@ -3419,6 +3429,8 @@ public readonly internalValue: IResolvable | AppstreamStackAgentAccessConfigSett
 
 
 ### AppstreamStackAgentAccessConfigSettingsOutputReference <a name="AppstreamStackAgentAccessConfigSettingsOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackAgentAccessConfigSettingsOutputReference.Initializer"></a>
 
@@ -3745,6 +3757,8 @@ public readonly internalValue: IResolvable | AppstreamStackAgentAccessConfigSett
 
 ### AppstreamStackApplicationSettingsOutputReference <a name="AppstreamStackApplicationSettingsOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackApplicationSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackApplicationSettingsOutputReference.Initializer"></a>
 
 ```typescript
@@ -4051,6 +4065,8 @@ public readonly internalValue: IResolvable | AppstreamStackApplicationSettings;
 
 
 ### AppstreamStackContentRedirectionHostToClientOutputReference <a name="AppstreamStackContentRedirectionHostToClientOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirectionHostToClientOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirectionHostToClientOutputReference.Initializer"></a>
 
@@ -4388,6 +4404,8 @@ public readonly internalValue: IResolvable | AppstreamStackContentRedirectionHos
 
 ### AppstreamStackContentRedirectionOutputReference <a name="AppstreamStackContentRedirectionOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirectionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackContentRedirectionOutputReference.Initializer"></a>
 
 ```typescript
@@ -4679,6 +4697,8 @@ public readonly internalValue: IResolvable | AppstreamStackContentRedirection;
 
 ### AppstreamStackStorageConnectorsList <a name="AppstreamStackStorageConnectorsList" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStorageConnectorsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStorageConnectorsList.Initializer"></a>
 
 ```typescript
@@ -4838,6 +4858,8 @@ public readonly internalValue: IResolvable | AppstreamStackStorageConnectors[];
 
 
 ### AppstreamStackStorageConnectorsOutputReference <a name="AppstreamStackStorageConnectorsOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStorageConnectorsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStorageConnectorsOutputReference.Initializer"></a>
 
@@ -5193,6 +5215,8 @@ public readonly internalValue: IResolvable | AppstreamStackStorageConnectors;
 
 ### AppstreamStackStreamingExperienceSettingsOutputReference <a name="AppstreamStackStreamingExperienceSettingsOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStreamingExperienceSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackStreamingExperienceSettingsOutputReference.Initializer"></a>
 
 ```typescript
@@ -5471,6 +5495,8 @@ public readonly internalValue: IResolvable | AppstreamStackStreamingExperienceSe
 
 ### AppstreamStackTagsList <a name="AppstreamStackTagsList" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackTagsList.Initializer"></a>
 
 ```typescript
@@ -5630,6 +5656,8 @@ public readonly internalValue: IResolvable | AppstreamStackTags[];
 
 
 ### AppstreamStackTagsOutputReference <a name="AppstreamStackTagsOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackTagsOutputReference.Initializer"></a>
 
@@ -5956,6 +5984,8 @@ public readonly internalValue: IResolvable | AppstreamStackTags;
 
 ### AppstreamStackUserSettingsList <a name="AppstreamStackUserSettingsList" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackUserSettingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackUserSettingsList.Initializer"></a>
 
 ```typescript
@@ -6115,6 +6145,8 @@ public readonly internalValue: IResolvable | AppstreamStackUserSettings[];
 
 
 ### AppstreamStackUserSettingsOutputReference <a name="AppstreamStackUserSettingsOutputReference" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackUserSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appstreamStack.AppstreamStackUserSettingsOutputReference.Initializer"></a>
 

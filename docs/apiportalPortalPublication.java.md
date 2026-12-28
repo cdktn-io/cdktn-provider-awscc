@@ -4,7 +4,9 @@
 
 ### ApiportalPortalPublication <a name="ApiportalPortalPublication" id="@cdktn/provider-awscc.apiportalPortalPublication.ApiportalPortalPublication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication awscc_apiportal_portal_publication}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication | awscc_apiportal_portal_publication}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalPortalPublication.ApiportalPortalPublication.Initializer"></a>
 
@@ -110,7 +112,7 @@ Customer-supplied change-trigger string.
 
 Any change forces a republish on UpdateHandler. Customers may set this to a literal token, a CFN parameter, or a Fn::Sub-composed string (for example, a concatenation of dependent resources' UpdatedAt attributes) to chain republish through CFN's dependency graph.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#change_token ApiportalPortalPublication#change_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#change_token | ApiportalPortalPublication#change_token}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the parent portal that this PortalPublication targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#portal_arn ApiportalPortalPublication#portal_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#portal_arn | ApiportalPortalPublication#portal_arn}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the changes made in this published version. Forwarded to PublishPortal.description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#description ApiportalPortalPublication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#description | ApiportalPortalPublication#description}
 
 ---
 
@@ -621,7 +623,7 @@ The construct id used in the generated config for the ApiportalPortalPublication
 
 The id of the existing ApiportalPortalPublication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1013,7 +1015,7 @@ Customer-supplied change-trigger string.
 
 Any change forces a republish on UpdateHandler. Customers may set this to a literal token, a CFN parameter, or a Fn::Sub-composed string (for example, a concatenation of dependent resources' UpdatedAt attributes) to chain republish through CFN's dependency graph.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#change_token ApiportalPortalPublication#change_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#change_token | ApiportalPortalPublication#change_token}
 
 ---
 
@@ -1027,7 +1029,7 @@ public java.lang.String getPortalArn();
 
 The ARN of the parent portal that this PortalPublication targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#portal_arn ApiportalPortalPublication#portal_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#portal_arn | ApiportalPortalPublication#portal_arn}
 
 ---
 
@@ -1041,7 +1043,7 @@ public java.lang.String getDescription();
 
 A description of the changes made in this published version. Forwarded to PublishPortal.description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#description ApiportalPortalPublication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal_publication#description | ApiportalPortalPublication#description}
 
 ---
 

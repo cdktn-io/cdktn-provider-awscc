@@ -4,7 +4,9 @@
 
 ### DataAwsccCodeconnectionsHosts <a name="DataAwsccCodeconnectionsHosts" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsHosts.DataAwsccCodeconnectionsHosts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeconnections_hosts awscc_codeconnections_hosts}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeconnections_hosts | awscc_codeconnections_hosts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodeconnectionsHosts.DataAwsccCodeconnectionsHosts.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCodeconnectionsHo
 
 The id of the existing DataAwsccCodeconnectionsHosts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeconnections_hosts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codeconnections_hosts#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### Amplifygen3NetworkConnector <a name="Amplifygen3NetworkConnector" id="@cdktn/provider-awscc.amplifygen3NetworkConnector.Amplifygen3NetworkConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector awscc_amplifygen3_network_connector}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector | awscc_amplifygen3_network_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3NetworkConnector.Amplifygen3NetworkConnector.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the network connector. The name must be unique within the account and Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_name Amplifygen3NetworkConnector#network_connector_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_name | Amplifygen3NetworkConnector#network_connector_name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the IAM role in your account that grants the service access to your VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_role_arn Amplifygen3NetworkConnector#network_connector_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_role_arn | Amplifygen3NetworkConnector#network_connector_role_arn}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The IDs of the security groups attached to the connector's network interfaces. They must belong to the connector's VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#security_group_ids Amplifygen3NetworkConnector#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#security_group_ids | Amplifygen3NetworkConnector#security_group_ids}
 
 ---
 
@@ -144,7 +146,7 @@ The IDs of the subnets to place the connector in.
 
 The connector uses the VPC that the subnets belong to. Subnets given in an update must belong to that same VPC; to move the connector to another VPC, replace it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#subnet_ids Amplifygen3NetworkConnector#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#subnet_ids | Amplifygen3NetworkConnector#subnet_ids}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags to apply to the network connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#tags Amplifygen3NetworkConnector#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#tags | Amplifygen3NetworkConnector#tags}
 
 ---
 
@@ -658,7 +660,7 @@ The construct id used in the generated config for the Amplifygen3NetworkConnecto
 
 The id of the existing Amplifygen3NetworkConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1118,7 +1120,7 @@ public java.lang.String getNetworkConnectorName();
 
 The name of the network connector. The name must be unique within the account and Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_name Amplifygen3NetworkConnector#network_connector_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_name | Amplifygen3NetworkConnector#network_connector_name}
 
 ---
 
@@ -1132,7 +1134,7 @@ public java.lang.String getNetworkConnectorRoleArn();
 
 The ARN of the IAM role in your account that grants the service access to your VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_role_arn Amplifygen3NetworkConnector#network_connector_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#network_connector_role_arn | Amplifygen3NetworkConnector#network_connector_role_arn}
 
 ---
 
@@ -1146,7 +1148,7 @@ public java.util.List<java.lang.String> getSecurityGroupIds();
 
 The IDs of the security groups attached to the connector's network interfaces. They must belong to the connector's VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#security_group_ids Amplifygen3NetworkConnector#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#security_group_ids | Amplifygen3NetworkConnector#security_group_ids}
 
 ---
 
@@ -1162,7 +1164,7 @@ The IDs of the subnets to place the connector in.
 
 The connector uses the VPC that the subnets belong to. Subnets given in an update must belong to that same VPC; to move the connector to another VPC, replace it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#subnet_ids Amplifygen3NetworkConnector#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#subnet_ids | Amplifygen3NetworkConnector#subnet_ids}
 
 ---
 
@@ -1176,7 +1178,7 @@ public IResolvable|java.util.List<Amplifygen3NetworkConnectorTags> getTags();
 
 The tags to apply to the network connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#tags Amplifygen3NetworkConnector#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#tags | Amplifygen3NetworkConnector#tags}
 
 ---
 
@@ -1212,7 +1214,7 @@ public java.lang.String getKey();
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#key Amplifygen3NetworkConnector#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#key | Amplifygen3NetworkConnector#key}
 
 ---
 
@@ -1226,13 +1228,15 @@ public java.lang.String getValue();
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#value Amplifygen3NetworkConnector#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_network_connector#value | Amplifygen3NetworkConnector#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Amplifygen3NetworkConnectorTagsList <a name="Amplifygen3NetworkConnectorTagsList" id="@cdktn/provider-awscc.amplifygen3NetworkConnector.Amplifygen3NetworkConnectorTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3NetworkConnector.Amplifygen3NetworkConnectorTagsList.Initializer"></a>
 
@@ -1393,6 +1397,8 @@ public IResolvable|java.util.List<Amplifygen3NetworkConnectorTags> getInternalVa
 
 
 ### Amplifygen3NetworkConnectorTagsOutputReference <a name="Amplifygen3NetworkConnectorTagsOutputReference" id="@cdktn/provider-awscc.amplifygen3NetworkConnector.Amplifygen3NetworkConnectorTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amplifygen3NetworkConnector.Amplifygen3NetworkConnectorTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccCleanroomsCollaborations <a name="DataAwsccCleanroomsCollaborations" id="@cdktn/provider-awscc.dataAwsccCleanroomsCollaborations.DataAwsccCleanroomsCollaborations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanrooms_collaborations awscc_cleanrooms_collaborations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanrooms_collaborations | awscc_cleanrooms_collaborations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCleanroomsCollaborations.DataAwsccCleanroomsCollaborations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccCleanroomsCollabo
 
 The id of the existing DataAwsccCleanroomsCollaborations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanrooms_collaborations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanrooms_collaborations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

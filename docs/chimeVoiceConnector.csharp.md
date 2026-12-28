@@ -4,7 +4,9 @@
 
 ### ChimeVoiceConnector <a name="ChimeVoiceConnector" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector awscc_chime_voice_connector}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector | awscc_chime_voice_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnector.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the ChimeVoiceConnector to imp
 
 The id of the existing ChimeVoiceConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1051,7 +1053,7 @@ public string Name { get; set; }
 
 The name of the Voice Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#name ChimeVoiceConnector#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#name | ChimeVoiceConnector#name}
 
 ---
 
@@ -1065,7 +1067,7 @@ public bool|IResolvable RequireEncryption { get; set; }
 
 Enables or disables encryption for the Voice Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#require_encryption ChimeVoiceConnector#require_encryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#require_encryption | ChimeVoiceConnector#require_encryption}
 
 ---
 
@@ -1079,7 +1081,7 @@ public string AwsRegion { get; set; }
 
 The AWS Region in which the Voice Connector is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#aws_region ChimeVoiceConnector#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#aws_region | ChimeVoiceConnector#aws_region}
 
 ---
 
@@ -1093,7 +1095,7 @@ public string NetworkType { get; set; }
 
 The type of network for the Voice Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#network_type ChimeVoiceConnector#network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#network_type | ChimeVoiceConnector#network_type}
 
 ---
 
@@ -1107,7 +1109,7 @@ public IResolvable|ChimeVoiceConnectorTags[] Tags { get; set; }
 
 The tags assigned to the Voice Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#tags ChimeVoiceConnector#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#tags | ChimeVoiceConnector#tags}
 
 ---
 
@@ -1143,7 +1145,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#key ChimeVoiceConnector#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#key | ChimeVoiceConnector#key}
 
 ---
 
@@ -1157,13 +1159,15 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#value ChimeVoiceConnector#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_voice_connector#value | ChimeVoiceConnector#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChimeVoiceConnectorTagsList <a name="ChimeVoiceConnectorTagsList" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorTagsList.Initializer"></a>
 
@@ -1324,6 +1328,8 @@ public IResolvable|ChimeVoiceConnectorTags[] InternalValue { get; }
 
 
 ### ChimeVoiceConnectorTagsOutputReference <a name="ChimeVoiceConnectorTagsOutputReference" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeVoiceConnector.ChimeVoiceConnectorTagsOutputReference.Initializer"></a>
 

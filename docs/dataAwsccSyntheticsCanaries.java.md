@@ -4,7 +4,9 @@
 
 ### DataAwsccSyntheticsCanaries <a name="DataAwsccSyntheticsCanaries" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanaries"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canaries awscc_synthetics_canaries}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canaries | awscc_synthetics_canaries}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanaries.DataAwsccSyntheticsCanaries.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccSyntheticsCanarie
 
 The id of the existing DataAwsccSyntheticsCanaries that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canaries#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canaries#import | import section} in the documentation of this resource for the id to use
 
 ---
 

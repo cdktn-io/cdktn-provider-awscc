@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2TransitGatewayVpcAttachment <a name="DataAwsccEc2TransitGatewayVpcAttachment" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_vpc_attachment awscc_ec2_transit_gateway_vpc_attachment}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_vpc_attachment | awscc_ec2_transit_gateway_vpc_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachment.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2TransitGateway
 
 The id of the existing DataAwsccEc2TransitGatewayVpcAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_vpc_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_vpc_attachment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -810,7 +812,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_vpc_attachment#id DataAwsccEc2TransitGatewayVpcAttachment#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_vpc_attachment#id | DataAwsccEc2TransitGatewayVpcAttachment#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -842,6 +844,8 @@ const dataAwsccEc2TransitGatewayVpcAttachmentTags: dataAwsccEc2TransitGatewayVpc
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEc2TransitGatewayVpcAttachmentOptionsOutputReference <a name="DataAwsccEc2TransitGatewayVpcAttachmentOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachmentOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachmentOptionsOutputReference.Initializer"></a>
 
@@ -1136,6 +1140,8 @@ public readonly internalValue: DataAwsccEc2TransitGatewayVpcAttachmentOptions;
 
 ### DataAwsccEc2TransitGatewayVpcAttachmentTagsList <a name="DataAwsccEc2TransitGatewayVpcAttachmentTagsList" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachmentTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachmentTagsList.Initializer"></a>
 
 ```typescript
@@ -1284,6 +1290,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccEc2TransitGatewayVpcAttachmentTagsOutputReference <a name="DataAwsccEc2TransitGatewayVpcAttachmentTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachmentTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayVpcAttachment.DataAwsccEc2TransitGatewayVpcAttachmentTagsOutputReference.Initializer"></a>
 

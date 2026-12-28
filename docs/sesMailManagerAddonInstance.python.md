@@ -4,7 +4,9 @@
 
 ### SesMailManagerAddonInstance <a name="SesMailManagerAddonInstance" id="@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance awscc_ses_mail_manager_addon_instance}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance | awscc_ses_mail_manager_addon_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer"></a>
 
@@ -37,8 +39,8 @@ sesMailManagerAddonInstance.SesMailManagerAddonInstance(
 | <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer.parameter.addonSubscriptionId">addon_subscription_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id SesMailManagerAddonInstance#addon_subscription_id}. |
-| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer.parameter.tags">tags</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags">SesMailManagerAddonInstanceTags</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags SesMailManagerAddonInstance#tags}. |
+| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer.parameter.addonSubscriptionId">addon_subscription_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id \| SesMailManagerAddonInstance#addon_subscription_id}. |
+| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstance.Initializer.parameter.tags">tags</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags">SesMailManagerAddonInstanceTags</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags \| SesMailManagerAddonInstance#tags}. |
 
 ---
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id SesMailManagerAddonInstance#addon_subscription_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id | SesMailManagerAddonInstance#addon_subscription_id}.
 
 ---
 
@@ -114,7 +116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags">SesMailManagerAddonInstanceTags</a>]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags SesMailManagerAddonInstance#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags | SesMailManagerAddonInstance#tags}.
 
 ---
 
@@ -672,7 +674,7 @@ The construct id used in the generated config for the SesMailManagerAddonInstanc
 
 The id of the existing SesMailManagerAddonInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -986,8 +988,8 @@ sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig(
 | <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig.property.addonSubscriptionId">addon_subscription_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id SesMailManagerAddonInstance#addon_subscription_id}. |
-| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags">SesMailManagerAddonInstanceTags</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags SesMailManagerAddonInstance#tags}. |
+| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig.property.addonSubscriptionId">addon_subscription_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id \| SesMailManagerAddonInstance#addon_subscription_id}. |
+| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags">SesMailManagerAddonInstanceTags</a>]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags \| SesMailManagerAddonInstance#tags}. |
 
 ---
 
@@ -1069,7 +1071,7 @@ addon_subscription_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id SesMailManagerAddonInstance#addon_subscription_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#addon_subscription_id | SesMailManagerAddonInstance#addon_subscription_id}.
 
 ---
 
@@ -1081,7 +1083,7 @@ tags: IResolvable | typing.List[SesMailManagerAddonInstanceTags]
 
 - *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags">SesMailManagerAddonInstanceTags</a>]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags SesMailManagerAddonInstance#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#tags | SesMailManagerAddonInstance#tags}.
 
 ---
 
@@ -1102,8 +1104,8 @@ sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#key SesMailManagerAddonInstance#key}. |
-| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#value SesMailManagerAddonInstance#value}. |
+| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#key \| SesMailManagerAddonInstance#key}. |
+| <code><a href="#@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#value \| SesMailManagerAddonInstance#value}. |
 
 ---
 
@@ -1115,7 +1117,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#key SesMailManagerAddonInstance#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#key | SesMailManagerAddonInstance#key}.
 
 ---
 
@@ -1127,13 +1129,15 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#value SesMailManagerAddonInstance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_mail_manager_addon_instance#value | SesMailManagerAddonInstance#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SesMailManagerAddonInstanceTagsList <a name="SesMailManagerAddonInstanceTagsList" id="@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTagsList.Initializer"></a>
 
@@ -1304,6 +1308,8 @@ internal_value: IResolvable | typing.List[SesMailManagerAddonInstanceTags]
 
 
 ### SesMailManagerAddonInstanceTagsOutputReference <a name="SesMailManagerAddonInstanceTagsOutputReference" id="@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMailManagerAddonInstance.SesMailManagerAddonInstanceTagsOutputReference.Initializer"></a>
 

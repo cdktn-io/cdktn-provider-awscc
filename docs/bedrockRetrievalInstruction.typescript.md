@@ -4,7 +4,9 @@
 
 ### BedrockRetrievalInstruction <a name="BedrockRetrievalInstruction" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstruction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction awscc_bedrock_retrieval_instruction}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction | awscc_bedrock_retrieval_instruction}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstruction.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the BedrockRetrievalInstructio
 
 The id of the existing BedrockRetrievalInstruction that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1064,7 +1066,7 @@ The reviewed content this instruction serves ?
 
 what AgenticRetrieveStream resolves while status is ACTIVE. Absent until the first create review passes. Always present on a numbered version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#instruction BedrockRetrievalInstruction#instruction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#instruction | BedrockRetrievalInstruction#instruction}
 
 ---
 
@@ -1078,7 +1080,7 @@ public readonly name: string;
 
 The name of the retrieval instruction.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#name BedrockRetrievalInstruction#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#name | BedrockRetrievalInstruction#name}
 
 ---
 
@@ -1092,7 +1094,7 @@ public readonly customerEncryptionKeyArn: string;
 
 The ARN of the customer managed KMS key protecting this content, when one was supplied at create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#customer_encryption_key_arn BedrockRetrievalInstruction#customer_encryption_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#customer_encryption_key_arn | BedrockRetrievalInstruction#customer_encryption_key_arn}
 
 ---
 
@@ -1106,7 +1108,7 @@ public readonly description: string;
 
 A description of the retrieval instruction. On a numbered version, the description of that version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#description BedrockRetrievalInstruction#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#description | BedrockRetrievalInstruction#description}
 
 ---
 
@@ -1120,7 +1122,7 @@ public readonly tags: IResolvable | BedrockRetrievalInstructionTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#tags BedrockRetrievalInstruction#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#tags | BedrockRetrievalInstruction#tags}
 
 ---
 
@@ -1155,7 +1157,7 @@ public readonly answerFormat: string;
 
 How the answer is structured, including how sources are cited.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#answer_format BedrockRetrievalInstruction#answer_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#answer_format | BedrockRetrievalInstruction#answer_format}
 
 ---
 
@@ -1169,7 +1171,7 @@ public readonly answerPolicy: string;
 
 Whether and how to answer: how strongly an answer must be supported, and what to do with questions outside scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#answer_policy BedrockRetrievalInstruction#answer_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#answer_policy | BedrockRetrievalInstruction#answer_policy}
 
 ---
 
@@ -1183,7 +1185,7 @@ public readonly persona: string;
 
 Who the assistant is: identity, tone and language.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#persona BedrockRetrievalInstruction#persona}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#persona | BedrockRetrievalInstruction#persona}
 
 ---
 
@@ -1197,7 +1199,7 @@ public readonly retrievalGuidance: string;
 
 How to interpret and decompose the question, and what to prioritise when searching.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#retrieval_guidance BedrockRetrievalInstruction#retrieval_guidance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#retrieval_guidance | BedrockRetrievalInstruction#retrieval_guidance}
 
 ---
 
@@ -1230,7 +1232,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#key BedrockRetrievalInstruction#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#key | BedrockRetrievalInstruction#key}
 
 ---
 
@@ -1244,13 +1246,15 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#value BedrockRetrievalInstruction#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_retrieval_instruction#value | BedrockRetrievalInstruction#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BedrockRetrievalInstructionInstructionOutputReference <a name="BedrockRetrievalInstructionInstructionOutputReference" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionInstructionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionInstructionOutputReference.Initializer"></a>
 
@@ -1617,6 +1621,8 @@ public readonly internalValue: IResolvable | BedrockRetrievalInstructionInstruct
 
 ### BedrockRetrievalInstructionTagsList <a name="BedrockRetrievalInstructionTagsList" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionTagsList.Initializer"></a>
 
 ```typescript
@@ -1776,6 +1782,8 @@ public readonly internalValue: IResolvable | BedrockRetrievalInstructionTags[];
 
 
 ### BedrockRetrievalInstructionTagsOutputReference <a name="BedrockRetrievalInstructionTagsOutputReference" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockRetrievalInstruction.BedrockRetrievalInstructionTagsOutputReference.Initializer"></a>
 

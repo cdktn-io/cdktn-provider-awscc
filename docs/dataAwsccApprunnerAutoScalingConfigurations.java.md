@@ -4,7 +4,9 @@
 
 ### DataAwsccApprunnerAutoScalingConfigurations <a name="DataAwsccApprunnerAutoScalingConfigurations" id="@cdktn/provider-awscc.dataAwsccApprunnerAutoScalingConfigurations.DataAwsccApprunnerAutoScalingConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_auto_scaling_configurations awscc_apprunner_auto_scaling_configurations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_auto_scaling_configurations | awscc_apprunner_auto_scaling_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApprunnerAutoScalingConfigurations.DataAwsccApprunnerAutoScalingConfigurations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccApprunnerAutoScal
 
 The id of the existing DataAwsccApprunnerAutoScalingConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_auto_scaling_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apprunner_auto_scaling_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

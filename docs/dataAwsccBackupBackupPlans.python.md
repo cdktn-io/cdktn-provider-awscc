@@ -4,7 +4,9 @@
 
 ### DataAwsccBackupBackupPlans <a name="DataAwsccBackupBackupPlans" id="@cdktn/provider-awscc.dataAwsccBackupBackupPlans.DataAwsccBackupBackupPlans"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_plans awscc_backup_backup_plans}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_plans | awscc_backup_backup_plans}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBackupBackupPlans.DataAwsccBackupBackupPlans.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccBackupBackupPlans
 
 The id of the existing DataAwsccBackupBackupPlans that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_plans#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/backup_backup_plans#import | import section} in the documentation of this resource for the id to use
 
 ---
 

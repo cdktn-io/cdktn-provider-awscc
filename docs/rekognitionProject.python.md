@@ -4,7 +4,9 @@
 
 ### RekognitionProject <a name="RekognitionProject" id="@cdktn/provider-awscc.rekognitionProject.RekognitionProject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project awscc_rekognition_project}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project | awscc_rekognition_project}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionProject.RekognitionProject.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#project_name RekognitionProject#project_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#project_name | RekognitionProject#project_name}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#tags RekognitionProject#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#tags | RekognitionProject#tags}
 
 ---
 
@@ -676,7 +678,7 @@ The construct id used in the generated config for the RekognitionProject to impo
 
 The id of the existing RekognitionProject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1053,7 +1055,7 @@ project_name: str
 
 The name of the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#project_name RekognitionProject#project_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#project_name | RekognitionProject#project_name}
 
 ---
 
@@ -1067,7 +1069,7 @@ tags: IResolvable | typing.List[RekognitionProjectTags]
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#tags RekognitionProject#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#tags | RekognitionProject#tags}
 
 ---
 
@@ -1105,7 +1107,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#key RekognitionProject#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#key | RekognitionProject#key}
 
 ---
 
@@ -1121,13 +1123,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#value RekognitionProject#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rekognition_project#value | RekognitionProject#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RekognitionProjectTagsList <a name="RekognitionProjectTagsList" id="@cdktn/provider-awscc.rekognitionProject.RekognitionProjectTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionProject.RekognitionProjectTagsList.Initializer"></a>
 
@@ -1298,6 +1302,8 @@ internal_value: IResolvable | typing.List[RekognitionProjectTags]
 
 
 ### RekognitionProjectTagsOutputReference <a name="RekognitionProjectTagsOutputReference" id="@cdktn/provider-awscc.rekognitionProject.RekognitionProjectTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rekognitionProject.RekognitionProjectTagsOutputReference.Initializer"></a>
 

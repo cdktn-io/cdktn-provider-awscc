@@ -4,7 +4,9 @@
 
 ### GlueClassifier <a name="GlueClassifier" id="@cdktn/provider-awscc.glueClassifier.GlueClassifier"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier awscc_glue_classifier}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier | awscc_glue_classifier}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueClassifier.GlueClassifier.Initializer"></a>
 
@@ -604,7 +606,7 @@ The construct id used in the generated config for the GlueClassifier to import.
 
 The id of the existing GlueClassifier that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1029,7 +1031,7 @@ public GlueClassifierCsvClassifier CsvClassifier { get; set; }
 
 A classifier for comma-separated values (CSV).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#csv_classifier GlueClassifier#csv_classifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#csv_classifier | GlueClassifier#csv_classifier}
 
 ---
 
@@ -1043,7 +1045,7 @@ public GlueClassifierGrokClassifier GrokClassifier { get; set; }
 
 A classifier that uses grok.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#grok_classifier GlueClassifier#grok_classifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#grok_classifier | GlueClassifier#grok_classifier}
 
 ---
 
@@ -1057,7 +1059,7 @@ public GlueClassifierJsonClassifier JsonClassifier { get; set; }
 
 A classifier for JSON content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#json_classifier GlueClassifier#json_classifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#json_classifier | GlueClassifier#json_classifier}
 
 ---
 
@@ -1071,7 +1073,7 @@ public GlueClassifierXmlClassifier XmlClassifier { get; set; }
 
 A classifier for XML content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#xml_classifier GlueClassifier#xml_classifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#xml_classifier | GlueClassifier#xml_classifier}
 
 ---
 
@@ -1121,7 +1123,7 @@ public bool|IResolvable AllowSingleColumn { get; set; }
 
 Enables the processing of files that contain only one column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#allow_single_column GlueClassifier#allow_single_column}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#allow_single_column | GlueClassifier#allow_single_column}
 
 ---
 
@@ -1135,7 +1137,7 @@ public string[] ContainsCustomDatatype { get; set; }
 
 Indicates whether the CSV file contains custom data types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#contains_custom_datatype GlueClassifier#contains_custom_datatype}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#contains_custom_datatype | GlueClassifier#contains_custom_datatype}
 
 ---
 
@@ -1151,7 +1153,7 @@ Indicates whether the CSV file contains a header.
 
 A value of UNKNOWN specifies that the classifier will detect whether the CSV file contains headings. A value of PRESENT specifies that the CSV file contains headings. A value of ABSENT specifies that the CSV file does not contain headings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#contains_header GlueClassifier#contains_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#contains_header | GlueClassifier#contains_header}
 
 ---
 
@@ -1165,7 +1167,7 @@ public bool|IResolvable CustomDatatypeConfigured { get; set; }
 
 Enables the configuration of custom data types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#custom_datatype_configured GlueClassifier#custom_datatype_configured}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#custom_datatype_configured | GlueClassifier#custom_datatype_configured}
 
 ---
 
@@ -1179,7 +1181,7 @@ public string Delimiter { get; set; }
 
 A custom symbol to denote what separates each column entry in the row.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#delimiter GlueClassifier#delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#delimiter | GlueClassifier#delimiter}
 
 ---
 
@@ -1193,7 +1195,7 @@ public bool|IResolvable DisableValueTrimming { get; set; }
 
 Specifies not to trim values before identifying the type of column values. The default value is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#disable_value_trimming GlueClassifier#disable_value_trimming}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#disable_value_trimming | GlueClassifier#disable_value_trimming}
 
 ---
 
@@ -1207,7 +1209,7 @@ public string[] Header { get; set; }
 
 A list of strings representing column names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#header GlueClassifier#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#header | GlueClassifier#header}
 
 ---
 
@@ -1221,7 +1223,7 @@ public string Name { get; set; }
 
 The name of the classifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name GlueClassifier#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name | GlueClassifier#name}
 
 ---
 
@@ -1237,7 +1239,7 @@ A custom symbol to denote what combines content into a single column value.
 
 It must be different from the column delimiter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#quote_symbol GlueClassifier#quote_symbol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#quote_symbol | GlueClassifier#quote_symbol}
 
 ---
 
@@ -1277,7 +1279,7 @@ public string Classification { get; set; }
 
 An identifier of the data format that the classifier matches, such as Twitter, JSON, Omniture logs, and so on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#classification GlueClassifier#classification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#classification | GlueClassifier#classification}
 
 ---
 
@@ -1291,7 +1293,7 @@ public string CustomPatterns { get; set; }
 
 Optional custom grok patterns defined by this classifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#custom_patterns GlueClassifier#custom_patterns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#custom_patterns | GlueClassifier#custom_patterns}
 
 ---
 
@@ -1305,7 +1307,7 @@ public string GrokPattern { get; set; }
 
 The grok pattern applied to a data store by this classifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#grok_pattern GlueClassifier#grok_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#grok_pattern | GlueClassifier#grok_pattern}
 
 ---
 
@@ -1319,7 +1321,7 @@ public string Name { get; set; }
 
 The name of the classifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name GlueClassifier#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name | GlueClassifier#name}
 
 ---
 
@@ -1357,7 +1359,7 @@ A JsonPath string defining the JSON data for the classifier to classify.
 
 AWS Glue supports a subset of JsonPath, as described in Writing JsonPath Custom Classifiers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#json_path GlueClassifier#json_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#json_path | GlueClassifier#json_path}
 
 ---
 
@@ -1371,7 +1373,7 @@ public string Name { get; set; }
 
 The name of the classifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name GlueClassifier#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name | GlueClassifier#name}
 
 ---
 
@@ -1409,7 +1411,7 @@ public string Classification { get; set; }
 
 An identifier of the data format that the classifier matches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#classification GlueClassifier#classification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#classification | GlueClassifier#classification}
 
 ---
 
@@ -1423,7 +1425,7 @@ public string Name { get; set; }
 
 The name of the classifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name GlueClassifier#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#name | GlueClassifier#name}
 
 ---
 
@@ -1439,13 +1441,15 @@ The XML tag designating the element that contains each record in an XML document
 
 This can't identify a self-closing element (closed by />). An empty row element that contains only attributes can be parsed as long as it ends with a closing tag (for example, <row item_a="A" item_b="B"></row> is okay, but <row item_a="A" item_b="B" /> is not).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#row_tag GlueClassifier#row_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_classifier#row_tag | GlueClassifier#row_tag}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueClassifierCsvClassifierOutputReference <a name="GlueClassifierCsvClassifierOutputReference" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierCsvClassifierOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierCsvClassifierOutputReference.Initializer"></a>
 
@@ -1957,6 +1961,8 @@ public IResolvable|GlueClassifierCsvClassifier InternalValue { get; }
 
 ### GlueClassifierGrokClassifierOutputReference <a name="GlueClassifierGrokClassifierOutputReference" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierGrokClassifierOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierGrokClassifierOutputReference.Initializer"></a>
 
 ```csharp
@@ -2322,6 +2328,8 @@ public IResolvable|GlueClassifierGrokClassifier InternalValue { get; }
 
 ### GlueClassifierJsonClassifierOutputReference <a name="GlueClassifierJsonClassifierOutputReference" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierJsonClassifierOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierJsonClassifierOutputReference.Initializer"></a>
 
 ```csharp
@@ -2628,6 +2636,8 @@ public IResolvable|GlueClassifierJsonClassifier InternalValue { get; }
 
 
 ### GlueClassifierXmlClassifierOutputReference <a name="GlueClassifierXmlClassifierOutputReference" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierXmlClassifierOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueClassifier.GlueClassifierXmlClassifierOutputReference.Initializer"></a>
 

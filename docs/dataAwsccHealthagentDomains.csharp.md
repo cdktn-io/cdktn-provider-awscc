@@ -4,7 +4,9 @@
 
 ### DataAwsccHealthagentDomains <a name="DataAwsccHealthagentDomains" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomains"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthagent_domains awscc_healthagent_domains}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthagent_domains | awscc_healthagent_domains}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccHealthagentDomains.DataAwsccHealthagentDomains.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccHealthagentDomain
 
 The id of the existing DataAwsccHealthagentDomains that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthagent_domains#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthagent_domains#import | import section} in the documentation of this resource for the id to use
 
 ---
 

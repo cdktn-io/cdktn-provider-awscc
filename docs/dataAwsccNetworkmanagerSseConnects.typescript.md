@@ -4,7 +4,9 @@
 
 ### DataAwsccNetworkmanagerSseConnects <a name="DataAwsccNetworkmanagerSseConnects" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnects.DataAwsccNetworkmanagerSseConnects"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_sse_connects awscc_networkmanager_sse_connects}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_sse_connects | awscc_networkmanager_sse_connects}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerSseConnects.DataAwsccNetworkmanagerSseConnects.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccNetworkmanagerSse
 
 The id of the existing DataAwsccNetworkmanagerSseConnects that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_sse_connects#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_sse_connects#import | import section} in the documentation of this resource for the id to use
 
 ---
 

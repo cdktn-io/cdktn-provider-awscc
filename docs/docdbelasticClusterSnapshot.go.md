@@ -4,7 +4,9 @@
 
 ### DocdbelasticClusterSnapshot <a name="DocdbelasticClusterSnapshot" id="@cdktn/provider-awscc.docdbelasticClusterSnapshot.DocdbelasticClusterSnapshot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot awscc_docdbelastic_cluster_snapshot}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot | awscc_docdbelastic_cluster_snapshot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbelasticClusterSnapshot.DocdbelasticClusterSnapshot.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the DocdbelasticClusterSnapsho
 
 The id of the existing DocdbelasticClusterSnapshot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1033,7 +1035,7 @@ ClusterArn *string
 
 The ARN of the elastic cluster of which to create a snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#cluster_arn DocdbelasticClusterSnapshot#cluster_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#cluster_arn | DocdbelasticClusterSnapshot#cluster_arn}
 
 ---
 
@@ -1047,7 +1049,7 @@ SnapshotName *string
 
 The name of the elastic cluster snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#snapshot_name DocdbelasticClusterSnapshot#snapshot_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#snapshot_name | DocdbelasticClusterSnapshot#snapshot_name}
 
 ---
 
@@ -1061,7 +1063,7 @@ Tags interface{}
 
 An array of key-value pairs to apply to the elastic cluster snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#tags DocdbelasticClusterSnapshot#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#tags | DocdbelasticClusterSnapshot#tags}
 
 ---
 
@@ -1097,7 +1099,7 @@ Key *string
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#key DocdbelasticClusterSnapshot#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#key | DocdbelasticClusterSnapshot#key}
 
 ---
 
@@ -1111,13 +1113,15 @@ Value *string
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#value DocdbelasticClusterSnapshot#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdbelastic_cluster_snapshot#value | DocdbelasticClusterSnapshot#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DocdbelasticClusterSnapshotTagsList <a name="DocdbelasticClusterSnapshotTagsList" id="@cdktn/provider-awscc.docdbelasticClusterSnapshot.DocdbelasticClusterSnapshotTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbelasticClusterSnapshot.DocdbelasticClusterSnapshotTagsList.Initializer"></a>
 
@@ -1278,6 +1282,8 @@ func InternalValue() interface{}
 
 
 ### DocdbelasticClusterSnapshotTagsOutputReference <a name="DocdbelasticClusterSnapshotTagsOutputReference" id="@cdktn/provider-awscc.docdbelasticClusterSnapshot.DocdbelasticClusterSnapshotTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbelasticClusterSnapshot.DocdbelasticClusterSnapshotTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53KeySigningKeys <a name="DataAwsccRoute53KeySigningKeys" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeys"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_key_signing_keys awscc_route53_key_signing_keys}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_key_signing_keys | awscc_route53_key_signing_keys}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53KeySigningKeys.DataAwsccRoute53KeySigningKeys.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRoute53KeySigning
 
 The id of the existing DataAwsccRoute53KeySigningKeys that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_key_signing_keys#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_key_signing_keys#import | import section} in the documentation of this resource for the id to use
 
 ---
 
