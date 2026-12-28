@@ -4,7 +4,9 @@
 
 ### DataAwsccEvidentlyLaunch <a name="DataAwsccEvidentlyLaunch" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunch"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/evidently_launch awscc_evidently_launch}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/evidently_launch | awscc_evidently_launch}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunch.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEvidentlyLaunch t
 
 The id of the existing DataAwsccEvidentlyLaunch that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/evidently_launch#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/evidently_launch#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -841,7 +843,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/evidently_launch#id DataAwsccEvidentlyLaunch#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/evidently_launch#id | DataAwsccEvidentlyLaunch#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -955,6 +957,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/evidently/v3/dataawscceviden
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEvidentlyLaunchExecutionStatusOutputReference <a name="DataAwsccEvidentlyLaunchExecutionStatusOutputReference" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchExecutionStatusOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchExecutionStatusOutputReference.Initializer"></a>
 
@@ -1238,6 +1242,8 @@ func InternalValue() DataAwsccEvidentlyLaunchExecutionStatus
 
 ### DataAwsccEvidentlyLaunchGroupsList <a name="DataAwsccEvidentlyLaunchGroupsList" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchGroupsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchGroupsList.Initializer"></a>
 
 ```go
@@ -1386,6 +1392,8 @@ func Fqn() *string
 
 
 ### DataAwsccEvidentlyLaunchGroupsOutputReference <a name="DataAwsccEvidentlyLaunchGroupsOutputReference" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchGroupsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchGroupsOutputReference.Initializer"></a>
 
@@ -1698,6 +1706,8 @@ func InternalValue() DataAwsccEvidentlyLaunchGroups
 
 ### DataAwsccEvidentlyLaunchMetricMonitorsList <a name="DataAwsccEvidentlyLaunchMetricMonitorsList" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchMetricMonitorsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchMetricMonitorsList.Initializer"></a>
 
 ```go
@@ -1846,6 +1856,8 @@ func Fqn() *string
 
 
 ### DataAwsccEvidentlyLaunchMetricMonitorsOutputReference <a name="DataAwsccEvidentlyLaunchMetricMonitorsOutputReference" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchMetricMonitorsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchMetricMonitorsOutputReference.Initializer"></a>
 
@@ -2169,6 +2181,8 @@ func InternalValue() DataAwsccEvidentlyLaunchMetricMonitors
 
 ### DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsList <a name="DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsList" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsList.Initializer"></a>
 
 ```go
@@ -2317,6 +2331,8 @@ func Fqn() *string
 
 
 ### DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsOutputReference <a name="DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsOutputReference" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeightsOutputReference.Initializer"></a>
 
@@ -2607,6 +2623,8 @@ func InternalValue() DataAwsccEvidentlyLaunchScheduledSplitsConfigGroupWeights
 
 ### DataAwsccEvidentlyLaunchScheduledSplitsConfigList <a name="DataAwsccEvidentlyLaunchScheduledSplitsConfigList" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigList.Initializer"></a>
 
 ```go
@@ -2755,6 +2773,8 @@ func Fqn() *string
 
 
 ### DataAwsccEvidentlyLaunchScheduledSplitsConfigOutputReference <a name="DataAwsccEvidentlyLaunchScheduledSplitsConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigOutputReference.Initializer"></a>
 
@@ -3056,6 +3076,8 @@ func InternalValue() DataAwsccEvidentlyLaunchScheduledSplitsConfig
 
 ### DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesList <a name="DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesList" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesList.Initializer"></a>
 
 ```go
@@ -3204,6 +3226,8 @@ func Fqn() *string
 
 
 ### DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesOutputReference <a name="DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverridesOutputReference.Initializer"></a>
 
@@ -3505,6 +3529,8 @@ func InternalValue() DataAwsccEvidentlyLaunchScheduledSplitsConfigSegmentOverrid
 
 ### DataAwsccEvidentlyLaunchTagsList <a name="DataAwsccEvidentlyLaunchTagsList" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchTagsList.Initializer"></a>
 
 ```go
@@ -3653,6 +3679,8 @@ func Fqn() *string
 
 
 ### DataAwsccEvidentlyLaunchTagsOutputReference <a name="DataAwsccEvidentlyLaunchTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEvidentlyLaunch.DataAwsccEvidentlyLaunchTagsOutputReference.Initializer"></a>
 

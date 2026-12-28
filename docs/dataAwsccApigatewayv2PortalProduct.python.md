@@ -4,7 +4,9 @@
 
 ### DataAwsccApigatewayv2PortalProduct <a name="DataAwsccApigatewayv2PortalProduct" id="@cdktn/provider-awscc.dataAwsccApigatewayv2PortalProduct.DataAwsccApigatewayv2PortalProduct"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product awscc_apigatewayv2_portal_product}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product | awscc_apigatewayv2_portal_product}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2PortalProduct.DataAwsccApigatewayv2PortalProduct.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product#id DataAwsccApigatewayv2PortalProduct#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product#id | DataAwsccApigatewayv2PortalProduct#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccApigatewayv2Porta
 
 The id of the existing DataAwsccApigatewayv2PortalProduct that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -906,7 +908,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product#id DataAwsccApigatewayv2PortalProduct#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_portal_product#id | DataAwsccApigatewayv2PortalProduct#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -927,6 +929,8 @@ dataAwsccApigatewayv2PortalProduct.DataAwsccApigatewayv2PortalProductTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccApigatewayv2PortalProductTagsList <a name="DataAwsccApigatewayv2PortalProductTagsList" id="@cdktn/provider-awscc.dataAwsccApigatewayv2PortalProduct.DataAwsccApigatewayv2PortalProductTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2PortalProduct.DataAwsccApigatewayv2PortalProductTagsList.Initializer"></a>
 
@@ -1086,6 +1090,8 @@ fqn: str
 
 
 ### DataAwsccApigatewayv2PortalProductTagsOutputReference <a name="DataAwsccApigatewayv2PortalProductTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccApigatewayv2PortalProduct.DataAwsccApigatewayv2PortalProductTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2PortalProduct.DataAwsccApigatewayv2PortalProductTagsOutputReference.Initializer"></a>
 

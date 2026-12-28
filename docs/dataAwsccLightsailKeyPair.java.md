@@ -4,7 +4,9 @@
 
 ### DataAwsccLightsailKeyPair <a name="DataAwsccLightsailKeyPair" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPair"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair awscc_lightsail_key_pair}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair | awscc_lightsail_key_pair}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPair.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair#id DataAwsccLightsailKeyPair#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair#id | DataAwsccLightsailKeyPair#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccLightsailKeyPair 
 
 The id of the existing DataAwsccLightsailKeyPair that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair#id DataAwsccLightsailKeyPair#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pair#id | DataAwsccLightsailKeyPair#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -918,6 +920,8 @@ DataAwsccLightsailKeyPairTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccLightsailKeyPairLocationOutputReference <a name="DataAwsccLightsailKeyPairLocationOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPairLocationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPairLocationOutputReference.Initializer"></a>
 
@@ -1190,6 +1194,8 @@ public DataAwsccLightsailKeyPairLocation getInternalValue();
 
 ### DataAwsccLightsailKeyPairTagsList <a name="DataAwsccLightsailKeyPairTagsList" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPairTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPairTagsList.Initializer"></a>
 
 ```java
@@ -1338,6 +1344,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccLightsailKeyPairTagsOutputReference <a name="DataAwsccLightsailKeyPairTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPairTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPair.DataAwsccLightsailKeyPairTagsOutputReference.Initializer"></a>
 

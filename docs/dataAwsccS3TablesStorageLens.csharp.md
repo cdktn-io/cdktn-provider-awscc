@@ -4,7 +4,9 @@
 
 ### DataAwsccS3TablesStorageLens <a name="DataAwsccS3TablesStorageLens" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLens"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3tables_storage_lens awscc_s3tables_storage_lens}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3tables_storage_lens | awscc_s3tables_storage_lens}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLens.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccS3TablesStorageLe
 
 The id of the existing DataAwsccS3TablesStorageLens that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3tables_storage_lens#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3tables_storage_lens#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -843,7 +845,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3tables_storage_lens#id DataAwsccS3TablesStorageLens#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3tables_storage_lens#id | DataAwsccS3TablesStorageLens#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -970,6 +972,8 @@ new DataAwsccS3TablesStorageLensTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccS3TablesStorageLensAwsOrgOutputReference <a name="DataAwsccS3TablesStorageLensAwsOrgOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensAwsOrgOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensAwsOrgOutputReference.Initializer"></a>
 
@@ -1231,6 +1235,8 @@ public DataAwsccS3TablesStorageLensAwsOrg InternalValue { get; }
 
 ### DataAwsccS3TablesStorageLensDataExportCloudwatchMetricsOutputReference <a name="DataAwsccS3TablesStorageLensDataExportCloudwatchMetricsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportCloudwatchMetricsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportCloudwatchMetricsOutputReference.Initializer"></a>
 
 ```csharp
@@ -1490,6 +1496,8 @@ public DataAwsccS3TablesStorageLensDataExportCloudwatchMetrics InternalValue { g
 
 
 ### DataAwsccS3TablesStorageLensDataExportOutputReference <a name="DataAwsccS3TablesStorageLensDataExportOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportOutputReference.Initializer"></a>
 
@@ -1773,6 +1781,8 @@ public DataAwsccS3TablesStorageLensDataExport InternalValue { get; }
 
 ### DataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryptionOutputReference <a name="DataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryptionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryptionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryptionOutputReference.Initializer"></a>
 
 ```csharp
@@ -2043,6 +2053,8 @@ public DataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryption Inter
 
 
 ### DataAwsccS3TablesStorageLensDataExportS3BucketDestinationOutputReference <a name="DataAwsccS3TablesStorageLensDataExportS3BucketDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportS3BucketDestinationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportS3BucketDestinationOutputReference.Initializer"></a>
 
@@ -2359,6 +2371,8 @@ public DataAwsccS3TablesStorageLensDataExportS3BucketDestination InternalValue {
 
 ### DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationOutputReference <a name="DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationOutputReference.Initializer"></a>
 
 ```csharp
@@ -2629,6 +2643,8 @@ public DataAwsccS3TablesStorageLensDataExportStorageLensTableDestination Interna
 
 
 ### DataAwsccS3TablesStorageLensExcludeOutputReference <a name="DataAwsccS3TablesStorageLensExcludeOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensExcludeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensExcludeOutputReference.Initializer"></a>
 
@@ -2901,6 +2917,8 @@ public DataAwsccS3TablesStorageLensExclude InternalValue { get; }
 
 ### DataAwsccS3TablesStorageLensTagsList <a name="DataAwsccS3TablesStorageLensTagsList" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensTagsList.Initializer"></a>
 
 ```csharp
@@ -3049,6 +3067,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccS3TablesStorageLensTagsOutputReference <a name="DataAwsccS3TablesStorageLensTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3TablesStorageLens.DataAwsccS3TablesStorageLensTagsOutputReference.Initializer"></a>
 

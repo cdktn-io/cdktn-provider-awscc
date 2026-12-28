@@ -4,7 +4,9 @@
 
 ### ServicecatalogAcceptedPortfolioShare <a name="ServicecatalogAcceptedPortfolioShare" id="@cdktn/provider-awscc.servicecatalogAcceptedPortfolioShare.ServicecatalogAcceptedPortfolioShare"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share awscc_servicecatalog_accepted_portfolio_share}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share | awscc_servicecatalog_accepted_portfolio_share}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogAcceptedPortfolioShare.ServicecatalogAcceptedPortfolioShare.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the ServicecatalogAcceptedPort
 
 The id of the existing ServicecatalogAcceptedPortfolioShare that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -887,7 +889,7 @@ public readonly portfolioId: string;
 
 The portfolio identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share#portfolio_id ServicecatalogAcceptedPortfolioShare#portfolio_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share#portfolio_id | ServicecatalogAcceptedPortfolioShare#portfolio_id}
 
 ---
 
@@ -901,7 +903,7 @@ public readonly acceptLanguage: string;
 
 The language code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share#accept_language ServicecatalogAcceptedPortfolioShare#accept_language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_accepted_portfolio_share#accept_language | ServicecatalogAcceptedPortfolioShare#accept_language}
 
 ---
 

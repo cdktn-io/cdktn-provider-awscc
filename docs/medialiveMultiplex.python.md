@@ -4,7 +4,9 @@
 
 ### MedialiveMultiplex <a name="MedialiveMultiplex" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplex"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex awscc_medialive_multiplex}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex | awscc_medialive_multiplex}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplex.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 A list of availability zones for the multiplex.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#availability_zones MedialiveMultiplex#availability_zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#availability_zones | MedialiveMultiplex#availability_zones}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration for a multiplex event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#multiplex_settings MedialiveMultiplex#multiplex_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#multiplex_settings | MedialiveMultiplex#multiplex_settings}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Name of multiplex.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#name MedialiveMultiplex#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#name | MedialiveMultiplex#name}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of the multiplex output destinations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#destinations MedialiveMultiplex#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#destinations | MedialiveMultiplex#destinations}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A collection of key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#tags MedialiveMultiplex#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#tags | MedialiveMultiplex#tags}
 
 ---
 
@@ -612,7 +614,7 @@ def put_multiplex_settings(
 
 Transport stream bit rate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_bitrate MedialiveMultiplex#transport_stream_bitrate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_bitrate | MedialiveMultiplex#transport_stream_bitrate}
 
 ---
 
@@ -622,7 +624,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Transport stream ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_id MedialiveMultiplex#transport_stream_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_id | MedialiveMultiplex#transport_stream_id}
 
 ---
 
@@ -632,7 +634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Maximum video buffer delay in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#maximum_video_buffer_delay_milliseconds MedialiveMultiplex#maximum_video_buffer_delay_milliseconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#maximum_video_buffer_delay_milliseconds | MedialiveMultiplex#maximum_video_buffer_delay_milliseconds}
 
 ---
 
@@ -642,7 +644,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Transport stream reserved bit rate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_reserved_bitrate MedialiveMultiplex#transport_stream_reserved_bitrate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_reserved_bitrate | MedialiveMultiplex#transport_stream_reserved_bitrate}
 
 ---
 
@@ -786,7 +788,7 @@ The construct id used in the generated config for the MedialiveMultiplex to impo
 
 The id of the existing MedialiveMultiplex that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1279,7 +1281,7 @@ availability_zones: typing.List[str]
 
 A list of availability zones for the multiplex.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#availability_zones MedialiveMultiplex#availability_zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#availability_zones | MedialiveMultiplex#availability_zones}
 
 ---
 
@@ -1293,7 +1295,7 @@ multiplex_settings: MedialiveMultiplexMultiplexSettings
 
 Configuration for a multiplex event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#multiplex_settings MedialiveMultiplex#multiplex_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#multiplex_settings | MedialiveMultiplex#multiplex_settings}
 
 ---
 
@@ -1307,7 +1309,7 @@ name: str
 
 Name of multiplex.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#name MedialiveMultiplex#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#name | MedialiveMultiplex#name}
 
 ---
 
@@ -1321,7 +1323,7 @@ destinations: IResolvable | typing.List[MedialiveMultiplexDestinations]
 
 A list of the multiplex output destinations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#destinations MedialiveMultiplex#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#destinations | MedialiveMultiplex#destinations}
 
 ---
 
@@ -1335,7 +1337,7 @@ tags: IResolvable | typing.List[MedialiveMultiplexTags]
 
 A collection of key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#tags MedialiveMultiplex#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#tags | MedialiveMultiplex#tags}
 
 ---
 
@@ -1369,7 +1371,7 @@ multiplex_media_connect_output_destination_settings: MedialiveMultiplexDestinati
 
 Multiplex MediaConnect output destination settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#multiplex_media_connect_output_destination_settings MedialiveMultiplex#multiplex_media_connect_output_destination_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#multiplex_media_connect_output_destination_settings | MedialiveMultiplex#multiplex_media_connect_output_destination_settings}
 
 ---
 
@@ -1403,7 +1405,7 @@ entitlement_arn: str
 
 The MediaConnect entitlement ARN available as a Flow source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#entitlement_arn MedialiveMultiplex#entitlement_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#entitlement_arn | MedialiveMultiplex#entitlement_arn}
 
 ---
 
@@ -1443,7 +1445,7 @@ transport_stream_bitrate: typing.Union[int, float]
 
 Transport stream bit rate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_bitrate MedialiveMultiplex#transport_stream_bitrate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_bitrate | MedialiveMultiplex#transport_stream_bitrate}
 
 ---
 
@@ -1457,7 +1459,7 @@ transport_stream_id: typing.Union[int, float]
 
 Transport stream ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_id MedialiveMultiplex#transport_stream_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_id | MedialiveMultiplex#transport_stream_id}
 
 ---
 
@@ -1471,7 +1473,7 @@ maximum_video_buffer_delay_milliseconds: typing.Union[int, float]
 
 Maximum video buffer delay in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#maximum_video_buffer_delay_milliseconds MedialiveMultiplex#maximum_video_buffer_delay_milliseconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#maximum_video_buffer_delay_milliseconds | MedialiveMultiplex#maximum_video_buffer_delay_milliseconds}
 
 ---
 
@@ -1485,7 +1487,7 @@ transport_stream_reserved_bitrate: typing.Union[int, float]
 
 Transport stream reserved bit rate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_reserved_bitrate MedialiveMultiplex#transport_stream_reserved_bitrate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#transport_stream_reserved_bitrate | MedialiveMultiplex#transport_stream_reserved_bitrate}
 
 ---
 
@@ -1506,8 +1508,8 @@ medialiveMultiplex.MedialiveMultiplexTags(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#key MedialiveMultiplex#key}. |
-| <code><a href="#@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#value MedialiveMultiplex#value}. |
+| <code><a href="#@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#key \| MedialiveMultiplex#key}. |
+| <code><a href="#@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#value \| MedialiveMultiplex#value}. |
 
 ---
 
@@ -1519,7 +1521,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#key MedialiveMultiplex#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#key | MedialiveMultiplex#key}.
 
 ---
 
@@ -1531,13 +1533,15 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#value MedialiveMultiplex#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#value | MedialiveMultiplex#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MedialiveMultiplexDestinationsList <a name="MedialiveMultiplexDestinationsList" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexDestinationsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexDestinationsList.Initializer"></a>
 
@@ -1708,6 +1712,8 @@ internal_value: IResolvable | typing.List[MedialiveMultiplexDestinations]
 
 
 ### MedialiveMultiplexDestinationsMultiplexMediaConnectOutputDestinationSettingsOutputReference <a name="MedialiveMultiplexDestinationsMultiplexMediaConnectOutputDestinationSettingsOutputReference" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexDestinationsMultiplexMediaConnectOutputDestinationSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexDestinationsMultiplexMediaConnectOutputDestinationSettingsOutputReference.Initializer"></a>
 
@@ -2012,6 +2018,8 @@ internal_value: IResolvable | MedialiveMultiplexDestinationsMultiplexMediaConnec
 
 ### MedialiveMultiplexDestinationsOutputReference <a name="MedialiveMultiplexDestinationsOutputReference" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexDestinationsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexDestinationsOutputReference.Initializer"></a>
 
 ```python
@@ -2274,7 +2282,7 @@ def put_multiplex_media_connect_output_destination_settings(
 
 The MediaConnect entitlement ARN available as a Flow source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#entitlement_arn MedialiveMultiplex#entitlement_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_multiplex#entitlement_arn | MedialiveMultiplex#entitlement_arn}
 
 ---
 
@@ -2353,6 +2361,8 @@ internal_value: IResolvable | MedialiveMultiplexDestinations
 
 
 ### MedialiveMultiplexMultiplexSettingsOutputReference <a name="MedialiveMultiplexMultiplexSettingsOutputReference" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexMultiplexSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexMultiplexSettingsOutputReference.Initializer"></a>
 
@@ -2730,6 +2740,8 @@ internal_value: IResolvable | MedialiveMultiplexMultiplexSettings
 
 ### MedialiveMultiplexTagsList <a name="MedialiveMultiplexTagsList" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTagsList.Initializer"></a>
 
 ```python
@@ -2899,6 +2911,8 @@ internal_value: IResolvable | typing.List[MedialiveMultiplexTags]
 
 
 ### MedialiveMultiplexTagsOutputReference <a name="MedialiveMultiplexTagsOutputReference" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveMultiplex.MedialiveMultiplexTagsOutputReference.Initializer"></a>
 

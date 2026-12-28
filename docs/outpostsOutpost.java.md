@@ -4,7 +4,9 @@
 
 ### OutpostsOutpost <a name="OutpostsOutpost" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost awscc_outposts_outpost}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost | awscc_outposts_outpost}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer"></a>
 
@@ -40,13 +42,13 @@ OutpostsOutpost.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name OutpostsOutpost#name}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.siteId">siteId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id OutpostsOutpost#site_id}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.availabilityZone">availabilityZone</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone OutpostsOutpost#availability_zone}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.availabilityZoneId">availabilityZoneId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id OutpostsOutpost#availability_zone_id}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description OutpostsOutpost#description}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.supportedHardwareType">supportedHardwareType</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type OutpostsOutpost#supported_hardware_type}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags">OutpostsOutpostTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags OutpostsOutpost#tags}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name \| OutpostsOutpost#name}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.siteId">siteId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id \| OutpostsOutpost#site_id}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.availabilityZone">availabilityZone</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone \| OutpostsOutpost#availability_zone}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.availabilityZoneId">availabilityZoneId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id \| OutpostsOutpost#availability_zone_id}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description \| OutpostsOutpost#description}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.supportedHardwareType">supportedHardwareType</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type \| OutpostsOutpost#supported_hardware_type}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpost.Initializer.parameter.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags">OutpostsOutpostTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags \| OutpostsOutpost#tags}. |
 
 ---
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name OutpostsOutpost#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name | OutpostsOutpost#name}.
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id OutpostsOutpost#site_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id | OutpostsOutpost#site_id}.
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone OutpostsOutpost#availability_zone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone | OutpostsOutpost#availability_zone}.
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id OutpostsOutpost#availability_zone_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id | OutpostsOutpost#availability_zone_id}.
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description OutpostsOutpost#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description | OutpostsOutpost#description}.
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type OutpostsOutpost#supported_hardware_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type | OutpostsOutpost#supported_hardware_type}.
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags">OutpostsOutpostTags</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags OutpostsOutpost#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags | OutpostsOutpost#tags}.
 
 ---
 
@@ -694,7 +696,7 @@ The construct id used in the generated config for the OutpostsOutpost to import.
 
 The id of the existing OutpostsOutpost that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1145,13 +1147,13 @@ OutpostsOutpostConfig.builder()
 | <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name OutpostsOutpost#name}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.siteId">siteId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id OutpostsOutpost#site_id}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.availabilityZone">availabilityZone</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone OutpostsOutpost#availability_zone}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.availabilityZoneId">availabilityZoneId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id OutpostsOutpost#availability_zone_id}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description OutpostsOutpost#description}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.supportedHardwareType">supportedHardwareType</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type OutpostsOutpost#supported_hardware_type}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags">OutpostsOutpostTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags OutpostsOutpost#tags}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name \| OutpostsOutpost#name}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.siteId">siteId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id \| OutpostsOutpost#site_id}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.availabilityZone">availabilityZone</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone \| OutpostsOutpost#availability_zone}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.availabilityZoneId">availabilityZoneId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id \| OutpostsOutpost#availability_zone_id}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description \| OutpostsOutpost#description}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.supportedHardwareType">supportedHardwareType</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type \| OutpostsOutpost#supported_hardware_type}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostConfig.property.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags">OutpostsOutpostTags</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags \| OutpostsOutpost#tags}. |
 
 ---
 
@@ -1233,7 +1235,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name OutpostsOutpost#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#name | OutpostsOutpost#name}.
 
 ---
 
@@ -1245,7 +1247,7 @@ public java.lang.String getSiteId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id OutpostsOutpost#site_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#site_id | OutpostsOutpost#site_id}.
 
 ---
 
@@ -1257,7 +1259,7 @@ public java.lang.String getAvailabilityZone();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone OutpostsOutpost#availability_zone}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone | OutpostsOutpost#availability_zone}.
 
 ---
 
@@ -1269,7 +1271,7 @@ public java.lang.String getAvailabilityZoneId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id OutpostsOutpost#availability_zone_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#availability_zone_id | OutpostsOutpost#availability_zone_id}.
 
 ---
 
@@ -1281,7 +1283,7 @@ public java.lang.String getDescription();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description OutpostsOutpost#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#description | OutpostsOutpost#description}.
 
 ---
 
@@ -1293,7 +1295,7 @@ public java.lang.String getSupportedHardwareType();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type OutpostsOutpost#supported_hardware_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#supported_hardware_type | OutpostsOutpost#supported_hardware_type}.
 
 ---
 
@@ -1305,7 +1307,7 @@ public IResolvable|java.util.List<OutpostsOutpostTags> getTags();
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags">OutpostsOutpostTags</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags OutpostsOutpost#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#tags | OutpostsOutpost#tags}.
 
 ---
 
@@ -1326,8 +1328,8 @@ OutpostsOutpostTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#key OutpostsOutpost#key}. |
-| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#value OutpostsOutpost#value}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#key \| OutpostsOutpost#key}. |
+| <code><a href="#@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#value \| OutpostsOutpost#value}. |
 
 ---
 
@@ -1339,7 +1341,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#key OutpostsOutpost#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#key | OutpostsOutpost#key}.
 
 ---
 
@@ -1351,13 +1353,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#value OutpostsOutpost#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/outposts_outpost#value | OutpostsOutpost#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OutpostsOutpostTagsList <a name="OutpostsOutpostTagsList" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTagsList.Initializer"></a>
 
@@ -1518,6 +1522,8 @@ public IResolvable|java.util.List<OutpostsOutpostTags> getInternalValue();
 
 
 ### OutpostsOutpostTagsOutputReference <a name="OutpostsOutpostTagsOutputReference" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.outpostsOutpost.OutpostsOutpostTagsOutputReference.Initializer"></a>
 

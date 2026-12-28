@@ -4,7 +4,9 @@
 
 ### IvsAdConfiguration <a name="IvsAdConfiguration" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration awscc_ivs_ad_configuration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration | awscc_ivs_ad_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfiguration.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the IvsAdConfiguration to impo
 
 The id of the existing IvsAdConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1011,7 +1013,7 @@ List of integration configurations with MediaTailor resources.
 
 The first item in the list is the default playback configuration used for the ad configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#media_tailor_playback_configurations IvsAdConfiguration#media_tailor_playback_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#media_tailor_playback_configurations | IvsAdConfiguration#media_tailor_playback_configurations}
 
 ---
 
@@ -1025,7 +1027,7 @@ Name *string
 
 Ad configuration name. The value does not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#name IvsAdConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#name | IvsAdConfiguration#name}
 
 ---
 
@@ -1039,7 +1041,7 @@ PostRollConfiguration IvsAdConfigurationPostRollConfiguration
 
 Configuration for the post-roll ad break to use for this ad configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#post_roll_configuration IvsAdConfiguration#post_roll_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#post_roll_configuration | IvsAdConfiguration#post_roll_configuration}
 
 ---
 
@@ -1053,7 +1055,7 @@ Tags interface{}
 
 Tags attached to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#tags IvsAdConfiguration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#tags | IvsAdConfiguration#tags}
 
 ---
 
@@ -1087,7 +1089,7 @@ PlaybackConfigurationArn *string
 
 ARN of the customer-created EMT PlaybackConfiguration resource in the same region and account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#playback_configuration_arn IvsAdConfiguration#playback_configuration_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#playback_configuration_arn | IvsAdConfiguration#playback_configuration_arn}
 
 ---
 
@@ -1123,7 +1125,7 @@ DurationSeconds *f64
 
 Duration of the post-roll ad break, in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#duration_seconds IvsAdConfiguration#duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#duration_seconds | IvsAdConfiguration#duration_seconds}
 
 ---
 
@@ -1137,7 +1139,7 @@ Enabled interface{}
 
 Whether the post-roll ad configuration is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#enabled IvsAdConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#enabled | IvsAdConfiguration#enabled}
 
 ---
 
@@ -1173,7 +1175,7 @@ Key *string
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#key IvsAdConfiguration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#key | IvsAdConfiguration#key}
 
 ---
 
@@ -1187,13 +1189,15 @@ Value *string
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#value IvsAdConfiguration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_ad_configuration#value | IvsAdConfiguration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IvsAdConfigurationMediaTailorPlaybackConfigurationsList <a name="IvsAdConfigurationMediaTailorPlaybackConfigurationsList" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationMediaTailorPlaybackConfigurationsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationMediaTailorPlaybackConfigurationsList.Initializer"></a>
 
@@ -1354,6 +1358,8 @@ func InternalValue() interface{}
 
 
 ### IvsAdConfigurationMediaTailorPlaybackConfigurationsOutputReference <a name="IvsAdConfigurationMediaTailorPlaybackConfigurationsOutputReference" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationMediaTailorPlaybackConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationMediaTailorPlaybackConfigurationsOutputReference.Initializer"></a>
 
@@ -1650,6 +1656,8 @@ func InternalValue() interface{}
 
 
 ### IvsAdConfigurationPostRollConfigurationOutputReference <a name="IvsAdConfigurationPostRollConfigurationOutputReference" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationPostRollConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationPostRollConfigurationOutputReference.Initializer"></a>
 
@@ -1958,6 +1966,8 @@ func InternalValue() interface{}
 
 ### IvsAdConfigurationTagsList <a name="IvsAdConfigurationTagsList" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationTagsList.Initializer"></a>
 
 ```go
@@ -2117,6 +2127,8 @@ func InternalValue() interface{}
 
 
 ### IvsAdConfigurationTagsOutputReference <a name="IvsAdConfigurationTagsOutputReference" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsAdConfiguration.IvsAdConfigurationTagsOutputReference.Initializer"></a>
 

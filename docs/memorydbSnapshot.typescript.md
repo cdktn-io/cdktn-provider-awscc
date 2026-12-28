@@ -4,7 +4,9 @@
 
 ### MemorydbSnapshot <a name="MemorydbSnapshot" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshot"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot awscc_memorydb_snapshot}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot | awscc_memorydb_snapshot}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshot.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the MemorydbSnapshot to import
 
 The id of the existing MemorydbSnapshot that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1019,7 +1021,7 @@ public readonly clusterName: string;
 
 The name of the cluster from which the snapshot was taken.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#cluster_name MemorydbSnapshot#cluster_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#cluster_name | MemorydbSnapshot#cluster_name}
 
 ---
 
@@ -1033,7 +1035,7 @@ public readonly snapshotName: string;
 
 The name of the snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#snapshot_name MemorydbSnapshot#snapshot_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#snapshot_name | MemorydbSnapshot#snapshot_name}
 
 ---
 
@@ -1047,7 +1049,7 @@ public readonly kmsKeyId: string;
 
 The ID of the KMS key used to encrypt the snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#kms_key_id MemorydbSnapshot#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#kms_key_id | MemorydbSnapshot#kms_key_id}
 
 ---
 
@@ -1061,7 +1063,7 @@ public readonly tags: IResolvable | MemorydbSnapshotTags[];
 
 A list of tags to be added to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#tags MemorydbSnapshot#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#tags | MemorydbSnapshot#tags}
 
 ---
 
@@ -1094,7 +1096,7 @@ public readonly key: string;
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#key MemorydbSnapshot#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#key | MemorydbSnapshot#key}
 
 ---
 
@@ -1108,13 +1110,15 @@ public readonly value: string;
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#value MemorydbSnapshot#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_snapshot#value | MemorydbSnapshot#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MemorydbSnapshotClusterConfigurationOutputReference <a name="MemorydbSnapshotClusterConfigurationOutputReference" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshotClusterConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshotClusterConfigurationOutputReference.Initializer"></a>
 
@@ -1519,6 +1523,8 @@ public readonly internalValue: MemorydbSnapshotClusterConfiguration;
 
 ### MemorydbSnapshotTagsList <a name="MemorydbSnapshotTagsList" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshotTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshotTagsList.Initializer"></a>
 
 ```typescript
@@ -1678,6 +1684,8 @@ public readonly internalValue: IResolvable | MemorydbSnapshotTags[];
 
 
 ### MemorydbSnapshotTagsOutputReference <a name="MemorydbSnapshotTagsOutputReference" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshotTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbSnapshot.MemorydbSnapshotTagsOutputReference.Initializer"></a>
 

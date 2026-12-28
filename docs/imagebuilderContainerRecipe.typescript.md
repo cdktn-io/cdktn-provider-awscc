@@ -4,7 +4,9 @@
 
 ### ImagebuilderContainerRecipe <a name="ImagebuilderContainerRecipe" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipe"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe awscc_imagebuilder_container_recipe}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe | awscc_imagebuilder_container_recipe}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipe.Initializer"></a>
 
@@ -668,7 +670,7 @@ The construct id used in the generated config for the ImagebuilderContainerRecip
 
 The id of the existing ImagebuilderContainerRecipe that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1255,7 +1257,7 @@ public readonly componentArn: string;
 
 The Amazon Resource Name (ARN) of the component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#component_arn ImagebuilderContainerRecipe#component_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#component_arn | ImagebuilderContainerRecipe#component_arn}
 
 ---
 
@@ -1269,7 +1271,7 @@ public readonly parameters: IResolvable | ImagebuilderContainerRecipeComponentsP
 
 A group of parameter settings that are used to configure the component for a specific recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#parameters ImagebuilderContainerRecipe#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#parameters | ImagebuilderContainerRecipe#parameters}
 
 ---
 
@@ -1302,7 +1304,7 @@ public readonly name: string;
 
 The name of the component parameter to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#name ImagebuilderContainerRecipe#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#name | ImagebuilderContainerRecipe#name}
 
 ---
 
@@ -1316,7 +1318,7 @@ public readonly value: string[];
 
 Sets the value for the named component parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#value ImagebuilderContainerRecipe#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#value | ImagebuilderContainerRecipe#value}
 
 ---
 
@@ -1439,7 +1441,7 @@ public readonly components: IResolvable | ImagebuilderContainerRecipeComponents[
 
 Components for build and test that are included in the container recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#components ImagebuilderContainerRecipe#components}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#components | ImagebuilderContainerRecipe#components}
 
 ---
 
@@ -1453,7 +1455,7 @@ public readonly containerType: string;
 
 Specifies the type of container, such as Docker.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#container_type ImagebuilderContainerRecipe#container_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#container_type | ImagebuilderContainerRecipe#container_type}
 
 ---
 
@@ -1467,7 +1469,7 @@ public readonly description: string;
 
 The description of the container recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#description ImagebuilderContainerRecipe#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#description | ImagebuilderContainerRecipe#description}
 
 ---
 
@@ -1483,7 +1485,7 @@ Dockerfiles are text documents that are used to build Docker containers, and ens
 
 The template data consists of contextual variables where Image Builder places build information or scripts, based on your container image recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#dockerfile_template_data ImagebuilderContainerRecipe#dockerfile_template_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#dockerfile_template_data | ImagebuilderContainerRecipe#dockerfile_template_data}
 
 ---
 
@@ -1497,7 +1499,7 @@ public readonly dockerfileTemplateUri: string;
 
 The S3 URI for the Dockerfile that will be used to build your container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#dockerfile_template_uri ImagebuilderContainerRecipe#dockerfile_template_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#dockerfile_template_uri | ImagebuilderContainerRecipe#dockerfile_template_uri}
 
 ---
 
@@ -1511,7 +1513,7 @@ public readonly imageOsVersionOverride: string;
 
 Specifies the operating system version for the source image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#image_os_version_override ImagebuilderContainerRecipe#image_os_version_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#image_os_version_override | ImagebuilderContainerRecipe#image_os_version_override}
 
 ---
 
@@ -1525,7 +1527,7 @@ public readonly instanceConfiguration: ImagebuilderContainerRecipeInstanceConfig
 
 A group of options that can be used to configure an instance for building and testing container images.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#instance_configuration ImagebuilderContainerRecipe#instance_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#instance_configuration | ImagebuilderContainerRecipe#instance_configuration}
 
 ---
 
@@ -1539,7 +1541,7 @@ public readonly kmsKeyId: string;
 
 Identifies which KMS key is used to encrypt the container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#kms_key_id ImagebuilderContainerRecipe#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#kms_key_id | ImagebuilderContainerRecipe#kms_key_id}
 
 ---
 
@@ -1553,7 +1555,7 @@ public readonly name: string;
 
 The name of the container recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#name ImagebuilderContainerRecipe#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#name | ImagebuilderContainerRecipe#name}
 
 ---
 
@@ -1567,7 +1569,7 @@ public readonly parentImage: string;
 
 The source image for the container recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#parent_image ImagebuilderContainerRecipe#parent_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#parent_image | ImagebuilderContainerRecipe#parent_image}
 
 ---
 
@@ -1581,7 +1583,7 @@ public readonly platformOverride: string;
 
 Specifies the operating system platform when you use a custom source image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#platform_override ImagebuilderContainerRecipe#platform_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#platform_override | ImagebuilderContainerRecipe#platform_override}
 
 ---
 
@@ -1595,7 +1597,7 @@ public readonly tags: {[ key: string ]: string};
 
 Tags that are attached to the container recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#tags ImagebuilderContainerRecipe#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#tags | ImagebuilderContainerRecipe#tags}
 
 ---
 
@@ -1609,7 +1611,7 @@ public readonly targetRepository: ImagebuilderContainerRecipeTargetRepository;
 
 The destination repository for the container image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#target_repository ImagebuilderContainerRecipe#target_repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#target_repository | ImagebuilderContainerRecipe#target_repository}
 
 ---
 
@@ -1623,7 +1625,7 @@ public readonly version: string;
 
 The semantic version of the container recipe (<major>.<minor>.<patch>).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#version ImagebuilderContainerRecipe#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#version | ImagebuilderContainerRecipe#version}
 
 ---
 
@@ -1637,7 +1639,7 @@ public readonly workingDirectory: string;
 
 The working directory to be used during build and test workflows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#working_directory ImagebuilderContainerRecipe#working_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#working_directory | ImagebuilderContainerRecipe#working_directory}
 
 ---
 
@@ -1670,7 +1672,7 @@ public readonly blockDeviceMappings: IResolvable | ImagebuilderContainerRecipeIn
 
 Defines the block devices to attach for building an instance from this Image Builder AMI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#block_device_mappings ImagebuilderContainerRecipe#block_device_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#block_device_mappings | ImagebuilderContainerRecipe#block_device_mappings}
 
 ---
 
@@ -1686,7 +1688,7 @@ The AMI ID to use as the base image for a container build and test instance.
 
 If not specified, Image Builder will use the appropriate ECS-optimized AMI as a base image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#image ImagebuilderContainerRecipe#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#image | ImagebuilderContainerRecipe#image}
 
 ---
 
@@ -1721,7 +1723,7 @@ public readonly deviceName: string;
 
 The device to which these mappings apply.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#device_name ImagebuilderContainerRecipe#device_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#device_name | ImagebuilderContainerRecipe#device_name}
 
 ---
 
@@ -1735,7 +1737,7 @@ public readonly ebs: ImagebuilderContainerRecipeInstanceConfigurationBlockDevice
 
 Use to manage Amazon EBS-specific configuration for this mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#ebs ImagebuilderContainerRecipe#ebs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#ebs | ImagebuilderContainerRecipe#ebs}
 
 ---
 
@@ -1749,7 +1751,7 @@ public readonly noDevice: string;
 
 Use to remove a mapping from the parent image.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#no_device ImagebuilderContainerRecipe#no_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#no_device | ImagebuilderContainerRecipe#no_device}
 
 ---
 
@@ -1763,7 +1765,7 @@ public readonly virtualName: string;
 
 Use to manage instance ephemeral devices.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#virtual_name ImagebuilderContainerRecipe#virtual_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#virtual_name | ImagebuilderContainerRecipe#virtual_name}
 
 ---
 
@@ -1802,7 +1804,7 @@ public readonly deleteOnTermination: boolean | IResolvable;
 
 Use to configure delete on termination of the associated device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#delete_on_termination ImagebuilderContainerRecipe#delete_on_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#delete_on_termination | ImagebuilderContainerRecipe#delete_on_termination}
 
 ---
 
@@ -1816,7 +1818,7 @@ public readonly encrypted: boolean | IResolvable;
 
 Use to configure device encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#encrypted ImagebuilderContainerRecipe#encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#encrypted | ImagebuilderContainerRecipe#encrypted}
 
 ---
 
@@ -1830,7 +1832,7 @@ public readonly iops: number;
 
 Use to configure device IOPS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#iops ImagebuilderContainerRecipe#iops}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#iops | ImagebuilderContainerRecipe#iops}
 
 ---
 
@@ -1844,7 +1846,7 @@ public readonly kmsKeyId: string;
 
 Use to configure the KMS key to use when encrypting the device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#kms_key_id ImagebuilderContainerRecipe#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#kms_key_id | ImagebuilderContainerRecipe#kms_key_id}
 
 ---
 
@@ -1858,7 +1860,7 @@ public readonly snapshotId: string;
 
 The snapshot that defines the device contents.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#snapshot_id ImagebuilderContainerRecipe#snapshot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#snapshot_id | ImagebuilderContainerRecipe#snapshot_id}
 
 ---
 
@@ -1872,7 +1874,7 @@ public readonly throughput: number;
 
 For GP3 volumes only - The throughput in MiB/s that the volume supports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#throughput ImagebuilderContainerRecipe#throughput}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#throughput | ImagebuilderContainerRecipe#throughput}
 
 ---
 
@@ -1886,7 +1888,7 @@ public readonly volumeSize: number;
 
 Use to override the device's volume size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#volume_size ImagebuilderContainerRecipe#volume_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#volume_size | ImagebuilderContainerRecipe#volume_size}
 
 ---
 
@@ -1900,7 +1902,7 @@ public readonly volumeType: string;
 
 Use to override the device's volume type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#volume_type ImagebuilderContainerRecipe#volume_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#volume_type | ImagebuilderContainerRecipe#volume_type}
 
 ---
 
@@ -1946,7 +1948,7 @@ The name of the container repository where the output container image is stored.
 
 This name is prefixed by the repository location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#repository_name ImagebuilderContainerRecipe#repository_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#repository_name | ImagebuilderContainerRecipe#repository_name}
 
 ---
 
@@ -1960,13 +1962,15 @@ public readonly service: string;
 
 Specifies the service in which this image was registered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#service ImagebuilderContainerRecipe#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/imagebuilder_container_recipe#service | ImagebuilderContainerRecipe#service}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ImagebuilderContainerRecipeComponentsList <a name="ImagebuilderContainerRecipeComponentsList" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsList.Initializer"></a>
 
@@ -2127,6 +2131,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeComponen
 
 
 ### ImagebuilderContainerRecipeComponentsOutputReference <a name="ImagebuilderContainerRecipeComponentsOutputReference" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsOutputReference.Initializer"></a>
 
@@ -2466,6 +2472,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeComponen
 
 ### ImagebuilderContainerRecipeComponentsParametersList <a name="ImagebuilderContainerRecipeComponentsParametersList" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsParametersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsParametersList.Initializer"></a>
 
 ```typescript
@@ -2625,6 +2633,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeComponen
 
 
 ### ImagebuilderContainerRecipeComponentsParametersOutputReference <a name="ImagebuilderContainerRecipeComponentsParametersOutputReference" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeComponentsParametersOutputReference.Initializer"></a>
 
@@ -2950,6 +2960,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeComponen
 
 
 ### ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsEbsOutputReference <a name="ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsEbsOutputReference" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsEbsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsEbsOutputReference.Initializer"></a>
 
@@ -3432,6 +3444,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeInstance
 
 ### ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsList <a name="ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsList" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsList.Initializer"></a>
 
 ```typescript
@@ -3591,6 +3605,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeInstance
 
 
 ### ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsOutputReference <a name="ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsOutputReference" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationBlockDeviceMappingsOutputReference.Initializer"></a>
 
@@ -3988,6 +4004,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeInstance
 
 ### ImagebuilderContainerRecipeInstanceConfigurationOutputReference <a name="ImagebuilderContainerRecipeInstanceConfigurationOutputReference" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeInstanceConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4308,6 +4326,8 @@ public readonly internalValue: IResolvable | ImagebuilderContainerRecipeInstance
 
 ### ImagebuilderContainerRecipeLatestVersionOutputReference <a name="ImagebuilderContainerRecipeLatestVersionOutputReference" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeLatestVersionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeLatestVersionOutputReference.Initializer"></a>
 
 ```typescript
@@ -4600,6 +4620,8 @@ public readonly internalValue: ImagebuilderContainerRecipeLatestVersion;
 
 
 ### ImagebuilderContainerRecipeTargetRepositoryOutputReference <a name="ImagebuilderContainerRecipeTargetRepositoryOutputReference" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeTargetRepositoryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.imagebuilderContainerRecipe.ImagebuilderContainerRecipeTargetRepositoryOutputReference.Initializer"></a>
 

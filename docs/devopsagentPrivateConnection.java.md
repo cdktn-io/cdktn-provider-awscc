@@ -4,7 +4,9 @@
 
 ### DevopsagentPrivateConnection <a name="DevopsagentPrivateConnection" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection awscc_devopsagent_private_connection}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection | awscc_devopsagent_private_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnection.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The connection configuration for the Private Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#connection_configuration DevopsagentPrivateConnection#connection_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#connection_configuration | DevopsagentPrivateConnection#connection_configuration}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Unique name for this Private Connection within the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#name DevopsagentPrivateConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#name | DevopsagentPrivateConnection#name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Certificate for the Private Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#certificate DevopsagentPrivateConnection#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#certificate | DevopsagentPrivateConnection#certificate}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#tags DevopsagentPrivateConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#tags | DevopsagentPrivateConnection#tags}
 
 ---
 
@@ -664,7 +666,7 @@ The construct id used in the generated config for the DevopsagentPrivateConnecti
 
 The id of the existing DevopsagentPrivateConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1111,7 +1113,7 @@ public DevopsagentPrivateConnectionConnectionConfiguration getConnectionConfigur
 
 The connection configuration for the Private Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#connection_configuration DevopsagentPrivateConnection#connection_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#connection_configuration | DevopsagentPrivateConnection#connection_configuration}
 
 ---
 
@@ -1125,7 +1127,7 @@ public java.lang.String getName();
 
 Unique name for this Private Connection within the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#name DevopsagentPrivateConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#name | DevopsagentPrivateConnection#name}
 
 ---
 
@@ -1139,7 +1141,7 @@ public java.lang.String getCertificate();
 
 Certificate for the Private Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#certificate DevopsagentPrivateConnection#certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#certificate | DevopsagentPrivateConnection#certificate}
 
 ---
 
@@ -1153,7 +1155,7 @@ public IResolvable|java.util.List<DevopsagentPrivateConnectionTags> getTags();
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#tags DevopsagentPrivateConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#tags | DevopsagentPrivateConnection#tags}
 
 ---
 
@@ -1189,7 +1191,7 @@ public DevopsagentPrivateConnectionConnectionConfigurationSelfManaged getSelfMan
 
 Configuration for a self-managed Private Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#self_managed DevopsagentPrivateConnection#self_managed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#self_managed | DevopsagentPrivateConnection#self_managed}
 
 ---
 
@@ -1203,7 +1205,7 @@ public DevopsagentPrivateConnectionConnectionConfigurationServiceManaged getServ
 
 Configuration for a service-managed Private Connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#service_managed DevopsagentPrivateConnection#service_managed}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#service_managed | DevopsagentPrivateConnection#service_managed}
 
 ---
 
@@ -1237,7 +1239,7 @@ public java.lang.String getResourceConfigurationId();
 
 The ARN of the Resource Configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#resource_configuration_id DevopsagentPrivateConnection#resource_configuration_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#resource_configuration_id | DevopsagentPrivateConnection#resource_configuration_id}
 
 ---
 
@@ -1285,7 +1287,7 @@ public java.lang.String getDnsResolution();
 
 DNS resolution mode for the resource gateway. Defaults to PUBLIC when not set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#dns_resolution DevopsagentPrivateConnection#dns_resolution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#dns_resolution | DevopsagentPrivateConnection#dns_resolution}
 
 ---
 
@@ -1299,7 +1301,7 @@ public java.lang.String getHostAddress();
 
 IP address or DNS name of the target resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#host_address DevopsagentPrivateConnection#host_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#host_address | DevopsagentPrivateConnection#host_address}
 
 ---
 
@@ -1313,7 +1315,7 @@ public java.lang.String getIpAddressType();
 
 IP address type of the service-managed Resource Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#ip_address_type DevopsagentPrivateConnection#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#ip_address_type | DevopsagentPrivateConnection#ip_address_type}
 
 ---
 
@@ -1327,7 +1329,7 @@ public java.lang.Number getIpv4AddressesPerEni();
 
 Number of IPv4 addresses in each ENI for the service-managed Resource Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#ipv_4_addresses_per_eni DevopsagentPrivateConnection#ipv_4_addresses_per_eni}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#ipv_4_addresses_per_eni | DevopsagentPrivateConnection#ipv_4_addresses_per_eni}
 
 ---
 
@@ -1341,7 +1343,7 @@ public java.util.List<java.lang.String> getPortRanges();
 
 TCP port ranges that a consumer can use to access the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#port_ranges DevopsagentPrivateConnection#port_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#port_ranges | DevopsagentPrivateConnection#port_ranges}
 
 ---
 
@@ -1355,7 +1357,7 @@ public java.util.List<java.lang.String> getSecurityGroupIds();
 
 Security groups to attach to the service-managed Resource Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#security_group_ids DevopsagentPrivateConnection#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#security_group_ids | DevopsagentPrivateConnection#security_group_ids}
 
 ---
 
@@ -1369,7 +1371,7 @@ public java.util.List<java.lang.String> getSubnetIds();
 
 Subnets that the service-managed Resource Gateway will span.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#subnet_ids DevopsagentPrivateConnection#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#subnet_ids | DevopsagentPrivateConnection#subnet_ids}
 
 ---
 
@@ -1383,7 +1385,7 @@ public java.lang.String getVpcId();
 
 VPC to create the service-managed Resource Gateway in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#vpc_id DevopsagentPrivateConnection#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#vpc_id | DevopsagentPrivateConnection#vpc_id}
 
 ---
 
@@ -1419,7 +1421,7 @@ public java.lang.String getKey();
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#key DevopsagentPrivateConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#key | DevopsagentPrivateConnection#key}
 
 ---
 
@@ -1433,13 +1435,15 @@ public java.lang.String getValue();
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#value DevopsagentPrivateConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_private_connection#value | DevopsagentPrivateConnection#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DevopsagentPrivateConnectionConnectionConfigurationOutputReference <a name="DevopsagentPrivateConnectionConnectionConfigurationOutputReference" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionConnectionConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionConnectionConfigurationOutputReference.Initializer"></a>
 
@@ -1774,6 +1778,8 @@ public IResolvable|DevopsagentPrivateConnectionConnectionConfiguration getIntern
 
 ### DevopsagentPrivateConnectionConnectionConfigurationSelfManagedOutputReference <a name="DevopsagentPrivateConnectionConnectionConfigurationSelfManagedOutputReference" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionConnectionConfigurationSelfManagedOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionConnectionConfigurationSelfManagedOutputReference.Initializer"></a>
 
 ```java
@@ -2051,6 +2057,8 @@ public IResolvable|DevopsagentPrivateConnectionConnectionConfigurationSelfManage
 
 
 ### DevopsagentPrivateConnectionConnectionConfigurationServiceManagedOutputReference <a name="DevopsagentPrivateConnectionConnectionConfigurationServiceManagedOutputReference" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionConnectionConfigurationServiceManagedOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionConnectionConfigurationServiceManagedOutputReference.Initializer"></a>
 
@@ -2533,6 +2541,8 @@ public IResolvable|DevopsagentPrivateConnectionConnectionConfigurationServiceMan
 
 ### DevopsagentPrivateConnectionTagsList <a name="DevopsagentPrivateConnectionTagsList" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionTagsList.Initializer"></a>
 
 ```java
@@ -2692,6 +2702,8 @@ public IResolvable|java.util.List<DevopsagentPrivateConnectionTags> getInternalV
 
 
 ### DevopsagentPrivateConnectionTagsOutputReference <a name="DevopsagentPrivateConnectionTagsOutputReference" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentPrivateConnection.DevopsagentPrivateConnectionTagsOutputReference.Initializer"></a>
 

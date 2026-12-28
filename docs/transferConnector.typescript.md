@@ -4,7 +4,9 @@
 
 ### TransferConnector <a name="TransferConnector" id="@cdktn/provider-awscc.transferConnector.TransferConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector awscc_transfer_connector}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector | awscc_transfer_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnector.Initializer"></a>
 
@@ -639,7 +641,7 @@ The construct id used in the generated config for the TransferConnector to impor
 
 The id of the existing TransferConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1158,7 +1160,7 @@ public readonly asyncMdnConfig: TransferConnectorAs2ConfigAsyncMdnConfig;
 
 Configuration for an AS2 connector with ASYNC MDN Response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#async_mdn_config TransferConnector#async_mdn_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#async_mdn_config | TransferConnector#async_mdn_config}
 
 ---
 
@@ -1174,7 +1176,7 @@ ARN or name of the secret in AWS Secrets Manager which contains the credentials 
 
 If empty, Basic authentication is disabled for the AS2 connector
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#basic_auth_secret_id TransferConnector#basic_auth_secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#basic_auth_secret_id | TransferConnector#basic_auth_secret_id}
 
 ---
 
@@ -1188,7 +1190,7 @@ public readonly compression: string;
 
 Compression setting for this AS2 connector configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#compression TransferConnector#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#compression | TransferConnector#compression}
 
 ---
 
@@ -1202,7 +1204,7 @@ public readonly encryptionAlgorithm: string;
 
 Encryption algorithm for this AS2 connector configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#encryption_algorithm TransferConnector#encryption_algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#encryption_algorithm | TransferConnector#encryption_algorithm}
 
 ---
 
@@ -1216,7 +1218,7 @@ public readonly localProfileId: string;
 
 A unique identifier for the local profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#local_profile_id TransferConnector#local_profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#local_profile_id | TransferConnector#local_profile_id}
 
 ---
 
@@ -1230,7 +1232,7 @@ public readonly mdnResponse: string;
 
 MDN Response setting for this AS2 connector configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#mdn_response TransferConnector#mdn_response}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#mdn_response | TransferConnector#mdn_response}
 
 ---
 
@@ -1244,7 +1246,7 @@ public readonly mdnSigningAlgorithm: string;
 
 MDN Signing algorithm for this AS2 connector configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#mdn_signing_algorithm TransferConnector#mdn_signing_algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#mdn_signing_algorithm | TransferConnector#mdn_signing_algorithm}
 
 ---
 
@@ -1258,7 +1260,7 @@ public readonly messageSubject: string;
 
 The message subject for this AS2 connector configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#message_subject TransferConnector#message_subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#message_subject | TransferConnector#message_subject}
 
 ---
 
@@ -1272,7 +1274,7 @@ public readonly partnerProfileId: string;
 
 A unique identifier for the partner profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#partner_profile_id TransferConnector#partner_profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#partner_profile_id | TransferConnector#partner_profile_id}
 
 ---
 
@@ -1286,7 +1288,7 @@ public readonly preserveContentType: string;
 
 Specifies whether to use the AWS S3 object content-type as the content-type for the AS2 message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#preserve_content_type TransferConnector#preserve_content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#preserve_content_type | TransferConnector#preserve_content_type}
 
 ---
 
@@ -1300,7 +1302,7 @@ public readonly signingAlgorithm: string;
 
 Signing algorithm for this AS2 connector configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#signing_algorithm TransferConnector#signing_algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#signing_algorithm | TransferConnector#signing_algorithm}
 
 ---
 
@@ -1318,7 +1320,7 @@ const transferConnectorAs2ConfigAsyncMdnConfig: transferConnector.TransferConnec
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfig.property.serverIds">serverIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#server_ids TransferConnector#server_ids}. |
+| <code><a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfig.property.serverIds">serverIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#server_ids \| TransferConnector#server_ids}. |
 | <code><a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfig.property.url">url</a></code> | <code>string</code> | URL of the server to receive the MDN response on. |
 
 ---
@@ -1331,7 +1333,7 @@ public readonly serverIds: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#server_ids TransferConnector#server_ids}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#server_ids | TransferConnector#server_ids}.
 
 ---
 
@@ -1345,7 +1347,7 @@ public readonly url: string;
 
 URL of the server to receive the MDN response on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#url TransferConnector#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#url | TransferConnector#url}
 
 ---
 
@@ -1463,7 +1465,7 @@ public readonly accessRole: string;
 
 Specifies the access role for the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#access_role TransferConnector#access_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#access_role | TransferConnector#access_role}
 
 ---
 
@@ -1477,7 +1479,7 @@ public readonly as2Config: TransferConnectorAs2Config;
 
 Configuration for an AS2 connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#as_2_config TransferConnector#as_2_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#as_2_config | TransferConnector#as_2_config}
 
 ---
 
@@ -1491,7 +1493,7 @@ public readonly egressConfig: TransferConnectorEgressConfig;
 
 Egress configuration for the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#egress_config TransferConnector#egress_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#egress_config | TransferConnector#egress_config}
 
 ---
 
@@ -1505,7 +1507,7 @@ public readonly egressType: string;
 
 Specifies the egress type for the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#egress_type TransferConnector#egress_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#egress_type | TransferConnector#egress_type}
 
 ---
 
@@ -1519,7 +1521,7 @@ public readonly ipAddressType: string;
 
 IP address type for Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#ip_address_type TransferConnector#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#ip_address_type | TransferConnector#ip_address_type}
 
 ---
 
@@ -1533,7 +1535,7 @@ public readonly loggingRole: string;
 
 Specifies the logging role for the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#logging_role TransferConnector#logging_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#logging_role | TransferConnector#logging_role}
 
 ---
 
@@ -1547,7 +1549,7 @@ public readonly securityPolicyName: string;
 
 Security policy for SFTP Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#security_policy_name TransferConnector#security_policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#security_policy_name | TransferConnector#security_policy_name}
 
 ---
 
@@ -1561,7 +1563,7 @@ public readonly sftpConfig: TransferConnectorSftpConfig;
 
 Configuration for an SFTP connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#sftp_config TransferConnector#sftp_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#sftp_config | TransferConnector#sftp_config}
 
 ---
 
@@ -1577,7 +1579,7 @@ Key-value pairs that can be used to group and search for connectors.
 
 Tags are metadata attached to connectors for any purpose.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#tags TransferConnector#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#tags | TransferConnector#tags}
 
 ---
 
@@ -1591,7 +1593,7 @@ public readonly url: string;
 
 URL for Connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#url TransferConnector#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#url | TransferConnector#url}
 
 ---
 
@@ -1609,7 +1611,7 @@ const transferConnectorEgressConfig: transferConnector.TransferConnectorEgressCo
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfig.property.vpcLattice">vpcLattice</a></code> | <code><a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigVpcLattice">TransferConnectorEgressConfigVpcLattice</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#vpc_lattice TransferConnector#vpc_lattice}. |
+| <code><a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfig.property.vpcLattice">vpcLattice</a></code> | <code><a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigVpcLattice">TransferConnectorEgressConfigVpcLattice</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#vpc_lattice \| TransferConnector#vpc_lattice}. |
 
 ---
 
@@ -1621,7 +1623,7 @@ public readonly vpcLattice: TransferConnectorEgressConfigVpcLattice;
 
 - *Type:* <a href="#@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigVpcLattice">TransferConnectorEgressConfigVpcLattice</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#vpc_lattice TransferConnector#vpc_lattice}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#vpc_lattice | TransferConnector#vpc_lattice}.
 
 ---
 
@@ -1654,7 +1656,7 @@ public readonly portNumber: number;
 
 Port to connect to on the target VPC Lattice resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#port_number TransferConnector#port_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#port_number | TransferConnector#port_number}
 
 ---
 
@@ -1668,7 +1670,7 @@ public readonly resourceConfigurationArn: string;
 
 ARN of the VPC Lattice resource configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#resource_configuration_arn TransferConnector#resource_configuration_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#resource_configuration_arn | TransferConnector#resource_configuration_arn}
 
 ---
 
@@ -1703,7 +1705,7 @@ public readonly maxConcurrentConnections: number;
 
 Specifies the number of active connections that your connector can establish with the remote server at the same time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#max_concurrent_connections TransferConnector#max_concurrent_connections}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#max_concurrent_connections | TransferConnector#max_concurrent_connections}
 
 ---
 
@@ -1719,7 +1721,7 @@ Specifies the order in which the connector attempts to use secret versions durin
 
 This enables fallback to alternative credentials if the primary version fails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#ordered_user_secret_version_stages TransferConnector#ordered_user_secret_version_stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#ordered_user_secret_version_stages | TransferConnector#ordered_user_secret_version_stages}
 
 ---
 
@@ -1733,7 +1735,7 @@ public readonly trustedHostKeys: string[];
 
 List of public host keys, for the external server to which you are connecting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#trusted_host_keys TransferConnector#trusted_host_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#trusted_host_keys | TransferConnector#trusted_host_keys}
 
 ---
 
@@ -1747,7 +1749,7 @@ public readonly userSecretId: string;
 
 ARN or name of the secret in AWS Secrets Manager which contains the SFTP user's private keys or passwords.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#user_secret_id TransferConnector#user_secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#user_secret_id | TransferConnector#user_secret_id}
 
 ---
 
@@ -1780,7 +1782,7 @@ public readonly key: string;
 
 The name assigned to the tag that you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#key TransferConnector#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#key | TransferConnector#key}
 
 ---
 
@@ -1794,13 +1796,15 @@ public readonly value: string;
 
 Contains one or more values that you assigned to the key name you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#value TransferConnector#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_connector#value | TransferConnector#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TransferConnectorAs2ConfigAsyncMdnConfigOutputReference <a name="TransferConnectorAs2ConfigAsyncMdnConfigOutputReference" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigAsyncMdnConfigOutputReference.Initializer"></a>
 
@@ -2108,6 +2112,8 @@ public readonly internalValue: IResolvable | TransferConnectorAs2ConfigAsyncMdnC
 
 
 ### TransferConnectorAs2ConfigOutputReference <a name="TransferConnectorAs2ConfigOutputReference" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorAs2ConfigOutputReference.Initializer"></a>
 
@@ -2690,6 +2696,8 @@ public readonly internalValue: IResolvable | TransferConnectorAs2Config;
 
 ### TransferConnectorEgressConfigOutputReference <a name="TransferConnectorEgressConfigOutputReference" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -2980,6 +2988,8 @@ public readonly internalValue: IResolvable | TransferConnectorEgressConfig;
 
 
 ### TransferConnectorEgressConfigVpcLatticeOutputReference <a name="TransferConnectorEgressConfigVpcLatticeOutputReference" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigVpcLatticeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorEgressConfigVpcLatticeOutputReference.Initializer"></a>
 
@@ -3287,6 +3297,8 @@ public readonly internalValue: IResolvable | TransferConnectorEgressConfigVpcLat
 
 
 ### TransferConnectorSftpConfigOutputReference <a name="TransferConnectorSftpConfigOutputReference" id="@cdktn/provider-awscc.transferConnector.TransferConnectorSftpConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorSftpConfigOutputReference.Initializer"></a>
 
@@ -3653,6 +3665,8 @@ public readonly internalValue: IResolvable | TransferConnectorSftpConfig;
 
 ### TransferConnectorTagsList <a name="TransferConnectorTagsList" id="@cdktn/provider-awscc.transferConnector.TransferConnectorTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorTagsList.Initializer"></a>
 
 ```typescript
@@ -3812,6 +3826,8 @@ public readonly internalValue: IResolvable | TransferConnectorTags[];
 
 
 ### TransferConnectorTagsOutputReference <a name="TransferConnectorTagsOutputReference" id="@cdktn/provider-awscc.transferConnector.TransferConnectorTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferConnector.TransferConnectorTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53GlobalresolverDnsView <a name="DataAwsccRoute53GlobalresolverDnsView" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverDnsView.DataAwsccRoute53GlobalresolverDnsView"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_dns_view awscc_route53globalresolver_dns_view}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_dns_view | awscc_route53globalresolver_dns_view}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverDnsView.DataAwsccRoute53GlobalresolverDnsView.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRoute53Globalreso
 
 The id of the existing DataAwsccRoute53GlobalresolverDnsView that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_dns_view#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_dns_view#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -874,7 +876,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_dns_view#id DataAwsccRoute53GlobalresolverDnsView#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_dns_view#id | DataAwsccRoute53GlobalresolverDnsView#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -897,6 +899,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/route53globalresolver/v3/dat
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccRoute53GlobalresolverDnsViewTagsList <a name="DataAwsccRoute53GlobalresolverDnsViewTagsList" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverDnsView.DataAwsccRoute53GlobalresolverDnsViewTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverDnsView.DataAwsccRoute53GlobalresolverDnsViewTagsList.Initializer"></a>
 
@@ -1046,6 +1050,8 @@ func Fqn() *string
 
 
 ### DataAwsccRoute53GlobalresolverDnsViewTagsOutputReference <a name="DataAwsccRoute53GlobalresolverDnsViewTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverDnsView.DataAwsccRoute53GlobalresolverDnsViewTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverDnsView.DataAwsccRoute53GlobalresolverDnsViewTagsOutputReference.Initializer"></a>
 

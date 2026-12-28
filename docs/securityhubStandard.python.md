@@ -4,7 +4,9 @@
 
 ### SecurityhubStandard <a name="SecurityhubStandard" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandard"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard awscc_securityhub_standard}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard | awscc_securityhub_standard}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandard.Initializer"></a>
 
@@ -110,7 +112,7 @@ The ARN of the standard that you want to enable.
 
 To view a list of available ASH standards and their ARNs, use the [DescribeStandards](https://docs.aws.amazon.com/securityhub/1.0/APIReference/API_DescribeStandards.html) API operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#standards_arn SecurityhubStandard#standards_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#standards_arn | SecurityhubStandard#standards_arn}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies which controls are to be disabled in a standard.   *Maximum*: ``100``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#disabled_standards_controls SecurityhubStandard#disabled_standards_controls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#disabled_standards_controls | SecurityhubStandard#disabled_standards_controls}
 
 ---
 
@@ -678,7 +680,7 @@ The construct id used in the generated config for the SecurityhubStandard to imp
 
 The id of the existing SecurityhubStandard that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1057,7 +1059,7 @@ The ARN of the standard that you want to enable.
 
 To view a list of available ASH standards and their ARNs, use the [DescribeStandards](https://docs.aws.amazon.com/securityhub/1.0/APIReference/API_DescribeStandards.html) API operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#standards_arn SecurityhubStandard#standards_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#standards_arn | SecurityhubStandard#standards_arn}
 
 ---
 
@@ -1071,7 +1073,7 @@ disabled_standards_controls: IResolvable | typing.List[SecurityhubStandardDisabl
 
 Specifies which controls are to be disabled in a standard.   *Maximum*: ``100``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#disabled_standards_controls SecurityhubStandard#disabled_standards_controls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#disabled_standards_controls | SecurityhubStandard#disabled_standards_controls}
 
 ---
 
@@ -1109,7 +1111,7 @@ A user-defined reason for changing a control's enablement status in a specified 
 
 If you are disabling a control, then this property is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#reason SecurityhubStandard#reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#reason | SecurityhubStandard#reason}
 
 ---
 
@@ -1123,13 +1125,15 @@ standards_control_arn: str
 
 The Amazon Resource Name (ARN) of the control.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#standards_control_arn SecurityhubStandard#standards_control_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_standard#standards_control_arn | SecurityhubStandard#standards_control_arn}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecurityhubStandardDisabledStandardsControlsList <a name="SecurityhubStandardDisabledStandardsControlsList" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardDisabledStandardsControlsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardDisabledStandardsControlsList.Initializer"></a>
 
@@ -1300,6 +1304,8 @@ internal_value: IResolvable | typing.List[SecurityhubStandardDisabledStandardsCo
 
 
 ### SecurityhubStandardDisabledStandardsControlsOutputReference <a name="SecurityhubStandardDisabledStandardsControlsOutputReference" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardDisabledStandardsControlsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubStandard.SecurityhubStandardDisabledStandardsControlsOutputReference.Initializer"></a>
 

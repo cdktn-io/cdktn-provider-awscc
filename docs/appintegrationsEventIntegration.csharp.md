@@ -4,7 +4,9 @@
 
 ### AppintegrationsEventIntegration <a name="AppintegrationsEventIntegration" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration awscc_appintegrations_event_integration}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration | awscc_appintegrations_event_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegration.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the AppintegrationsEventIntegr
 
 The id of the existing AppintegrationsEventIntegration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1013,7 +1015,7 @@ public string EventBridgeBus { get; set; }
 
 The Amazon Eventbridge bus for the event integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#event_bridge_bus AppintegrationsEventIntegration#event_bridge_bus}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#event_bridge_bus | AppintegrationsEventIntegration#event_bridge_bus}
 
 ---
 
@@ -1027,7 +1029,7 @@ public AppintegrationsEventIntegrationEventFilter EventFilter { get; set; }
 
 The EventFilter (source) associated with the event integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#event_filter AppintegrationsEventIntegration#event_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#event_filter | AppintegrationsEventIntegration#event_filter}
 
 ---
 
@@ -1041,7 +1043,7 @@ public string Name { get; set; }
 
 The name of the event integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#name AppintegrationsEventIntegration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#name | AppintegrationsEventIntegration#name}
 
 ---
 
@@ -1055,7 +1057,7 @@ public string Description { get; set; }
 
 The event integration description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#description AppintegrationsEventIntegration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#description | AppintegrationsEventIntegration#description}
 
 ---
 
@@ -1069,7 +1071,7 @@ public IResolvable|AppintegrationsEventIntegrationTags[] Tags { get; set; }
 
 The tags (keys and values) associated with the event integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#tags AppintegrationsEventIntegration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#tags | AppintegrationsEventIntegration#tags}
 
 ---
 
@@ -1103,7 +1105,7 @@ public string Source { get; set; }
 
 The source of the events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#source AppintegrationsEventIntegration#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#source | AppintegrationsEventIntegration#source}
 
 ---
 
@@ -1139,7 +1141,7 @@ public string Key { get; set; }
 
 A key to identify the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#key AppintegrationsEventIntegration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#key | AppintegrationsEventIntegration#key}
 
 ---
 
@@ -1153,13 +1155,15 @@ public string Value { get; set; }
 
 Corresponding tag value for the key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#value AppintegrationsEventIntegration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_event_integration#value | AppintegrationsEventIntegration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppintegrationsEventIntegrationEventFilterOutputReference <a name="AppintegrationsEventIntegrationEventFilterOutputReference" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegrationEventFilterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegrationEventFilterOutputReference.Initializer"></a>
 
@@ -1432,6 +1436,8 @@ public IResolvable|AppintegrationsEventIntegrationEventFilter InternalValue { ge
 
 ### AppintegrationsEventIntegrationTagsList <a name="AppintegrationsEventIntegrationTagsList" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegrationTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegrationTagsList.Initializer"></a>
 
 ```csharp
@@ -1591,6 +1597,8 @@ public IResolvable|AppintegrationsEventIntegrationTags[] InternalValue { get; }
 
 
 ### AppintegrationsEventIntegrationTagsOutputReference <a name="AppintegrationsEventIntegrationTagsOutputReference" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegrationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsEventIntegration.AppintegrationsEventIntegrationTagsOutputReference.Initializer"></a>
 

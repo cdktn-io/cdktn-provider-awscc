@@ -4,7 +4,9 @@
 
 ### EmrStep <a name="EmrStep" id="@cdktn/provider-awscc.emrStep.EmrStep"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step awscc_emr_step}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step | awscc_emr_step}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStep.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 This specifies what action to take when the cluster step fails. Possible values are CANCEL_AND_WAIT and CONTINUE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#action_on_failure EmrStep#action_on_failure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#action_on_failure | EmrStep#action_on_failure}
 
 ---
 
@@ -126,7 +128,7 @@ The HadoopJarStepConfig property type specifies a job flow step consisting of a 
 
 The main function submits a job for the cluster to execute as a step on the master node, and then waits for the job to finish or fail before executing subsequent steps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#hadoop_jar_step EmrStep#hadoop_jar_step}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#hadoop_jar_step | EmrStep#hadoop_jar_step}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A string that uniquely identifies the cluster (job flow).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#job_flow_id EmrStep#job_flow_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#job_flow_id | EmrStep#job_flow_id}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the cluster step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#name EmrStep#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#name | EmrStep#name}
 
 ---
 
@@ -158,7 +160,7 @@ The KMS key ARN to encrypt the logs published to the given Amazon S3 destination
 
 When omitted, EMR falls back to cluster-level logging behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#encryption_key_arn EmrStep#encryption_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#encryption_key_arn | EmrStep#encryption_key_arn}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon S3 destination URI for log publishing. When omitted, EMR falls back to cluster-level logging behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#log_uri EmrStep#log_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#log_uri | EmrStep#log_uri}
 
 ---
 
@@ -679,7 +681,7 @@ The construct id used in the generated config for the EmrStep to import.
 
 The id of the existing EmrStep that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1152,7 +1154,7 @@ public java.lang.String getActionOnFailure();
 
 This specifies what action to take when the cluster step fails. Possible values are CANCEL_AND_WAIT and CONTINUE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#action_on_failure EmrStep#action_on_failure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#action_on_failure | EmrStep#action_on_failure}
 
 ---
 
@@ -1168,7 +1170,7 @@ The HadoopJarStepConfig property type specifies a job flow step consisting of a 
 
 The main function submits a job for the cluster to execute as a step on the master node, and then waits for the job to finish or fail before executing subsequent steps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#hadoop_jar_step EmrStep#hadoop_jar_step}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#hadoop_jar_step | EmrStep#hadoop_jar_step}
 
 ---
 
@@ -1182,7 +1184,7 @@ public java.lang.String getJobFlowId();
 
 A string that uniquely identifies the cluster (job flow).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#job_flow_id EmrStep#job_flow_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#job_flow_id | EmrStep#job_flow_id}
 
 ---
 
@@ -1196,7 +1198,7 @@ public java.lang.String getName();
 
 The name of the cluster step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#name EmrStep#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#name | EmrStep#name}
 
 ---
 
@@ -1212,7 +1214,7 @@ The KMS key ARN to encrypt the logs published to the given Amazon S3 destination
 
 When omitted, EMR falls back to cluster-level logging behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#encryption_key_arn EmrStep#encryption_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#encryption_key_arn | EmrStep#encryption_key_arn}
 
 ---
 
@@ -1226,7 +1228,7 @@ public java.lang.String getLogUri();
 
 The Amazon S3 destination URI for log publishing. When omitted, EMR falls back to cluster-level logging behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#log_uri EmrStep#log_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#log_uri | EmrStep#log_uri}
 
 ---
 
@@ -1249,10 +1251,10 @@ EmrStepHadoopJarStep.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.jar">jar</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#jar EmrStep#jar}. |
-| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.args">args</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#args EmrStep#args}. |
-| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.mainClass">mainClass</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#main_class EmrStep#main_class}. |
-| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.stepProperties">stepProperties</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties">EmrStepHadoopJarStepStepProperties</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#step_properties EmrStep#step_properties}. |
+| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.jar">jar</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#jar \| EmrStep#jar}. |
+| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.args">args</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#args \| EmrStep#args}. |
+| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.mainClass">mainClass</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#main_class \| EmrStep#main_class}. |
+| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStep.property.stepProperties">stepProperties</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties">EmrStepHadoopJarStepStepProperties</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#step_properties \| EmrStep#step_properties}. |
 
 ---
 
@@ -1264,7 +1266,7 @@ public java.lang.String getJar();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#jar EmrStep#jar}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#jar | EmrStep#jar}.
 
 ---
 
@@ -1276,7 +1278,7 @@ public java.util.List<java.lang.String> getArgs();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#args EmrStep#args}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#args | EmrStep#args}.
 
 ---
 
@@ -1288,7 +1290,7 @@ public java.lang.String getMainClass();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#main_class EmrStep#main_class}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#main_class | EmrStep#main_class}.
 
 ---
 
@@ -1300,7 +1302,7 @@ public IResolvable|java.util.List<EmrStepHadoopJarStepStepProperties> getStepPro
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties">EmrStepHadoopJarStepStepProperties</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#step_properties EmrStep#step_properties}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#step_properties | EmrStep#step_properties}.
 
 ---
 
@@ -1321,8 +1323,8 @@ EmrStepHadoopJarStepStepProperties.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#key EmrStep#key}. |
-| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#value EmrStep#value}. |
+| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#key \| EmrStep#key}. |
+| <code><a href="#@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepProperties.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#value \| EmrStep#value}. |
 
 ---
 
@@ -1334,7 +1336,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#key EmrStep#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#key | EmrStep#key}.
 
 ---
 
@@ -1346,13 +1348,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#value EmrStep#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_step#value | EmrStep#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EmrStepHadoopJarStepOutputReference <a name="EmrStepHadoopJarStepOutputReference" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepOutputReference.Initializer"></a>
 
@@ -1725,6 +1729,8 @@ public IResolvable|EmrStepHadoopJarStep getInternalValue();
 
 ### EmrStepHadoopJarStepStepPropertiesList <a name="EmrStepHadoopJarStepStepPropertiesList" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepPropertiesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepPropertiesList.Initializer"></a>
 
 ```java
@@ -1884,6 +1890,8 @@ public IResolvable|java.util.List<EmrStepHadoopJarStepStepProperties> getInterna
 
 
 ### EmrStepHadoopJarStepStepPropertiesOutputReference <a name="EmrStepHadoopJarStepStepPropertiesOutputReference" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStep.EmrStepHadoopJarStepStepPropertiesOutputReference.Initializer"></a>
 

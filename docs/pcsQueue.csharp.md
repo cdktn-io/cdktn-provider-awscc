@@ -4,7 +4,9 @@
 
 ### PcsQueue <a name="PcsQueue" id="@cdktn/provider-awscc.pcsQueue.PcsQueue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue awscc_pcs_queue}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue | awscc_pcs_queue}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueue.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the PcsQueue to import.
 
 The id of the existing PcsQueue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -968,7 +970,7 @@ public string ComputeNodeGroupId { get; set; }
 
 The compute node group ID for the compute node group configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#compute_node_group_id PcsQueue#compute_node_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#compute_node_group_id | PcsQueue#compute_node_group_id}
 
 ---
 
@@ -1094,7 +1096,7 @@ public string ClusterId { get; set; }
 
 The ID of the cluster of the queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#cluster_id PcsQueue#cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#cluster_id | PcsQueue#cluster_id}
 
 ---
 
@@ -1108,7 +1110,7 @@ public IResolvable|PcsQueueComputeNodeGroupConfigurations[] ComputeNodeGroupConf
 
 The list of compute node group configurations associated with the queue. Queues assign jobs to associated compute node groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#compute_node_group_configurations PcsQueue#compute_node_group_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#compute_node_group_configurations | PcsQueue#compute_node_group_configurations}
 
 ---
 
@@ -1122,7 +1124,7 @@ public string Name { get; set; }
 
 The name that identifies the queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#name PcsQueue#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#name | PcsQueue#name}
 
 ---
 
@@ -1136,7 +1138,7 @@ public PcsQueueSlurmConfiguration SlurmConfiguration { get; set; }
 
 The Slurm configuration for the queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#slurm_configuration PcsQueue#slurm_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#slurm_configuration | PcsQueue#slurm_configuration}
 
 ---
 
@@ -1152,7 +1154,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 Each tag consists of a tag key and tag value. The tag value is optional and can be an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#tags PcsQueue#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#tags | PcsQueue#tags}
 
 ---
 
@@ -1199,7 +1201,7 @@ public IResolvable|PcsQueueSlurmConfigurationSlurmCustomSettings[] SlurmCustomSe
 
 Custom Slurm parameters that directly map to Slurm configuration settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#slurm_custom_settings PcsQueue#slurm_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#slurm_custom_settings | PcsQueue#slurm_custom_settings}
 
 ---
 
@@ -1235,7 +1237,7 @@ public string ParameterName { get; set; }
 
 AWS PCS supports configuration of the Slurm parameters for queues:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#parameter_name PcsQueue#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#parameter_name | PcsQueue#parameter_name}
 
 ---
 
@@ -1249,13 +1251,15 @@ public string ParameterValue { get; set; }
 
 The value for the configured Slurm setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#parameter_value PcsQueue#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_queue#parameter_value | PcsQueue#parameter_value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PcsQueueComputeNodeGroupConfigurationsList <a name="PcsQueueComputeNodeGroupConfigurationsList" id="@cdktn/provider-awscc.pcsQueue.PcsQueueComputeNodeGroupConfigurationsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueComputeNodeGroupConfigurationsList.Initializer"></a>
 
@@ -1416,6 +1420,8 @@ public IResolvable|PcsQueueComputeNodeGroupConfigurations[] InternalValue { get;
 
 
 ### PcsQueueComputeNodeGroupConfigurationsOutputReference <a name="PcsQueueComputeNodeGroupConfigurationsOutputReference" id="@cdktn/provider-awscc.pcsQueue.PcsQueueComputeNodeGroupConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueComputeNodeGroupConfigurationsOutputReference.Initializer"></a>
 
@@ -1713,6 +1719,8 @@ public IResolvable|PcsQueueComputeNodeGroupConfigurations InternalValue { get; }
 
 ### PcsQueueErrorInfoList <a name="PcsQueueErrorInfoList" id="@cdktn/provider-awscc.pcsQueue.PcsQueueErrorInfoList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueErrorInfoList.Initializer"></a>
 
 ```csharp
@@ -1861,6 +1869,8 @@ public string Fqn { get; }
 
 
 ### PcsQueueErrorInfoOutputReference <a name="PcsQueueErrorInfoOutputReference" id="@cdktn/provider-awscc.pcsQueue.PcsQueueErrorInfoOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueErrorInfoOutputReference.Initializer"></a>
 
@@ -2150,6 +2160,8 @@ public PcsQueueErrorInfo InternalValue { get; }
 
 
 ### PcsQueueSlurmConfigurationOutputReference <a name="PcsQueueSlurmConfigurationOutputReference" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationOutputReference.Initializer"></a>
 
@@ -2442,6 +2454,8 @@ public IResolvable|PcsQueueSlurmConfiguration InternalValue { get; }
 
 ### PcsQueueSlurmConfigurationSlurmCustomSettingsList <a name="PcsQueueSlurmConfigurationSlurmCustomSettingsList" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationSlurmCustomSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationSlurmCustomSettingsList.Initializer"></a>
 
 ```csharp
@@ -2601,6 +2615,8 @@ public IResolvable|PcsQueueSlurmConfigurationSlurmCustomSettings[] InternalValue
 
 
 ### PcsQueueSlurmConfigurationSlurmCustomSettingsOutputReference <a name="PcsQueueSlurmConfigurationSlurmCustomSettingsOutputReference" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationSlurmCustomSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsQueue.PcsQueueSlurmConfigurationSlurmCustomSettingsOutputReference.Initializer"></a>
 

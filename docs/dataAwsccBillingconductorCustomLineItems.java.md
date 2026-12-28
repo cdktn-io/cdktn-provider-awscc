@@ -4,7 +4,9 @@
 
 ### DataAwsccBillingconductorCustomLineItems <a name="DataAwsccBillingconductorCustomLineItems" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItems.DataAwsccBillingconductorCustomLineItems"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_custom_line_items awscc_billingconductor_custom_line_items}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_custom_line_items | awscc_billingconductor_custom_line_items}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingconductorCustomLineItems.DataAwsccBillingconductorCustomLineItems.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccBillingconductorC
 
 The id of the existing DataAwsccBillingconductorCustomLineItems that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_custom_line_items#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billingconductor_custom_line_items#import | import section} in the documentation of this resource for the id to use
 
 ---
 

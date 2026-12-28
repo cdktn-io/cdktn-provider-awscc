@@ -4,7 +4,9 @@
 
 ### Ec2TransitGatewayRouteTable <a name="Ec2TransitGatewayRouteTable" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table awscc_ec2_transit_gateway_route_table}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table | awscc_ec2_transit_gateway_route_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTable.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the Ec2TransitGatewayRouteTabl
 
 The id of the existing Ec2TransitGatewayRouteTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -921,7 +923,7 @@ public string TransitGatewayId { get; set; }
 
 The ID of the transit gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#transit_gateway_id Ec2TransitGatewayRouteTable#transit_gateway_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#transit_gateway_id | Ec2TransitGatewayRouteTable#transit_gateway_id}
 
 ---
 
@@ -937,7 +939,7 @@ Tags are composed of a Key/Value pair.
 
 You can use tags to categorize and track each parameter group. The tag value null is permitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#tags Ec2TransitGatewayRouteTable#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#tags | Ec2TransitGatewayRouteTable#tags}
 
 ---
 
@@ -973,7 +975,7 @@ public string Key { get; set; }
 
 The key of the associated tag key-value pair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#key Ec2TransitGatewayRouteTable#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#key | Ec2TransitGatewayRouteTable#key}
 
 ---
 
@@ -987,13 +989,15 @@ public string Value { get; set; }
 
 The value of the associated tag key-value pair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#value Ec2TransitGatewayRouteTable#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_transit_gateway_route_table#value | Ec2TransitGatewayRouteTable#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2TransitGatewayRouteTableTagsList <a name="Ec2TransitGatewayRouteTableTagsList" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableTagsList.Initializer"></a>
 
@@ -1154,6 +1158,8 @@ public IResolvable|Ec2TransitGatewayRouteTableTags[] InternalValue { get; }
 
 
 ### Ec2TransitGatewayRouteTableTagsOutputReference <a name="Ec2TransitGatewayRouteTableTagsOutputReference" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2TransitGatewayRouteTable.Ec2TransitGatewayRouteTableTagsOutputReference.Initializer"></a>
 

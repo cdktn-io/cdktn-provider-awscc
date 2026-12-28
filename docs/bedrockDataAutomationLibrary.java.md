@@ -4,7 +4,9 @@
 
 ### BedrockDataAutomationLibrary <a name="BedrockDataAutomationLibrary" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibrary"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library awscc_bedrock_data_automation_library}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library | awscc_bedrock_data_automation_library}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibrary.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Name of the DataAutomationLibrary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_name BedrockDataAutomationLibrary#library_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_name | BedrockDataAutomationLibrary#library_name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 KMS Encryption Configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#encryption_configuration BedrockDataAutomationLibrary#encryption_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#encryption_configuration | BedrockDataAutomationLibrary#encryption_configuration}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Description of the DataAutomationLibrary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_description BedrockDataAutomationLibrary#library_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_description | BedrockDataAutomationLibrary#library_description}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 List of tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#tags BedrockDataAutomationLibrary#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#tags | BedrockDataAutomationLibrary#tags}
 
 ---
 
@@ -671,7 +673,7 @@ The construct id used in the generated config for the BedrockDataAutomationLibra
 
 The id of the existing BedrockDataAutomationLibrary that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1129,7 +1131,7 @@ public java.lang.String getLibraryName();
 
 Name of the DataAutomationLibrary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_name BedrockDataAutomationLibrary#library_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_name | BedrockDataAutomationLibrary#library_name}
 
 ---
 
@@ -1143,7 +1145,7 @@ public BedrockDataAutomationLibraryEncryptionConfiguration getEncryptionConfigur
 
 KMS Encryption Configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#encryption_configuration BedrockDataAutomationLibrary#encryption_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#encryption_configuration | BedrockDataAutomationLibrary#encryption_configuration}
 
 ---
 
@@ -1157,7 +1159,7 @@ public java.lang.String getLibraryDescription();
 
 Description of the DataAutomationLibrary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_description BedrockDataAutomationLibrary#library_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#library_description | BedrockDataAutomationLibrary#library_description}
 
 ---
 
@@ -1171,7 +1173,7 @@ public IResolvable|java.util.List<BedrockDataAutomationLibraryTags> getTags();
 
 List of tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#tags BedrockDataAutomationLibrary#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#tags | BedrockDataAutomationLibrary#tags}
 
 ---
 
@@ -1207,7 +1209,7 @@ public java.util.Map<java.lang.String, java.lang.String> getKmsEncryptionContext
 
 KMS Encryption Context.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#kms_encryption_context BedrockDataAutomationLibrary#kms_encryption_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#kms_encryption_context | BedrockDataAutomationLibrary#kms_encryption_context}
 
 ---
 
@@ -1221,7 +1223,7 @@ public java.lang.String getKmsKeyId();
 
 KMS Key Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#kms_key_id BedrockDataAutomationLibrary#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#kms_key_id | BedrockDataAutomationLibrary#kms_key_id}
 
 ---
 
@@ -1269,7 +1271,7 @@ public java.lang.String getKey();
 
 Tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#key BedrockDataAutomationLibrary#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#key | BedrockDataAutomationLibrary#key}
 
 ---
 
@@ -1283,13 +1285,15 @@ public java.lang.String getValue();
 
 Tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#value BedrockDataAutomationLibrary#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_data_automation_library#value | BedrockDataAutomationLibrary#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BedrockDataAutomationLibraryEncryptionConfigurationOutputReference <a name="BedrockDataAutomationLibraryEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -1598,6 +1602,8 @@ public IResolvable|BedrockDataAutomationLibraryEncryptionConfiguration getIntern
 
 ### BedrockDataAutomationLibraryEntityTypesList <a name="BedrockDataAutomationLibraryEntityTypesList" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEntityTypesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEntityTypesList.Initializer"></a>
 
 ```java
@@ -1746,6 +1752,8 @@ public java.lang.String getFqn();
 
 
 ### BedrockDataAutomationLibraryEntityTypesOutputReference <a name="BedrockDataAutomationLibraryEntityTypesOutputReference" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEntityTypesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryEntityTypesOutputReference.Initializer"></a>
 
@@ -2036,6 +2044,8 @@ public BedrockDataAutomationLibraryEntityTypes getInternalValue();
 
 ### BedrockDataAutomationLibraryTagsList <a name="BedrockDataAutomationLibraryTagsList" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryTagsList.Initializer"></a>
 
 ```java
@@ -2195,6 +2205,8 @@ public IResolvable|java.util.List<BedrockDataAutomationLibraryTags> getInternalV
 
 
 ### BedrockDataAutomationLibraryTagsOutputReference <a name="BedrockDataAutomationLibraryTagsOutputReference" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockDataAutomationLibrary.BedrockDataAutomationLibraryTagsOutputReference.Initializer"></a>
 

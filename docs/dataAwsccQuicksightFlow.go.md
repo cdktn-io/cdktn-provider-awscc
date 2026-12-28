@@ -4,7 +4,9 @@
 
 ### DataAwsccQuicksightFlow <a name="DataAwsccQuicksightFlow" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlow"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_flow awscc_quicksight_flow}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_flow | awscc_quicksight_flow}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlow.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccQuicksightFlow to
 
 The id of the existing DataAwsccQuicksightFlow that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_flow#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_flow#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,7 +854,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_flow#id DataAwsccQuicksightFlow#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_flow#id | DataAwsccQuicksightFlow#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -888,6 +890,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/quicksight/v3/dataawsccquick
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccQuicksightFlowPermissionsList <a name="DataAwsccQuicksightFlowPermissionsList" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowPermissionsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowPermissionsList.Initializer"></a>
 
@@ -1037,6 +1041,8 @@ func Fqn() *string
 
 
 ### DataAwsccQuicksightFlowPermissionsOutputReference <a name="DataAwsccQuicksightFlowPermissionsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowPermissionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowPermissionsOutputReference.Initializer"></a>
 
@@ -1327,6 +1333,8 @@ func InternalValue() DataAwsccQuicksightFlowPermissions
 
 ### DataAwsccQuicksightFlowStepAliasesList <a name="DataAwsccQuicksightFlowStepAliasesList" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowStepAliasesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowStepAliasesList.Initializer"></a>
 
 ```go
@@ -1475,6 +1483,8 @@ func Fqn() *string
 
 
 ### DataAwsccQuicksightFlowStepAliasesOutputReference <a name="DataAwsccQuicksightFlowStepAliasesOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowStepAliasesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightFlow.DataAwsccQuicksightFlowStepAliasesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### WellarchitectedWorkload <a name="WellarchitectedWorkload" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload awscc_wellarchitected_workload}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload | awscc_wellarchitected_workload}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.Initializer"></a>
 
@@ -634,7 +636,7 @@ The construct id used in the generated config for the WellarchitectedWorkload to
 
 The id of the existing WellarchitectedWorkload that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1369,7 +1371,7 @@ Description *string
 
 The description for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#description WellarchitectedWorkload#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#description | WellarchitectedWorkload#description}
 
 ---
 
@@ -1383,7 +1385,7 @@ Environment *string
 
 The environment for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#environment WellarchitectedWorkload#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#environment | WellarchitectedWorkload#environment}
 
 ---
 
@@ -1397,7 +1399,7 @@ Lenses *[]*string
 
 The list of lenses associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#lenses WellarchitectedWorkload#lenses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#lenses | WellarchitectedWorkload#lenses}
 
 ---
 
@@ -1411,7 +1413,7 @@ WorkloadName *string
 
 The name of the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_name WellarchitectedWorkload#workload_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_name | WellarchitectedWorkload#workload_name}
 
 ---
 
@@ -1425,7 +1427,7 @@ AccountIds *[]*string
 
 The list of Amazon Web Services account IDs associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#account_ids WellarchitectedWorkload#account_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#account_ids | WellarchitectedWorkload#account_ids}
 
 ---
 
@@ -1439,7 +1441,7 @@ ArchitecturalDesign *string
 
 The URL of the architectural design for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#architectural_design WellarchitectedWorkload#architectural_design}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#architectural_design | WellarchitectedWorkload#architectural_design}
 
 ---
 
@@ -1453,7 +1455,7 @@ AwsRegions *[]*string
 
 The list of Amazon Web Services Regions associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#aws_regions WellarchitectedWorkload#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#aws_regions | WellarchitectedWorkload#aws_regions}
 
 ---
 
@@ -1467,7 +1469,7 @@ DiscoveryConfig WellarchitectedWorkloadDiscoveryConfig
 
 Discovery configuration associated to the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#discovery_config WellarchitectedWorkload#discovery_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#discovery_config | WellarchitectedWorkload#discovery_config}
 
 ---
 
@@ -1481,7 +1483,7 @@ Industry *string
 
 The industry for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry WellarchitectedWorkload#industry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry | WellarchitectedWorkload#industry}
 
 ---
 
@@ -1495,7 +1497,7 @@ IndustryType *string
 
 The industry type for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry_type WellarchitectedWorkload#industry_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry_type | WellarchitectedWorkload#industry_type}
 
 ---
 
@@ -1509,7 +1511,7 @@ NonAwsRegions *[]*string
 
 The list of non-Amazon Web Services Regions associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#non_aws_regions WellarchitectedWorkload#non_aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#non_aws_regions | WellarchitectedWorkload#non_aws_regions}
 
 ---
 
@@ -1523,7 +1525,7 @@ Notes *string
 
 The notes associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#notes WellarchitectedWorkload#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#notes | WellarchitectedWorkload#notes}
 
 ---
 
@@ -1539,7 +1541,7 @@ The priorities of the pillars, which are used to order items in the improvement 
 
 Each pillar is represented by its pillar ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#pillar_priorities WellarchitectedWorkload#pillar_priorities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#pillar_priorities | WellarchitectedWorkload#pillar_priorities}
 
 ---
 
@@ -1553,7 +1555,7 @@ ProfileArns *[]*string
 
 The list of profile ARNs associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#profile_arns WellarchitectedWorkload#profile_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#profile_arns | WellarchitectedWorkload#profile_arns}
 
 ---
 
@@ -1567,7 +1569,7 @@ ReviewOwner *string
 
 The review owner of the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#review_owner WellarchitectedWorkload#review_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#review_owner | WellarchitectedWorkload#review_owner}
 
 ---
 
@@ -1581,7 +1583,7 @@ Tags interface{}
 
 The tags associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#tags WellarchitectedWorkload#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#tags | WellarchitectedWorkload#tags}
 
 ---
 
@@ -1617,7 +1619,7 @@ TrustedAdvisorIntegrationStatus *string
 
 Discovery integration status in respect to Trusted Advisor for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#trusted_advisor_integration_status WellarchitectedWorkload#trusted_advisor_integration_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#trusted_advisor_integration_status | WellarchitectedWorkload#trusted_advisor_integration_status}
 
 ---
 
@@ -1631,7 +1633,7 @@ WorkloadResourceDefinition *[]*string
 
 The mode to use for identifying resources associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_resource_definition WellarchitectedWorkload#workload_resource_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_resource_definition | WellarchitectedWorkload#workload_resource_definition}
 
 ---
 
@@ -1652,8 +1654,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/wellarchitected/v3/wellarchi
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}. |
-| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#key \| WellarchitectedWorkload#key}. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#value \| WellarchitectedWorkload#value}. |
 
 ---
 
@@ -1665,7 +1667,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#key | WellarchitectedWorkload#key}.
 
 ---
 
@@ -1677,13 +1679,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#value | WellarchitectedWorkload#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WellarchitectedWorkloadDiscoveryConfigOutputReference <a name="WellarchitectedWorkloadDiscoveryConfigOutputReference" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadDiscoveryConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadDiscoveryConfigOutputReference.Initializer"></a>
 
@@ -1992,6 +1996,8 @@ func InternalValue() interface{}
 
 ### WellarchitectedWorkloadTagsList <a name="WellarchitectedWorkloadTagsList" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTagsList.Initializer"></a>
 
 ```go
@@ -2151,6 +2157,8 @@ func InternalValue() interface{}
 
 
 ### WellarchitectedWorkloadTagsOutputReference <a name="WellarchitectedWorkloadTagsOutputReference" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTagsOutputReference.Initializer"></a>
 

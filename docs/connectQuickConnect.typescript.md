@@ -4,7 +4,9 @@
 
 ### ConnectQuickConnect <a name="ConnectQuickConnect" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnect"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect awscc_connect_quick_connect}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect | awscc_connect_quick_connect}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnect.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the ConnectQuickConnect to imp
 
 The id of the existing ConnectQuickConnect that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1011,7 +1013,7 @@ public readonly instanceArn: string;
 
 The identifier of the Amazon Connect instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#instance_arn ConnectQuickConnect#instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#instance_arn | ConnectQuickConnect#instance_arn}
 
 ---
 
@@ -1025,7 +1027,7 @@ public readonly name: string;
 
 The name of the quick connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#name ConnectQuickConnect#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#name | ConnectQuickConnect#name}
 
 ---
 
@@ -1039,7 +1041,7 @@ public readonly quickConnectConfig: ConnectQuickConnectQuickConnectConfig;
 
 Configuration settings for the quick connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#quick_connect_config ConnectQuickConnect#quick_connect_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#quick_connect_config | ConnectQuickConnect#quick_connect_config}
 
 ---
 
@@ -1053,7 +1055,7 @@ public readonly description: string;
 
 The description of the quick connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#description ConnectQuickConnect#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#description | ConnectQuickConnect#description}
 
 ---
 
@@ -1067,7 +1069,7 @@ public readonly tags: IResolvable | ConnectQuickConnectTags[];
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#tags ConnectQuickConnect#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#tags | ConnectQuickConnect#tags}
 
 ---
 
@@ -1105,7 +1107,7 @@ The type of quick connect.
 
 In the Amazon Connect console, when you create a quick connect, you are prompted to assign one of the following types: Agent (USER), External (PHONE_NUMBER), or Queue (QUEUE).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#quick_connect_type ConnectQuickConnect#quick_connect_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#quick_connect_type | ConnectQuickConnect#quick_connect_type}
 
 ---
 
@@ -1119,7 +1121,7 @@ public readonly flowConfig: ConnectQuickConnectQuickConnectConfigFlowConfig;
 
 The flow configuration. This is required only if QuickConnectType is FLOW.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#flow_config ConnectQuickConnect#flow_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#flow_config | ConnectQuickConnect#flow_config}
 
 ---
 
@@ -1133,7 +1135,7 @@ public readonly phoneConfig: ConnectQuickConnectQuickConnectConfigPhoneConfig;
 
 The phone configuration. This is required only if QuickConnectType is PHONE_NUMBER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#phone_config ConnectQuickConnect#phone_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#phone_config | ConnectQuickConnect#phone_config}
 
 ---
 
@@ -1147,7 +1149,7 @@ public readonly queueConfig: ConnectQuickConnectQuickConnectConfigQueueConfig;
 
 The queue configuration. This is required only if QuickConnectType is QUEUE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#queue_config ConnectQuickConnect#queue_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#queue_config | ConnectQuickConnect#queue_config}
 
 ---
 
@@ -1161,7 +1163,7 @@ public readonly userConfig: ConnectQuickConnectQuickConnectConfigUserConfig;
 
 The user configuration. This is required only if QuickConnectType is USER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#user_config ConnectQuickConnect#user_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#user_config | ConnectQuickConnect#user_config}
 
 ---
 
@@ -1193,7 +1195,7 @@ public readonly contactFlowArn: string;
 
 The identifier of the contact flow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#contact_flow_arn ConnectQuickConnect#contact_flow_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#contact_flow_arn | ConnectQuickConnect#contact_flow_arn}
 
 ---
 
@@ -1225,7 +1227,7 @@ public readonly phoneNumber: string;
 
 The phone number in E.164 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#phone_number ConnectQuickConnect#phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#phone_number | ConnectQuickConnect#phone_number}
 
 ---
 
@@ -1258,7 +1260,7 @@ public readonly contactFlowArn: string;
 
 The identifier of the contact flow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#contact_flow_arn ConnectQuickConnect#contact_flow_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#contact_flow_arn | ConnectQuickConnect#contact_flow_arn}
 
 ---
 
@@ -1272,7 +1274,7 @@ public readonly queueArn: string;
 
 The identifier for the queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#queue_arn ConnectQuickConnect#queue_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#queue_arn | ConnectQuickConnect#queue_arn}
 
 ---
 
@@ -1305,7 +1307,7 @@ public readonly contactFlowArn: string;
 
 The identifier of the contact flow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#contact_flow_arn ConnectQuickConnect#contact_flow_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#contact_flow_arn | ConnectQuickConnect#contact_flow_arn}
 
 ---
 
@@ -1319,7 +1321,7 @@ public readonly userArn: string;
 
 The identifier of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#user_arn ConnectQuickConnect#user_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#user_arn | ConnectQuickConnect#user_arn}
 
 ---
 
@@ -1354,7 +1356,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#key ConnectQuickConnect#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#key | ConnectQuickConnect#key}
 
 ---
 
@@ -1370,13 +1372,15 @@ The value for the tag.
 
 You can specify a value that is maximum of 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#value ConnectQuickConnect#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_quick_connect#value | ConnectQuickConnect#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConnectQuickConnectQuickConnectConfigFlowConfigOutputReference <a name="ConnectQuickConnectQuickConnectConfigFlowConfigOutputReference" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigFlowConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigFlowConfigOutputReference.Initializer"></a>
 
@@ -1655,6 +1659,8 @@ public readonly internalValue: IResolvable | ConnectQuickConnectQuickConnectConf
 
 
 ### ConnectQuickConnectQuickConnectConfigOutputReference <a name="ConnectQuickConnectQuickConnectConfigOutputReference" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigOutputReference.Initializer"></a>
 
@@ -2095,6 +2101,8 @@ public readonly internalValue: IResolvable | ConnectQuickConnectQuickConnectConf
 
 ### ConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference <a name="ConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigPhoneConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -2372,6 +2380,8 @@ public readonly internalValue: IResolvable | ConnectQuickConnectQuickConnectConf
 
 
 ### ConnectQuickConnectQuickConnectConfigQueueConfigOutputReference <a name="ConnectQuickConnectQuickConnectConfigQueueConfigOutputReference" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigQueueConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigQueueConfigOutputReference.Initializer"></a>
 
@@ -2680,6 +2690,8 @@ public readonly internalValue: IResolvable | ConnectQuickConnectQuickConnectConf
 
 ### ConnectQuickConnectQuickConnectConfigUserConfigOutputReference <a name="ConnectQuickConnectQuickConnectConfigUserConfigOutputReference" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigUserConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectQuickConnectConfigUserConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -2987,6 +2999,8 @@ public readonly internalValue: IResolvable | ConnectQuickConnectQuickConnectConf
 
 ### ConnectQuickConnectTagsList <a name="ConnectQuickConnectTagsList" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectTagsList.Initializer"></a>
 
 ```typescript
@@ -3146,6 +3160,8 @@ public readonly internalValue: IResolvable | ConnectQuickConnectTags[];
 
 
 ### ConnectQuickConnectTagsOutputReference <a name="ConnectQuickConnectTagsOutputReference" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectQuickConnect.ConnectQuickConnectTagsOutputReference.Initializer"></a>
 

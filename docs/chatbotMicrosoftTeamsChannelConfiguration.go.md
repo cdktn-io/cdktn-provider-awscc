@@ -4,7 +4,9 @@
 
 ### ChatbotMicrosoftTeamsChannelConfiguration <a name="ChatbotMicrosoftTeamsChannelConfiguration" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration awscc_chatbot_microsoft_teams_channel_configuration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration | awscc_chatbot_microsoft_teams_channel_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfiguration.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the ChatbotMicrosoftTeamsChann
 
 The id of the existing ChatbotMicrosoftTeamsChannelConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1203,7 +1205,7 @@ ConfigurationName *string
 
 The name of the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#configuration_name ChatbotMicrosoftTeamsChannelConfiguration#configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#configuration_name | ChatbotMicrosoftTeamsChannelConfiguration#configuration_name}
 
 ---
 
@@ -1217,7 +1219,7 @@ IamRoleArn *string
 
 The ARN of the IAM role that defines the permissions for AWS Chatbot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#iam_role_arn ChatbotMicrosoftTeamsChannelConfiguration#iam_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#iam_role_arn | ChatbotMicrosoftTeamsChannelConfiguration#iam_role_arn}
 
 ---
 
@@ -1231,7 +1233,7 @@ TeamId *string
 
 The id of the Microsoft Teams team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#team_id ChatbotMicrosoftTeamsChannelConfiguration#team_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#team_id | ChatbotMicrosoftTeamsChannelConfiguration#team_id}
 
 ---
 
@@ -1245,7 +1247,7 @@ TeamsChannelId *string
 
 The id of the Microsoft Teams channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#teams_channel_id ChatbotMicrosoftTeamsChannelConfiguration#teams_channel_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#teams_channel_id | ChatbotMicrosoftTeamsChannelConfiguration#teams_channel_id}
 
 ---
 
@@ -1259,7 +1261,7 @@ TeamsTenantId *string
 
 The id of the Microsoft Teams tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#teams_tenant_id ChatbotMicrosoftTeamsChannelConfiguration#teams_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#teams_tenant_id | ChatbotMicrosoftTeamsChannelConfiguration#teams_tenant_id}
 
 ---
 
@@ -1273,7 +1275,7 @@ CustomizationResourceArns *[]*string
 
 ARNs of Custom Actions to associate with notifications in the provided chat channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#customization_resource_arns ChatbotMicrosoftTeamsChannelConfiguration#customization_resource_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#customization_resource_arns | ChatbotMicrosoftTeamsChannelConfiguration#customization_resource_arns}
 
 ---
 
@@ -1289,7 +1291,7 @@ The list of IAM policy ARNs that are applied as channel guardrails.
 
 The AWS managed 'AdministratorAccess' policy is applied as a default if this is not set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#guardrail_policies ChatbotMicrosoftTeamsChannelConfiguration#guardrail_policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#guardrail_policies | ChatbotMicrosoftTeamsChannelConfiguration#guardrail_policies}
 
 ---
 
@@ -1305,7 +1307,7 @@ Specifies the logging level for this configuration:ERROR,INFO or NONE.
 
 This property affects the log entries pushed to Amazon CloudWatch logs
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#logging_level ChatbotMicrosoftTeamsChannelConfiguration#logging_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#logging_level | ChatbotMicrosoftTeamsChannelConfiguration#logging_level}
 
 ---
 
@@ -1319,7 +1321,7 @@ SnsTopicArns *[]*string
 
 ARNs of SNS topics which delivers notifications to AWS Chatbot, for example CloudWatch alarm notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#sns_topic_arns ChatbotMicrosoftTeamsChannelConfiguration#sns_topic_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#sns_topic_arns | ChatbotMicrosoftTeamsChannelConfiguration#sns_topic_arns}
 
 ---
 
@@ -1333,7 +1335,7 @@ Tags interface{}
 
 The tags to add to the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#tags ChatbotMicrosoftTeamsChannelConfiguration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#tags | ChatbotMicrosoftTeamsChannelConfiguration#tags}
 
 ---
 
@@ -1347,7 +1349,7 @@ TeamsChannelName *string
 
 The name of the Microsoft Teams channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#teams_channel_name ChatbotMicrosoftTeamsChannelConfiguration#teams_channel_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#teams_channel_name | ChatbotMicrosoftTeamsChannelConfiguration#teams_channel_name}
 
 ---
 
@@ -1361,7 +1363,7 @@ UserRoleRequired interface{}
 
 Enables use of a user role requirement in your chat configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#user_role_required ChatbotMicrosoftTeamsChannelConfiguration#user_role_required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#user_role_required | ChatbotMicrosoftTeamsChannelConfiguration#user_role_required}
 
 ---
 
@@ -1382,8 +1384,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/chatbot/v3/chatbotmicrosoftt
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#key ChatbotMicrosoftTeamsChannelConfiguration#key}. |
-| <code><a href="#@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#value ChatbotMicrosoftTeamsChannelConfiguration#value}. |
+| <code><a href="#@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#key \| ChatbotMicrosoftTeamsChannelConfiguration#key}. |
+| <code><a href="#@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#value \| ChatbotMicrosoftTeamsChannelConfiguration#value}. |
 
 ---
 
@@ -1395,7 +1397,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#key ChatbotMicrosoftTeamsChannelConfiguration#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#key | ChatbotMicrosoftTeamsChannelConfiguration#key}.
 
 ---
 
@@ -1407,13 +1409,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#value ChatbotMicrosoftTeamsChannelConfiguration#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chatbot_microsoft_teams_channel_configuration#value | ChatbotMicrosoftTeamsChannelConfiguration#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChatbotMicrosoftTeamsChannelConfigurationTagsList <a name="ChatbotMicrosoftTeamsChannelConfigurationTagsList" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTagsList.Initializer"></a>
 
@@ -1574,6 +1578,8 @@ func InternalValue() interface{}
 
 
 ### ChatbotMicrosoftTeamsChannelConfigurationTagsOutputReference <a name="ChatbotMicrosoftTeamsChannelConfigurationTagsOutputReference" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chatbotMicrosoftTeamsChannelConfiguration.ChatbotMicrosoftTeamsChannelConfigurationTagsOutputReference.Initializer"></a>
 

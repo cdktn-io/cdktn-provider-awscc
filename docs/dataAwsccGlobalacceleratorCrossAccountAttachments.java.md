@@ -4,7 +4,9 @@
 
 ### DataAwsccGlobalacceleratorCrossAccountAttachments <a name="DataAwsccGlobalacceleratorCrossAccountAttachments" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorCrossAccountAttachments.DataAwsccGlobalacceleratorCrossAccountAttachments"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/globalaccelerator_cross_account_attachments awscc_globalaccelerator_cross_account_attachments}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/globalaccelerator_cross_account_attachments | awscc_globalaccelerator_cross_account_attachments}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGlobalacceleratorCrossAccountAttachments.DataAwsccGlobalacceleratorCrossAccountAttachments.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccGlobalaccelerator
 
 The id of the existing DataAwsccGlobalacceleratorCrossAccountAttachments that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/globalaccelerator_cross_account_attachments#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/globalaccelerator_cross_account_attachments#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### Ec2InternetGateway <a name="Ec2InternetGateway" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway awscc_ec2_internet_gateway}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway | awscc_ec2_internet_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGateway.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Any tags to assign to the internet gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#tags Ec2InternetGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#tags | Ec2InternetGateway#tags}
 
 ---
 
@@ -608,7 +610,7 @@ The construct id used in the generated config for the Ec2InternetGateway to impo
 
 The id of the existing Ec2InternetGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +963,7 @@ public IResolvable|java.util.List<Ec2InternetGatewayTags> getTags();
 
 Any tags to assign to the internet gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#tags Ec2InternetGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#tags | Ec2InternetGateway#tags}
 
 ---
 
@@ -997,7 +999,7 @@ public java.lang.String getKey();
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#key Ec2InternetGateway#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#key | Ec2InternetGateway#key}
 
 ---
 
@@ -1011,13 +1013,15 @@ public java.lang.String getValue();
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#value Ec2InternetGateway#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_internet_gateway#value | Ec2InternetGateway#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2InternetGatewayTagsList <a name="Ec2InternetGatewayTagsList" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsList.Initializer"></a>
 
@@ -1178,6 +1182,8 @@ public IResolvable|java.util.List<Ec2InternetGatewayTags> getInternalValue();
 
 
 ### Ec2InternetGatewayTagsOutputReference <a name="Ec2InternetGatewayTagsOutputReference" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InternetGateway.Ec2InternetGatewayTagsOutputReference.Initializer"></a>
 

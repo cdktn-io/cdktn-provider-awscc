@@ -4,7 +4,9 @@
 
 ### DataAwsccSchedulerSchedule <a name="DataAwsccSchedulerSchedule" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerSchedule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/scheduler_schedule awscc_scheduler_schedule}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/scheduler_schedule | awscc_scheduler_schedule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerSchedule.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSchedulerSchedule
 
 The id of the existing DataAwsccSchedulerSchedule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/scheduler_schedule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/scheduler_schedule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -854,7 +856,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/scheduler_schedule#id DataAwsccSchedulerSchedule#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/scheduler_schedule#id | DataAwsccSchedulerSchedule#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1051,6 +1053,8 @@ const dataAwsccSchedulerScheduleTargetSqsParameters: dataAwsccSchedulerSchedule.
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSchedulerScheduleFlexibleTimeWindowOutputReference <a name="DataAwsccSchedulerScheduleFlexibleTimeWindowOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleFlexibleTimeWindowOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleFlexibleTimeWindowOutputReference.Initializer"></a>
 
@@ -1323,6 +1327,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleFlexibleTimeWindow;
 
 ### DataAwsccSchedulerScheduleTargetDeadLetterConfigOutputReference <a name="DataAwsccSchedulerScheduleTargetDeadLetterConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetDeadLetterConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetDeadLetterConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -1583,6 +1589,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetDeadLetterConfig;
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyList <a name="DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyList" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyList.Initializer"></a>
 
 ```typescript
@@ -1731,6 +1739,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyOutputReference <a name="DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersCapacityProviderStrategyOutputReference.Initializer"></a>
 
@@ -2032,6 +2042,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEcsParametersCapa
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationAwsvpcConfigurationOutputReference <a name="DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationAwsvpcConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationAwsvpcConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationAwsvpcConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -2314,6 +2326,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEcsParametersNetw
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationOutputReference <a name="DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersNetworkConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -2573,6 +2587,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEcsParametersNetw
 
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersOutputReference <a name="DataAwsccSchedulerScheduleTargetEcsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersOutputReference.Initializer"></a>
 
@@ -2977,6 +2993,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEcsParameters;
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsList <a name="DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsList" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsList.Initializer"></a>
 
 ```typescript
@@ -3125,6 +3143,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsOutputReference <a name="DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementConstraintsOutputReference.Initializer"></a>
 
@@ -3415,6 +3435,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEcsParametersPlac
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyList <a name="DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyList" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyList.Initializer"></a>
 
 ```typescript
@@ -3563,6 +3585,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyOutputReference <a name="DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEcsParametersPlacementStrategyOutputReference.Initializer"></a>
 
@@ -3853,6 +3877,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEcsParametersPlac
 
 ### DataAwsccSchedulerScheduleTargetEventBridgeParametersOutputReference <a name="DataAwsccSchedulerScheduleTargetEventBridgeParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEventBridgeParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEventBridgeParametersOutputReference.Initializer"></a>
 
 ```typescript
@@ -4124,6 +4150,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEventBridgeParame
 
 ### DataAwsccSchedulerScheduleTargetEventBridgePutRawEventsParametersOutputReference <a name="DataAwsccSchedulerScheduleTargetEventBridgePutRawEventsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEventBridgePutRawEventsParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetEventBridgePutRawEventsParametersOutputReference.Initializer"></a>
 
 ```typescript
@@ -4384,6 +4412,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetEventBridgePutRaw
 
 ### DataAwsccSchedulerScheduleTargetKinesisParametersOutputReference <a name="DataAwsccSchedulerScheduleTargetKinesisParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetKinesisParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetKinesisParametersOutputReference.Initializer"></a>
 
 ```typescript
@@ -4643,6 +4673,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetKinesisParameters
 
 
 ### DataAwsccSchedulerScheduleTargetOutputReference <a name="DataAwsccSchedulerScheduleTargetOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetOutputReference.Initializer"></a>
 
@@ -5025,6 +5057,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTarget;
 
 ### DataAwsccSchedulerScheduleTargetRetryPolicyOutputReference <a name="DataAwsccSchedulerScheduleTargetRetryPolicyOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetRetryPolicyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetRetryPolicyOutputReference.Initializer"></a>
 
 ```typescript
@@ -5296,6 +5330,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetRetryPolicy;
 
 ### DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersOutputReference <a name="DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersOutputReference.Initializer"></a>
 
 ```typescript
@@ -5556,6 +5592,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetSageMakerPipeline
 
 ### DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructList <a name="DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructList" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructList.Initializer"></a>
 
 ```typescript
@@ -5704,6 +5742,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructOutputReference <a name="DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSageMakerPipelineParametersPipelineParameterListStructOutputReference.Initializer"></a>
 
@@ -5993,6 +6033,8 @@ public readonly internalValue: DataAwsccSchedulerScheduleTargetSageMakerPipeline
 
 
 ### DataAwsccSchedulerScheduleTargetSqsParametersOutputReference <a name="DataAwsccSchedulerScheduleTargetSqsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSqsParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSchedulerSchedule.DataAwsccSchedulerScheduleTargetSqsParametersOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### MskChannel <a name="MskChannel" id="@cdktn/provider-awscc.mskChannel.MskChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel awscc_msk_channel}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel | awscc_msk_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannel.Initializer"></a>
 
@@ -631,7 +633,7 @@ The construct id used in the generated config for the MskChannel to import.
 
 The id of the existing MskChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1174,7 +1176,7 @@ public string ChannelName { get; set; }
 
 Name of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#channel_name MskChannel#channel_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#channel_name | MskChannel#channel_name}
 
 ---
 
@@ -1188,7 +1190,7 @@ public IResolvable|MskChannelTopicConfigurationListStruct[] TopicConfigurationLi
 
 Topic configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#topic_configuration_list MskChannel#topic_configuration_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#topic_configuration_list | MskChannel#topic_configuration_list}
 
 ---
 
@@ -1202,7 +1204,7 @@ public string ClusterArn { get; set; }
 
 The Amazon Resource Name (ARN) of the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#cluster_arn MskChannel#cluster_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#cluster_arn | MskChannel#cluster_arn}
 
 ---
 
@@ -1216,7 +1218,7 @@ public MskChannelEncryptionConfiguration EncryptionConfiguration { get; set; }
 
 Encryption configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#encryption_configuration MskChannel#encryption_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#encryption_configuration | MskChannel#encryption_configuration}
 
 ---
 
@@ -1230,7 +1232,7 @@ public MskChannelIcebergDestinationConfiguration IcebergDestinationConfiguration
 
 Iceberg destination configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#iceberg_destination_configuration MskChannel#iceberg_destination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#iceberg_destination_configuration | MskChannel#iceberg_destination_configuration}
 
 ---
 
@@ -1244,7 +1246,7 @@ public MskChannelLoggingInfo LoggingInfo { get; set; }
 
 Log configuration details for Channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#logging_info MskChannel#logging_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#logging_info | MskChannel#logging_info}
 
 ---
 
@@ -1258,7 +1260,7 @@ public MskChannelS3DestinationConfiguration S3DestinationConfiguration { get; se
 
 S3 destination configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#s3_destination_configuration MskChannel#s3_destination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#s3_destination_configuration | MskChannel#s3_destination_configuration}
 
 ---
 
@@ -1272,7 +1274,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 Tags attached to the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#tags MskChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#tags | MskChannel#tags}
 
 ---
 
@@ -1306,7 +1308,7 @@ public string KmsKeyArn { get; set; }
 
 The ARN of the KMS key for encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#kms_key_arn MskChannel#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#kms_key_arn | MskChannel#kms_key_arn}
 
 ---
 
@@ -1356,7 +1358,7 @@ public bool|IResolvable AppendOnly { get; set; }
 
 Append only mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#append_only MskChannel#append_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#append_only | MskChannel#append_only}
 
 ---
 
@@ -1370,7 +1372,7 @@ public MskChannelIcebergDestinationConfigurationCatalog Catalog { get; set; }
 
 Catalog configuration of the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#catalog MskChannel#catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#catalog | MskChannel#catalog}
 
 ---
 
@@ -1384,7 +1386,7 @@ public string CompressionType { get; set; }
 
 Compression codec for Iceberg table data files. Defaults to ZSTD.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#compression_type MskChannel#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#compression_type | MskChannel#compression_type}
 
 ---
 
@@ -1398,7 +1400,7 @@ public double DataFreshnessInSeconds { get; set; }
 
 Data freshness in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#data_freshness_in_seconds MskChannel#data_freshness_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#data_freshness_in_seconds | MskChannel#data_freshness_in_seconds}
 
 ---
 
@@ -1412,7 +1414,7 @@ public MskChannelIcebergDestinationConfigurationDeadLetterQueueS3 DeadLetterQueu
 
 Dead letter queue S3 configuration of the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#dead_letter_queue_s3 MskChannel#dead_letter_queue_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#dead_letter_queue_s3 | MskChannel#dead_letter_queue_s3}
 
 ---
 
@@ -1426,7 +1428,7 @@ public IResolvable|MskChannelIcebergDestinationConfigurationDestinationTableList
 
 List of destination tables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#destination_table_list MskChannel#destination_table_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#destination_table_list | MskChannel#destination_table_list}
 
 ---
 
@@ -1440,7 +1442,7 @@ public MskChannelIcebergDestinationConfigurationSchemaEvolution SchemaEvolution 
 
 Schema evolution configuration of the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#schema_evolution MskChannel#schema_evolution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#schema_evolution | MskChannel#schema_evolution}
 
 ---
 
@@ -1454,7 +1456,7 @@ public string ServiceExecutionRoleArn { get; set; }
 
 The Amazon Resource Name (ARN) of an IAM role used by MSK to access the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#service_execution_role_arn MskChannel#service_execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#service_execution_role_arn | MskChannel#service_execution_role_arn}
 
 ---
 
@@ -1468,7 +1470,7 @@ public MskChannelIcebergDestinationConfigurationTableCreation TableCreation { ge
 
 Table creation configuration of the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#table_creation MskChannel#table_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#table_creation | MskChannel#table_creation}
 
 ---
 
@@ -1504,7 +1506,7 @@ public string CatalogArn { get; set; }
 
 The ARN of the catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#catalog_arn MskChannel#catalog_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#catalog_arn | MskChannel#catalog_arn}
 
 ---
 
@@ -1518,7 +1520,7 @@ public string WarehouseLocation { get; set; }
 
 The warehouse location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#warehouse_location MskChannel#warehouse_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#warehouse_location | MskChannel#warehouse_location}
 
 ---
 
@@ -1556,7 +1558,7 @@ public string BucketArn { get; set; }
 
 The ARN of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket_arn | MskChannel#bucket_arn}
 
 ---
 
@@ -1570,7 +1572,7 @@ public string ErrorOutputPrefix { get; set; }
 
 The error output prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#error_output_prefix MskChannel#error_output_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#error_output_prefix | MskChannel#error_output_prefix}
 
 ---
 
@@ -1584,7 +1586,7 @@ public string ExpectedBucketOwner { get; set; }
 
 Optional 12-digit AWS account ID expected to own the dead-letter S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#expected_bucket_owner | MskChannel#expected_bucket_owner}
 
 ---
 
@@ -1620,7 +1622,7 @@ public string PartitionStrategy { get; set; }
 
 Partition strategy for MSK channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#partition_strategy MskChannel#partition_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#partition_strategy | MskChannel#partition_strategy}
 
 ---
 
@@ -1634,7 +1636,7 @@ public IResolvable|MskChannelIcebergDestinationConfigurationDestinationTableList
 
 Source list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#source_list MskChannel#source_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#source_list | MskChannel#source_list}
 
 ---
 
@@ -1668,7 +1670,7 @@ public string SourceName { get; set; }
 
 Source name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#source_name MskChannel#source_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#source_name | MskChannel#source_name}
 
 ---
 
@@ -1706,7 +1708,7 @@ public string DestinationDatabaseName { get; set; }
 
 The destination database name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#destination_database_name MskChannel#destination_database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#destination_database_name | MskChannel#destination_database_name}
 
 ---
 
@@ -1720,7 +1722,7 @@ public string DestinationTableName { get; set; }
 
 The destination table name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#destination_table_name MskChannel#destination_table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#destination_table_name | MskChannel#destination_table_name}
 
 ---
 
@@ -1734,7 +1736,7 @@ public MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpe
 
 Partition specification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#partition_spec MskChannel#partition_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#partition_spec | MskChannel#partition_spec}
 
 ---
 
@@ -1768,7 +1770,7 @@ public bool|IResolvable EnableSchemaEvolution { get; set; }
 
 Whether schema evolution is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enable_schema_evolution MskChannel#enable_schema_evolution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enable_schema_evolution | MskChannel#enable_schema_evolution}
 
 ---
 
@@ -1802,7 +1804,7 @@ public bool|IResolvable EnableTableCreation { get; set; }
 
 Whether table creation is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enable_table_creation MskChannel#enable_table_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enable_table_creation | MskChannel#enable_table_creation}
 
 ---
 
@@ -1840,7 +1842,7 @@ public MskChannelLoggingInfoCloudwatchLogs CloudwatchLogs { get; set; }
 
 CloudWatch Logs log destination details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#cloudwatch_logs MskChannel#cloudwatch_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#cloudwatch_logs | MskChannel#cloudwatch_logs}
 
 ---
 
@@ -1854,7 +1856,7 @@ public MskChannelLoggingInfoFirehose Firehose { get; set; }
 
 Firehose log destination details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#firehose MskChannel#firehose}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#firehose | MskChannel#firehose}
 
 ---
 
@@ -1868,7 +1870,7 @@ public MskChannelLoggingInfoS3 S3 { get; set; }
 
 S3 log destination details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#s3 MskChannel#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#s3 | MskChannel#s3}
 
 ---
 
@@ -1904,7 +1906,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether CloudWatch Logs logging is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enabled MskChannel#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enabled | MskChannel#enabled}
 
 ---
 
@@ -1918,7 +1920,7 @@ public string LogGroup { get; set; }
 
 The CloudWatch log group for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#log_group MskChannel#log_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#log_group | MskChannel#log_group}
 
 ---
 
@@ -1954,7 +1956,7 @@ public string DeliveryStream { get; set; }
 
 The Firehose delivery stream for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#delivery_stream MskChannel#delivery_stream}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#delivery_stream | MskChannel#delivery_stream}
 
 ---
 
@@ -1968,7 +1970,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether Firehose logging is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enabled MskChannel#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enabled | MskChannel#enabled}
 
 ---
 
@@ -2006,7 +2008,7 @@ public string Bucket { get; set; }
 
 The name of the S3 bucket for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket MskChannel#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket | MskChannel#bucket}
 
 ---
 
@@ -2020,7 +2022,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether S3 logging is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enabled MskChannel#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#enabled | MskChannel#enabled}
 
 ---
 
@@ -2034,7 +2036,7 @@ public string Prefix { get; set; }
 
 The S3 prefix for log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#prefix MskChannel#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#prefix | MskChannel#prefix}
 
 ---
 
@@ -2074,7 +2076,7 @@ public double DataFreshnessInSeconds { get; set; }
 
 Data freshness in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#data_freshness_in_seconds MskChannel#data_freshness_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#data_freshness_in_seconds | MskChannel#data_freshness_in_seconds}
 
 ---
 
@@ -2088,7 +2090,7 @@ public MskChannelS3DestinationConfigurationDeadLetterQueueS3 DeadLetterQueueS3 {
 
 Dead letter queue S3 configuration of the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#dead_letter_queue_s3 MskChannel#dead_letter_queue_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#dead_letter_queue_s3 | MskChannel#dead_letter_queue_s3}
 
 ---
 
@@ -2102,7 +2104,7 @@ public string ServiceExecutionRoleArn { get; set; }
 
 The Amazon Resource Name (ARN) of an IAM role used by MSK to access S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#service_execution_role_arn MskChannel#service_execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#service_execution_role_arn | MskChannel#service_execution_role_arn}
 
 ---
 
@@ -2116,7 +2118,7 @@ public MskChannelS3DestinationConfigurationStorage Storage { get; set; }
 
 S3 storage configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#storage MskChannel#storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#storage | MskChannel#storage}
 
 ---
 
@@ -2154,7 +2156,7 @@ public string BucketArn { get; set; }
 
 The ARN of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket_arn | MskChannel#bucket_arn}
 
 ---
 
@@ -2168,7 +2170,7 @@ public string ErrorOutputPrefix { get; set; }
 
 The error output prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#error_output_prefix MskChannel#error_output_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#error_output_prefix | MskChannel#error_output_prefix}
 
 ---
 
@@ -2182,7 +2184,7 @@ public string ExpectedBucketOwner { get; set; }
 
 Optional 12-digit AWS account ID expected to own the dead-letter S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#expected_bucket_owner | MskChannel#expected_bucket_owner}
 
 ---
 
@@ -2226,7 +2228,7 @@ public string BucketArn { get; set; }
 
 ARN of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#bucket_arn | MskChannel#bucket_arn}
 
 ---
 
@@ -2240,7 +2242,7 @@ public string CompressionType { get; set; }
 
 S3 compression type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#compression_type MskChannel#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#compression_type | MskChannel#compression_type}
 
 ---
 
@@ -2254,7 +2256,7 @@ public string ExpectedBucketOwner { get; set; }
 
 Optional 12-digit AWS account ID expected to own the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#expected_bucket_owner | MskChannel#expected_bucket_owner}
 
 ---
 
@@ -2268,7 +2270,7 @@ public string OutputKeyTemplate { get; set; }
 
 Template for S3 key for output objects, used for partitioning.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#output_key_template MskChannel#output_key_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#output_key_template | MskChannel#output_key_template}
 
 ---
 
@@ -2282,7 +2284,7 @@ public string OutputPrefix { get; set; }
 
 Optional prefix for output objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#output_prefix MskChannel#output_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#output_prefix | MskChannel#output_prefix}
 
 ---
 
@@ -2296,7 +2298,7 @@ public string StorageClass { get; set; }
 
 S3 storage class.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#storage_class MskChannel#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#storage_class | MskChannel#storage_class}
 
 ---
 
@@ -2343,7 +2345,7 @@ public string ValueConverter { get; set; }
 
 Value converter for topic data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#value_converter MskChannel#value_converter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#value_converter | MskChannel#value_converter}
 
 ---
 
@@ -2377,7 +2379,7 @@ public string GsrArn { get; set; }
 
 ARN of Glue Schema Registry resource used for table schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#gsr_arn MskChannel#gsr_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#gsr_arn | MskChannel#gsr_arn}
 
 ---
 
@@ -2415,7 +2417,7 @@ public MskChannelTopicConfigurationListRecordConverter RecordConverter { get; se
 
 Record converter configuration for a topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#record_converter MskChannel#record_converter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#record_converter | MskChannel#record_converter}
 
 ---
 
@@ -2429,7 +2431,7 @@ public string TopicArn { get; set; }
 
 The Amazon Resource Name (ARN) that uniquely identifies the topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#topic_arn MskChannel#topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#topic_arn | MskChannel#topic_arn}
 
 ---
 
@@ -2443,13 +2445,15 @@ public MskChannelTopicConfigurationListRecordSchema RecordSchema { get; set; }
 
 Record schema configuration for a topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#record_schema MskChannel#record_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/msk_channel#record_schema | MskChannel#record_schema}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MskChannelEncryptionConfigurationOutputReference <a name="MskChannelEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -2728,6 +2732,8 @@ public IResolvable|MskChannelEncryptionConfiguration InternalValue { get; }
 
 
 ### MskChannelIcebergDestinationConfigurationCatalogOutputReference <a name="MskChannelIcebergDestinationConfigurationCatalogOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationCatalogOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationCatalogOutputReference.Initializer"></a>
 
@@ -3035,6 +3041,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationCatalog InternalValu
 
 
 ### MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference <a name="MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecOutputReference.Initializer"></a>
 
@@ -3356,6 +3364,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationDestinationTableList
 
 ### MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructList <a name="MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructList" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructList.Initializer"></a>
 
 ```csharp
@@ -3515,6 +3525,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationDestinationTableList
 
 
 ### MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructOutputReference <a name="MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStructOutputReference.Initializer"></a>
 
@@ -3812,6 +3824,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationDestinationTableList
 
 ### MskChannelIcebergDestinationConfigurationDestinationTableListStructList <a name="MskChannelIcebergDestinationConfigurationDestinationTableListStructList" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStructList.Initializer"></a>
 
 ```csharp
@@ -3971,6 +3985,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationDestinationTableList
 
 
 ### MskChannelIcebergDestinationConfigurationDestinationTableListStructOutputReference <a name="MskChannelIcebergDestinationConfigurationDestinationTableListStructOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationDestinationTableListStructOutputReference.Initializer"></a>
 
@@ -4338,6 +4354,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationDestinationTableList
 
 
 ### MskChannelIcebergDestinationConfigurationOutputReference <a name="MskChannelIcebergDestinationConfigurationOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationOutputReference.Initializer"></a>
 
@@ -4914,6 +4932,8 @@ public IResolvable|MskChannelIcebergDestinationConfiguration InternalValue { get
 
 ### MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference <a name="MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationSchemaEvolutionOutputReference.Initializer"></a>
 
 ```csharp
@@ -5192,6 +5212,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationSchemaEvolution Inte
 
 ### MskChannelIcebergDestinationConfigurationTableCreationOutputReference <a name="MskChannelIcebergDestinationConfigurationTableCreationOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationTableCreationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelIcebergDestinationConfigurationTableCreationOutputReference.Initializer"></a>
 
 ```csharp
@@ -5469,6 +5491,8 @@ public IResolvable|MskChannelIcebergDestinationConfigurationTableCreation Intern
 
 
 ### MskChannelLoggingInfoCloudwatchLogsOutputReference <a name="MskChannelLoggingInfoCloudwatchLogsOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoCloudwatchLogsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoCloudwatchLogsOutputReference.Initializer"></a>
 
@@ -5777,6 +5801,8 @@ public IResolvable|MskChannelLoggingInfoCloudwatchLogs InternalValue { get; }
 
 ### MskChannelLoggingInfoFirehoseOutputReference <a name="MskChannelLoggingInfoFirehoseOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoFirehoseOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoFirehoseOutputReference.Initializer"></a>
 
 ```csharp
@@ -6083,6 +6109,8 @@ public IResolvable|MskChannelLoggingInfoFirehose InternalValue { get; }
 
 
 ### MskChannelLoggingInfoOutputReference <a name="MskChannelLoggingInfoOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoOutputReference.Initializer"></a>
 
@@ -6459,6 +6487,8 @@ public IResolvable|MskChannelLoggingInfo InternalValue { get; }
 
 ### MskChannelLoggingInfoS3OutputReference <a name="MskChannelLoggingInfoS3OutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoS3OutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelLoggingInfoS3OutputReference.Initializer"></a>
 
 ```csharp
@@ -6795,6 +6825,8 @@ public IResolvable|MskChannelLoggingInfoS3 InternalValue { get; }
 
 ### MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference <a name="MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference.Initializer"></a>
 
 ```csharp
@@ -7130,6 +7162,8 @@ public IResolvable|MskChannelS3DestinationConfigurationDeadLetterQueueS3 Interna
 
 
 ### MskChannelS3DestinationConfigurationOutputReference <a name="MskChannelS3DestinationConfigurationOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationOutputReference.Initializer"></a>
 
@@ -7521,6 +7555,8 @@ public IResolvable|MskChannelS3DestinationConfiguration InternalValue { get; }
 
 
 ### MskChannelS3DestinationConfigurationStorageOutputReference <a name="MskChannelS3DestinationConfigurationStorageOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationStorageOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelS3DestinationConfigurationStorageOutputReference.Initializer"></a>
 
@@ -7945,6 +7981,8 @@ public IResolvable|MskChannelS3DestinationConfigurationStorage InternalValue { g
 
 ### MskChannelStateInfoOutputReference <a name="MskChannelStateInfoOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelStateInfoOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelStateInfoOutputReference.Initializer"></a>
 
 ```csharp
@@ -8216,6 +8254,8 @@ public MskChannelStateInfo InternalValue { get; }
 
 ### MskChannelTopicConfigurationListRecordConverterOutputReference <a name="MskChannelTopicConfigurationListRecordConverterOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordConverterOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordConverterOutputReference.Initializer"></a>
 
 ```csharp
@@ -8486,6 +8526,8 @@ public IResolvable|MskChannelTopicConfigurationListRecordConverter InternalValue
 
 
 ### MskChannelTopicConfigurationListRecordSchemaOutputReference <a name="MskChannelTopicConfigurationListRecordSchemaOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordSchemaOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListRecordSchemaOutputReference.Initializer"></a>
 
@@ -8765,6 +8807,8 @@ public IResolvable|MskChannelTopicConfigurationListRecordSchema InternalValue { 
 
 ### MskChannelTopicConfigurationListStructList <a name="MskChannelTopicConfigurationListStructList" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListStructList.Initializer"></a>
 
 ```csharp
@@ -8924,6 +8968,8 @@ public IResolvable|MskChannelTopicConfigurationListStruct[] InternalValue { get;
 
 
 ### MskChannelTopicConfigurationListStructOutputReference <a name="MskChannelTopicConfigurationListStructOutputReference" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mskChannel.MskChannelTopicConfigurationListStructOutputReference.Initializer"></a>
 

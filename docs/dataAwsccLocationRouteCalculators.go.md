@@ -4,7 +4,9 @@
 
 ### DataAwsccLocationRouteCalculators <a name="DataAwsccLocationRouteCalculators" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculators"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/location_route_calculators awscc_location_route_calculators}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/location_route_calculators | awscc_location_route_calculators}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLocationRouteCalculators.DataAwsccLocationRouteCalculators.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccLocationRouteCalc
 
 The id of the existing DataAwsccLocationRouteCalculators that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/location_route_calculators#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/location_route_calculators#import | import section} in the documentation of this resource for the id to use
 
 ---
 

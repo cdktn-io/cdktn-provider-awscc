@@ -4,7 +4,9 @@
 
 ### ApplicationsignalsInstrumentationConfig <a name="ApplicationsignalsInstrumentationConfig" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config awscc_applicationsignals_instrumentation_config}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config | awscc_applicationsignals_instrumentation_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfig.Initializer"></a>
 
@@ -591,7 +593,7 @@ The construct id used in the generated config for the ApplicationsignalsInstrume
 
 The id of the existing ApplicationsignalsInstrumentationConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1080,7 +1082,7 @@ public ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCapture Co
 
 Defines what data to capture for code-level instrumentation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#code_capture ApplicationsignalsInstrumentationConfig#code_capture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#code_capture | ApplicationsignalsInstrumentationConfig#code_capture}
 
 ---
 
@@ -1122,7 +1124,7 @@ public ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCap
 
 Safety limits that bound what is captured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_limits ApplicationsignalsInstrumentationConfig#capture_limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_limits | ApplicationsignalsInstrumentationConfig#capture_limits}
 
 ---
 
@@ -1136,7 +1138,7 @@ public string[] CaptureArguments { get; set; }
 
 The function arguments to capture.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_arguments ApplicationsignalsInstrumentationConfig#capture_arguments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_arguments | ApplicationsignalsInstrumentationConfig#capture_arguments}
 
 ---
 
@@ -1150,7 +1152,7 @@ public string[] CaptureLocals { get; set; }
 
 The local variables to capture by name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_locals ApplicationsignalsInstrumentationConfig#capture_locals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_locals | ApplicationsignalsInstrumentationConfig#capture_locals}
 
 ---
 
@@ -1164,7 +1166,7 @@ public bool|IResolvable CaptureReturn { get; set; }
 
 Whether to capture the return value. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_return ApplicationsignalsInstrumentationConfig#capture_return}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_return | ApplicationsignalsInstrumentationConfig#capture_return}
 
 ---
 
@@ -1178,7 +1180,7 @@ public bool|IResolvable CaptureStackTrace { get; set; }
 
 Whether to capture a stack trace. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_stack_trace ApplicationsignalsInstrumentationConfig#capture_stack_trace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_stack_trace | ApplicationsignalsInstrumentationConfig#capture_stack_trace}
 
 ---
 
@@ -1226,7 +1228,7 @@ public double MaxCollectionDepth { get; set; }
 
 Maximum nesting depth to traverse inside collections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_collection_depth ApplicationsignalsInstrumentationConfig#max_collection_depth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_collection_depth | ApplicationsignalsInstrumentationConfig#max_collection_depth}
 
 ---
 
@@ -1240,7 +1242,7 @@ public double MaxCollectionWidth { get; set; }
 
 Maximum number of items to capture from any collection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_collection_width ApplicationsignalsInstrumentationConfig#max_collection_width}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_collection_width | ApplicationsignalsInstrumentationConfig#max_collection_width}
 
 ---
 
@@ -1254,7 +1256,7 @@ public double MaxFieldsPerObject { get; set; }
 
 Maximum number of fields to capture for any object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_fields_per_object ApplicationsignalsInstrumentationConfig#max_fields_per_object}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_fields_per_object | ApplicationsignalsInstrumentationConfig#max_fields_per_object}
 
 ---
 
@@ -1268,7 +1270,7 @@ public double MaxHits { get; set; }
 
 Maximum number of times the instrumentation point can be hit before disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_hits ApplicationsignalsInstrumentationConfig#max_hits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_hits | ApplicationsignalsInstrumentationConfig#max_hits}
 
 ---
 
@@ -1282,7 +1284,7 @@ public double MaxObjectDepth { get; set; }
 
 Maximum depth for nested object traversal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_object_depth ApplicationsignalsInstrumentationConfig#max_object_depth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_object_depth | ApplicationsignalsInstrumentationConfig#max_object_depth}
 
 ---
 
@@ -1296,7 +1298,7 @@ public double MaxStackFrames { get; set; }
 
 Maximum number of stack frames to capture.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_stack_frames ApplicationsignalsInstrumentationConfig#max_stack_frames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_stack_frames | ApplicationsignalsInstrumentationConfig#max_stack_frames}
 
 ---
 
@@ -1310,7 +1312,7 @@ public double MaxStackTraceSize { get; set; }
 
 Maximum total size in bytes of a captured stack trace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_stack_trace_size ApplicationsignalsInstrumentationConfig#max_stack_trace_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_stack_trace_size | ApplicationsignalsInstrumentationConfig#max_stack_trace_size}
 
 ---
 
@@ -1324,7 +1326,7 @@ public double MaxStringLength { get; set; }
 
 Maximum length of captured string values in characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_string_length ApplicationsignalsInstrumentationConfig#max_string_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#max_string_length | ApplicationsignalsInstrumentationConfig#max_string_length}
 
 ---
 
@@ -1460,7 +1462,7 @@ public ApplicationsignalsInstrumentationConfigCaptureConfiguration CaptureConfig
 
 Specifies what to capture when the instrumentation point is hit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_configuration ApplicationsignalsInstrumentationConfig#capture_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#capture_configuration | ApplicationsignalsInstrumentationConfig#capture_configuration}
 
 ---
 
@@ -1474,7 +1476,7 @@ public string Environment { get; set; }
 
 The environment that the service is running in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#environment ApplicationsignalsInstrumentationConfig#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#environment | ApplicationsignalsInstrumentationConfig#environment}
 
 ---
 
@@ -1488,7 +1490,7 @@ public string InstrumentationType { get; set; }
 
 Type of instrumentation: BREAKPOINT (temporary, expires after 24 hours) or PROBE (permanent, persists until deleted).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#instrumentation_type ApplicationsignalsInstrumentationConfig#instrumentation_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#instrumentation_type | ApplicationsignalsInstrumentationConfig#instrumentation_type}
 
 ---
 
@@ -1502,7 +1504,7 @@ public ApplicationsignalsInstrumentationConfigLocation Location { get; set; }
 
 The location where instrumentation should be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#location ApplicationsignalsInstrumentationConfig#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#location | ApplicationsignalsInstrumentationConfig#location}
 
 ---
 
@@ -1516,7 +1518,7 @@ public string Service { get; set; }
 
 The name of the service to instrument. This should match the service.name resource attribute reported by the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#service ApplicationsignalsInstrumentationConfig#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#service | ApplicationsignalsInstrumentationConfig#service}
 
 ---
 
@@ -1530,7 +1532,7 @@ public string SignalType { get; set; }
 
 The telemetry signal type to emit for this instrumentation. The supported value is SNAPSHOT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#signal_type ApplicationsignalsInstrumentationConfig#signal_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#signal_type | ApplicationsignalsInstrumentationConfig#signal_type}
 
 ---
 
@@ -1544,7 +1546,7 @@ public IResolvable|System.Collections.Generic.IDictionary<string, string>[] Attr
 
 Client-side filters that target specific instances. Each object is AND-matched on keys, multiple objects are OR-matched.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#attribute_filters ApplicationsignalsInstrumentationConfig#attribute_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#attribute_filters | ApplicationsignalsInstrumentationConfig#attribute_filters}
 
 ---
 
@@ -1558,7 +1560,7 @@ public string Description { get; set; }
 
 An optional short description that explains the purpose of this instrumentation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#description ApplicationsignalsInstrumentationConfig#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#description | ApplicationsignalsInstrumentationConfig#description}
 
 ---
 
@@ -1572,7 +1574,7 @@ public string ExpiresAt { get; set; }
 
 The timestamp after which this configuration is no longer served. For BREAKPOINT only; defaults to 24 hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#expires_at ApplicationsignalsInstrumentationConfig#expires_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#expires_at | ApplicationsignalsInstrumentationConfig#expires_at}
 
 ---
 
@@ -1586,7 +1588,7 @@ public IResolvable|ApplicationsignalsInstrumentationConfigTags[] Tags { get; set
 
 An optional list of key-value pairs to associate with the instrumentation configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#tags ApplicationsignalsInstrumentationConfig#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#tags | ApplicationsignalsInstrumentationConfig#tags}
 
 ---
 
@@ -1620,7 +1622,7 @@ public ApplicationsignalsInstrumentationConfigLocationCodeLocation CodeLocation 
 
 Identifies a code location to instrument.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#code_location ApplicationsignalsInstrumentationConfig#code_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#code_location | ApplicationsignalsInstrumentationConfig#code_location}
 
 ---
 
@@ -1664,7 +1666,7 @@ public string FilePath { get; set; }
 
 The source file path relative to the project or source root.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#file_path ApplicationsignalsInstrumentationConfig#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#file_path | ApplicationsignalsInstrumentationConfig#file_path}
 
 ---
 
@@ -1678,7 +1680,7 @@ public string Language { get; set; }
 
 The programming language for this instrumentation point.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#language ApplicationsignalsInstrumentationConfig#language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#language | ApplicationsignalsInstrumentationConfig#language}
 
 ---
 
@@ -1692,7 +1694,7 @@ public string ClassName { get; set; }
 
 The class or type name that contains the method.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#class_name ApplicationsignalsInstrumentationConfig#class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#class_name | ApplicationsignalsInstrumentationConfig#class_name}
 
 ---
 
@@ -1706,7 +1708,7 @@ public string CodeUnit { get; set; }
 
 The package, module, or namespace that contains the target code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#code_unit ApplicationsignalsInstrumentationConfig#code_unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#code_unit | ApplicationsignalsInstrumentationConfig#code_unit}
 
 ---
 
@@ -1720,7 +1722,7 @@ public double LineNumber { get; set; }
 
 The line number to instrument.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#line_number ApplicationsignalsInstrumentationConfig#line_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#line_number | ApplicationsignalsInstrumentationConfig#line_number}
 
 ---
 
@@ -1734,7 +1736,7 @@ public string MethodName { get; set; }
 
 The method or function name to instrument.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#method_name ApplicationsignalsInstrumentationConfig#method_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#method_name | ApplicationsignalsInstrumentationConfig#method_name}
 
 ---
 
@@ -1770,7 +1772,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#key ApplicationsignalsInstrumentationConfig#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#key | ApplicationsignalsInstrumentationConfig#key}
 
 ---
 
@@ -1784,13 +1786,15 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#value ApplicationsignalsInstrumentationConfig#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/applicationsignals_instrumentation_config#value | ApplicationsignalsInstrumentationConfig#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimitsOutputReference <a name="ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimitsOutputReference" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimitsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureCaptureLimitsOutputReference.Initializer"></a>
 
@@ -2273,6 +2277,8 @@ public IResolvable|ApplicationsignalsInstrumentationConfigCaptureConfigurationCo
 
 ### ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureOutputReference <a name="ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureOutputReference" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigCaptureConfigurationCodeCaptureOutputReference.Initializer"></a>
 
 ```csharp
@@ -2673,6 +2679,8 @@ public IResolvable|ApplicationsignalsInstrumentationConfigCaptureConfigurationCo
 
 ### ApplicationsignalsInstrumentationConfigCaptureConfigurationOutputReference <a name="ApplicationsignalsInstrumentationConfigCaptureConfigurationOutputReference" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigCaptureConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigCaptureConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -2956,6 +2964,8 @@ public IResolvable|ApplicationsignalsInstrumentationConfigCaptureConfiguration I
 
 
 ### ApplicationsignalsInstrumentationConfigLocationCodeLocationOutputReference <a name="ApplicationsignalsInstrumentationConfigLocationCodeLocationOutputReference" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigLocationCodeLocationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigLocationCodeLocationOutputReference.Initializer"></a>
 
@@ -3366,6 +3376,8 @@ public IResolvable|ApplicationsignalsInstrumentationConfigLocationCodeLocation I
 
 ### ApplicationsignalsInstrumentationConfigLocationOutputReference <a name="ApplicationsignalsInstrumentationConfigLocationOutputReference" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigLocationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigLocationOutputReference.Initializer"></a>
 
 ```csharp
@@ -3650,6 +3662,8 @@ public IResolvable|ApplicationsignalsInstrumentationConfigLocation InternalValue
 
 ### ApplicationsignalsInstrumentationConfigTagsList <a name="ApplicationsignalsInstrumentationConfigTagsList" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigTagsList.Initializer"></a>
 
 ```csharp
@@ -3809,6 +3823,8 @@ public IResolvable|ApplicationsignalsInstrumentationConfigTags[] InternalValue {
 
 
 ### ApplicationsignalsInstrumentationConfigTagsOutputReference <a name="ApplicationsignalsInstrumentationConfigTagsOutputReference" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.applicationsignalsInstrumentationConfig.ApplicationsignalsInstrumentationConfigTagsOutputReference.Initializer"></a>
 

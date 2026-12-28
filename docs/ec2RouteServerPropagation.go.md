@@ -4,7 +4,9 @@
 
 ### Ec2RouteServerPropagation <a name="Ec2RouteServerPropagation" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation awscc_ec2_route_server_propagation}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation | awscc_ec2_route_server_propagation}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServerPropagation.Ec2RouteServerPropagation.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the Ec2RouteServerPropagation 
 
 The id of the existing Ec2RouteServerPropagation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ RouteServerId *string
 
 Route Server ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation#route_server_id Ec2RouteServerPropagation#route_server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation#route_server_id | Ec2RouteServerPropagation#route_server_id}
 
 ---
 
@@ -904,7 +906,7 @@ RouteTableId *string
 
 Route Table ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation#route_table_id Ec2RouteServerPropagation#route_table_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_propagation#route_table_id | Ec2RouteServerPropagation#route_table_id}
 
 ---
 

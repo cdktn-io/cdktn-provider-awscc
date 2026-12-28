@@ -4,7 +4,9 @@
 
 ### ApsWorkspace <a name="ApsWorkspace" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace awscc_aps_workspace}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace | awscc_aps_workspace}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspace.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The AMP Workspace alert manager definition data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition ApsWorkspace#alert_manager_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition | ApsWorkspace#alert_manager_definition}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 AMP Workspace alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias ApsWorkspace#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias | ApsWorkspace#alias}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 KMS Key ARN used to encrypt and decrypt AMP workspace data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn ApsWorkspace#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn | ApsWorkspace#kms_key_arn}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration ApsWorkspace#logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration | ApsWorkspace#logging_configuration}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Query logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration ApsWorkspace#query_logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration | ApsWorkspace#query_logging_configuration}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags ApsWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags | ApsWorkspace#tags}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Workspace configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration ApsWorkspace#workspace_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration | ApsWorkspace#workspace_configuration}
 
 ---
 
@@ -761,7 +763,7 @@ The construct id used in the generated config for the ApsWorkspace to import.
 
 The id of the existing ApsWorkspace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1280,7 +1282,7 @@ public java.lang.String getAlertManagerDefinition();
 
 The AMP Workspace alert manager definition data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition ApsWorkspace#alert_manager_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition | ApsWorkspace#alert_manager_definition}
 
 ---
 
@@ -1294,7 +1296,7 @@ public java.lang.String getAlias();
 
 AMP Workspace alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias ApsWorkspace#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias | ApsWorkspace#alias}
 
 ---
 
@@ -1308,7 +1310,7 @@ public java.lang.String getKmsKeyArn();
 
 KMS Key ARN used to encrypt and decrypt AMP workspace data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn ApsWorkspace#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn | ApsWorkspace#kms_key_arn}
 
 ---
 
@@ -1322,7 +1324,7 @@ public ApsWorkspaceLoggingConfiguration getLoggingConfiguration();
 
 Logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration ApsWorkspace#logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration | ApsWorkspace#logging_configuration}
 
 ---
 
@@ -1336,7 +1338,7 @@ public ApsWorkspaceQueryLoggingConfiguration getQueryLoggingConfiguration();
 
 Query logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration ApsWorkspace#query_logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration | ApsWorkspace#query_logging_configuration}
 
 ---
 
@@ -1350,7 +1352,7 @@ public IResolvable|java.util.List<ApsWorkspaceTags> getTags();
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags ApsWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags | ApsWorkspace#tags}
 
 ---
 
@@ -1364,7 +1366,7 @@ public ApsWorkspaceWorkspaceConfiguration getWorkspaceConfiguration();
 
 Workspace configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration ApsWorkspace#workspace_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration | ApsWorkspace#workspace_configuration}
 
 ---
 
@@ -1398,7 +1400,7 @@ public java.lang.String getLogGroupArn();
 
 CloudWatch log group ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn ApsWorkspace#log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn | ApsWorkspace#log_group_arn}
 
 ---
 
@@ -1432,7 +1434,7 @@ public IResolvable|java.util.List<ApsWorkspaceQueryLoggingConfigurationDestinati
 
 The destinations configuration for query logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#destinations ApsWorkspace#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#destinations | ApsWorkspace#destinations}
 
 ---
 
@@ -1468,7 +1470,7 @@ public ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs getCloudw
 
 Represents a cloudwatch logs destination for query logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#cloudwatch_logs ApsWorkspace#cloudwatch_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#cloudwatch_logs | ApsWorkspace#cloudwatch_logs}
 
 ---
 
@@ -1482,7 +1484,7 @@ public ApsWorkspaceQueryLoggingConfigurationDestinationsFilters getFilters();
 
 Filters for logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#filters ApsWorkspace#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#filters | ApsWorkspace#filters}
 
 ---
 
@@ -1516,7 +1518,7 @@ public java.lang.String getLogGroupArn();
 
 The ARN of the CloudWatch Logs log group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn ApsWorkspace#log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn | ApsWorkspace#log_group_arn}
 
 ---
 
@@ -1550,7 +1552,7 @@ public java.lang.Number getQspThreshold();
 
 Query logs with QSP above this limit are vended.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#qsp_threshold ApsWorkspace#qsp_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#qsp_threshold | ApsWorkspace#qsp_threshold}
 
 ---
 
@@ -1588,7 +1590,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#key ApsWorkspace#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#key | ApsWorkspace#key}
 
 ---
 
@@ -1604,7 +1606,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value ApsWorkspace#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value | ApsWorkspace#value}
 
 ---
 
@@ -1644,7 +1646,7 @@ public IResolvable|java.util.List<ApsWorkspaceWorkspaceConfigurationLimitsPerLab
 
 An array of label set and associated limits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits_per_label_sets ApsWorkspace#limits_per_label_sets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits_per_label_sets | ApsWorkspace#limits_per_label_sets}
 
 ---
 
@@ -1658,7 +1660,7 @@ public java.lang.Number getOutOfOrderTimeWindowInSeconds();
 
 The time window in seconds for accepting out-of-order samples.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#out_of_order_time_window_in_seconds ApsWorkspace#out_of_order_time_window_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#out_of_order_time_window_in_seconds | ApsWorkspace#out_of_order_time_window_in_seconds}
 
 ---
 
@@ -1672,7 +1674,7 @@ public java.lang.Number getRetentionPeriodInDays();
 
 How many days that metrics are retained in the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#retention_period_in_days ApsWorkspace#retention_period_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#retention_period_in_days | ApsWorkspace#retention_period_in_days}
 
 ---
 
@@ -1686,7 +1688,7 @@ public java.lang.Number getRuleQueryOffsetInSeconds();
 
 Duration in seconds to offset rule evaluation queries into the past.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#rule_query_offset_in_seconds ApsWorkspace#rule_query_offset_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#rule_query_offset_in_seconds | ApsWorkspace#rule_query_offset_in_seconds}
 
 ---
 
@@ -1722,7 +1724,7 @@ public IResolvable|java.util.List<ApsWorkspaceWorkspaceConfigurationLimitsPerLab
 
 An array of series labels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#label_set ApsWorkspace#label_set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#label_set | ApsWorkspace#label_set}
 
 ---
 
@@ -1736,7 +1738,7 @@ public ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimits getLimits();
 
 Limits that can be applied to a label set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits ApsWorkspace#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits | ApsWorkspace#limits}
 
 ---
 
@@ -1772,7 +1774,7 @@ public java.lang.String getName();
 
 Name of the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#name ApsWorkspace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#name | ApsWorkspace#name}
 
 ---
 
@@ -1786,7 +1788,7 @@ public java.lang.String getValue();
 
 Value of the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value ApsWorkspace#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value | ApsWorkspace#value}
 
 ---
 
@@ -1820,13 +1822,15 @@ public java.lang.Number getMaxSeries();
 
 The maximum number of active series that can be ingested for this label set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#max_series ApsWorkspace#max_series}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#max_series | ApsWorkspace#max_series}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApsWorkspaceLoggingConfigurationOutputReference <a name="ApsWorkspaceLoggingConfigurationOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceLoggingConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceLoggingConfigurationOutputReference.Initializer"></a>
 
@@ -2106,6 +2110,8 @@ public IResolvable|ApsWorkspaceLoggingConfiguration getInternalValue();
 
 ### ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference <a name="ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference.Initializer"></a>
 
 ```java
@@ -2384,6 +2390,8 @@ public IResolvable|ApsWorkspaceQueryLoggingConfigurationDestinationsFilters getI
 
 ### ApsWorkspaceQueryLoggingConfigurationDestinationsList <a name="ApsWorkspaceQueryLoggingConfigurationDestinationsList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsList.Initializer"></a>
 
 ```java
@@ -2543,6 +2551,8 @@ public IResolvable|java.util.List<ApsWorkspaceQueryLoggingConfigurationDestinati
 
 
 ### ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference <a name="ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference.Initializer"></a>
 
@@ -2895,6 +2905,8 @@ public IResolvable|ApsWorkspaceQueryLoggingConfigurationDestinations getInternal
 
 ### ApsWorkspaceQueryLoggingConfigurationOutputReference <a name="ApsWorkspaceQueryLoggingConfigurationOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -3186,6 +3198,8 @@ public IResolvable|ApsWorkspaceQueryLoggingConfiguration getInternalValue();
 
 ### ApsWorkspaceTagsList <a name="ApsWorkspaceTagsList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsList.Initializer"></a>
 
 ```java
@@ -3345,6 +3359,8 @@ public IResolvable|java.util.List<ApsWorkspaceTags> getInternalValue();
 
 
 ### ApsWorkspaceTagsOutputReference <a name="ApsWorkspaceTagsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsOutputReference.Initializer"></a>
 
@@ -3671,6 +3687,8 @@ public IResolvable|ApsWorkspaceTags getInternalValue();
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList.Initializer"></a>
 
 ```java
@@ -3830,6 +3848,8 @@ public IResolvable|java.util.List<ApsWorkspaceWorkspaceConfigurationLimitsPerLab
 
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference.Initializer"></a>
 
@@ -4156,6 +4176,8 @@ public IResolvable|ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSet 
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference.Initializer"></a>
 
 ```java
@@ -4434,6 +4456,8 @@ public IResolvable|ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimits ge
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList.Initializer"></a>
 
 ```java
@@ -4593,6 +4617,8 @@ public IResolvable|java.util.List<ApsWorkspaceWorkspaceConfigurationLimitsPerLab
 
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference.Initializer"></a>
 
@@ -4944,6 +4970,8 @@ public IResolvable|ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSets getInter
 
 
 ### ApsWorkspaceWorkspaceConfigurationOutputReference <a name="ApsWorkspaceWorkspaceConfigurationOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationOutputReference.Initializer"></a>
 

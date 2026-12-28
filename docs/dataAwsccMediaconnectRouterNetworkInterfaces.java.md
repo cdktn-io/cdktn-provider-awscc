@@ -4,7 +4,9 @@
 
 ### DataAwsccMediaconnectRouterNetworkInterfaces <a name="DataAwsccMediaconnectRouterNetworkInterfaces" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfaces"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_router_network_interfaces awscc_mediaconnect_router_network_interfaces}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_router_network_interfaces | awscc_mediaconnect_router_network_interfaces}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconnectRouterNetworkInterfaces.DataAwsccMediaconnectRouterNetworkInterfaces.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccMediaconnectRoute
 
 The id of the existing DataAwsccMediaconnectRouterNetworkInterfaces that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_router_network_interfaces#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_router_network_interfaces#import | import section} in the documentation of this resource for the id to use
 
 ---
 

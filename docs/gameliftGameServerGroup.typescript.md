@@ -4,7 +4,9 @@
 
 ### GameliftGameServerGroup <a name="GameliftGameServerGroup" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group awscc_gamelift_game_server_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group | awscc_gamelift_game_server_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroup.Initializer"></a>
 
@@ -639,7 +641,7 @@ The construct id used in the generated config for the GameliftGameServerGroup to
 
 The id of the existing GameliftGameServerGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1160,7 +1162,7 @@ public readonly estimatedInstanceWarmup: number;
 
 Length of time, in seconds, it takes for a new instance to start new game server processes and register with GameLift FleetIQ.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#estimated_instance_warmup GameliftGameServerGroup#estimated_instance_warmup}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#estimated_instance_warmup | GameliftGameServerGroup#estimated_instance_warmup}
 
 ---
 
@@ -1174,7 +1176,7 @@ public readonly targetTrackingConfiguration: GameliftGameServerGroupAutoScalingP
 
 Settings for a target-based scaling policy applied to Auto Scaling group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#target_tracking_configuration GameliftGameServerGroup#target_tracking_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#target_tracking_configuration | GameliftGameServerGroup#target_tracking_configuration}
 
 ---
 
@@ -1206,7 +1208,7 @@ public readonly targetValue: number;
 
 Desired value to use with a game server group target-based scaling policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#target_value GameliftGameServerGroup#target_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#target_value | GameliftGameServerGroup#target_value}
 
 ---
 
@@ -1326,7 +1328,7 @@ public readonly gameServerGroupName: string;
 
 An identifier for the new game server group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#game_server_group_name GameliftGameServerGroup#game_server_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#game_server_group_name | GameliftGameServerGroup#game_server_group_name}
 
 ---
 
@@ -1340,7 +1342,7 @@ public readonly instanceDefinitions: IResolvable | GameliftGameServerGroupInstan
 
 A set of EC2 instance types to use when creating instances in the group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#instance_definitions GameliftGameServerGroup#instance_definitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#instance_definitions | GameliftGameServerGroup#instance_definitions}
 
 ---
 
@@ -1354,7 +1356,7 @@ public readonly roleArn: string;
 
 The Amazon Resource Name (ARN) for an IAM role that allows Amazon GameLift to access your EC2 Auto Scaling groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#role_arn GameliftGameServerGroup#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#role_arn | GameliftGameServerGroup#role_arn}
 
 ---
 
@@ -1370,7 +1372,7 @@ Configuration settings to define a scaling policy for the Auto Scaling group tha
 
 Updating this game server group property will not take effect for the created EC2 Auto Scaling group, please update the EC2 Auto Scaling group directly after creating the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#auto_scaling_policy GameliftGameServerGroup#auto_scaling_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#auto_scaling_policy | GameliftGameServerGroup#auto_scaling_policy}
 
 ---
 
@@ -1384,7 +1386,7 @@ public readonly balancingStrategy: string;
 
 The fallback balancing method to use for the game server group when Spot Instances in a Region become unavailable or are not viable for game hosting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#balancing_strategy GameliftGameServerGroup#balancing_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#balancing_strategy | GameliftGameServerGroup#balancing_strategy}
 
 ---
 
@@ -1398,7 +1400,7 @@ public readonly deleteOption: string;
 
 The type of delete to perform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#delete_option GameliftGameServerGroup#delete_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#delete_option | GameliftGameServerGroup#delete_option}
 
 ---
 
@@ -1412,7 +1414,7 @@ public readonly gameServerProtectionPolicy: string;
 
 A flag that indicates whether instances in the game server group are protected from early termination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#game_server_protection_policy GameliftGameServerGroup#game_server_protection_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#game_server_protection_policy | GameliftGameServerGroup#game_server_protection_policy}
 
 ---
 
@@ -1428,7 +1430,7 @@ The EC2 launch template that contains configuration settings and game server cod
 
 Updating this game server group property will not take effect for the created EC2 Auto Scaling group, please update the EC2 Auto Scaling group directly after creating the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#launch_template GameliftGameServerGroup#launch_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#launch_template | GameliftGameServerGroup#launch_template}
 
 ---
 
@@ -1444,7 +1446,7 @@ The maximum number of instances allowed in the EC2 Auto Scaling group.
 
 Updating this game server group property will not take effect for the created EC2 Auto Scaling group, please update the EC2 Auto Scaling group directly after creating the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#max_size GameliftGameServerGroup#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#max_size | GameliftGameServerGroup#max_size}
 
 ---
 
@@ -1460,7 +1462,7 @@ The minimum number of instances allowed in the EC2 Auto Scaling group.
 
 Updating this game server group property will not take effect for the created EC2 Auto Scaling group, please update the EC2 Auto Scaling group directly after creating the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#min_size GameliftGameServerGroup#min_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#min_size | GameliftGameServerGroup#min_size}
 
 ---
 
@@ -1476,7 +1478,7 @@ A list of labels to assign to the new game server group resource.
 
 Updating game server group tags with CloudFormation will not take effect. Please update this property using AWS GameLift APIs instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#tags GameliftGameServerGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#tags | GameliftGameServerGroup#tags}
 
 ---
 
@@ -1492,7 +1494,7 @@ A list of virtual private cloud (VPC) subnets to use with instances in the game 
 
 Updating this game server group property will not take effect for the created EC2 Auto Scaling group, please update the EC2 Auto Scaling group directly after creating the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#vpc_subnets GameliftGameServerGroup#vpc_subnets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#vpc_subnets | GameliftGameServerGroup#vpc_subnets}
 
 ---
 
@@ -1525,7 +1527,7 @@ public readonly instanceType: string;
 
 An EC2 instance type designation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#instance_type GameliftGameServerGroup#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#instance_type | GameliftGameServerGroup#instance_type}
 
 ---
 
@@ -1539,7 +1541,7 @@ public readonly weightedCapacity: string;
 
 Instance weighting that indicates how much this instance type contributes to the total capacity of a game server group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#weighted_capacity GameliftGameServerGroup#weighted_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#weighted_capacity | GameliftGameServerGroup#weighted_capacity}
 
 ---
 
@@ -1573,7 +1575,7 @@ public readonly launchTemplateId: string;
 
 A unique identifier for an existing EC2 launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#launch_template_id GameliftGameServerGroup#launch_template_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#launch_template_id | GameliftGameServerGroup#launch_template_id}
 
 ---
 
@@ -1587,7 +1589,7 @@ public readonly launchTemplateName: string;
 
 A readable identifier for an existing EC2 launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#launch_template_name GameliftGameServerGroup#launch_template_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#launch_template_name | GameliftGameServerGroup#launch_template_name}
 
 ---
 
@@ -1601,7 +1603,7 @@ public readonly version: string;
 
 The version of the EC2 launch template to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#version GameliftGameServerGroup#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#version | GameliftGameServerGroup#version}
 
 ---
 
@@ -1634,7 +1636,7 @@ public readonly key: string;
 
 The key for a developer-defined key:value pair for tagging an AWS resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#key GameliftGameServerGroup#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#key | GameliftGameServerGroup#key}
 
 ---
 
@@ -1648,13 +1650,15 @@ public readonly value: string;
 
 The value for a developer-defined key:value pair for tagging an AWS resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#value GameliftGameServerGroup#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_game_server_group#value | GameliftGameServerGroup#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GameliftGameServerGroupAutoScalingPolicyOutputReference <a name="GameliftGameServerGroupAutoScalingPolicyOutputReference" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyOutputReference.Initializer"></a>
 
@@ -1976,6 +1980,8 @@ public readonly internalValue: IResolvable | GameliftGameServerGroupAutoScalingP
 
 ### GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfigurationOutputReference <a name="GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupAutoScalingPolicyTargetTrackingConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -2254,6 +2260,8 @@ public readonly internalValue: IResolvable | GameliftGameServerGroupAutoScalingP
 
 ### GameliftGameServerGroupInstanceDefinitionsList <a name="GameliftGameServerGroupInstanceDefinitionsList" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupInstanceDefinitionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupInstanceDefinitionsList.Initializer"></a>
 
 ```typescript
@@ -2413,6 +2421,8 @@ public readonly internalValue: IResolvable | GameliftGameServerGroupInstanceDefi
 
 
 ### GameliftGameServerGroupInstanceDefinitionsOutputReference <a name="GameliftGameServerGroupInstanceDefinitionsOutputReference" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupInstanceDefinitionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupInstanceDefinitionsOutputReference.Initializer"></a>
 
@@ -2731,6 +2741,8 @@ public readonly internalValue: IResolvable | GameliftGameServerGroupInstanceDefi
 
 
 ### GameliftGameServerGroupLaunchTemplateOutputReference <a name="GameliftGameServerGroupLaunchTemplateOutputReference" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupLaunchTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupLaunchTemplateOutputReference.Initializer"></a>
 
@@ -3068,6 +3080,8 @@ public readonly internalValue: IResolvable | GameliftGameServerGroupLaunchTempla
 
 ### GameliftGameServerGroupTagsList <a name="GameliftGameServerGroupTagsList" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupTagsList.Initializer"></a>
 
 ```typescript
@@ -3227,6 +3241,8 @@ public readonly internalValue: IResolvable | GameliftGameServerGroupTags[];
 
 
 ### GameliftGameServerGroupTagsOutputReference <a name="GameliftGameServerGroupTagsOutputReference" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftGameServerGroup.GameliftGameServerGroupTagsOutputReference.Initializer"></a>
 

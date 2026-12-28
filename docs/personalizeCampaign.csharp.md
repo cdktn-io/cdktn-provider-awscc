@@ -4,7 +4,9 @@
 
 ### PersonalizeCampaign <a name="PersonalizeCampaign" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaign"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign awscc_personalize_campaign}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign | awscc_personalize_campaign}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaign.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the PersonalizeCampaign to imp
 
 The id of the existing PersonalizeCampaign that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -967,7 +969,7 @@ public bool|IResolvable EnableMetadataWithRecommendations { get; set; }
 
 Whether metadata with recommendations is enabled for the campaign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#enable_metadata_with_recommendations PersonalizeCampaign#enable_metadata_with_recommendations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#enable_metadata_with_recommendations | PersonalizeCampaign#enable_metadata_with_recommendations}
 
 ---
 
@@ -981,7 +983,7 @@ public System.Collections.Generic.IDictionary<string, string> ItemExplorationCon
 
 Specifies the exploration configuration hyperparameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#item_exploration_config PersonalizeCampaign#item_exploration_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#item_exploration_config | PersonalizeCampaign#item_exploration_config}
 
 ---
 
@@ -995,7 +997,7 @@ public System.Collections.Generic.IDictionary<string, double> RankingInfluence {
 
 A map of ranking influence values for POPULARITY and FRESHNESS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#ranking_influence PersonalizeCampaign#ranking_influence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#ranking_influence | PersonalizeCampaign#ranking_influence}
 
 ---
 
@@ -1009,7 +1011,7 @@ public bool|IResolvable SyncWithLatestSolutionVersion { get; set; }
 
 Whether the campaign automatically updates to use the latest solution version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#sync_with_latest_solution_version PersonalizeCampaign#sync_with_latest_solution_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#sync_with_latest_solution_version | PersonalizeCampaign#sync_with_latest_solution_version}
 
 ---
 
@@ -1135,7 +1137,7 @@ public string Name { get; set; }
 
 The name of the campaign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#name PersonalizeCampaign#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#name | PersonalizeCampaign#name}
 
 ---
 
@@ -1149,7 +1151,7 @@ public string SolutionVersionArn { get; set; }
 
 The ARN of the solution version to deploy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#solution_version_arn PersonalizeCampaign#solution_version_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#solution_version_arn | PersonalizeCampaign#solution_version_arn}
 
 ---
 
@@ -1163,7 +1165,7 @@ public PersonalizeCampaignCampaignConfig CampaignConfig { get; set; }
 
 The configuration details of a campaign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#campaign_config PersonalizeCampaign#campaign_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#campaign_config | PersonalizeCampaign#campaign_config}
 
 ---
 
@@ -1177,7 +1179,7 @@ public double MinProvisionedTps { get; set; }
 
 Specifies the requested minimum provisioned transactions per second.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#min_provisioned_tps PersonalizeCampaign#min_provisioned_tps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#min_provisioned_tps | PersonalizeCampaign#min_provisioned_tps}
 
 ---
 
@@ -1191,7 +1193,7 @@ public IResolvable|PersonalizeCampaignTags[] Tags { get; set; }
 
 Tags to associate with the campaign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#tags PersonalizeCampaign#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#tags | PersonalizeCampaign#tags}
 
 ---
 
@@ -1227,7 +1229,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#key PersonalizeCampaign#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#key | PersonalizeCampaign#key}
 
 ---
 
@@ -1241,13 +1243,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#value PersonalizeCampaign#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_campaign#value | PersonalizeCampaign#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PersonalizeCampaignCampaignConfigOutputReference <a name="PersonalizeCampaignCampaignConfigOutputReference" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignCampaignConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignCampaignConfigOutputReference.Initializer"></a>
 
@@ -1614,6 +1618,8 @@ public IResolvable|PersonalizeCampaignCampaignConfig InternalValue { get; }
 
 ### PersonalizeCampaignTagsList <a name="PersonalizeCampaignTagsList" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignTagsList.Initializer"></a>
 
 ```csharp
@@ -1773,6 +1779,8 @@ public IResolvable|PersonalizeCampaignTags[] InternalValue { get; }
 
 
 ### PersonalizeCampaignTagsOutputReference <a name="PersonalizeCampaignTagsOutputReference" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeCampaign.PersonalizeCampaignTagsOutputReference.Initializer"></a>
 

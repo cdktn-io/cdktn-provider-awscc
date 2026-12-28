@@ -4,7 +4,9 @@
 
 ### OamSink <a name="OamSink" id="@cdktn/provider-awscc.oamSink.OamSink"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink awscc_oam_sink}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink | awscc_oam_sink}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.oamSink.OamSink.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the OamSink to import.
 
 The id of the existing OamSink that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -939,7 +941,7 @@ public string Name { get; set; }
 
 The name of the ObservabilityAccessManager Sink.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#name OamSink#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#name | OamSink#name}
 
 ---
 
@@ -953,7 +955,7 @@ public string Policy { get; set; }
 
 The policy of this ObservabilityAccessManager Sink.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#policy OamSink#policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#policy | OamSink#policy}
 
 ---
 
@@ -967,7 +969,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 Tags to apply to the sink.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#tags OamSink#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/oam_sink#tags | OamSink#tags}
 
 ---
 

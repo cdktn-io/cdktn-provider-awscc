@@ -4,7 +4,9 @@
 
 ### DevopsagentTrigger <a name="DevopsagentTrigger" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTrigger"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger awscc_devopsagent_trigger}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger | awscc_devopsagent_trigger}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTrigger.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the DevopsagentTrigger to impo
 
 The id of the existing DevopsagentTrigger that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -932,7 +934,7 @@ public readonly schedule: DevopsagentTriggerConditionSchedule;
 
 Schedule configuration for a time-based trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#schedule DevopsagentTrigger#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#schedule | DevopsagentTrigger#schedule}
 
 ---
 
@@ -964,7 +966,7 @@ public readonly expression: string;
 
 A cron or rate expression that defines when the trigger fires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#expression DevopsagentTrigger#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#expression | DevopsagentTrigger#expression}
 
 ---
 
@@ -1077,7 +1079,7 @@ public readonly action: string;
 
 The action to perform when the trigger fires. A JSON object containing actionType and task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#action DevopsagentTrigger#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#action | DevopsagentTrigger#action}
 
 ---
 
@@ -1091,7 +1093,7 @@ public readonly agentSpaceId: string;
 
 The unique identifier of the parent Agent Space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#agent_space_id DevopsagentTrigger#agent_space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#agent_space_id | DevopsagentTrigger#agent_space_id}
 
 ---
 
@@ -1105,7 +1107,7 @@ public readonly condition: DevopsagentTriggerCondition;
 
 The condition that causes the trigger to fire.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#condition DevopsagentTrigger#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#condition | DevopsagentTrigger#condition}
 
 ---
 
@@ -1119,7 +1121,7 @@ public readonly type: string;
 
 The type of trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#type DevopsagentTrigger#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#type | DevopsagentTrigger#type}
 
 ---
 
@@ -1133,13 +1135,15 @@ public readonly status: string;
 
 The status of the trigger. Active triggers fire on schedule; Inactive triggers are paused.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#status DevopsagentTrigger#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/devopsagent_trigger#status | DevopsagentTrigger#status}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DevopsagentTriggerConditionOutputReference <a name="DevopsagentTriggerConditionOutputReference" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConditionOutputReference.Initializer"></a>
 
@@ -1424,6 +1428,8 @@ public readonly internalValue: IResolvable | DevopsagentTriggerCondition;
 
 
 ### DevopsagentTriggerConditionScheduleOutputReference <a name="DevopsagentTriggerConditionScheduleOutputReference" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConditionScheduleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.devopsagentTrigger.DevopsagentTriggerConditionScheduleOutputReference.Initializer"></a>
 

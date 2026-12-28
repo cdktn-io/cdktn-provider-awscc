@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53ResolverFirewallDomainLists <a name="DataAwsccRoute53ResolverFirewallDomainLists" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainLists"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_firewall_domain_lists awscc_route53resolver_firewall_domain_lists}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_firewall_domain_lists | awscc_route53resolver_firewall_domain_lists}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverFirewallDomainLists.DataAwsccRoute53ResolverFirewallDomainLists.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRoute53ResolverFi
 
 The id of the existing DataAwsccRoute53ResolverFirewallDomainLists that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_firewall_domain_lists#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_firewall_domain_lists#import | import section} in the documentation of this resource for the id to use
 
 ---
 

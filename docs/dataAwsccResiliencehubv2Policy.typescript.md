@@ -4,7 +4,9 @@
 
 ### DataAwsccResiliencehubv2Policy <a name="DataAwsccResiliencehubv2Policy" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2Policy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_policy awscc_resiliencehubv2_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_policy | awscc_resiliencehubv2_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2Policy.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccResiliencehubv2Po
 
 The id of the existing DataAwsccResiliencehubv2Policy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -876,7 +878,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_policy#id DataAwsccResiliencehubv2Policy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_policy#id | DataAwsccResiliencehubv2Policy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -930,6 +932,8 @@ const dataAwsccResiliencehubv2PolicyTags: dataAwsccResiliencehubv2Policy.DataAws
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccResiliencehubv2PolicyAvailabilitySloOutputReference <a name="DataAwsccResiliencehubv2PolicyAvailabilitySloOutputReference" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyAvailabilitySloOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyAvailabilitySloOutputReference.Initializer"></a>
 
@@ -1191,6 +1195,8 @@ public readonly internalValue: DataAwsccResiliencehubv2PolicyAvailabilitySlo;
 
 ### DataAwsccResiliencehubv2PolicyDataRecoveryOutputReference <a name="DataAwsccResiliencehubv2PolicyDataRecoveryOutputReference" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyDataRecoveryOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyDataRecoveryOutputReference.Initializer"></a>
 
 ```typescript
@@ -1450,6 +1456,8 @@ public readonly internalValue: DataAwsccResiliencehubv2PolicyDataRecovery;
 
 
 ### DataAwsccResiliencehubv2PolicyMultiAzOutputReference <a name="DataAwsccResiliencehubv2PolicyMultiAzOutputReference" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyMultiAzOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyMultiAzOutputReference.Initializer"></a>
 
@@ -1733,6 +1741,8 @@ public readonly internalValue: DataAwsccResiliencehubv2PolicyMultiAz;
 
 ### DataAwsccResiliencehubv2PolicyTagsList <a name="DataAwsccResiliencehubv2PolicyTagsList" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyTagsList.Initializer"></a>
 
 ```typescript
@@ -1881,6 +1891,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccResiliencehubv2PolicyTagsOutputReference <a name="DataAwsccResiliencehubv2PolicyTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Policy.DataAwsccResiliencehubv2PolicyTagsOutputReference.Initializer"></a>
 

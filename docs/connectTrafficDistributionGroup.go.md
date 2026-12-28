@@ -4,7 +4,9 @@
 
 ### ConnectTrafficDistributionGroup <a name="ConnectTrafficDistributionGroup" id="@cdktn/provider-awscc.connectTrafficDistributionGroup.ConnectTrafficDistributionGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group awscc_connect_traffic_distribution_group}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group | awscc_connect_traffic_distribution_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTrafficDistributionGroup.ConnectTrafficDistributionGroup.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the ConnectTrafficDistribution
 
 The id of the existing ConnectTrafficDistributionGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -998,7 +1000,7 @@ InstanceArn *string
 
 The identifier of the Amazon Connect instance that has been replicated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#instance_arn ConnectTrafficDistributionGroup#instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#instance_arn | ConnectTrafficDistributionGroup#instance_arn}
 
 ---
 
@@ -1012,7 +1014,7 @@ Name *string
 
 The name for the traffic distribution group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#name ConnectTrafficDistributionGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#name | ConnectTrafficDistributionGroup#name}
 
 ---
 
@@ -1026,7 +1028,7 @@ Description *string
 
 A description for the traffic distribution group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#description ConnectTrafficDistributionGroup#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#description | ConnectTrafficDistributionGroup#description}
 
 ---
 
@@ -1040,7 +1042,7 @@ Tags interface{}
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#tags ConnectTrafficDistributionGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#tags | ConnectTrafficDistributionGroup#tags}
 
 ---
 
@@ -1078,7 +1080,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#key ConnectTrafficDistributionGroup#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#key | ConnectTrafficDistributionGroup#key}
 
 ---
 
@@ -1094,13 +1096,15 @@ The value for the tag.
 
 You can specify a value that is 1 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#value ConnectTrafficDistributionGroup#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_traffic_distribution_group#value | ConnectTrafficDistributionGroup#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConnectTrafficDistributionGroupTagsList <a name="ConnectTrafficDistributionGroupTagsList" id="@cdktn/provider-awscc.connectTrafficDistributionGroup.ConnectTrafficDistributionGroupTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTrafficDistributionGroup.ConnectTrafficDistributionGroupTagsList.Initializer"></a>
 
@@ -1261,6 +1265,8 @@ func InternalValue() interface{}
 
 
 ### ConnectTrafficDistributionGroupTagsOutputReference <a name="ConnectTrafficDistributionGroupTagsOutputReference" id="@cdktn/provider-awscc.connectTrafficDistributionGroup.ConnectTrafficDistributionGroupTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectTrafficDistributionGroup.ConnectTrafficDistributionGroupTagsOutputReference.Initializer"></a>
 

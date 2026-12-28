@@ -4,7 +4,9 @@
 
 ### DataAwsccMedialiveChannelPlacementGroup <a name="DataAwsccMedialiveChannelPlacementGroup" id="@cdktn/provider-awscc.dataAwsccMedialiveChannelPlacementGroup.DataAwsccMedialiveChannelPlacementGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group awscc_medialive_channel_placement_group}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group | awscc_medialive_channel_placement_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveChannelPlacementGroup.DataAwsccMedialiveChannelPlacementGroup.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group#id DataAwsccMedialiveChannelPlacementGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group#id | DataAwsccMedialiveChannelPlacementGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccMedialiveChannelP
 
 The id of the existing DataAwsccMedialiveChannelPlacementGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group#id DataAwsccMedialiveChannelPlacementGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_channel_placement_group#id | DataAwsccMedialiveChannelPlacementGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -906,6 +908,8 @@ DataAwsccMedialiveChannelPlacementGroupTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccMedialiveChannelPlacementGroupTagsList <a name="DataAwsccMedialiveChannelPlacementGroupTagsList" id="@cdktn/provider-awscc.dataAwsccMedialiveChannelPlacementGroup.DataAwsccMedialiveChannelPlacementGroupTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveChannelPlacementGroup.DataAwsccMedialiveChannelPlacementGroupTagsList.Initializer"></a>
 
@@ -1055,6 +1059,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccMedialiveChannelPlacementGroupTagsOutputReference <a name="DataAwsccMedialiveChannelPlacementGroupTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveChannelPlacementGroup.DataAwsccMedialiveChannelPlacementGroupTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveChannelPlacementGroup.DataAwsccMedialiveChannelPlacementGroupTagsOutputReference.Initializer"></a>
 

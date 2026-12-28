@@ -4,7 +4,9 @@
 
 ### AppintegrationsDataIntegration <a name="AppintegrationsDataIntegration" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration awscc_appintegrations_data_integration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration | awscc_appintegrations_data_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegration.Initializer"></a>
 
@@ -598,7 +600,7 @@ The construct id used in the generated config for the AppintegrationsDataIntegra
 
 The id of the existing AppintegrationsDataIntegration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1130,7 +1132,7 @@ KmsKey *string
 
 The KMS key of the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#kms_key AppintegrationsDataIntegration#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#kms_key | AppintegrationsDataIntegration#kms_key}
 
 ---
 
@@ -1144,7 +1146,7 @@ Name *string
 
 The name of the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#name AppintegrationsDataIntegration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#name | AppintegrationsDataIntegration#name}
 
 ---
 
@@ -1158,7 +1160,7 @@ SourceUri *string
 
 The URI of the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#source_uri AppintegrationsDataIntegration#source_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#source_uri | AppintegrationsDataIntegration#source_uri}
 
 ---
 
@@ -1172,7 +1174,7 @@ Description *string
 
 The data integration description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#description AppintegrationsDataIntegration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#description | AppintegrationsDataIntegration#description}
 
 ---
 
@@ -1186,7 +1188,7 @@ FileConfiguration AppintegrationsDataIntegrationFileConfiguration
 
 The configuration for what files should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#file_configuration AppintegrationsDataIntegration#file_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#file_configuration | AppintegrationsDataIntegration#file_configuration}
 
 ---
 
@@ -1200,7 +1202,7 @@ ObjectConfiguration interface{}
 
 The configuration for what data should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object_configuration AppintegrationsDataIntegration#object_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object_configuration | AppintegrationsDataIntegration#object_configuration}
 
 ---
 
@@ -1214,7 +1216,7 @@ ScheduleConfig AppintegrationsDataIntegrationScheduleConfig
 
 The name of the data and how often it should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_config AppintegrationsDataIntegration#schedule_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_config | AppintegrationsDataIntegration#schedule_config}
 
 ---
 
@@ -1228,7 +1230,7 @@ Tags interface{}
 
 The tags (keys and values) associated with the data integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#tags AppintegrationsDataIntegration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#tags | AppintegrationsDataIntegration#tags}
 
 ---
 
@@ -1264,7 +1266,7 @@ Filters interface{}
 
 Restrictions for what files should be pulled from the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#filters AppintegrationsDataIntegration#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#filters | AppintegrationsDataIntegration#filters}
 
 ---
 
@@ -1278,7 +1280,7 @@ Folders *[]*string
 
 Identifiers for the source folders to pull all files from recursively.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#folders AppintegrationsDataIntegration#folders}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#folders | AppintegrationsDataIntegration#folders}
 
 ---
 
@@ -1316,7 +1318,7 @@ FirstExecutionFrom *string
 
 The start date for objects to import in the first flow run. Epoch or ISO timestamp format is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#first_execution_from AppintegrationsDataIntegration#first_execution_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#first_execution_from | AppintegrationsDataIntegration#first_execution_from}
 
 ---
 
@@ -1330,7 +1332,7 @@ Object *string
 
 The name of the object to pull from the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object AppintegrationsDataIntegration#object}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#object | AppintegrationsDataIntegration#object}
 
 ---
 
@@ -1344,7 +1346,7 @@ ScheduleExpression *string
 
 How often the data should be pulled from data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_expression AppintegrationsDataIntegration#schedule_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#schedule_expression | AppintegrationsDataIntegration#schedule_expression}
 
 ---
 
@@ -1380,7 +1382,7 @@ Key *string
 
 A key to identify the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#key AppintegrationsDataIntegration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#key | AppintegrationsDataIntegration#key}
 
 ---
 
@@ -1394,13 +1396,15 @@ Value *string
 
 Corresponding tag value for the key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#value AppintegrationsDataIntegration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appintegrations_data_integration#value | AppintegrationsDataIntegration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppintegrationsDataIntegrationFileConfigurationOutputReference <a name="AppintegrationsDataIntegrationFileConfigurationOutputReference" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationFileConfigurationOutputReference.Initializer"></a>
 
@@ -1708,6 +1712,8 @@ func InternalValue() interface{}
 
 
 ### AppintegrationsDataIntegrationScheduleConfigOutputReference <a name="AppintegrationsDataIntegrationScheduleConfigOutputReference" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationScheduleConfigOutputReference.Initializer"></a>
 
@@ -2045,6 +2051,8 @@ func InternalValue() interface{}
 
 ### AppintegrationsDataIntegrationTagsList <a name="AppintegrationsDataIntegrationTagsList" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsList.Initializer"></a>
 
 ```go
@@ -2204,6 +2212,8 @@ func InternalValue() interface{}
 
 
 ### AppintegrationsDataIntegrationTagsOutputReference <a name="AppintegrationsDataIntegrationTagsOutputReference" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appintegrationsDataIntegration.AppintegrationsDataIntegrationTagsOutputReference.Initializer"></a>
 

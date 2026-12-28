@@ -4,7 +4,9 @@
 
 ### KendraThesaurus <a name="KendraThesaurus" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurus"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus awscc_kendra_thesaurus}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus | awscc_kendra_thesaurus}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurus.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the KendraThesaurus to import.
 
 The id of the existing KendraThesaurus that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1048,7 +1050,7 @@ public string IndexId { get; set; }
 
 The identifier of the index for the thesaurus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#index_id KendraThesaurus#index_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#index_id | KendraThesaurus#index_id}
 
 ---
 
@@ -1062,7 +1064,7 @@ public string Name { get; set; }
 
 A name for the thesaurus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#name KendraThesaurus#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#name | KendraThesaurus#name}
 
 ---
 
@@ -1076,7 +1078,7 @@ public string RoleArn { get; set; }
 
 An IAM role that gives Amazon Kendra permissions to access the thesaurus file specified in SourceS3Path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#role_arn KendraThesaurus#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#role_arn | KendraThesaurus#role_arn}
 
 ---
 
@@ -1090,7 +1092,7 @@ public KendraThesaurusSourceS3Path SourceS3Path { get; set; }
 
 Information required to find a specific file in an Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#source_s3_path KendraThesaurus#source_s3_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#source_s3_path | KendraThesaurus#source_s3_path}
 
 ---
 
@@ -1104,7 +1106,7 @@ public string Description { get; set; }
 
 A description for the thesaurus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#description KendraThesaurus#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#description | KendraThesaurus#description}
 
 ---
 
@@ -1118,7 +1120,7 @@ public IResolvable|KendraThesaurusTags[] Tags { get; set; }
 
 A list of key-value pairs that identify or categorize the thesaurus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#tags KendraThesaurus#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#tags | KendraThesaurus#tags}
 
 ---
 
@@ -1154,7 +1156,7 @@ public string Bucket { get; set; }
 
 The name of the S3 bucket that contains the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#bucket KendraThesaurus#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#bucket | KendraThesaurus#bucket}
 
 ---
 
@@ -1168,7 +1170,7 @@ public string Key { get; set; }
 
 The name of the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#key KendraThesaurus#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#key | KendraThesaurus#key}
 
 ---
 
@@ -1204,7 +1206,7 @@ public string Key { get; set; }
 
 The key for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#key KendraThesaurus#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#key | KendraThesaurus#key}
 
 ---
 
@@ -1218,13 +1220,15 @@ public string Value { get; set; }
 
 The value associated with the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#value KendraThesaurus#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kendra_thesaurus#value | KendraThesaurus#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KendraThesaurusSourceS3PathOutputReference <a name="KendraThesaurusSourceS3PathOutputReference" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusSourceS3PathOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusSourceS3PathOutputReference.Initializer"></a>
 
@@ -1519,6 +1523,8 @@ public IResolvable|KendraThesaurusSourceS3Path InternalValue { get; }
 
 ### KendraThesaurusTagsList <a name="KendraThesaurusTagsList" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusTagsList.Initializer"></a>
 
 ```csharp
@@ -1678,6 +1684,8 @@ public IResolvable|KendraThesaurusTags[] InternalValue { get; }
 
 
 ### KendraThesaurusTagsOutputReference <a name="KendraThesaurusTagsOutputReference" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kendraThesaurus.KendraThesaurusTagsOutputReference.Initializer"></a>
 

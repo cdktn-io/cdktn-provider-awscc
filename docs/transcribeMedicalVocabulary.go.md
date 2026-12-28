@@ -4,7 +4,9 @@
 
 ### TranscribeMedicalVocabulary <a name="TranscribeMedicalVocabulary" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabulary"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary awscc_transcribe_medical_vocabulary}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary | awscc_transcribe_medical_vocabulary}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabulary.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the TranscribeMedicalVocabular
 
 The id of the existing TranscribeMedicalVocabulary that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -976,7 +978,7 @@ LanguageCode *string
 
 The language code of the vocabulary entries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#language_code TranscribeMedicalVocabulary#language_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#language_code | TranscribeMedicalVocabulary#language_code}
 
 ---
 
@@ -990,7 +992,7 @@ VocabularyName *string
 
 The name of the medical vocabulary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#vocabulary_name TranscribeMedicalVocabulary#vocabulary_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#vocabulary_name | TranscribeMedicalVocabulary#vocabulary_name}
 
 ---
 
@@ -1004,7 +1006,7 @@ Tags interface{}
 
 Tags associated with the medical vocabulary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#tags TranscribeMedicalVocabulary#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#tags | TranscribeMedicalVocabulary#tags}
 
 ---
 
@@ -1018,7 +1020,7 @@ VocabularyFileUri *string
 
 The Amazon S3 location of the text file that contains the medical vocabulary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#vocabulary_file_uri TranscribeMedicalVocabulary#vocabulary_file_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#vocabulary_file_uri | TranscribeMedicalVocabulary#vocabulary_file_uri}
 
 ---
 
@@ -1054,7 +1056,7 @@ Key *string
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#key TranscribeMedicalVocabulary#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#key | TranscribeMedicalVocabulary#key}
 
 ---
 
@@ -1068,13 +1070,15 @@ Value *string
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#value TranscribeMedicalVocabulary#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_medical_vocabulary#value | TranscribeMedicalVocabulary#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TranscribeMedicalVocabularyTagsList <a name="TranscribeMedicalVocabularyTagsList" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyTagsList.Initializer"></a>
 
@@ -1235,6 +1239,8 @@ func InternalValue() interface{}
 
 
 ### TranscribeMedicalVocabularyTagsOutputReference <a name="TranscribeMedicalVocabularyTagsOutputReference" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeMedicalVocabulary.TranscribeMedicalVocabularyTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### GlueConnection <a name="GlueConnection" id="@cdktn/provider-awscc.glueConnection.GlueConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection awscc_glue_connection}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection | awscc_glue_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnection.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the GlueConnection to import.
 
 The id of the existing GlueConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -947,7 +949,7 @@ The ID of the data catalog to create the catalog object in.
 
 Currently, this should be the AWS account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#catalog_id GlueConnection#catalog_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#catalog_id | GlueConnection#catalog_id}
 
 ---
 
@@ -961,7 +963,7 @@ ConnectionInput GlueConnectionConnectionInput
 
 The connection properties used for this connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#connection_input GlueConnection#connection_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#connection_input | GlueConnection#connection_input}
 
 ---
 
@@ -975,7 +977,7 @@ Tags *string
 
 The collection of tags. Each tag element is associated with a given resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#tags GlueConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#tags | GlueConnection#tags}
 
 ---
 
@@ -1017,7 +1019,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/glue/v3/glueconnection"
 | <code><a href="#@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInput.property.pythonProperties">PythonProperties</a></code> | <code>*string</code> | Connection properties specific to the Python compute environment. |
 | <code><a href="#@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInput.property.sparkProperties">SparkProperties</a></code> | <code>*string</code> | Connection properties specific to the Spark compute environment. |
 | <code><a href="#@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInput.property.validateCredentials">ValidateCredentials</a></code> | <code>interface{}</code> | A flag to validate the credentials during create connection. Default is true. |
-| <code><a href="#@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInput.property.validateForComputeEnvironments">ValidateForComputeEnvironments</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#validate_for_compute_environments GlueConnection#validate_for_compute_environments}. |
+| <code><a href="#@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInput.property.validateForComputeEnvironments">ValidateForComputeEnvironments</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#validate_for_compute_environments \| GlueConnection#validate_for_compute_environments}. |
 
 ---
 
@@ -1031,7 +1033,7 @@ ConnectionType *string
 
 The type of the connection that needs to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#connection_type GlueConnection#connection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#connection_type | GlueConnection#connection_type}
 
 ---
 
@@ -1045,7 +1047,7 @@ AthenaProperties *string
 
 Connection properties specific to the Athena compute environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#athena_properties GlueConnection#athena_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#athena_properties | GlueConnection#athena_properties}
 
 ---
 
@@ -1059,7 +1061,7 @@ AuthenticationConfiguration GlueConnectionConnectionInputAuthenticationConfigura
 
 The authentication configuration used to connect to the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authentication_configuration GlueConnection#authentication_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authentication_configuration | GlueConnection#authentication_configuration}
 
 ---
 
@@ -1073,7 +1075,7 @@ ConnectionProperties *string
 
 A map of key-value pairs used as parameters for this connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#connection_properties GlueConnection#connection_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#connection_properties | GlueConnection#connection_properties}
 
 ---
 
@@ -1087,7 +1089,7 @@ Description *string
 
 A description of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#description GlueConnection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#description | GlueConnection#description}
 
 ---
 
@@ -1101,7 +1103,7 @@ MatchCriteria *[]*string
 
 A list of criteria that can be used in selecting this connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#match_criteria GlueConnection#match_criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#match_criteria | GlueConnection#match_criteria}
 
 ---
 
@@ -1115,7 +1117,7 @@ Name *string
 
 The name of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#name GlueConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#name | GlueConnection#name}
 
 ---
 
@@ -1129,7 +1131,7 @@ PhysicalConnectionRequirements GlueConnectionConnectionInputPhysicalConnectionRe
 
 The physical connection requirements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#physical_connection_requirements GlueConnection#physical_connection_requirements}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#physical_connection_requirements | GlueConnection#physical_connection_requirements}
 
 ---
 
@@ -1143,7 +1145,7 @@ PythonProperties *string
 
 Connection properties specific to the Python compute environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#python_properties GlueConnection#python_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#python_properties | GlueConnection#python_properties}
 
 ---
 
@@ -1157,7 +1159,7 @@ SparkProperties *string
 
 Connection properties specific to the Spark compute environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#spark_properties GlueConnection#spark_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#spark_properties | GlueConnection#spark_properties}
 
 ---
 
@@ -1171,7 +1173,7 @@ ValidateCredentials interface{}
 
 A flag to validate the credentials during create connection. Default is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#validate_credentials GlueConnection#validate_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#validate_credentials | GlueConnection#validate_credentials}
 
 ---
 
@@ -1183,7 +1185,7 @@ ValidateForComputeEnvironments *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#validate_for_compute_environments GlueConnection#validate_for_compute_environments}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#validate_for_compute_environments | GlueConnection#validate_for_compute_environments}.
 
 ---
 
@@ -1227,7 +1229,7 @@ AuthenticationType *string
 
 A structure containing the authentication configuration in the CreateConnection request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authentication_type GlueConnection#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authentication_type | GlueConnection#authentication_type}
 
 ---
 
@@ -1241,7 +1243,7 @@ BasicAuthenticationCredentials GlueConnectionConnectionInputAuthenticationConfig
 
 For supplying basic auth credentials when not providing a SecretArn value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#basic_authentication_credentials GlueConnection#basic_authentication_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#basic_authentication_credentials | GlueConnection#basic_authentication_credentials}
 
 ---
 
@@ -1255,7 +1257,7 @@ CustomAuthenticationCredentials *string
 
 A structure containing the authentication credentials in the CreateConnection request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#custom_authentication_credentials GlueConnection#custom_authentication_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#custom_authentication_credentials | GlueConnection#custom_authentication_credentials}
 
 ---
 
@@ -1269,7 +1271,7 @@ KmsKeyArn *string
 
 The Amazon Resource Name (ARN) of the KMS key used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#kms_key_arn GlueConnection#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#kms_key_arn | GlueConnection#kms_key_arn}
 
 ---
 
@@ -1283,7 +1285,7 @@ OAuth2Properties GlueConnectionConnectionInputAuthenticationConfigurationOAuth2P
 
 A structure containing properties for OAuth2 in the CreateConnection request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_properties GlueConnection#o_auth_2_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_properties | GlueConnection#o_auth_2_properties}
 
 ---
 
@@ -1297,7 +1299,7 @@ SecretArn *string
 
 The secret manager ARN to store credentials in the CreateConnection request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#secret_arn GlueConnection#secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#secret_arn | GlueConnection#secret_arn}
 
 ---
 
@@ -1333,7 +1335,7 @@ Password *string
 
 The password used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#password GlueConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#password | GlueConnection#password}
 
 ---
 
@@ -1347,7 +1349,7 @@ Username *string
 
 The username used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#username GlueConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#username | GlueConnection#username}
 
 ---
 
@@ -1391,7 +1393,7 @@ AuthorizationCodeProperties GlueConnectionConnectionInputAuthenticationConfigura
 
 The set of properties required for the the OAuth2 AUTHORIZATION_CODE grant type workflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authorization_code_properties GlueConnection#authorization_code_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authorization_code_properties | GlueConnection#authorization_code_properties}
 
 ---
 
@@ -1405,7 +1407,7 @@ OAuth2ClientApplication GlueConnectionConnectionInputAuthenticationConfiguration
 
 The OAuth2 client app used for the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_client_application GlueConnection#o_auth_2_client_application}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_client_application | GlueConnection#o_auth_2_client_application}
 
 ---
 
@@ -1419,7 +1421,7 @@ OAuth2Credentials GlueConnectionConnectionInputAuthenticationConfigurationOAuth2
 
 A structure containing the OAuth2 credentials used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_credentials GlueConnection#o_auth_2_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_credentials | GlueConnection#o_auth_2_credentials}
 
 ---
 
@@ -1433,7 +1435,7 @@ OAuth2GrantType *string
 
 The grant type used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_grant_type GlueConnection#o_auth_2_grant_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#o_auth_2_grant_type | GlueConnection#o_auth_2_grant_type}
 
 ---
 
@@ -1447,7 +1449,7 @@ TokenUrl *string
 
 The URL used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#token_url GlueConnection#token_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#token_url | GlueConnection#token_url}
 
 ---
 
@@ -1461,7 +1463,7 @@ TokenUrlParametersMap *string
 
 A map of key-value pairs used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#token_url_parameters_map GlueConnection#token_url_parameters_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#token_url_parameters_map | GlueConnection#token_url_parameters_map}
 
 ---
 
@@ -1497,7 +1499,7 @@ AuthorizationCode *string
 
 The authorization code used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authorization_code GlueConnection#authorization_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#authorization_code | GlueConnection#authorization_code}
 
 ---
 
@@ -1511,7 +1513,7 @@ RedirectUri *string
 
 The redirect URI where the user gets redirected to by authorization server when issuing an authorization code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#redirect_uri GlueConnection#redirect_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#redirect_uri | GlueConnection#redirect_uri}
 
 ---
 
@@ -1547,7 +1549,7 @@ AwsManagedClientApplicationReference *string
 
 The reference to the SaaS-side client app that is AWS managed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#aws_managed_client_application_reference GlueConnection#aws_managed_client_application_reference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#aws_managed_client_application_reference | GlueConnection#aws_managed_client_application_reference}
 
 ---
 
@@ -1561,7 +1563,7 @@ UserManagedClientApplicationClientId *string
 
 The client application clientID if the ClientAppType is USER_MANAGED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#user_managed_client_application_client_id GlueConnection#user_managed_client_application_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#user_managed_client_application_client_id | GlueConnection#user_managed_client_application_client_id}
 
 ---
 
@@ -1601,7 +1603,7 @@ AccessToken *string
 
 The access token used in the authentication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#access_token GlueConnection#access_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#access_token | GlueConnection#access_token}
 
 ---
 
@@ -1615,7 +1617,7 @@ JwtToken *string
 
 The JSON Web Token (JWT) used when the authentication type is OAuth2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#jwt_token GlueConnection#jwt_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#jwt_token | GlueConnection#jwt_token}
 
 ---
 
@@ -1629,7 +1631,7 @@ RefreshToken *string
 
 The refresh token used when the authentication type is OAuth2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#refresh_token GlueConnection#refresh_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#refresh_token | GlueConnection#refresh_token}
 
 ---
 
@@ -1643,7 +1645,7 @@ UserManagedClientApplicationClientSecret *string
 
 The client application client secret if the client application is user managed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#user_managed_client_application_client_secret GlueConnection#user_managed_client_application_client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#user_managed_client_application_client_secret | GlueConnection#user_managed_client_application_client_secret}
 
 ---
 
@@ -1681,7 +1683,7 @@ AvailabilityZone *string
 
 The availability zone where the connection is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#availability_zone GlueConnection#availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#availability_zone | GlueConnection#availability_zone}
 
 ---
 
@@ -1695,7 +1697,7 @@ SecurityGroupIdList *[]*string
 
 The security group ID list used by the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#security_group_id_list GlueConnection#security_group_id_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#security_group_id_list | GlueConnection#security_group_id_list}
 
 ---
 
@@ -1709,13 +1711,15 @@ SubnetId *string
 
 The subnet ID used by the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#subnet_id GlueConnection#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_connection#subnet_id | GlueConnection#subnet_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference <a name="GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationBasicAuthenticationCredentialsOutputReference.Initializer"></a>
 
@@ -2024,6 +2028,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference <a name="GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesOutputReference.Initializer"></a>
 
 ```go
@@ -2331,6 +2337,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference <a name="GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2ClientApplicationOutputReference.Initializer"></a>
 
 ```go
@@ -2637,6 +2645,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference <a name="GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOAuth2CredentialsOutputReference.Initializer"></a>
 
@@ -3002,6 +3012,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference <a name="GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOAuth2PropertiesOutputReference.Initializer"></a>
 
@@ -3465,6 +3477,8 @@ func InternalValue() interface{}
 
 ### GlueConnectionConnectionInputAuthenticationConfigurationOutputReference <a name="GlueConnectionConnectionInputAuthenticationConfigurationOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -3913,6 +3927,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionConnectionInputOutputReference <a name="GlueConnectionConnectionInputOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputOutputReference.Initializer"></a>
 
@@ -4529,6 +4545,8 @@ func InternalValue() interface{}
 
 
 ### GlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference <a name="GlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueConnection.GlueConnectionConnectionInputPhysicalConnectionRequirementsOutputReference.Initializer"></a>
 

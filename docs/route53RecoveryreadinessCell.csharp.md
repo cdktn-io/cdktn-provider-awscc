@@ -4,7 +4,9 @@
 
 ### Route53RecoveryreadinessCell <a name="Route53RecoveryreadinessCell" id="@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCell"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell awscc_route53recoveryreadiness_cell}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell | awscc_route53recoveryreadiness_cell}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCell.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the Route53RecoveryreadinessCe
 
 The id of the existing Route53RecoveryreadinessCell that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -970,7 +972,7 @@ public string CellName { get; set; }
 
 The name of the cell to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#cell_name Route53RecoveryreadinessCell#cell_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#cell_name | Route53RecoveryreadinessCell#cell_name}
 
 ---
 
@@ -986,7 +988,7 @@ A list of cell Amazon Resource Names (ARNs) contained within this cell, for use 
 
 For example, Availability Zones within specific Regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#cells Route53RecoveryreadinessCell#cells}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#cells | Route53RecoveryreadinessCell#cells}
 
 ---
 
@@ -1000,7 +1002,7 @@ public IResolvable|Route53RecoveryreadinessCellTags[] Tags { get; set; }
 
 A collection of tags associated with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#tags Route53RecoveryreadinessCell#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#tags | Route53RecoveryreadinessCell#tags}
 
 ---
 
@@ -1021,8 +1023,8 @@ new Route53RecoveryreadinessCellTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#key Route53RecoveryreadinessCell#key}. |
-| <code><a href="#@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#value Route53RecoveryreadinessCell#value}. |
+| <code><a href="#@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#key \| Route53RecoveryreadinessCell#key}. |
+| <code><a href="#@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#value \| Route53RecoveryreadinessCell#value}. |
 
 ---
 
@@ -1034,7 +1036,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#key Route53RecoveryreadinessCell#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#key | Route53RecoveryreadinessCell#key}.
 
 ---
 
@@ -1046,13 +1048,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#value Route53RecoveryreadinessCell#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53recoveryreadiness_cell#value | Route53RecoveryreadinessCell#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Route53RecoveryreadinessCellTagsList <a name="Route53RecoveryreadinessCellTagsList" id="@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTagsList.Initializer"></a>
 
@@ -1213,6 +1217,8 @@ public IResolvable|Route53RecoveryreadinessCellTags[] InternalValue { get; }
 
 
 ### Route53RecoveryreadinessCellTagsOutputReference <a name="Route53RecoveryreadinessCellTagsOutputReference" id="@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53RecoveryreadinessCell.Route53RecoveryreadinessCellTagsOutputReference.Initializer"></a>
 

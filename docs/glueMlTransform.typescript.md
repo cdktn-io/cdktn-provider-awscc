@@ -4,7 +4,9 @@
 
 ### GlueMlTransform <a name="GlueMlTransform" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransform"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform awscc_glue_ml_transform}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform | awscc_glue_ml_transform}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransform.Initializer"></a>
 
@@ -633,7 +635,7 @@ The construct id used in the generated config for the GlueMlTransform to import.
 
 The id of the existing GlueMlTransform that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1253,7 +1255,7 @@ public readonly inputRecordTables: GlueMlTransformInputRecordTables;
 
 A list of AWS Glue table definitions used by the transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#input_record_tables GlueMlTransform#input_record_tables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#input_record_tables | GlueMlTransform#input_record_tables}
 
 ---
 
@@ -1267,7 +1269,7 @@ public readonly role: string;
 
 The name or ARN of the IAM role with the required permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#role GlueMlTransform#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#role | GlueMlTransform#role}
 
 ---
 
@@ -1281,7 +1283,7 @@ public readonly transformParameters: GlueMlTransformTransformParameters;
 
 The algorithm-specific parameters that are associated with the machine learning transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#transform_parameters GlueMlTransform#transform_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#transform_parameters | GlueMlTransform#transform_parameters}
 
 ---
 
@@ -1295,7 +1297,7 @@ public readonly description: string;
 
 A user-defined, long-form description text for the machine learning transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#description GlueMlTransform#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#description | GlueMlTransform#description}
 
 ---
 
@@ -1309,7 +1311,7 @@ public readonly glueVersion: string;
 
 The version of AWS Glue this machine learning transform is compatible with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#glue_version GlueMlTransform#glue_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#glue_version | GlueMlTransform#glue_version}
 
 ---
 
@@ -1323,7 +1325,7 @@ public readonly maxCapacity: number;
 
 The number of AWS Glue DPUs allocated to task runs for this transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#max_capacity GlueMlTransform#max_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#max_capacity | GlueMlTransform#max_capacity}
 
 ---
 
@@ -1337,7 +1339,7 @@ public readonly maxRetries: number;
 
 The maximum number of times to retry after an MLTaskRun fails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#max_retries GlueMlTransform#max_retries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#max_retries | GlueMlTransform#max_retries}
 
 ---
 
@@ -1351,7 +1353,7 @@ public readonly name: string;
 
 A user-defined name for the machine learning transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#name GlueMlTransform#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#name | GlueMlTransform#name}
 
 ---
 
@@ -1365,7 +1367,7 @@ public readonly numberOfWorkers: number;
 
 The number of workers of a defined workerType that are allocated when a task runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#number_of_workers GlueMlTransform#number_of_workers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#number_of_workers | GlueMlTransform#number_of_workers}
 
 ---
 
@@ -1379,7 +1381,7 @@ public readonly tags: {[ key: string ]: string};
 
 The tags to use with this machine learning transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#tags GlueMlTransform#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#tags | GlueMlTransform#tags}
 
 ---
 
@@ -1393,7 +1395,7 @@ public readonly timeout: number;
 
 The timeout in minutes of the machine learning transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#timeout GlueMlTransform#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#timeout | GlueMlTransform#timeout}
 
 ---
 
@@ -1407,7 +1409,7 @@ public readonly transformEncryption: GlueMlTransformTransformEncryption;
 
 The encryption-at-rest settings of the transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#transform_encryption GlueMlTransform#transform_encryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#transform_encryption | GlueMlTransform#transform_encryption}
 
 ---
 
@@ -1421,7 +1423,7 @@ public readonly workerType: string;
 
 The type of predefined worker that is allocated when a task runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#worker_type GlueMlTransform#worker_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#worker_type | GlueMlTransform#worker_type}
 
 ---
 
@@ -1453,7 +1455,7 @@ public readonly glueTables: IResolvable | GlueMlTransformInputRecordTablesGlueTa
 
 The database and table in the AWS Glue Data Catalog that is used for input or output data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#glue_tables GlueMlTransform#glue_tables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#glue_tables | GlueMlTransform#glue_tables}
 
 ---
 
@@ -1488,7 +1490,7 @@ public readonly catalogId: string;
 
 A unique identifier for the AWS Glue Data Catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#catalog_id GlueMlTransform#catalog_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#catalog_id | GlueMlTransform#catalog_id}
 
 ---
 
@@ -1502,7 +1504,7 @@ public readonly connectionName: string;
 
 The name of the connection to the AWS Glue Data Catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#connection_name GlueMlTransform#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#connection_name | GlueMlTransform#connection_name}
 
 ---
 
@@ -1516,7 +1518,7 @@ public readonly databaseName: string;
 
 A database name in the AWS Glue Data Catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#database_name GlueMlTransform#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#database_name | GlueMlTransform#database_name}
 
 ---
 
@@ -1530,7 +1532,7 @@ public readonly tableName: string;
 
 A table name in the AWS Glue Data Catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#table_name GlueMlTransform#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#table_name | GlueMlTransform#table_name}
 
 ---
 
@@ -1563,7 +1565,7 @@ public readonly mlUserDataEncryption: GlueMlTransformTransformEncryptionMlUserDa
 
 The encryption-at-rest settings of the transform that apply to accessing user data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#ml_user_data_encryption GlueMlTransform#ml_user_data_encryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#ml_user_data_encryption | GlueMlTransform#ml_user_data_encryption}
 
 ---
 
@@ -1577,7 +1579,7 @@ public readonly taskRunSecurityConfigurationName: string;
 
 The name of the security configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#task_run_security_configuration_name GlueMlTransform#task_run_security_configuration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#task_run_security_configuration_name | GlueMlTransform#task_run_security_configuration_name}
 
 ---
 
@@ -1610,7 +1612,7 @@ public readonly kmsKeyId: string;
 
 The ID for the customer-provided KMS key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#kms_key_id GlueMlTransform#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#kms_key_id | GlueMlTransform#kms_key_id}
 
 ---
 
@@ -1624,7 +1626,7 @@ public readonly mlUserDataEncryptionMode: string;
 
 The encryption mode applied to user data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#ml_user_data_encryption_mode GlueMlTransform#ml_user_data_encryption_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#ml_user_data_encryption_mode | GlueMlTransform#ml_user_data_encryption_mode}
 
 ---
 
@@ -1657,7 +1659,7 @@ public readonly transformType: string;
 
 The type of machine learning transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#transform_type GlueMlTransform#transform_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#transform_type | GlueMlTransform#transform_type}
 
 ---
 
@@ -1671,7 +1673,7 @@ public readonly findMatchesParameters: GlueMlTransformTransformParametersFindMat
 
 The parameters to configure the find matches transform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#find_matches_parameters GlueMlTransform#find_matches_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#find_matches_parameters | GlueMlTransform#find_matches_parameters}
 
 ---
 
@@ -1706,7 +1708,7 @@ public readonly accuracyCostTradeoff: number;
 
 The value for accuracy and cost tradeoff. A value of 0.5 means balance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#accuracy_cost_tradeoff GlueMlTransform#accuracy_cost_tradeoff}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#accuracy_cost_tradeoff | GlueMlTransform#accuracy_cost_tradeoff}
 
 ---
 
@@ -1720,7 +1722,7 @@ public readonly enforceProvidedLabels: boolean | IResolvable;
 
 If true, forces the output to match the provided labels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#enforce_provided_labels GlueMlTransform#enforce_provided_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#enforce_provided_labels | GlueMlTransform#enforce_provided_labels}
 
 ---
 
@@ -1734,7 +1736,7 @@ public readonly precisionRecallTradeoff: number;
 
 The value for precision and recall tradeoff. A value of 0.5 means no preference.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#precision_recall_tradeoff GlueMlTransform#precision_recall_tradeoff}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#precision_recall_tradeoff | GlueMlTransform#precision_recall_tradeoff}
 
 ---
 
@@ -1748,13 +1750,15 @@ public readonly primaryKeyColumnName: string;
 
 The name of a column that uniquely identifies rows in the source table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#primary_key_column_name GlueMlTransform#primary_key_column_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_ml_transform#primary_key_column_name | GlueMlTransform#primary_key_column_name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueMlTransformInputRecordTablesGlueTablesList <a name="GlueMlTransformInputRecordTablesGlueTablesList" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesGlueTablesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesGlueTablesList.Initializer"></a>
 
@@ -1915,6 +1919,8 @@ public readonly internalValue: IResolvable | GlueMlTransformInputRecordTablesGlu
 
 
 ### GlueMlTransformInputRecordTablesGlueTablesOutputReference <a name="GlueMlTransformInputRecordTablesGlueTablesOutputReference" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesGlueTablesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesGlueTablesOutputReference.Initializer"></a>
 
@@ -2299,6 +2305,8 @@ public readonly internalValue: IResolvable | GlueMlTransformInputRecordTablesGlu
 
 ### GlueMlTransformInputRecordTablesOutputReference <a name="GlueMlTransformInputRecordTablesOutputReference" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformInputRecordTablesOutputReference.Initializer"></a>
 
 ```typescript
@@ -2589,6 +2597,8 @@ public readonly internalValue: IResolvable | GlueMlTransformInputRecordTables;
 
 
 ### GlueMlTransformTransformEncryptionMlUserDataEncryptionOutputReference <a name="GlueMlTransformTransformEncryptionMlUserDataEncryptionOutputReference" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryptionMlUserDataEncryptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryptionMlUserDataEncryptionOutputReference.Initializer"></a>
 
@@ -2896,6 +2906,8 @@ public readonly internalValue: IResolvable | GlueMlTransformTransformEncryptionM
 
 
 ### GlueMlTransformTransformEncryptionOutputReference <a name="GlueMlTransformTransformEncryptionOutputReference" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformEncryptionOutputReference.Initializer"></a>
 
@@ -3216,6 +3228,8 @@ public readonly internalValue: IResolvable | GlueMlTransformTransformEncryption;
 
 
 ### GlueMlTransformTransformParametersFindMatchesParametersOutputReference <a name="GlueMlTransformTransformParametersFindMatchesParametersOutputReference" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParametersFindMatchesParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParametersFindMatchesParametersOutputReference.Initializer"></a>
 
@@ -3581,6 +3595,8 @@ public readonly internalValue: IResolvable | GlueMlTransformTransformParametersF
 
 
 ### GlueMlTransformTransformParametersOutputReference <a name="GlueMlTransformTransformParametersOutputReference" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueMlTransform.GlueMlTransformTransformParametersOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### EventschemasDiscoverer <a name="EventschemasDiscoverer" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscoverer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer awscc_eventschemas_discoverer}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer | awscc_eventschemas_discoverer}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscoverer.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the EventschemasDiscoverer to 
 
 The id of the existing EventschemasDiscoverer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1005,7 +1007,7 @@ SourceArn *string
 
 The ARN of the event bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#source_arn EventschemasDiscoverer#source_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#source_arn | EventschemasDiscoverer#source_arn}
 
 ---
 
@@ -1019,7 +1021,7 @@ CrossAccount interface{}
 
 Defines whether event schemas from other accounts are discovered. Default is True.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#cross_account EventschemasDiscoverer#cross_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#cross_account | EventschemasDiscoverer#cross_account}
 
 ---
 
@@ -1033,7 +1035,7 @@ Description *string
 
 A description for the discoverer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#description EventschemasDiscoverer#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#description | EventschemasDiscoverer#description}
 
 ---
 
@@ -1047,7 +1049,7 @@ Tags interface{}
 
 Tags associated with the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#tags EventschemasDiscoverer#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#tags | EventschemasDiscoverer#tags}
 
 ---
 
@@ -1068,8 +1070,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/eventschemas/v3/eventschemas
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key EventschemasDiscoverer#key}. |
-| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value EventschemasDiscoverer#value}. |
+| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key \| EventschemasDiscoverer#key}. |
+| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value \| EventschemasDiscoverer#value}. |
 
 ---
 
@@ -1081,7 +1083,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key EventschemasDiscoverer#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key | EventschemasDiscoverer#key}.
 
 ---
 
@@ -1093,13 +1095,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value EventschemasDiscoverer#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value | EventschemasDiscoverer#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EventschemasDiscovererTagsList <a name="EventschemasDiscovererTagsList" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsList.Initializer"></a>
 
@@ -1260,6 +1264,8 @@ func InternalValue() interface{}
 
 
 ### EventschemasDiscovererTagsOutputReference <a name="EventschemasDiscovererTagsOutputReference" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsOutputReference.Initializer"></a>
 

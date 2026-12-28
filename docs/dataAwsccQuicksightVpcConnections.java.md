@@ -4,7 +4,9 @@
 
 ### DataAwsccQuicksightVpcConnections <a name="DataAwsccQuicksightVpcConnections" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnections.DataAwsccQuicksightVpcConnections"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connections awscc_quicksight_vpc_connections}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connections | awscc_quicksight_vpc_connections}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnections.DataAwsccQuicksightVpcConnections.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccQuicksightVpcConn
 
 The id of the existing DataAwsccQuicksightVpcConnections that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connections#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connections#import | import section} in the documentation of this resource for the id to use
 
 ---
 

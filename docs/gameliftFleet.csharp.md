@@ -4,7 +4,9 @@
 
 ### GameliftFleet <a name="GameliftFleet" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet awscc_gamelift_fleet}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet | awscc_gamelift_fleet}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleet.Initializer"></a>
 
@@ -844,7 +846,7 @@ The construct id used in the generated config for the GameliftFleet to import.
 
 The id of the existing GameliftFleet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1762,7 +1764,7 @@ public string Cost { get; set; }
 
 Cost of compute can be specified on Anywhere Fleets to prioritize placement across Queue destinations based on Cost.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#cost GameliftFleet#cost}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#cost | GameliftFleet#cost}
 
 ---
 
@@ -1782,7 +1784,7 @@ new GameliftFleetCertificateConfiguration {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetCertificateConfiguration.property.certificateType">CertificateType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#certificate_type GameliftFleet#certificate_type}. |
+| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetCertificateConfiguration.property.certificateType">CertificateType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#certificate_type \| GameliftFleet#certificate_type}. |
 
 ---
 
@@ -1794,7 +1796,7 @@ public string CertificateType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#certificate_type GameliftFleet#certificate_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#certificate_type | GameliftFleet#certificate_type}.
 
 ---
 
@@ -1870,7 +1872,7 @@ new GameliftFleetConfig {
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.fleetType">FleetType</a></code> | <code>string</code> | Indicates whether to use On-Demand instances or Spot instances for this fleet. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.instanceRoleArn">InstanceRoleArn</a></code> | <code>string</code> | A unique identifier for an AWS IAM role that manages access to your AWS services. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.instanceRoleCredentialsProvider">InstanceRoleCredentialsProvider</a></code> | <code>string</code> | Credentials provider implementation that loads credentials from the Amazon EC2 Instance Metadata Service. |
-| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.locations">Locations</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations">GameliftFleetLocations</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#locations GameliftFleet#locations}. |
+| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.locations">Locations</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations">GameliftFleetLocations</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#locations \| GameliftFleet#locations}. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.logPaths">LogPaths</a></code> | <code>string[]</code> | This parameter is no longer used. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.maxSize">MaxSize</a></code> | <code>double</code> | [DEPRECATED] The maximum value that is allowed for the fleet's instance count. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetConfig.property.metricGroups">MetricGroups</a></code> | <code>string[]</code> | The name of an Amazon CloudWatch metric group. |
@@ -1970,7 +1972,7 @@ public string Name { get; set; }
 
 A descriptive label that is associated with a fleet. Fleet names do not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#name GameliftFleet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#name | GameliftFleet#name}
 
 ---
 
@@ -1984,7 +1986,7 @@ public GameliftFleetAnywhereConfiguration AnywhereConfiguration { get; set; }
 
 Configuration for Anywhere fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#anywhere_configuration GameliftFleet#anywhere_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#anywhere_configuration | GameliftFleet#anywhere_configuration}
 
 ---
 
@@ -2000,7 +2002,7 @@ Determines when and how to apply fleet or location capacities.
 
 Allowed options are ON_UPDATE (default), ON_CREATE_AND_UPDATE and ON_CREATE_AND_UPDATE_WITH_AUTOSCALING. If you choose ON_CREATE_AND_UPDATE_WITH_AUTOSCALING, MinSize and MaxSize will still be applied on creation and on updates, but DesiredEC2Instances will only be applied once on fleet creation and will be ignored during updates to prevent conflicts with auto-scaling. During updates with ON_CREATE_AND_UPDATE_WITH_AUTOSCALING chosen, if current desired instance is lower than the new MinSize, it will be increased to the new MinSize; if current desired instance is larger than the new MaxSize, it will be decreased to the new MaxSize.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#apply_capacity GameliftFleet#apply_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#apply_capacity | GameliftFleet#apply_capacity}
 
 ---
 
@@ -2016,7 +2018,7 @@ A unique identifier for a build to be deployed on the new fleet.
 
 If you are deploying the fleet with a custom game build, you must specify this property. The build must have been successfully uploaded to Amazon GameLift and be in a READY status. This fleet setting cannot be changed once the fleet is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#build_id GameliftFleet#build_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#build_id | GameliftFleet#build_id}
 
 ---
 
@@ -2032,7 +2034,7 @@ Indicates whether to generate a TLS/SSL certificate for the new fleet.
 
 TLS certificates are used for encrypting traffic between game clients and game servers running on GameLift. If this parameter is not set, certificate generation is disabled. This fleet setting cannot be changed once the fleet is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#certificate_configuration GameliftFleet#certificate_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#certificate_configuration | GameliftFleet#certificate_configuration}
 
 ---
 
@@ -2046,7 +2048,7 @@ public string ComputeType { get; set; }
 
 ComputeType to differentiate EC2 hardware managed by GameLift and Anywhere hardware managed by the customer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#compute_type GameliftFleet#compute_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#compute_type | GameliftFleet#compute_type}
 
 ---
 
@@ -2060,7 +2062,7 @@ public string Description { get; set; }
 
 A human-readable description of a fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#description GameliftFleet#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#description | GameliftFleet#description}
 
 ---
 
@@ -2076,7 +2078,7 @@ public double DesiredEc2Instances { get; set; }
 
 When creating a new fleet, GameLift automatically sets this value to "1" and initiates a single instance. Once the fleet is active, update this value to trigger GameLift to add or remove instances from the fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#desired_ec2_instances GameliftFleet#desired_ec2_instances}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#desired_ec2_instances | GameliftFleet#desired_ec2_instances}
 
 ---
 
@@ -2090,7 +2092,7 @@ public IResolvable|GameliftFleetEc2InboundPermissions[] Ec2InboundPermissions { 
 
 A range of IP addresses and port settings that allow inbound traffic to connect to server processes on an Amazon GameLift server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#ec2_inbound_permissions GameliftFleet#ec2_inbound_permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#ec2_inbound_permissions | GameliftFleet#ec2_inbound_permissions}
 
 ---
 
@@ -2106,7 +2108,7 @@ The name of an EC2 instance type that is supported in Amazon GameLift.
 
 A fleet instance type determines the computing resources of each instance in the fleet, including CPU, memory, storage, and networking capacity. Amazon GameLift supports the following EC2 instance types. See Amazon EC2 Instance Types for detailed descriptions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#ec2_instance_type GameliftFleet#ec2_instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#ec2_instance_type | GameliftFleet#ec2_instance_type}
 
 ---
 
@@ -2122,7 +2124,7 @@ Indicates whether to use On-Demand instances or Spot instances for this fleet.
 
 If empty, the default is ON_DEMAND. Both categories of instances use identical hardware and configurations based on the instance type selected for this fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#fleet_type GameliftFleet#fleet_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#fleet_type | GameliftFleet#fleet_type}
 
 ---
 
@@ -2138,7 +2140,7 @@ A unique identifier for an AWS IAM role that manages access to your AWS services
 
 With an instance role ARN set, any application that runs on an instance in this fleet can assume the role, including install scripts, server processes, and daemons (background processes). Create a role or look up a role's ARN from the IAM dashboard in the AWS Management Console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#instance_role_arn GameliftFleet#instance_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#instance_role_arn | GameliftFleet#instance_role_arn}
 
 ---
 
@@ -2152,7 +2154,7 @@ public string InstanceRoleCredentialsProvider { get; set; }
 
 Credentials provider implementation that loads credentials from the Amazon EC2 Instance Metadata Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#instance_role_credentials_provider GameliftFleet#instance_role_credentials_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#instance_role_credentials_provider | GameliftFleet#instance_role_credentials_provider}
 
 ---
 
@@ -2164,7 +2166,7 @@ public IResolvable|GameliftFleetLocations[] Locations { get; set; }
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations">GameliftFleetLocations</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#locations GameliftFleet#locations}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#locations | GameliftFleet#locations}.
 
 ---
 
@@ -2180,7 +2182,7 @@ This parameter is no longer used.
 
 When hosting a custom game build, specify where Amazon GameLift should store log files using the Amazon GameLift server API call ProcessReady()
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#log_paths GameliftFleet#log_paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#log_paths | GameliftFleet#log_paths}
 
 ---
 
@@ -2196,7 +2198,7 @@ public double MaxSize { get; set; }
 
 When creating a new fleet, GameLift automatically sets this value to "1". Once the fleet is active, you can change this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#max_size GameliftFleet#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#max_size | GameliftFleet#max_size}
 
 ---
 
@@ -2212,7 +2214,7 @@ The name of an Amazon CloudWatch metric group.
 
 A metric group aggregates the metrics for all fleets in the group. Specify a string containing the metric group name. You can use an existing name or use a new name to create a new metric group. Currently, this parameter can have only one string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#metric_groups GameliftFleet#metric_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#metric_groups | GameliftFleet#metric_groups}
 
 ---
 
@@ -2228,7 +2230,7 @@ public double MinSize { get; set; }
 
 When creating a new fleet, GameLift automatically sets this value to "0". After the fleet is active, you can change this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#min_size GameliftFleet#min_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#min_size | GameliftFleet#min_size}
 
 ---
 
@@ -2244,7 +2246,7 @@ A game session protection policy to apply to all game sessions hosted on instanc
 
 When protected, active game sessions cannot be terminated during a scale-down event. If this parameter is not set, instances in this fleet default to no protection. You can change a fleet's protection policy to affect future game sessions on the fleet. You can also set protection for individual game sessions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#new_game_session_protection_policy GameliftFleet#new_game_session_protection_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#new_game_session_protection_policy | GameliftFleet#new_game_session_protection_policy}
 
 ---
 
@@ -2260,7 +2262,7 @@ A unique identifier for the AWS account with the VPC that you want to peer your 
 
 You can find your account ID in the AWS Management Console under account settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#peer_vpc_aws_account_id GameliftFleet#peer_vpc_aws_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#peer_vpc_aws_account_id | GameliftFleet#peer_vpc_aws_account_id}
 
 ---
 
@@ -2276,7 +2278,7 @@ A unique identifier for a VPC with resources to be accessed by your Amazon GameL
 
 The VPC must be in the same Region as your fleet. To look up a VPC ID, use the VPC Dashboard in the AWS Management Console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#peer_vpc_id GameliftFleet#peer_vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#peer_vpc_id | GameliftFleet#peer_vpc_id}
 
 ---
 
@@ -2290,7 +2292,7 @@ public GameliftFleetPlayerGatewayConfiguration PlayerGatewayConfiguration { get;
 
 Configuration for player gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#player_gateway_configuration GameliftFleet#player_gateway_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#player_gateway_configuration | GameliftFleet#player_gateway_configuration}
 
 ---
 
@@ -2304,7 +2306,7 @@ public string PlayerGatewayMode { get; set; }
 
 The player gateway mode for the fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#player_gateway_mode GameliftFleet#player_gateway_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#player_gateway_mode | GameliftFleet#player_gateway_mode}
 
 ---
 
@@ -2318,7 +2320,7 @@ public GameliftFleetResourceCreationLimitPolicy ResourceCreationLimitPolicy { ge
 
 A policy that limits the number of game sessions an individual player can create over a span of time for this fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#resource_creation_limit_policy GameliftFleet#resource_creation_limit_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#resource_creation_limit_policy | GameliftFleet#resource_creation_limit_policy}
 
 ---
 
@@ -2336,7 +2338,7 @@ Server processes run either a custom game build executable or a Realtime script.
 
 This parameter is required unless the parameters ServerLaunchPath and ServerLaunchParameters are defined. Runtime configuration has replaced these parameters, but fleets that use them will continue to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#runtime_configuration GameliftFleet#runtime_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#runtime_configuration | GameliftFleet#runtime_configuration}
 
 ---
 
@@ -2350,7 +2352,7 @@ public IResolvable|GameliftFleetScalingPolicies[] ScalingPolicies { get; set; }
 
 A list of rules that control how a fleet is scaled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scaling_policies GameliftFleet#scaling_policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scaling_policies | GameliftFleet#scaling_policies}
 
 ---
 
@@ -2368,7 +2370,7 @@ The script must have been successfully uploaded to Amazon GameLift. This fleet s
 
 Note: It is not currently possible to use the !Ref command to reference a script created with a CloudFormation template for the fleet property ScriptId. Instead, use Fn::GetAtt Script.Arn or Fn::GetAtt Script.Id to retrieve either of these properties as input for ScriptId. Alternatively, enter a ScriptId string manually.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#script_id GameliftFleet#script_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#script_id | GameliftFleet#script_id}
 
 ---
 
@@ -2384,7 +2386,7 @@ This parameter is no longer used but is retained for backward compatibility.
 
 Instead, specify server launch parameters in the RuntimeConfiguration parameter. A request must specify either a runtime configuration or values for both ServerLaunchParameters and ServerLaunchPath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#server_launch_parameters GameliftFleet#server_launch_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#server_launch_parameters | GameliftFleet#server_launch_parameters}
 
 ---
 
@@ -2400,7 +2402,7 @@ This parameter is no longer used.
 
 Instead, specify a server launch path using the RuntimeConfiguration parameter. Requests that specify a server launch path and launch parameters instead of a runtime configuration will continue to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#server_launch_path GameliftFleet#server_launch_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#server_launch_path | GameliftFleet#server_launch_path}
 
 ---
 
@@ -2414,7 +2416,7 @@ public IResolvable|GameliftFleetTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#tags GameliftFleet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#tags | GameliftFleet#tags}
 
 ---
 
@@ -2454,7 +2456,7 @@ public double FromPort { get; set; }
 
 A starting value for a range of allowed port numbers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#from_port GameliftFleet#from_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#from_port | GameliftFleet#from_port}
 
 ---
 
@@ -2470,7 +2472,7 @@ A range of allowed IP addresses.
 
 This value must be expressed in CIDR notation. Example: "000.000.000.000/[subnet mask]" or optionally the shortened version "0.0.0.0/[subnet mask]".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#ip_range GameliftFleet#ip_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#ip_range | GameliftFleet#ip_range}
 
 ---
 
@@ -2484,7 +2486,7 @@ public string Protocol { get; set; }
 
 The network communication protocol used by the fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#protocol GameliftFleet#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#protocol | GameliftFleet#protocol}
 
 ---
 
@@ -2500,7 +2502,7 @@ An ending value for a range of allowed port numbers.
 
 Port numbers are end-inclusive. This value must be higher than FromPort.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#to_port GameliftFleet#to_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#to_port | GameliftFleet#to_port}
 
 ---
 
@@ -2522,7 +2524,7 @@ new GameliftFleetLocations {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location GameliftFleet#location}. |
+| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location \| GameliftFleet#location}. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations.property.locationCapacity">LocationCapacity</a></code> | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacity">GameliftFleetLocationsLocationCapacity</a></code> | Current resource capacity settings in a specified fleet or location. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocations.property.playerGatewayStatus">PlayerGatewayStatus</a></code> | <code>string</code> | The player gateway status for the location. |
 
@@ -2536,7 +2538,7 @@ public string Location { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location GameliftFleet#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location | GameliftFleet#location}.
 
 ---
 
@@ -2552,7 +2554,7 @@ Current resource capacity settings in a specified fleet or location.
 
 The location value might refer to a fleet's remote location or its home Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location_capacity GameliftFleet#location_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location_capacity | GameliftFleet#location_capacity}
 
 ---
 
@@ -2566,7 +2568,7 @@ public string PlayerGatewayStatus { get; set; }
 
 The player gateway status for the location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#player_gateway_status GameliftFleet#player_gateway_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#player_gateway_status | GameliftFleet#player_gateway_status}
 
 ---
 
@@ -2608,7 +2610,7 @@ Defaults to MinSize if not defined.
 
 The number of EC2 instances you want to maintain in the specified fleet location. This value must fall between the minimum and maximum size limits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#desired_ec2_instances GameliftFleet#desired_ec2_instances}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#desired_ec2_instances | GameliftFleet#desired_ec2_instances}
 
 ---
 
@@ -2622,7 +2624,7 @@ public GameliftFleetLocationsLocationCapacityManagedCapacityConfiguration Manage
 
 Configuration options for Amazon GameLift Servers-managed capacity behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#managed_capacity_configuration GameliftFleet#managed_capacity_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#managed_capacity_configuration | GameliftFleet#managed_capacity_configuration}
 
 ---
 
@@ -2638,7 +2640,7 @@ The maximum value that is allowed for the fleet's instance count for a location.
 
 When creating a new fleet, GameLift automatically sets this value to "1". Once the fleet is active, you can change this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#max_size GameliftFleet#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#max_size | GameliftFleet#max_size}
 
 ---
 
@@ -2654,7 +2656,7 @@ The minimum value allowed for the fleet's instance count for a location.
 
 When creating a new fleet, GameLift automatically sets this value to "0". After the fleet is active, you can change this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#min_size GameliftFleet#min_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#min_size | GameliftFleet#min_size}
 
 ---
 
@@ -2690,7 +2692,7 @@ public double ScaleInAfterInactivityMinutes { get; set; }
 
 Length of time, in minutes, that Amazon GameLift Servers will wait before scaling in your MinSize and DesiredInstances to 0 after a period with no game session activity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scale_in_after_inactivity_minutes GameliftFleet#scale_in_after_inactivity_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scale_in_after_inactivity_minutes | GameliftFleet#scale_in_after_inactivity_minutes}
 
 ---
 
@@ -2706,7 +2708,7 @@ The strategy Amazon GameLift Servers will use to automatically scale your capaci
 
 Game session activity refers to any active running sessions or game session requests. When set to SCALE_TO_AND_FROM_ZERO, MinSize must not be specified and will be managed automatically. When set to MANUAL, MinSize is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#zero_capacity_strategy GameliftFleet#zero_capacity_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#zero_capacity_strategy | GameliftFleet#zero_capacity_strategy}
 
 ---
 
@@ -2740,7 +2742,7 @@ public string GameServerIpProtocolSupported { get; set; }
 
 The IP protocol supported by the game server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#game_server_ip_protocol_supported GameliftFleet#game_server_ip_protocol_supported}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#game_server_ip_protocol_supported | GameliftFleet#game_server_ip_protocol_supported}
 
 ---
 
@@ -2776,7 +2778,7 @@ public double NewGameSessionsPerCreator { get; set; }
 
 The maximum number of game sessions that an individual can create during the policy period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#new_game_sessions_per_creator GameliftFleet#new_game_sessions_per_creator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#new_game_sessions_per_creator | GameliftFleet#new_game_sessions_per_creator}
 
 ---
 
@@ -2790,7 +2792,7 @@ public double PolicyPeriodInMinutes { get; set; }
 
 The time span used in evaluating the resource creation limit policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#policy_period_in_minutes GameliftFleet#policy_period_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#policy_period_in_minutes | GameliftFleet#policy_period_in_minutes}
 
 ---
 
@@ -2830,7 +2832,7 @@ The maximum amount of time (in seconds) that a game session can remain in status
 
 If the game session is not active before the timeout, activation is terminated and the game session status is changed to TERMINATED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#game_session_activation_timeout_seconds GameliftFleet#game_session_activation_timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#game_session_activation_timeout_seconds | GameliftFleet#game_session_activation_timeout_seconds}
 
 ---
 
@@ -2846,7 +2848,7 @@ The maximum number of game sessions with status ACTIVATING to allow on an instan
 
 This setting limits the amount of instance resources that can be used for new game activations at any one time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#max_concurrent_game_session_activations GameliftFleet#max_concurrent_game_session_activations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#max_concurrent_game_session_activations | GameliftFleet#max_concurrent_game_session_activations}
 
 ---
 
@@ -2860,7 +2862,7 @@ public IResolvable|GameliftFleetRuntimeConfigurationServerProcesses[] ServerProc
 
 A collection of server process configurations that describe which server processes to run on each instance in a fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#server_processes GameliftFleet#server_processes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#server_processes | GameliftFleet#server_processes}
 
 ---
 
@@ -2898,7 +2900,7 @@ public double ConcurrentExecutions { get; set; }
 
 The number of server processes that use this configuration to run concurrently on an instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#concurrent_executions GameliftFleet#concurrent_executions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#concurrent_executions | GameliftFleet#concurrent_executions}
 
 ---
 
@@ -2918,7 +2920,7 @@ Windows (for custom game builds only): C:\game. Example: "C:\game\MyGame\server.
 
 Linux: /local/game. Examples: "/local/game/MyGame/server.exe" or "/local/game/MyRealtimeScript.js"
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#launch_path GameliftFleet#launch_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#launch_path | GameliftFleet#launch_path}
 
 ---
 
@@ -2932,7 +2934,7 @@ public string Parameters { get; set; }
 
 An optional list of parameters to pass to the server executable or Realtime script on launch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#parameters GameliftFleet#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#parameters | GameliftFleet#parameters}
 
 ---
 
@@ -2965,7 +2967,7 @@ new GameliftFleetScalingPolicies {
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.property.comparisonOperator">ComparisonOperator</a></code> | <code>string</code> | Comparison operator to use when measuring a metric against the threshold value. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.property.evaluationPeriods">EvaluationPeriods</a></code> | <code>double</code> | Length of time (in minutes) the metric must be at or beyond the threshold before a scaling event is triggered. |
-| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location GameliftFleet#location}. |
+| <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location \| GameliftFleet#location}. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.property.metricName">MetricName</a></code> | <code>string</code> | Name of the Amazon GameLift-defined metric that is used to trigger a scaling adjustment. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.property.name">Name</a></code> | <code>string</code> | A descriptive label that is associated with a fleet's scaling policy. Policy names do not need to be unique. |
 | <code><a href="#@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPolicies.property.policyType">PolicyType</a></code> | <code>string</code> | The type of scaling policy to create. |
@@ -2988,7 +2990,7 @@ public string ComparisonOperator { get; set; }
 
 Comparison operator to use when measuring a metric against the threshold value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#comparison_operator GameliftFleet#comparison_operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#comparison_operator | GameliftFleet#comparison_operator}
 
 ---
 
@@ -3002,7 +3004,7 @@ public double EvaluationPeriods { get; set; }
 
 Length of time (in minutes) the metric must be at or beyond the threshold before a scaling event is triggered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#evaluation_periods GameliftFleet#evaluation_periods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#evaluation_periods | GameliftFleet#evaluation_periods}
 
 ---
 
@@ -3014,7 +3016,7 @@ public string Location { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location GameliftFleet#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#location | GameliftFleet#location}.
 
 ---
 
@@ -3030,7 +3032,7 @@ Name of the Amazon GameLift-defined metric that is used to trigger a scaling adj
 
 This is required for RuleBased and TargetBased policies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#metric_name GameliftFleet#metric_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#metric_name | GameliftFleet#metric_name}
 
 ---
 
@@ -3044,7 +3046,7 @@ public string Name { get; set; }
 
 A descriptive label that is associated with a fleet's scaling policy. Policy names do not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#name GameliftFleet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#name | GameliftFleet#name}
 
 ---
 
@@ -3060,7 +3062,7 @@ The type of scaling policy to create.
 
 For a target-based policy, set the parameter MetricName to 'PercentAvailableGameSessions' and specify a TargetConfiguration. For a rule-based policy set the following parameters: MetricName, ComparisonOperator, Threshold, EvaluationPeriods, ScalingAdjustmentType, and ScalingAdjustment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#policy_type GameliftFleet#policy_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#policy_type | GameliftFleet#policy_type}
 
 ---
 
@@ -3074,7 +3076,7 @@ public double ScalingAdjustment { get; set; }
 
 Amount of adjustment to make, based on the scaling adjustment type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scaling_adjustment GameliftFleet#scaling_adjustment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scaling_adjustment | GameliftFleet#scaling_adjustment}
 
 ---
 
@@ -3088,7 +3090,7 @@ public string ScalingAdjustmentType { get; set; }
 
 The type of adjustment to make to a fleet's instance count.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scaling_adjustment_type GameliftFleet#scaling_adjustment_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#scaling_adjustment_type | GameliftFleet#scaling_adjustment_type}
 
 ---
 
@@ -3104,7 +3106,7 @@ Current status of the scaling policy.
 
 The scaling policy can be in force only when in an ACTIVE status. Scaling policies can be suspended for individual fleets. If the policy is suspended for a fleet, the policy status does not change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#status GameliftFleet#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#status | GameliftFleet#status}
 
 ---
 
@@ -3118,7 +3120,7 @@ public GameliftFleetScalingPoliciesTargetConfiguration TargetConfiguration { get
 
 An object that contains settings for a target-based scaling policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#target_configuration GameliftFleet#target_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#target_configuration | GameliftFleet#target_configuration}
 
 ---
 
@@ -3132,7 +3134,7 @@ public double Threshold { get; set; }
 
 Metric value used to trigger a scaling event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#threshold GameliftFleet#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#threshold | GameliftFleet#threshold}
 
 ---
 
@@ -3148,7 +3150,7 @@ The current status of the fleet's scaling policies in a requested fleet location
 
 The status PENDING_UPDATE indicates that an update was requested for the fleet but has not yet been completed for the location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#update_status GameliftFleet#update_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#update_status | GameliftFleet#update_status}
 
 ---
 
@@ -3184,7 +3186,7 @@ Desired value to use with a target-based scaling policy.
 
 The value must be relevant for whatever metric the scaling policy is using. For example, in a policy using the metric PercentAvailableGameSessions, the target value should be the preferred size of the fleet's buffer (the percent of capacity that should be idle and ready for new game sessions).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#target_value GameliftFleet#target_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#target_value | GameliftFleet#target_value}
 
 ---
 
@@ -3222,7 +3224,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#key GameliftFleet#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#key | GameliftFleet#key}
 
 ---
 
@@ -3236,13 +3238,15 @@ public string Value { get; set; }
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#value GameliftFleet#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_fleet#value | GameliftFleet#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GameliftFleetAnywhereConfigurationOutputReference <a name="GameliftFleetAnywhereConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetAnywhereConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetAnywhereConfigurationOutputReference.Initializer"></a>
 
@@ -3522,6 +3526,8 @@ public IResolvable|GameliftFleetAnywhereConfiguration InternalValue { get; }
 
 ### GameliftFleetCertificateConfigurationOutputReference <a name="GameliftFleetCertificateConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetCertificateConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetCertificateConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -3800,6 +3806,8 @@ public IResolvable|GameliftFleetCertificateConfiguration InternalValue { get; }
 
 ### GameliftFleetEc2InboundPermissionsList <a name="GameliftFleetEc2InboundPermissionsList" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetEc2InboundPermissionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetEc2InboundPermissionsList.Initializer"></a>
 
 ```csharp
@@ -3959,6 +3967,8 @@ public IResolvable|GameliftFleetEc2InboundPermissions[] InternalValue { get; }
 
 
 ### GameliftFleetEc2InboundPermissionsOutputReference <a name="GameliftFleetEc2InboundPermissionsOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetEc2InboundPermissionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetEc2InboundPermissionsOutputReference.Initializer"></a>
 
@@ -4343,6 +4353,8 @@ public IResolvable|GameliftFleetEc2InboundPermissions InternalValue { get; }
 
 ### GameliftFleetLocationsList <a name="GameliftFleetLocationsList" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsList.Initializer"></a>
 
 ```csharp
@@ -4502,6 +4514,8 @@ public IResolvable|GameliftFleetLocations[] InternalValue { get; }
 
 
 ### GameliftFleetLocationsLocationCapacityManagedCapacityConfigurationOutputReference <a name="GameliftFleetLocationsLocationCapacityManagedCapacityConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacityManagedCapacityConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacityManagedCapacityConfigurationOutputReference.Initializer"></a>
 
@@ -4809,6 +4823,8 @@ public IResolvable|GameliftFleetLocationsLocationCapacityManagedCapacityConfigur
 
 
 ### GameliftFleetLocationsLocationCapacityOutputReference <a name="GameliftFleetLocationsLocationCapacityOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacityOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsLocationCapacityOutputReference.Initializer"></a>
 
@@ -5188,6 +5204,8 @@ public IResolvable|GameliftFleetLocationsLocationCapacity InternalValue { get; }
 
 ### GameliftFleetLocationsOutputReference <a name="GameliftFleetLocationsOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetLocationsOutputReference.Initializer"></a>
 
 ```csharp
@@ -5555,6 +5573,8 @@ public IResolvable|GameliftFleetLocations InternalValue { get; }
 
 ### GameliftFleetPlayerGatewayConfigurationOutputReference <a name="GameliftFleetPlayerGatewayConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetPlayerGatewayConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetPlayerGatewayConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -5832,6 +5852,8 @@ public IResolvable|GameliftFleetPlayerGatewayConfiguration InternalValue { get; 
 
 
 ### GameliftFleetResourceCreationLimitPolicyOutputReference <a name="GameliftFleetResourceCreationLimitPolicyOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetResourceCreationLimitPolicyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetResourceCreationLimitPolicyOutputReference.Initializer"></a>
 
@@ -6139,6 +6161,8 @@ public IResolvable|GameliftFleetResourceCreationLimitPolicy InternalValue { get;
 
 
 ### GameliftFleetRuntimeConfigurationOutputReference <a name="GameliftFleetRuntimeConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationOutputReference.Initializer"></a>
 
@@ -6489,6 +6513,8 @@ public IResolvable|GameliftFleetRuntimeConfiguration InternalValue { get; }
 
 ### GameliftFleetRuntimeConfigurationServerProcessesList <a name="GameliftFleetRuntimeConfigurationServerProcessesList" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationServerProcessesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationServerProcessesList.Initializer"></a>
 
 ```csharp
@@ -6648,6 +6674,8 @@ public IResolvable|GameliftFleetRuntimeConfigurationServerProcesses[] InternalVa
 
 
 ### GameliftFleetRuntimeConfigurationServerProcessesOutputReference <a name="GameliftFleetRuntimeConfigurationServerProcessesOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationServerProcessesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetRuntimeConfigurationServerProcessesOutputReference.Initializer"></a>
 
@@ -7003,6 +7031,8 @@ public IResolvable|GameliftFleetRuntimeConfigurationServerProcesses InternalValu
 
 ### GameliftFleetScalingPoliciesList <a name="GameliftFleetScalingPoliciesList" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesList.Initializer"></a>
 
 ```csharp
@@ -7162,6 +7192,8 @@ public IResolvable|GameliftFleetScalingPolicies[] InternalValue { get; }
 
 
 ### GameliftFleetScalingPoliciesOutputReference <a name="GameliftFleetScalingPoliciesOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesOutputReference.Initializer"></a>
 
@@ -7791,6 +7823,8 @@ public IResolvable|GameliftFleetScalingPolicies InternalValue { get; }
 
 ### GameliftFleetScalingPoliciesTargetConfigurationOutputReference <a name="GameliftFleetScalingPoliciesTargetConfigurationOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesTargetConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetScalingPoliciesTargetConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -8069,6 +8103,8 @@ public IResolvable|GameliftFleetScalingPoliciesTargetConfiguration InternalValue
 
 ### GameliftFleetTagsList <a name="GameliftFleetTagsList" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetTagsList.Initializer"></a>
 
 ```csharp
@@ -8228,6 +8264,8 @@ public IResolvable|GameliftFleetTags[] InternalValue { get; }
 
 
 ### GameliftFleetTagsOutputReference <a name="GameliftFleetTagsOutputReference" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftFleet.GameliftFleetTagsOutputReference.Initializer"></a>
 

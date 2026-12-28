@@ -4,7 +4,9 @@
 
 ### ApiportalProduct <a name="ApiportalProduct" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProduct"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product awscc_apiportal_product}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product | awscc_apiportal_product}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProduct.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The display name of the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#display_name ApiportalProduct#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#display_name | ApiportalProduct#display_name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration controlling how APIs are selected for the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#api_selection_configuration ApiportalProduct#api_selection_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#api_selection_configuration | ApiportalProduct#api_selection_configuration}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#description ApiportalProduct#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#description | ApiportalProduct#description}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags associated with the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#tags ApiportalProduct#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#tags | ApiportalProduct#tags}
 
 ---
 
@@ -671,7 +673,7 @@ The construct id used in the generated config for the ApiportalProduct to import
 
 The id of the existing ApiportalProduct that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1028,7 +1030,7 @@ public java.lang.String getApiSelectionMode();
 
 The mode used to select APIs for the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#api_selection_mode ApiportalProduct#api_selection_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#api_selection_mode | ApiportalProduct#api_selection_mode}
 
 ---
 
@@ -1152,7 +1154,7 @@ public java.lang.String getDisplayName();
 
 The display name of the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#display_name ApiportalProduct#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#display_name | ApiportalProduct#display_name}
 
 ---
 
@@ -1166,7 +1168,7 @@ public ApiportalProductApiSelectionConfiguration getApiSelectionConfiguration();
 
 Configuration controlling how APIs are selected for the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#api_selection_configuration ApiportalProduct#api_selection_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#api_selection_configuration | ApiportalProduct#api_selection_configuration}
 
 ---
 
@@ -1180,7 +1182,7 @@ public java.lang.String getDescription();
 
 A description of the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#description ApiportalProduct#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#description | ApiportalProduct#description}
 
 ---
 
@@ -1194,7 +1196,7 @@ public IResolvable|java.util.List<ApiportalProductTags> getTags();
 
 The tags associated with the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#tags ApiportalProduct#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#tags | ApiportalProduct#tags}
 
 ---
 
@@ -1215,8 +1217,8 @@ ApiportalProductTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.apiportalProduct.ApiportalProductTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#key ApiportalProduct#key}. |
-| <code><a href="#@cdktn/provider-awscc.apiportalProduct.ApiportalProductTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#value ApiportalProduct#value}. |
+| <code><a href="#@cdktn/provider-awscc.apiportalProduct.ApiportalProductTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#key \| ApiportalProduct#key}. |
+| <code><a href="#@cdktn/provider-awscc.apiportalProduct.ApiportalProductTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#value \| ApiportalProduct#value}. |
 
 ---
 
@@ -1228,7 +1230,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#key ApiportalProduct#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#key | ApiportalProduct#key}.
 
 ---
 
@@ -1240,13 +1242,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#value ApiportalProduct#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product#value | ApiportalProduct#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApiportalProductApiSelectionConfigurationOutputReference <a name="ApiportalProductApiSelectionConfigurationOutputReference" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductApiSelectionConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductApiSelectionConfigurationOutputReference.Initializer"></a>
 
@@ -1526,6 +1530,8 @@ public IResolvable|ApiportalProductApiSelectionConfiguration getInternalValue();
 
 ### ApiportalProductTagsList <a name="ApiportalProductTagsList" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductTagsList.Initializer"></a>
 
 ```java
@@ -1685,6 +1691,8 @@ public IResolvable|java.util.List<ApiportalProductTags> getInternalValue();
 
 
 ### ApiportalProductTagsOutputReference <a name="ApiportalProductTagsOutputReference" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProduct.ApiportalProductTagsOutputReference.Initializer"></a>
 

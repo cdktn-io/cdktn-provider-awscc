@@ -4,7 +4,9 @@
 
 ### DataAwsccNetworkfirewallTlsInspectionConfigurations <a name="DataAwsccNetworkfirewallTlsInspectionConfigurations" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_tls_inspection_configurations awscc_networkfirewall_tls_inspection_configurations}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_tls_inspection_configurations | awscc_networkfirewall_tls_inspection_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallTlsInspectionConfigurations.DataAwsccNetworkfirewallTlsInspectionConfigurations.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccNetworkfirewallTl
 
 The id of the existing DataAwsccNetworkfirewallTlsInspectionConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_tls_inspection_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_tls_inspection_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

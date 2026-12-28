@@ -4,7 +4,9 @@
 
 ### LaunchwizardDeployment <a name="LaunchwizardDeployment" id="@cdktn/provider-awscc.launchwizardDeployment.LaunchwizardDeployment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment awscc_launchwizard_deployment}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment | awscc_launchwizard_deployment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.launchwizardDeployment.LaunchwizardDeployment.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Workload deployment pattern name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#deployment_pattern_name LaunchwizardDeployment#deployment_pattern_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#deployment_pattern_name | LaunchwizardDeployment#deployment_pattern_name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Name of LaunchWizard deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#name LaunchwizardDeployment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#name | LaunchwizardDeployment#name}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Workload Name for LaunchWizard deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#workload_name LaunchwizardDeployment#workload_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#workload_name | LaunchwizardDeployment#workload_name}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 LaunchWizard deployment specifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#specifications LaunchwizardDeployment#specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#specifications | LaunchwizardDeployment#specifications}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags for LaunchWizard deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#tags LaunchwizardDeployment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#tags | LaunchwizardDeployment#tags}
 
 ---
 
@@ -663,7 +665,7 @@ The construct id used in the generated config for the LaunchwizardDeployment to 
 
 The id of the existing LaunchwizardDeployment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1167,7 +1169,7 @@ public java.lang.String getDeploymentPatternName();
 
 Workload deployment pattern name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#deployment_pattern_name LaunchwizardDeployment#deployment_pattern_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#deployment_pattern_name | LaunchwizardDeployment#deployment_pattern_name}
 
 ---
 
@@ -1181,7 +1183,7 @@ public java.lang.String getName();
 
 Name of LaunchWizard deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#name LaunchwizardDeployment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#name | LaunchwizardDeployment#name}
 
 ---
 
@@ -1195,7 +1197,7 @@ public java.lang.String getWorkloadName();
 
 Workload Name for LaunchWizard deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#workload_name LaunchwizardDeployment#workload_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#workload_name | LaunchwizardDeployment#workload_name}
 
 ---
 
@@ -1209,7 +1211,7 @@ public java.util.Map<java.lang.String, java.lang.String> getSpecifications();
 
 LaunchWizard deployment specifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#specifications LaunchwizardDeployment#specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#specifications | LaunchwizardDeployment#specifications}
 
 ---
 
@@ -1223,7 +1225,7 @@ public IResolvable|java.util.List<LaunchwizardDeploymentTags> getTags();
 
 Tags for LaunchWizard deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#tags LaunchwizardDeployment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#tags | LaunchwizardDeployment#tags}
 
 ---
 
@@ -1261,7 +1263,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 127 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#key LaunchwizardDeployment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#key | LaunchwizardDeployment#key}
 
 ---
 
@@ -1277,13 +1279,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 255 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#value LaunchwizardDeployment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/launchwizard_deployment#value | LaunchwizardDeployment#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LaunchwizardDeploymentTagsList <a name="LaunchwizardDeploymentTagsList" id="@cdktn/provider-awscc.launchwizardDeployment.LaunchwizardDeploymentTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.launchwizardDeployment.LaunchwizardDeploymentTagsList.Initializer"></a>
 
@@ -1444,6 +1448,8 @@ public IResolvable|java.util.List<LaunchwizardDeploymentTags> getInternalValue()
 
 
 ### LaunchwizardDeploymentTagsOutputReference <a name="LaunchwizardDeploymentTagsOutputReference" id="@cdktn/provider-awscc.launchwizardDeployment.LaunchwizardDeploymentTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.launchwizardDeployment.LaunchwizardDeploymentTagsOutputReference.Initializer"></a>
 

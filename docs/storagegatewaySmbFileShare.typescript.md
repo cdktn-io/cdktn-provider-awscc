@@ -4,7 +4,9 @@
 
 ### StoragegatewaySmbFileShare <a name="StoragegatewaySmbFileShare" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShare"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share awscc_storagegateway_smb_file_share}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share | awscc_storagegateway_smb_file_share}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShare.Initializer"></a>
 
@@ -711,7 +713,7 @@ The construct id used in the generated config for the StoragegatewaySmbFileShare
 
 The id of the existing StoragegatewaySmbFileShare that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1561,7 +1563,7 @@ public readonly cacheStaleTimeoutInSeconds: number;
 
 How long the directory contents cached by the gateway are considered valid.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#cache_stale_timeout_in_seconds StoragegatewaySmbFileShare#cache_stale_timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#cache_stale_timeout_in_seconds | StoragegatewaySmbFileShare#cache_stale_timeout_in_seconds}
 
 ---
 
@@ -1695,7 +1697,7 @@ public readonly gatewayArn: string;
 
 The ARN of the S3 File Gateway that hosts the share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#gateway_arn StoragegatewaySmbFileShare#gateway_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#gateway_arn | StoragegatewaySmbFileShare#gateway_arn}
 
 ---
 
@@ -1709,7 +1711,7 @@ public readonly locationArn: string;
 
 The ARN of the S3 bucket, or bucket prefix, the share exposes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#location_arn StoragegatewaySmbFileShare#location_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#location_arn | StoragegatewaySmbFileShare#location_arn}
 
 ---
 
@@ -1723,7 +1725,7 @@ public readonly role: string;
 
 The ARN of the IAM role the gateway assumes when it accesses the S3 location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#role StoragegatewaySmbFileShare#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#role | StoragegatewaySmbFileShare#role}
 
 ---
 
@@ -1737,7 +1739,7 @@ public readonly accessBasedEnumeration: boolean | IResolvable;
 
 Whether clients see only the files and folders they may access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#access_based_enumeration StoragegatewaySmbFileShare#access_based_enumeration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#access_based_enumeration | StoragegatewaySmbFileShare#access_based_enumeration}
 
 ---
 
@@ -1751,7 +1753,7 @@ public readonly adminUserList: string[];
 
 Users and groups granted administrative privileges on the SMB share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#admin_user_list StoragegatewaySmbFileShare#admin_user_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#admin_user_list | StoragegatewaySmbFileShare#admin_user_list}
 
 ---
 
@@ -1767,7 +1769,7 @@ The ARN of the CloudWatch log group that receives the share's audit logs.
 
 Removing this property from a template detaches audit logging: the update sends the empty string, which the service treats as the reset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#audit_destination_arn StoragegatewaySmbFileShare#audit_destination_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#audit_destination_arn | StoragegatewaySmbFileShare#audit_destination_arn}
 
 ---
 
@@ -1783,7 +1785,7 @@ The authentication the SMB share uses.
 
 The service accepts ActiveDirectory and GuestAccess; it is a length-bounded string in the API model rather than an enumeration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#authentication StoragegatewaySmbFileShare#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#authentication | StoragegatewaySmbFileShare#authentication}
 
 ---
 
@@ -1797,7 +1799,7 @@ public readonly bucketRegion: string;
 
 The Region of the S3 bucket, required when the bucket is reached through a VPC endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#bucket_region StoragegatewaySmbFileShare#bucket_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#bucket_region | StoragegatewaySmbFileShare#bucket_region}
 
 ---
 
@@ -1813,7 +1815,7 @@ Refresh cache information for the file share.
 
 Removing this property from a template leaves the share's current value: the service documents no value that resets it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#cache_attributes StoragegatewaySmbFileShare#cache_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#cache_attributes | StoragegatewaySmbFileShare#cache_attributes}
 
 ---
 
@@ -1827,7 +1829,7 @@ public readonly caseSensitivity: string;
 
 Whether the SMB share is case sensitive or defers to the client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#case_sensitivity StoragegatewaySmbFileShare#case_sensitivity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#case_sensitivity | StoragegatewaySmbFileShare#case_sensitivity}
 
 ---
 
@@ -1843,7 +1845,7 @@ The S3 storage class for new objects.
 
 The service accepts S3_STANDARD, S3_INTELLIGENT_TIERING, S3_STANDARD_IA and S3_ONEZONE_IA; it is a length-bounded string in the API model rather than an enumeration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#default_storage_class StoragegatewaySmbFileShare#default_storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#default_storage_class | StoragegatewaySmbFileShare#default_storage_class}
 
 ---
 
@@ -1857,7 +1859,7 @@ public readonly encryptionType: string;
 
 The server-side encryption the gateway applies to objects it writes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#encryption_type StoragegatewaySmbFileShare#encryption_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#encryption_type | StoragegatewaySmbFileShare#encryption_type}
 
 ---
 
@@ -1873,7 +1875,7 @@ The name of the file share, which defaults to the bucket name when omitted.
 
 Removing this property from a template leaves the share's current value: the service documents no value that resets it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#file_share_name StoragegatewaySmbFileShare#file_share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#file_share_name | StoragegatewaySmbFileShare#file_share_name}
 
 ---
 
@@ -1887,7 +1889,7 @@ public readonly guessMimeTypeEnabled: boolean | IResolvable;
 
 Whether the gateway infers the MIME type of uploaded objects from their extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#guess_mime_type_enabled StoragegatewaySmbFileShare#guess_mime_type_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#guess_mime_type_enabled | StoragegatewaySmbFileShare#guess_mime_type_enabled}
 
 ---
 
@@ -1901,7 +1903,7 @@ public readonly invalidUserList: string[];
 
 Users and groups denied access to the SMB share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#invalid_user_list StoragegatewaySmbFileShare#invalid_user_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#invalid_user_list | StoragegatewaySmbFileShare#invalid_user_list}
 
 ---
 
@@ -1915,7 +1917,7 @@ public readonly kmsEncrypted: boolean | IResolvable;
 
 Deprecated by the service in favour of EncryptionType; true selects KMS encryption. Retained because it remains readable and settable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#kms_encrypted StoragegatewaySmbFileShare#kms_encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#kms_encrypted | StoragegatewaySmbFileShare#kms_encrypted}
 
 ---
 
@@ -1931,7 +1933,7 @@ The KMS key used for encryption, when EncryptionType selects KMS.
 
 Removing this property from a template leaves the share's current value: the service documents no value that resets it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#kms_key StoragegatewaySmbFileShare#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#kms_key | StoragegatewaySmbFileShare#kms_key}
 
 ---
 
@@ -1945,7 +1947,7 @@ public readonly notificationPolicy: string;
 
 The upload-notification settling period, as a JSON document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#notification_policy StoragegatewaySmbFileShare#notification_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#notification_policy | StoragegatewaySmbFileShare#notification_policy}
 
 ---
 
@@ -1959,7 +1961,7 @@ public readonly objectAcl: string;
 
 The canned S3 ACL applied to objects the gateway writes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#object_acl StoragegatewaySmbFileShare#object_acl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#object_acl | StoragegatewaySmbFileShare#object_acl}
 
 ---
 
@@ -1975,7 +1977,7 @@ Whether the SMB share grants opportunistic locks.
 
 Removing this property from a template leaves the live value unchanged rather than restoring the created default, because that default depends on the gateway's software version -- opportunistic locking is enabled by default only on appliances at 1.19.0.0 or above -- and the version is not part of this resource. Set the value explicitly rather than relying on removal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#oplocks_enabled StoragegatewaySmbFileShare#oplocks_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#oplocks_enabled | StoragegatewaySmbFileShare#oplocks_enabled}
 
 ---
 
@@ -1989,7 +1991,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether clients may write to the share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#read_only StoragegatewaySmbFileShare#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#read_only | StoragegatewaySmbFileShare#read_only}
 
 ---
 
@@ -2003,7 +2005,7 @@ public readonly requesterPays: boolean | IResolvable;
 
 Whether the bucket is a Requester Pays bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#requester_pays StoragegatewaySmbFileShare#requester_pays}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#requester_pays | StoragegatewaySmbFileShare#requester_pays}
 
 ---
 
@@ -2017,7 +2019,7 @@ public readonly smbaclEnabled: boolean | IResolvable;
 
 Whether the SMB share uses Windows ACLs rather than POSIX permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#smbacl_enabled StoragegatewaySmbFileShare#smbacl_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#smbacl_enabled | StoragegatewaySmbFileShare#smbacl_enabled}
 
 ---
 
@@ -2031,7 +2033,7 @@ public readonly tags: IResolvable | StoragegatewaySmbFileShareTags[];
 
 Tags assigned to the file share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#tags StoragegatewaySmbFileShare#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#tags | StoragegatewaySmbFileShare#tags}
 
 ---
 
@@ -2045,7 +2047,7 @@ public readonly validUserList: string[];
 
 Users and groups permitted to access the SMB share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#valid_user_list StoragegatewaySmbFileShare#valid_user_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#valid_user_list | StoragegatewaySmbFileShare#valid_user_list}
 
 ---
 
@@ -2059,7 +2061,7 @@ public readonly vpcEndpointDnsName: string;
 
 The DNS name of the S3 VPC endpoint the gateway uses to reach the bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#vpc_endpoint_dns_name StoragegatewaySmbFileShare#vpc_endpoint_dns_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#vpc_endpoint_dns_name | StoragegatewaySmbFileShare#vpc_endpoint_dns_name}
 
 ---
 
@@ -2077,8 +2079,8 @@ const storagegatewaySmbFileShareTags: storagegatewaySmbFileShare.StoragegatewayS
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#key StoragegatewaySmbFileShare#key}. |
-| <code><a href="#@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#value StoragegatewaySmbFileShare#value}. |
+| <code><a href="#@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#key \| StoragegatewaySmbFileShare#key}. |
+| <code><a href="#@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#value \| StoragegatewaySmbFileShare#value}. |
 
 ---
 
@@ -2090,7 +2092,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#key StoragegatewaySmbFileShare#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#key | StoragegatewaySmbFileShare#key}.
 
 ---
 
@@ -2102,13 +2104,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#value StoragegatewaySmbFileShare#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_smb_file_share#value | StoragegatewaySmbFileShare#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StoragegatewaySmbFileShareCacheAttributesOutputReference <a name="StoragegatewaySmbFileShareCacheAttributesOutputReference" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareCacheAttributesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareCacheAttributesOutputReference.Initializer"></a>
 
@@ -2388,6 +2392,8 @@ public readonly internalValue: IResolvable | StoragegatewaySmbFileShareCacheAttr
 
 ### StoragegatewaySmbFileShareTagsList <a name="StoragegatewaySmbFileShareTagsList" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTagsList.Initializer"></a>
 
 ```typescript
@@ -2547,6 +2553,8 @@ public readonly internalValue: IResolvable | StoragegatewaySmbFileShareTags[];
 
 
 ### StoragegatewaySmbFileShareTagsOutputReference <a name="StoragegatewaySmbFileShareTagsOutputReference" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewaySmbFileShare.StoragegatewaySmbFileShareTagsOutputReference.Initializer"></a>
 

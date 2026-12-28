@@ -4,7 +4,9 @@
 
 ### DatazoneDomainUnit <a name="DatazoneDomainUnit" id="@cdktn/provider-awscc.datazoneDomainUnit.DatazoneDomainUnit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit awscc_datazone_domain_unit}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit | awscc_datazone_domain_unit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneDomainUnit.DatazoneDomainUnit.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DatazoneDomainUnit to impo
 
 The id of the existing DatazoneDomainUnit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1011,7 +1013,7 @@ public string DomainIdentifier { get; set; }
 
 The ID of the domain where you want to create a domain unit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#domain_identifier DatazoneDomainUnit#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#domain_identifier | DatazoneDomainUnit#domain_identifier}
 
 ---
 
@@ -1025,7 +1027,7 @@ public string Name { get; set; }
 
 The name of the domain unit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#name DatazoneDomainUnit#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#name | DatazoneDomainUnit#name}
 
 ---
 
@@ -1039,7 +1041,7 @@ public string ParentDomainUnitIdentifier { get; set; }
 
 The ID of the parent domain unit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#parent_domain_unit_identifier DatazoneDomainUnit#parent_domain_unit_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#parent_domain_unit_identifier | DatazoneDomainUnit#parent_domain_unit_identifier}
 
 ---
 
@@ -1053,7 +1055,7 @@ public string Description { get; set; }
 
 The description of the domain unit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#description DatazoneDomainUnit#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_domain_unit#description | DatazoneDomainUnit#description}
 
 ---
 

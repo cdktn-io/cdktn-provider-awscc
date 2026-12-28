@@ -4,7 +4,9 @@
 
 ### GlueBlueprint <a name="GlueBlueprint" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint awscc_glue_blueprint}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint | awscc_glue_blueprint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprint.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the GlueBlueprint to import.
 
 The id of the existing GlueBlueprint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1020,7 +1022,7 @@ BlueprintLocation *string
 
 Specifies a path in Amazon S3 where the blueprint is published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#blueprint_location GlueBlueprint#blueprint_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#blueprint_location | GlueBlueprint#blueprint_location}
 
 ---
 
@@ -1034,7 +1036,7 @@ Name *string
 
 The name of the blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#name GlueBlueprint#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#name | GlueBlueprint#name}
 
 ---
 
@@ -1048,7 +1050,7 @@ Description *string
 
 A description of the blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#description GlueBlueprint#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#description | GlueBlueprint#description}
 
 ---
 
@@ -1062,7 +1064,7 @@ Tags interface{}
 
 The tags to be applied to this blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#tags GlueBlueprint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#tags | GlueBlueprint#tags}
 
 ---
 
@@ -1098,7 +1100,7 @@ Key *string
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#key GlueBlueprint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#key | GlueBlueprint#key}
 
 ---
 
@@ -1112,13 +1114,15 @@ Value *string
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#value GlueBlueprint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_blueprint#value | GlueBlueprint#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueBlueprintTagsList <a name="GlueBlueprintTagsList" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsList.Initializer"></a>
 
@@ -1279,6 +1283,8 @@ func InternalValue() interface{}
 
 
 ### GlueBlueprintTagsOutputReference <a name="GlueBlueprintTagsOutputReference" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueBlueprint.GlueBlueprintTagsOutputReference.Initializer"></a>
 

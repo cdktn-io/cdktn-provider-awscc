@@ -4,7 +4,9 @@
 
 ### DataAwsccSyntheticsCanary <a name="DataAwsccSyntheticsCanary" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanary"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary awscc_synthetics_canary}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary | awscc_synthetics_canary}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanary.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary#id DataAwsccSyntheticsCanary#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary#id | DataAwsccSyntheticsCanary#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccSyntheticsCanary 
 
 The id of the existing DataAwsccSyntheticsCanary that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1098,7 +1100,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary#id DataAwsccSyntheticsCanary#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/synthetics_canary#id | DataAwsccSyntheticsCanary#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1216,6 +1218,8 @@ DataAwsccSyntheticsCanaryVpcConfig.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSyntheticsCanaryArtifactConfigOutputReference <a name="DataAwsccSyntheticsCanaryArtifactConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryArtifactConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryArtifactConfigOutputReference.Initializer"></a>
 
@@ -1476,6 +1480,8 @@ public DataAwsccSyntheticsCanaryArtifactConfig getInternalValue();
 
 
 ### DataAwsccSyntheticsCanaryArtifactConfigS3EncryptionOutputReference <a name="DataAwsccSyntheticsCanaryArtifactConfigS3EncryptionOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryArtifactConfigS3EncryptionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryArtifactConfigS3EncryptionOutputReference.Initializer"></a>
 
@@ -1748,6 +1754,8 @@ public DataAwsccSyntheticsCanaryArtifactConfigS3Encryption getInternalValue();
 
 ### DataAwsccSyntheticsCanaryBrowserConfigsList <a name="DataAwsccSyntheticsCanaryBrowserConfigsList" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryBrowserConfigsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryBrowserConfigsList.Initializer"></a>
 
 ```java
@@ -1896,6 +1904,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSyntheticsCanaryBrowserConfigsOutputReference <a name="DataAwsccSyntheticsCanaryBrowserConfigsOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryBrowserConfigsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryBrowserConfigsOutputReference.Initializer"></a>
 
@@ -2175,6 +2185,8 @@ public DataAwsccSyntheticsCanaryBrowserConfigs getInternalValue();
 
 ### DataAwsccSyntheticsCanaryCodeDependenciesList <a name="DataAwsccSyntheticsCanaryCodeDependenciesList" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryCodeDependenciesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryCodeDependenciesList.Initializer"></a>
 
 ```java
@@ -2323,6 +2335,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSyntheticsCanaryCodeDependenciesOutputReference <a name="DataAwsccSyntheticsCanaryCodeDependenciesOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryCodeDependenciesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryCodeDependenciesOutputReference.Initializer"></a>
 
@@ -2612,6 +2626,8 @@ public DataAwsccSyntheticsCanaryCodeDependencies getInternalValue();
 
 
 ### DataAwsccSyntheticsCanaryCodeOutputReference <a name="DataAwsccSyntheticsCanaryCodeOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryCodeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryCodeOutputReference.Initializer"></a>
 
@@ -2950,6 +2966,8 @@ public DataAwsccSyntheticsCanaryCode getInternalValue();
 
 ### DataAwsccSyntheticsCanaryRunConfigOutputReference <a name="DataAwsccSyntheticsCanaryRunConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryRunConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryRunConfigOutputReference.Initializer"></a>
 
 ```java
@@ -3254,6 +3272,8 @@ public DataAwsccSyntheticsCanaryRunConfig getInternalValue();
 
 ### DataAwsccSyntheticsCanaryScheduleOutputReference <a name="DataAwsccSyntheticsCanaryScheduleOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryScheduleOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryScheduleOutputReference.Initializer"></a>
 
 ```java
@@ -3536,6 +3556,8 @@ public DataAwsccSyntheticsCanarySchedule getInternalValue();
 
 ### DataAwsccSyntheticsCanaryScheduleRetryConfigOutputReference <a name="DataAwsccSyntheticsCanaryScheduleRetryConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryScheduleRetryConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryScheduleRetryConfigOutputReference.Initializer"></a>
 
 ```java
@@ -3796,6 +3818,8 @@ public DataAwsccSyntheticsCanaryScheduleRetryConfig getInternalValue();
 
 ### DataAwsccSyntheticsCanaryTagsList <a name="DataAwsccSyntheticsCanaryTagsList" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryTagsList.Initializer"></a>
 
 ```java
@@ -3944,6 +3968,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSyntheticsCanaryTagsOutputReference <a name="DataAwsccSyntheticsCanaryTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryTagsOutputReference.Initializer"></a>
 
@@ -4234,6 +4260,8 @@ public DataAwsccSyntheticsCanaryTags getInternalValue();
 
 ### DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsList <a name="DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsList" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsList.Initializer"></a>
 
 ```java
@@ -4382,6 +4410,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsOutputReference <a name="DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshotsOutputReference.Initializer"></a>
 
@@ -4672,6 +4702,8 @@ public DataAwsccSyntheticsCanaryVisualReferenceBaseScreenshots getInternalValue(
 
 ### DataAwsccSyntheticsCanaryVisualReferenceOutputReference <a name="DataAwsccSyntheticsCanaryVisualReferenceOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferenceOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferenceOutputReference.Initializer"></a>
 
 ```java
@@ -4954,6 +4986,8 @@ public DataAwsccSyntheticsCanaryVisualReference getInternalValue();
 
 ### DataAwsccSyntheticsCanaryVisualReferencesList <a name="DataAwsccSyntheticsCanaryVisualReferencesList" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferencesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferencesList.Initializer"></a>
 
 ```java
@@ -5102,6 +5136,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSyntheticsCanaryVisualReferencesOutputReference <a name="DataAwsccSyntheticsCanaryVisualReferencesOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferencesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVisualReferencesOutputReference.Initializer"></a>
 
@@ -5402,6 +5438,8 @@ public DataAwsccSyntheticsCanaryVisualReferences getInternalValue();
 
 
 ### DataAwsccSyntheticsCanaryVpcConfigOutputReference <a name="DataAwsccSyntheticsCanaryVpcConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVpcConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSyntheticsCanary.DataAwsccSyntheticsCanaryVpcConfigOutputReference.Initializer"></a>
 

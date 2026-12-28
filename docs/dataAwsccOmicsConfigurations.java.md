@@ -4,7 +4,9 @@
 
 ### DataAwsccOmicsConfigurations <a name="DataAwsccOmicsConfigurations" id="@cdktn/provider-awscc.dataAwsccOmicsConfigurations.DataAwsccOmicsConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/omics_configurations awscc_omics_configurations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/omics_configurations | awscc_omics_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOmicsConfigurations.DataAwsccOmicsConfigurations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccOmicsConfiguratio
 
 The id of the existing DataAwsccOmicsConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/omics_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/omics_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### FmsApplicationsList <a name="FmsApplicationsList" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list awscc_fms_applications_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list | awscc_fms_applications_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsList.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the FmsApplicationsList to imp
 
 The id of the existing FmsApplicationsList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -903,7 +905,7 @@ public readonly appName: string;
 
 The application's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#app_name FmsApplicationsList#app_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#app_name | FmsApplicationsList#app_name}
 
 ---
 
@@ -917,7 +919,7 @@ public readonly port: number;
 
 The application's port number, for example 80.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#port FmsApplicationsList#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#port | FmsApplicationsList#port}
 
 ---
 
@@ -933,7 +935,7 @@ The IP protocol name or number.
 
 The name can be one of tcp, udp, or icmp. For information on possible numbers, see Protocol Numbers (https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#protocol FmsApplicationsList#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#protocol | FmsApplicationsList#protocol}
 
 ---
 
@@ -1044,7 +1046,7 @@ public readonly appsList: IResolvable | FmsApplicationsListAppsListStruct[];
 
 An array of applications in the Firewall Manager applications list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#apps_list FmsApplicationsList#apps_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#apps_list | FmsApplicationsList#apps_list}
 
 ---
 
@@ -1058,7 +1060,7 @@ public readonly listName: string;
 
 The name of the Firewall Manager applications list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#list_name FmsApplicationsList#list_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#list_name | FmsApplicationsList#list_name}
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly tags: IResolvable | FmsApplicationsListTags[];
 
 An array of key-value pairs to apply to the applications list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#tags FmsApplicationsList#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#tags | FmsApplicationsList#tags}
 
 ---
 
@@ -1105,7 +1107,7 @@ public readonly key: string;
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#key FmsApplicationsList#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#key | FmsApplicationsList#key}
 
 ---
 
@@ -1119,13 +1121,15 @@ public readonly value: string;
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#value FmsApplicationsList#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fms_applications_list#value | FmsApplicationsList#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FmsApplicationsListAppsListStructList <a name="FmsApplicationsListAppsListStructList" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListAppsListStructList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListAppsListStructList.Initializer"></a>
 
@@ -1286,6 +1290,8 @@ public readonly internalValue: IResolvable | FmsApplicationsListAppsListStruct[]
 
 
 ### FmsApplicationsListAppsListStructOutputReference <a name="FmsApplicationsListAppsListStructOutputReference" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListAppsListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListAppsListStructOutputReference.Initializer"></a>
 
@@ -1620,6 +1626,8 @@ public readonly internalValue: IResolvable | FmsApplicationsListAppsListStruct;
 
 ### FmsApplicationsListTagsList <a name="FmsApplicationsListTagsList" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListTagsList.Initializer"></a>
 
 ```typescript
@@ -1779,6 +1787,8 @@ public readonly internalValue: IResolvable | FmsApplicationsListTags[];
 
 
 ### FmsApplicationsListTagsOutputReference <a name="FmsApplicationsListTagsOutputReference" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fmsApplicationsList.FmsApplicationsListTagsOutputReference.Initializer"></a>
 

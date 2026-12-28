@@ -4,7 +4,9 @@
 
 ### DataAwsccLicensemanagerReportGenerator <a name="DataAwsccLicensemanagerReportGenerator" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGenerator"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/licensemanager_report_generator awscc_licensemanager_report_generator}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/licensemanager_report_generator | awscc_licensemanager_report_generator}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGenerator.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccLicensemanagerRep
 
 The id of the existing DataAwsccLicensemanagerReportGenerator that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/licensemanager_report_generator#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/licensemanager_report_generator#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -832,7 +834,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/licensemanager_report_generator#id DataAwsccLicensemanagerReportGenerator#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/licensemanager_report_generator#id | DataAwsccLicensemanagerReportGenerator#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -886,6 +888,8 @@ const dataAwsccLicensemanagerReportGeneratorTags: dataAwsccLicensemanagerReportG
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccLicensemanagerReportGeneratorReportContextOutputReference <a name="DataAwsccLicensemanagerReportGeneratorReportContextOutputReference" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorReportContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorReportContextOutputReference.Initializer"></a>
 
@@ -1180,6 +1184,8 @@ public readonly internalValue: DataAwsccLicensemanagerReportGeneratorReportConte
 
 ### DataAwsccLicensemanagerReportGeneratorReportFrequencyOutputReference <a name="DataAwsccLicensemanagerReportGeneratorReportFrequencyOutputReference" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorReportFrequencyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorReportFrequencyOutputReference.Initializer"></a>
 
 ```typescript
@@ -1450,6 +1456,8 @@ public readonly internalValue: DataAwsccLicensemanagerReportGeneratorReportFrequ
 
 
 ### DataAwsccLicensemanagerReportGeneratorS3LocationOutputReference <a name="DataAwsccLicensemanagerReportGeneratorS3LocationOutputReference" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorS3LocationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorS3LocationOutputReference.Initializer"></a>
 
@@ -1722,6 +1730,8 @@ public readonly internalValue: DataAwsccLicensemanagerReportGeneratorS3Location;
 
 ### DataAwsccLicensemanagerReportGeneratorTagsList <a name="DataAwsccLicensemanagerReportGeneratorTagsList" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorTagsList.Initializer"></a>
 
 ```typescript
@@ -1870,6 +1880,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccLicensemanagerReportGeneratorTagsOutputReference <a name="DataAwsccLicensemanagerReportGeneratorTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLicensemanagerReportGenerator.DataAwsccLicensemanagerReportGeneratorTagsOutputReference.Initializer"></a>
 

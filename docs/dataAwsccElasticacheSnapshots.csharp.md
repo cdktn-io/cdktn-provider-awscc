@@ -4,7 +4,9 @@
 
 ### DataAwsccElasticacheSnapshots <a name="DataAwsccElasticacheSnapshots" id="@cdktn/provider-awscc.dataAwsccElasticacheSnapshots.DataAwsccElasticacheSnapshots"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_snapshots awscc_elasticache_snapshots}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_snapshots | awscc_elasticache_snapshots}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccElasticacheSnapshots.DataAwsccElasticacheSnapshots.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccElasticacheSnapsh
 
 The id of the existing DataAwsccElasticacheSnapshots that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_snapshots#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/elasticache_snapshots#import | import section} in the documentation of this resource for the id to use
 
 ---
 

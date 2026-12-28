@@ -4,7 +4,9 @@
 
 ### BedrockSession <a name="BedrockSession" id="@cdktn/provider-awscc.bedrockSession.BedrockSession"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session awscc_bedrock_session}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session | awscc_bedrock_session}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockSession.BedrockSession.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Name (ARN) of the KMS key to use to encrypt the session data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#encryption_key_arn BedrockSession#encryption_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#encryption_key_arn | BedrockSession#encryption_key_arn}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A map of key-value pairs containing attributes to be persisted across the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#session_metadata BedrockSession#session_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#session_metadata | BedrockSession#session_metadata}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of tags associated with the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#tags BedrockSession#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#tags | BedrockSession#tags}
 
 ---
 
@@ -646,7 +648,7 @@ The construct id used in the generated config for the BedrockSession to import.
 
 The id of the existing BedrockSession that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1091,7 +1093,7 @@ public java.lang.String getEncryptionKeyArn();
 
 The Amazon Resource Name (ARN) of the KMS key to use to encrypt the session data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#encryption_key_arn BedrockSession#encryption_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#encryption_key_arn | BedrockSession#encryption_key_arn}
 
 ---
 
@@ -1105,7 +1107,7 @@ public java.util.Map<java.lang.String, java.lang.String> getSessionMetadata();
 
 A map of key-value pairs containing attributes to be persisted across the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#session_metadata BedrockSession#session_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#session_metadata | BedrockSession#session_metadata}
 
 ---
 
@@ -1119,7 +1121,7 @@ public IResolvable|java.util.List<BedrockSessionTags> getTags();
 
 A list of tags associated with the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#tags BedrockSession#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#tags | BedrockSession#tags}
 
 ---
 
@@ -1155,7 +1157,7 @@ public java.lang.String getKey();
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#key BedrockSession#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#key | BedrockSession#key}
 
 ---
 
@@ -1169,13 +1171,15 @@ public java.lang.String getValue();
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#value BedrockSession#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_session#value | BedrockSession#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BedrockSessionTagsList <a name="BedrockSessionTagsList" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionTagsList.Initializer"></a>
 
@@ -1336,6 +1340,8 @@ public IResolvable|java.util.List<BedrockSessionTags> getInternalValue();
 
 
 ### BedrockSessionTagsOutputReference <a name="BedrockSessionTagsOutputReference" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockSession.BedrockSessionTagsOutputReference.Initializer"></a>
 

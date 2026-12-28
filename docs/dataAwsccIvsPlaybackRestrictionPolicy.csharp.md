@@ -4,7 +4,9 @@
 
 ### DataAwsccIvsPlaybackRestrictionPolicy <a name="DataAwsccIvsPlaybackRestrictionPolicy" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackRestrictionPolicy.DataAwsccIvsPlaybackRestrictionPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivs_playback_restriction_policy awscc_ivs_playback_restriction_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivs_playback_restriction_policy | awscc_ivs_playback_restriction_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackRestrictionPolicy.DataAwsccIvsPlaybackRestrictionPolicy.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccIvsPlaybackRestri
 
 The id of the existing DataAwsccIvsPlaybackRestrictionPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivs_playback_restriction_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivs_playback_restriction_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -797,7 +799,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivs_playback_restriction_policy#id DataAwsccIvsPlaybackRestrictionPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ivs_playback_restriction_policy#id | DataAwsccIvsPlaybackRestrictionPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -820,6 +822,8 @@ new DataAwsccIvsPlaybackRestrictionPolicyTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccIvsPlaybackRestrictionPolicyTagsList <a name="DataAwsccIvsPlaybackRestrictionPolicyTagsList" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackRestrictionPolicy.DataAwsccIvsPlaybackRestrictionPolicyTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackRestrictionPolicy.DataAwsccIvsPlaybackRestrictionPolicyTagsList.Initializer"></a>
 
@@ -969,6 +973,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccIvsPlaybackRestrictionPolicyTagsOutputReference <a name="DataAwsccIvsPlaybackRestrictionPolicyTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackRestrictionPolicy.DataAwsccIvsPlaybackRestrictionPolicyTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIvsPlaybackRestrictionPolicy.DataAwsccIvsPlaybackRestrictionPolicyTagsOutputReference.Initializer"></a>
 

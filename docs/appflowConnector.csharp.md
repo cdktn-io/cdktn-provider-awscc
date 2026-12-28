@@ -4,7 +4,9 @@
 
 ### AppflowConnector <a name="AppflowConnector" id="@cdktn/provider-awscc.appflowConnector.AppflowConnector"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector awscc_appflow_connector}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector | awscc_appflow_connector}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appflowConnector.AppflowConnector.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the AppflowConnector to import
 
 The id of the existing AppflowConnector that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -976,7 +978,7 @@ public AppflowConnectorConnectorProvisioningConfig ConnectorProvisioningConfig {
 
 Contains information about the configuration of the connector being registered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#connector_provisioning_config AppflowConnector#connector_provisioning_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#connector_provisioning_config | AppflowConnector#connector_provisioning_config}
 
 ---
 
@@ -990,7 +992,7 @@ public string ConnectorProvisioningType { get; set; }
 
 The provisioning type of the connector. Currently the only supported value is LAMBDA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#connector_provisioning_type AppflowConnector#connector_provisioning_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#connector_provisioning_type | AppflowConnector#connector_provisioning_type}
 
 ---
 
@@ -1004,7 +1006,7 @@ public string ConnectorLabel { get; set; }
 
 The name of the connector. The name is unique for each ConnectorRegistration in your AWS account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#connector_label AppflowConnector#connector_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#connector_label | AppflowConnector#connector_label}
 
 ---
 
@@ -1018,7 +1020,7 @@ public string Description { get; set; }
 
 A description about the connector that's being registered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#description AppflowConnector#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#description | AppflowConnector#description}
 
 ---
 
@@ -1052,7 +1054,7 @@ public AppflowConnectorConnectorProvisioningConfigLambda Lambda { get; set; }
 
 Contains information about the configuration of the lambda which is being registered as the connector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#lambda AppflowConnector#lambda}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#lambda | AppflowConnector#lambda}
 
 ---
 
@@ -1086,13 +1088,15 @@ public string LambdaArn { get; set; }
 
 Lambda ARN of the connector being registered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#lambda_arn AppflowConnector#lambda_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appflow_connector#lambda_arn | AppflowConnector#lambda_arn}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppflowConnectorConnectorProvisioningConfigLambdaOutputReference <a name="AppflowConnectorConnectorProvisioningConfigLambdaOutputReference" id="@cdktn/provider-awscc.appflowConnector.AppflowConnectorConnectorProvisioningConfigLambdaOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appflowConnector.AppflowConnectorConnectorProvisioningConfigLambdaOutputReference.Initializer"></a>
 
@@ -1371,6 +1375,8 @@ public IResolvable|AppflowConnectorConnectorProvisioningConfigLambda InternalVal
 
 
 ### AppflowConnectorConnectorProvisioningConfigOutputReference <a name="AppflowConnectorConnectorProvisioningConfigOutputReference" id="@cdktn/provider-awscc.appflowConnector.AppflowConnectorConnectorProvisioningConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appflowConnector.AppflowConnectorConnectorProvisioningConfigOutputReference.Initializer"></a>
 

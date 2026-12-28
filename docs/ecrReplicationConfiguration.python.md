@@ -4,7 +4,9 @@
 
 ### EcrReplicationConfiguration <a name="EcrReplicationConfiguration" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration awscc_ecr_replication_configuration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration | awscc_ecr_replication_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfiguration.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The replication configuration for a registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#replication_configuration EcrReplicationConfiguration#replication_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#replication_configuration | EcrReplicationConfiguration#replication_configuration}
 
 ---
 
@@ -543,7 +545,7 @@ def put_replication_configuration(
 
 An array of objects representing the replication destinations and repository filters for a replication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#rules EcrReplicationConfiguration#rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#rules | EcrReplicationConfiguration#rules}
 
 ---
 
@@ -661,7 +663,7 @@ The construct id used in the generated config for the EcrReplicationConfiguratio
 
 The id of the existing EcrReplicationConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1014,7 +1016,7 @@ replication_configuration: EcrReplicationConfigurationReplicationConfiguration
 
 The replication configuration for a registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#replication_configuration EcrReplicationConfiguration#replication_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#replication_configuration | EcrReplicationConfiguration#replication_configuration}
 
 ---
 
@@ -1048,7 +1050,7 @@ rules: IResolvable | typing.List[EcrReplicationConfigurationReplicationConfigura
 
 An array of objects representing the replication destinations and repository filters for a replication configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#rules EcrReplicationConfiguration#rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#rules | EcrReplicationConfiguration#rules}
 
 ---
 
@@ -1071,7 +1073,7 @@ ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationR
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRules.property.destinations">destinations</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDestinations">EcrReplicationConfigurationReplicationConfigurationRulesDestinations</a>]</code> | An array of objects representing the destination for a replication rule. |
-| <code><a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRules.property.deleteReplication">delete_replication</a></code> | <code><a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplication">EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplication</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#delete_replication EcrReplicationConfiguration#delete_replication}. |
+| <code><a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRules.property.deleteReplication">delete_replication</a></code> | <code><a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplication">EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplication</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#delete_replication \| EcrReplicationConfiguration#delete_replication}. |
 | <code><a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRules.property.repositoryFilters">repository_filters</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFilters">EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFilters</a>]</code> | An array of objects representing the filters for a replication rule. |
 
 ---
@@ -1086,7 +1088,7 @@ destinations: IResolvable | typing.List[EcrReplicationConfigurationReplicationCo
 
 An array of objects representing the destination for a replication rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#destinations EcrReplicationConfiguration#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#destinations | EcrReplicationConfiguration#destinations}
 
 ---
 
@@ -1098,7 +1100,7 @@ delete_replication: EcrReplicationConfigurationReplicationConfigurationRulesDele
 
 - *Type:* <a href="#@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplication">EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplication</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#delete_replication EcrReplicationConfiguration#delete_replication}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#delete_replication | EcrReplicationConfiguration#delete_replication}.
 
 ---
 
@@ -1114,7 +1116,7 @@ An array of objects representing the filters for a replication rule.
 
 Specifying a repository filter for a replication rule provides a method for controlling which repositories in a private registry are replicated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#repository_filters EcrReplicationConfiguration#repository_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#repository_filters | EcrReplicationConfiguration#repository_filters}
 
 ---
 
@@ -1148,7 +1150,7 @@ enabled: bool | IResolvable
 
 Whether image deletions and image tag removals in the source registry are replicated to the replication destinations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#enabled EcrReplicationConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#enabled | EcrReplicationConfiguration#enabled}
 
 ---
 
@@ -1184,7 +1186,7 @@ region: str
 
 The Region to replicate to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#region EcrReplicationConfiguration#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#region | EcrReplicationConfiguration#region}
 
 ---
 
@@ -1200,7 +1202,7 @@ The AWS account ID of the Amazon ECR private registry to replicate to.
 
 When configuring cross-Region replication within your own registry, specify your own account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#registry_id EcrReplicationConfiguration#registry_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#registry_id | EcrReplicationConfiguration#registry_id}
 
 ---
 
@@ -1238,7 +1240,7 @@ The repository filter details.
 
 When the `PREFIX_MATCH` filter type is specified, this value is required and should be the repository name prefix to configure replication for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#filter EcrReplicationConfiguration#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#filter | EcrReplicationConfiguration#filter}
 
 ---
 
@@ -1254,13 +1256,15 @@ The repository filter type.
 
 The only supported value is `PREFIX_MATCH`, which is a repository name prefix specified with the `filter` parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#filter_type EcrReplicationConfiguration#filter_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#filter_type | EcrReplicationConfiguration#filter_type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EcrReplicationConfigurationReplicationConfigurationOutputReference <a name="EcrReplicationConfigurationReplicationConfigurationOutputReference" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationOutputReference.Initializer"></a>
 
@@ -1573,6 +1577,8 @@ internal_value: IResolvable | EcrReplicationConfigurationReplicationConfiguratio
 
 ### EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplicationOutputReference <a name="EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplicationOutputReference" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplicationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDeleteReplicationOutputReference.Initializer"></a>
 
 ```python
@@ -1876,6 +1882,8 @@ internal_value: IResolvable | EcrReplicationConfigurationReplicationConfiguratio
 
 ### EcrReplicationConfigurationReplicationConfigurationRulesDestinationsList <a name="EcrReplicationConfigurationReplicationConfigurationRulesDestinationsList" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDestinationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDestinationsList.Initializer"></a>
 
 ```python
@@ -2045,6 +2053,8 @@ internal_value: IResolvable | typing.List[EcrReplicationConfigurationReplication
 
 
 ### EcrReplicationConfigurationReplicationConfigurationRulesDestinationsOutputReference <a name="EcrReplicationConfigurationReplicationConfigurationRulesDestinationsOutputReference" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDestinationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesDestinationsOutputReference.Initializer"></a>
 
@@ -2384,6 +2394,8 @@ internal_value: IResolvable | EcrReplicationConfigurationReplicationConfiguratio
 
 ### EcrReplicationConfigurationReplicationConfigurationRulesList <a name="EcrReplicationConfigurationReplicationConfigurationRulesList" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesList.Initializer"></a>
 
 ```python
@@ -2553,6 +2565,8 @@ internal_value: IResolvable | typing.List[EcrReplicationConfigurationReplication
 
 
 ### EcrReplicationConfigurationReplicationConfigurationRulesOutputReference <a name="EcrReplicationConfigurationReplicationConfigurationRulesOutputReference" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesOutputReference.Initializer"></a>
 
@@ -2819,7 +2833,7 @@ def put_delete_replication(
 
 Whether image deletions and image tag removals in the source registry are replicated to the replication destinations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#enabled EcrReplicationConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecr_replication_configuration#enabled | EcrReplicationConfiguration#enabled}
 
 ---
 
@@ -2976,6 +2990,8 @@ internal_value: IResolvable | EcrReplicationConfigurationReplicationConfiguratio
 
 
 ### EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersList <a name="EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersList" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersList.Initializer"></a>
 
@@ -3146,6 +3162,8 @@ internal_value: IResolvable | typing.List[EcrReplicationConfigurationReplication
 
 
 ### EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersOutputReference <a name="EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersOutputReference" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecrReplicationConfiguration.EcrReplicationConfigurationReplicationConfigurationRulesRepositoryFiltersOutputReference.Initializer"></a>
 

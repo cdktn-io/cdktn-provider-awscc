@@ -4,7 +4,9 @@
 
 ### DataAwsccFmsResourceSets <a name="DataAwsccFmsResourceSets" id="@cdktn/provider-awscc.dataAwsccFmsResourceSets.DataAwsccFmsResourceSets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_resource_sets awscc_fms_resource_sets}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_resource_sets | awscc_fms_resource_sets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsResourceSets.DataAwsccFmsResourceSets.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccFmsResourceSets t
 
 The id of the existing DataAwsccFmsResourceSets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_resource_sets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_resource_sets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccSesEmailIdentities <a name="DataAwsccSesEmailIdentities" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentities.DataAwsccSesEmailIdentities"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_email_identities awscc_ses_email_identities}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_email_identities | awscc_ses_email_identities}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesEmailIdentities.DataAwsccSesEmailIdentities.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSesEmailIdentitie
 
 The id of the existing DataAwsccSesEmailIdentities that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_email_identities#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_email_identities#import | import section} in the documentation of this resource for the id to use
 
 ---
 

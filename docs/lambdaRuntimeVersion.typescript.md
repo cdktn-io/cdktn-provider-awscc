@@ -4,7 +4,9 @@
 
 ### LambdaRuntimeVersion <a name="LambdaRuntimeVersion" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version awscc_lambda_runtime_version}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version | awscc_lambda_runtime_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersion.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the LambdaRuntimeVersion to im
 
 The id of the existing LambdaRuntimeVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1028,7 +1030,7 @@ public readonly name: string;
 
 The version identifier (1-128 chars, alphanumeric plus _.-).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#name LambdaRuntimeVersion#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#name | LambdaRuntimeVersion#name}
 
 ---
 
@@ -1042,7 +1044,7 @@ public readonly runtimeName: string;
 
 The name of the parent runtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#runtime_name LambdaRuntimeVersion#runtime_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#runtime_name | LambdaRuntimeVersion#runtime_name}
 
 ---
 
@@ -1056,7 +1058,7 @@ public readonly imageUri: string;
 
 The URI of the OCI image to publish as this runtime version. Not returned in Read.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#image_uri LambdaRuntimeVersion#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#image_uri | LambdaRuntimeVersion#image_uri}
 
 ---
 
@@ -1070,7 +1072,7 @@ public readonly releaseNotes: string;
 
 Optional release notes for this runtime version. Updatable; removing it from the template clears the release notes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#release_notes LambdaRuntimeVersion#release_notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime_version#release_notes | LambdaRuntimeVersion#release_notes}
 
 ---
 
@@ -1088,6 +1090,8 @@ const lambdaRuntimeVersionPlatforms: lambdaRuntimeVersion.LambdaRuntimeVersionPl
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LambdaRuntimeVersionCompatibilityOutputReference <a name="LambdaRuntimeVersionCompatibilityOutputReference" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersionCompatibilityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersionCompatibilityOutputReference.Initializer"></a>
 
@@ -1371,6 +1375,8 @@ public readonly internalValue: LambdaRuntimeVersionCompatibility;
 
 ### LambdaRuntimeVersionPlatformsList <a name="LambdaRuntimeVersionPlatformsList" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersionPlatformsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersionPlatformsList.Initializer"></a>
 
 ```typescript
@@ -1519,6 +1525,8 @@ public readonly fqn: string;
 
 
 ### LambdaRuntimeVersionPlatformsOutputReference <a name="LambdaRuntimeVersionPlatformsOutputReference" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersionPlatformsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntimeVersion.LambdaRuntimeVersionPlatformsOutputReference.Initializer"></a>
 

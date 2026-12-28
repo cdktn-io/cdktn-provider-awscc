@@ -4,7 +4,9 @@
 
 ### LightsailStaticIp <a name="LightsailStaticIp" id="@cdktn/provider-awscc.lightsailStaticIp.LightsailStaticIp"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip awscc_lightsail_static_ip}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip | awscc_lightsail_static_ip}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lightsailStaticIp.LightsailStaticIp.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the LightsailStaticIp to impor
 
 The id of the existing LightsailStaticIp that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -930,7 +932,7 @@ public string StaticIpName { get; set; }
 
 The name of the static IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip#static_ip_name LightsailStaticIp#static_ip_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip#static_ip_name | LightsailStaticIp#static_ip_name}
 
 ---
 
@@ -944,7 +946,7 @@ public string AttachedTo { get; set; }
 
 The instance where the static IP is attached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip#attached_to LightsailStaticIp#attached_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lightsail_static_ip#attached_to | LightsailStaticIp#attached_to}
 
 ---
 

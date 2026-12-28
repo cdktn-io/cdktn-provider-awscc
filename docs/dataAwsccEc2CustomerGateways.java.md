@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2CustomerGateways <a name="DataAwsccEc2CustomerGateways" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGateways"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_customer_gateways awscc_ec2_customer_gateways}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_customer_gateways | awscc_ec2_customer_gateways}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2CustomerGateways.DataAwsccEc2CustomerGateways.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccEc2CustomerGatewa
 
 The id of the existing DataAwsccEc2CustomerGateways that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_customer_gateways#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_customer_gateways#import | import section} in the documentation of this resource for the id to use
 
 ---
 

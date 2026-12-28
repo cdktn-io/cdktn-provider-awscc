@@ -4,7 +4,9 @@
 
 ### NotificationsNotificationHub <a name="NotificationsNotificationHub" id="@cdktn/provider-awscc.notificationsNotificationHub.NotificationsNotificationHub"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/notifications_notification_hub awscc_notifications_notification_hub}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/notifications_notification_hub | awscc_notifications_notification_hub}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsNotificationHub.NotificationsNotificationHub.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the NotificationsNotificationH
 
 The id of the existing NotificationsNotificationHub that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/notifications_notification_hub#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/notifications_notification_hub#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -888,7 +890,7 @@ Region *string
 
 Region that NotificationHub is present in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/notifications_notification_hub#region NotificationsNotificationHub#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/notifications_notification_hub#region | NotificationsNotificationHub#region}
 
 ---
 
@@ -908,6 +910,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/notifications/v3/notificatio
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationsNotificationHubNotificationHubStatusSummaryOutputReference <a name="NotificationsNotificationHubNotificationHubStatusSummaryOutputReference" id="@cdktn/provider-awscc.notificationsNotificationHub.NotificationsNotificationHubNotificationHubStatusSummaryOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.notificationsNotificationHub.NotificationsNotificationHubNotificationHubStatusSummaryOutputReference.Initializer"></a>
 

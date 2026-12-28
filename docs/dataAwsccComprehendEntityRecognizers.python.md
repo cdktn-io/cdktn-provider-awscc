@@ -4,7 +4,9 @@
 
 ### DataAwsccComprehendEntityRecognizers <a name="DataAwsccComprehendEntityRecognizers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizers.DataAwsccComprehendEntityRecognizers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_entity_recognizers awscc_comprehend_entity_recognizers}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_entity_recognizers | awscc_comprehend_entity_recognizers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccComprehendEntityRecognizers.DataAwsccComprehendEntityRecognizers.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccComprehendEntityR
 
 The id of the existing DataAwsccComprehendEntityRecognizers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_entity_recognizers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/comprehend_entity_recognizers#import | import section} in the documentation of this resource for the id to use
 
 ---
 

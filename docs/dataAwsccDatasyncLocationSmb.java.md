@@ -4,7 +4,9 @@
 
 ### DataAwsccDatasyncLocationSmb <a name="DataAwsccDatasyncLocationSmb" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmb"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb awscc_datasync_location_smb}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb | awscc_datasync_location_smb}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmb.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb#id DataAwsccDatasyncLocationSmb#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb#id | DataAwsccDatasyncLocationSmb#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccDatasyncLocationS
 
 The id of the existing DataAwsccDatasyncLocationSmb that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1006,7 +1008,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb#id DataAwsccDatasyncLocationSmb#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_location_smb#id | DataAwsccDatasyncLocationSmb#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1064,6 +1066,8 @@ DataAwsccDatasyncLocationSmbTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccDatasyncLocationSmbCmkSecretConfigOutputReference <a name="DataAwsccDatasyncLocationSmbCmkSecretConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbCmkSecretConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbCmkSecretConfigOutputReference.Initializer"></a>
 
@@ -1336,6 +1340,8 @@ public DataAwsccDatasyncLocationSmbCmkSecretConfig getInternalValue();
 
 ### DataAwsccDatasyncLocationSmbCustomSecretConfigOutputReference <a name="DataAwsccDatasyncLocationSmbCustomSecretConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbCustomSecretConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbCustomSecretConfigOutputReference.Initializer"></a>
 
 ```java
@@ -1607,6 +1613,8 @@ public DataAwsccDatasyncLocationSmbCustomSecretConfig getInternalValue();
 
 ### DataAwsccDatasyncLocationSmbManagedSecretConfigOutputReference <a name="DataAwsccDatasyncLocationSmbManagedSecretConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbManagedSecretConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbManagedSecretConfigOutputReference.Initializer"></a>
 
 ```java
@@ -1866,6 +1874,8 @@ public DataAwsccDatasyncLocationSmbManagedSecretConfig getInternalValue();
 
 
 ### DataAwsccDatasyncLocationSmbMountOptionsOutputReference <a name="DataAwsccDatasyncLocationSmbMountOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbMountOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbMountOptionsOutputReference.Initializer"></a>
 
@@ -2127,6 +2137,8 @@ public DataAwsccDatasyncLocationSmbMountOptions getInternalValue();
 
 ### DataAwsccDatasyncLocationSmbTagsList <a name="DataAwsccDatasyncLocationSmbTagsList" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbTagsList.Initializer"></a>
 
 ```java
@@ -2275,6 +2287,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccDatasyncLocationSmbTagsOutputReference <a name="DataAwsccDatasyncLocationSmbTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncLocationSmb.DataAwsccDatasyncLocationSmbTagsOutputReference.Initializer"></a>
 

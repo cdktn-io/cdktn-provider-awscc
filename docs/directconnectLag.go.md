@@ -4,7 +4,9 @@
 
 ### DirectconnectLag <a name="DirectconnectLag" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLag"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag awscc_directconnect_lag}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag | awscc_directconnect_lag}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLag.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the DirectconnectLag to import
 
 The id of the existing DirectconnectLag that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1084,7 +1086,7 @@ ConnectionsBandwidth *string
 
 The bandwidth of the individual physical dedicated connections bundled by the LAG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#connections_bandwidth DirectconnectLag#connections_bandwidth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#connections_bandwidth | DirectconnectLag#connections_bandwidth}
 
 ---
 
@@ -1098,7 +1100,7 @@ LagName *string
 
 The name of the LAG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#lag_name DirectconnectLag#lag_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#lag_name | DirectconnectLag#lag_name}
 
 ---
 
@@ -1112,7 +1114,7 @@ Location *string
 
 The location for the LAG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#location DirectconnectLag#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#location | DirectconnectLag#location}
 
 ---
 
@@ -1126,7 +1128,7 @@ MinimumLinks *f64
 
 The minimum number of physical dedicated connections that must be operational for the LAG itself to be operational.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#minimum_links DirectconnectLag#minimum_links}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#minimum_links | DirectconnectLag#minimum_links}
 
 ---
 
@@ -1140,7 +1142,7 @@ ProviderName *string
 
 The name of the service provider associated with the requested LAG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#provider_name DirectconnectLag#provider_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#provider_name | DirectconnectLag#provider_name}
 
 ---
 
@@ -1154,7 +1156,7 @@ RequestMacSec interface{}
 
 Indicates whether you want the LAG to support MAC Security (MACsec).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#request_mac_sec DirectconnectLag#request_mac_sec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#request_mac_sec | DirectconnectLag#request_mac_sec}
 
 ---
 
@@ -1168,7 +1170,7 @@ Tags interface{}
 
 The tags associated with the LAG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#tags DirectconnectLag#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#tags | DirectconnectLag#tags}
 
 ---
 
@@ -1206,7 +1208,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#key DirectconnectLag#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#key | DirectconnectLag#key}
 
 ---
 
@@ -1222,13 +1224,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#value DirectconnectLag#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directconnect_lag#value | DirectconnectLag#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DirectconnectLagTagsList <a name="DirectconnectLagTagsList" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagTagsList.Initializer"></a>
 
@@ -1389,6 +1393,8 @@ func InternalValue() interface{}
 
 
 ### DirectconnectLagTagsOutputReference <a name="DirectconnectLagTagsOutputReference" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directconnectLag.DirectconnectLagTagsOutputReference.Initializer"></a>
 

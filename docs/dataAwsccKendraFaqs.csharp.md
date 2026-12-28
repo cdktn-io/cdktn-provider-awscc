@@ -4,7 +4,9 @@
 
 ### DataAwsccKendraFaqs <a name="DataAwsccKendraFaqs" id="@cdktn/provider-awscc.dataAwsccKendraFaqs.DataAwsccKendraFaqs"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kendra_faqs awscc_kendra_faqs}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kendra_faqs | awscc_kendra_faqs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccKendraFaqs.DataAwsccKendraFaqs.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccKendraFaqs to imp
 
 The id of the existing DataAwsccKendraFaqs that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kendra_faqs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/kendra_faqs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

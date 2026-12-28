@@ -4,7 +4,9 @@
 
 ### ServicediscoveryService <a name="ServicediscoveryService" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryService"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service awscc_servicediscovery_service}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service | awscc_servicediscovery_service}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryService.Initializer"></a>
 
@@ -639,7 +641,7 @@ The construct id used in the generated config for the ServicediscoveryService to
 
 The id of the existing ServicediscoveryService that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1195,7 +1197,7 @@ public string Description { get; set; }
 
 A description for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#description ServicediscoveryService#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#description | ServicediscoveryService#description}
 
 ---
 
@@ -1209,7 +1211,7 @@ public ServicediscoveryServiceDnsConfig DnsConfig { get; set; }
 
 DNS-related configurations for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#dns_config ServicediscoveryService#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#dns_config | ServicediscoveryService#dns_config}
 
 ---
 
@@ -1223,7 +1225,7 @@ public ServicediscoveryServiceHealthCheckConfig HealthCheckConfig { get; set; }
 
 Settings for health checks. Used when routing is DNS-based.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#health_check_config ServicediscoveryService#health_check_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#health_check_config | ServicediscoveryService#health_check_config}
 
 ---
 
@@ -1237,7 +1239,7 @@ public ServicediscoveryServiceHealthCheckCustomConfig HealthCheckCustomConfig { 
 
 Settings for custom health checks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#health_check_custom_config ServicediscoveryService#health_check_custom_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#health_check_custom_config | ServicediscoveryService#health_check_custom_config}
 
 ---
 
@@ -1251,7 +1253,7 @@ public string Name { get; set; }
 
 The name of the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#name ServicediscoveryService#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#name | ServicediscoveryService#name}
 
 ---
 
@@ -1265,7 +1267,7 @@ public string NamespaceId { get; set; }
 
 The ID of the namespace in which the service is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#namespace_id ServicediscoveryService#namespace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#namespace_id | ServicediscoveryService#namespace_id}
 
 ---
 
@@ -1281,7 +1283,7 @@ A string map that contains attributes and values for the service.
 
 You can specify a maximum of 30 key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#service_attributes ServicediscoveryService#service_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#service_attributes | ServicediscoveryService#service_attributes}
 
 ---
 
@@ -1295,7 +1297,7 @@ public IResolvable|ServicediscoveryServiceTags[] Tags { get; set; }
 
 An array of key-value pairs to associate with the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#tags ServicediscoveryService#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#tags | ServicediscoveryService#tags}
 
 ---
 
@@ -1309,7 +1311,7 @@ public string Type { get; set; }
 
 The type of service. Supported values are HTTP or DNS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#type ServicediscoveryService#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#type | ServicediscoveryService#type}
 
 ---
 
@@ -1347,7 +1349,7 @@ public IResolvable|ServicediscoveryServiceDnsConfigDnsRecords[] DnsRecords { get
 
 A list of DNS records associated with the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#dns_records ServicediscoveryService#dns_records}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#dns_records | ServicediscoveryService#dns_records}
 
 ---
 
@@ -1361,7 +1363,7 @@ public string NamespaceId { get; set; }
 
 The ID of the namespace for the DNS configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#namespace_id ServicediscoveryService#namespace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#namespace_id | ServicediscoveryService#namespace_id}
 
 ---
 
@@ -1375,7 +1377,7 @@ public string RoutingPolicy { get; set; }
 
 The routing policy to use for DNS queries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#routing_policy ServicediscoveryService#routing_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#routing_policy | ServicediscoveryService#routing_policy}
 
 ---
 
@@ -1411,7 +1413,7 @@ public double Ttl { get; set; }
 
 The time-to-live (TTL) for the DNS record.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#ttl ServicediscoveryService#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#ttl | ServicediscoveryService#ttl}
 
 ---
 
@@ -1425,7 +1427,7 @@ public string Type { get; set; }
 
 The DNS record type (e.g., A, AAAA, SRV).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#type ServicediscoveryService#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#type | ServicediscoveryService#type}
 
 ---
 
@@ -1463,7 +1465,7 @@ public double FailureThreshold { get; set; }
 
 The number of consecutive health check failures that must occur before declaring the service unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#failure_threshold ServicediscoveryService#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#failure_threshold | ServicediscoveryService#failure_threshold}
 
 ---
 
@@ -1477,7 +1479,7 @@ public string ResourcePath { get; set; }
 
 The path to ping on the service for health checks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#resource_path ServicediscoveryService#resource_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#resource_path | ServicediscoveryService#resource_path}
 
 ---
 
@@ -1491,7 +1493,7 @@ public string Type { get; set; }
 
 The type of health check (e.g., HTTP, HTTPS, TCP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#type ServicediscoveryService#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#type | ServicediscoveryService#type}
 
 ---
 
@@ -1525,7 +1527,7 @@ public double FailureThreshold { get; set; }
 
 The number of consecutive health check failures required before the service is considered unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#failure_threshold ServicediscoveryService#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#failure_threshold | ServicediscoveryService#failure_threshold}
 
 ---
 
@@ -1561,7 +1563,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#key ServicediscoveryService#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#key | ServicediscoveryService#key}
 
 ---
 
@@ -1575,13 +1577,15 @@ public string Value { get; set; }
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#value ServicediscoveryService#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicediscovery_service#value | ServicediscoveryService#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServicediscoveryServiceDnsConfigDnsRecordsList <a name="ServicediscoveryServiceDnsConfigDnsRecordsList" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceDnsConfigDnsRecordsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceDnsConfigDnsRecordsList.Initializer"></a>
 
@@ -1742,6 +1746,8 @@ public IResolvable|ServicediscoveryServiceDnsConfigDnsRecords[] InternalValue { 
 
 
 ### ServicediscoveryServiceDnsConfigDnsRecordsOutputReference <a name="ServicediscoveryServiceDnsConfigDnsRecordsOutputReference" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceDnsConfigDnsRecordsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceDnsConfigDnsRecordsOutputReference.Initializer"></a>
 
@@ -2067,6 +2073,8 @@ public IResolvable|ServicediscoveryServiceDnsConfigDnsRecords InternalValue { ge
 
 
 ### ServicediscoveryServiceDnsConfigOutputReference <a name="ServicediscoveryServiceDnsConfigOutputReference" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceDnsConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceDnsConfigOutputReference.Initializer"></a>
 
@@ -2417,6 +2425,8 @@ public IResolvable|ServicediscoveryServiceDnsConfig InternalValue { get; }
 
 ### ServicediscoveryServiceHealthCheckConfigOutputReference <a name="ServicediscoveryServiceHealthCheckConfigOutputReference" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceHealthCheckConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceHealthCheckConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -2753,6 +2763,8 @@ public IResolvable|ServicediscoveryServiceHealthCheckConfig InternalValue { get;
 
 ### ServicediscoveryServiceHealthCheckCustomConfigOutputReference <a name="ServicediscoveryServiceHealthCheckCustomConfigOutputReference" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceHealthCheckCustomConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceHealthCheckCustomConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -3031,6 +3043,8 @@ public IResolvable|ServicediscoveryServiceHealthCheckCustomConfig InternalValue 
 
 ### ServicediscoveryServiceTagsList <a name="ServicediscoveryServiceTagsList" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceTagsList.Initializer"></a>
 
 ```csharp
@@ -3190,6 +3204,8 @@ public IResolvable|ServicediscoveryServiceTags[] InternalValue { get; }
 
 
 ### ServicediscoveryServiceTagsOutputReference <a name="ServicediscoveryServiceTagsOutputReference" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicediscoveryService.ServicediscoveryServiceTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### ServicecatalogTagOption <a name="ServicecatalogTagOption" id="@cdktn/provider-awscc.servicecatalogTagOption.ServicecatalogTagOption"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option awscc_servicecatalog_tag_option}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option | awscc_servicecatalog_tag_option}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.servicecatalogTagOption.ServicecatalogTagOption.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the ServicecatalogTagOption to
 
 The id of the existing ServicecatalogTagOption that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -921,7 +923,7 @@ public readonly key: string;
 
 The TagOption key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#key ServicecatalogTagOption#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#key | ServicecatalogTagOption#key}
 
 ---
 
@@ -935,7 +937,7 @@ public readonly value: string;
 
 The TagOption value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#value ServicecatalogTagOption#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#value | ServicecatalogTagOption#value}
 
 ---
 
@@ -949,7 +951,7 @@ public readonly active: boolean | IResolvable;
 
 The TagOption active state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#active ServicecatalogTagOption#active}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/servicecatalog_tag_option#active | ServicecatalogTagOption#active}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### StoragegatewayVolume <a name="StoragegatewayVolume" id="@cdktn/provider-awscc.storagegatewayVolume.StoragegatewayVolume"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume awscc_storagegateway_volume}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume | awscc_storagegateway_volume}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayVolume.StoragegatewayVolume.Initializer"></a>
 
@@ -122,7 +124,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Name (ARN) of the gateway on which to create the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#gateway_arn StoragegatewayVolume#gateway_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#gateway_arn | StoragegatewayVolume#gateway_arn}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The network interface of the gateway on which to expose the iSCSI target. Only IPv4 addresses are accepted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#network_interface_id StoragegatewayVolume#network_interface_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#network_interface_id | StoragegatewayVolume#network_interface_id}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the iSCSI target used by an initiator to connect to a volume and used as a suffix for the target ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#target_name StoragegatewayVolume#target_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#target_name | StoragegatewayVolume#target_name}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The size of the volume in bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#volume_size_in_bytes StoragegatewayVolume#volume_size_in_bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#volume_size_in_bytes | StoragegatewayVolume#volume_size_in_bytes}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Set to true to use Amazon S3 server-side encryption with your own KMS key, or false to use a key managed by Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_encrypted StoragegatewayVolume#kms_encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_encrypted | StoragegatewayVolume#kms_encrypted}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of a symmetric customer master key (CMK) used for Amazon S3 server-side encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_key StoragegatewayVolume#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_key | StoragegatewayVolume#kms_key}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The snapshot ID of the snapshot to restore as the new cached volume (e.g., snap-1122aabb).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#snapshot_id StoragegatewayVolume#snapshot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#snapshot_id | StoragegatewayVolume#snapshot_id}
 
 ---
 
@@ -192,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of an existing volume from which to create the new volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#source_volume_arn StoragegatewayVolume#source_volume_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#source_volume_arn | StoragegatewayVolume#source_volume_arn}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of up to 50 tags to assign to the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#tags StoragegatewayVolume#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#tags | StoragegatewayVolume#tags}
 
 ---
 
@@ -788,7 +790,7 @@ The construct id used in the generated config for the StoragegatewayVolume to im
 
 The id of the existing StoragegatewayVolume that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1410,7 +1412,7 @@ gateway_arn: str
 
 The Amazon Resource Name (ARN) of the gateway on which to create the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#gateway_arn StoragegatewayVolume#gateway_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#gateway_arn | StoragegatewayVolume#gateway_arn}
 
 ---
 
@@ -1424,7 +1426,7 @@ network_interface_id: str
 
 The network interface of the gateway on which to expose the iSCSI target. Only IPv4 addresses are accepted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#network_interface_id StoragegatewayVolume#network_interface_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#network_interface_id | StoragegatewayVolume#network_interface_id}
 
 ---
 
@@ -1438,7 +1440,7 @@ target_name: str
 
 The name of the iSCSI target used by an initiator to connect to a volume and used as a suffix for the target ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#target_name StoragegatewayVolume#target_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#target_name | StoragegatewayVolume#target_name}
 
 ---
 
@@ -1452,7 +1454,7 @@ volume_size_in_bytes: typing.Union[int, float]
 
 The size of the volume in bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#volume_size_in_bytes StoragegatewayVolume#volume_size_in_bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#volume_size_in_bytes | StoragegatewayVolume#volume_size_in_bytes}
 
 ---
 
@@ -1466,7 +1468,7 @@ kms_encrypted: bool | IResolvable
 
 Set to true to use Amazon S3 server-side encryption with your own KMS key, or false to use a key managed by Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_encrypted StoragegatewayVolume#kms_encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_encrypted | StoragegatewayVolume#kms_encrypted}
 
 ---
 
@@ -1480,7 +1482,7 @@ kms_key: str
 
 The Amazon Resource Name (ARN) of a symmetric customer master key (CMK) used for Amazon S3 server-side encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_key StoragegatewayVolume#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#kms_key | StoragegatewayVolume#kms_key}
 
 ---
 
@@ -1494,7 +1496,7 @@ snapshot_id: str
 
 The snapshot ID of the snapshot to restore as the new cached volume (e.g., snap-1122aabb).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#snapshot_id StoragegatewayVolume#snapshot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#snapshot_id | StoragegatewayVolume#snapshot_id}
 
 ---
 
@@ -1508,7 +1510,7 @@ source_volume_arn: str
 
 The ARN of an existing volume from which to create the new volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#source_volume_arn StoragegatewayVolume#source_volume_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#source_volume_arn | StoragegatewayVolume#source_volume_arn}
 
 ---
 
@@ -1522,7 +1524,7 @@ tags: IResolvable | typing.List[StoragegatewayVolumeTags]
 
 A list of up to 50 tags to assign to the volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#tags StoragegatewayVolume#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#tags | StoragegatewayVolume#tags}
 
 ---
 
@@ -1558,7 +1560,7 @@ key: str
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#key StoragegatewayVolume#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#key | StoragegatewayVolume#key}
 
 ---
 
@@ -1572,13 +1574,15 @@ value: str
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#value StoragegatewayVolume#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_volume#value | StoragegatewayVolume#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StoragegatewayVolumeTagsList <a name="StoragegatewayVolumeTagsList" id="@cdktn/provider-awscc.storagegatewayVolume.StoragegatewayVolumeTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayVolume.StoragegatewayVolumeTagsList.Initializer"></a>
 
@@ -1749,6 +1753,8 @@ internal_value: IResolvable | typing.List[StoragegatewayVolumeTags]
 
 
 ### StoragegatewayVolumeTagsOutputReference <a name="StoragegatewayVolumeTagsOutputReference" id="@cdktn/provider-awscc.storagegatewayVolume.StoragegatewayVolumeTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayVolume.StoragegatewayVolumeTagsOutputReference.Initializer"></a>
 

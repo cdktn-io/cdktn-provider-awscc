@@ -4,7 +4,9 @@
 
 ### M2Environment <a name="M2Environment" id="@cdktn/provider-awscc.m2Environment.M2Environment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment awscc_m2_environment}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment | awscc_m2_environment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.m2Environment.M2Environment.Initializer"></a>
 
@@ -627,7 +629,7 @@ The construct id used in the generated config for the M2Environment to import.
 
 The id of the existing M2Environment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1213,7 +1215,7 @@ new M2EnvironmentConfig {
 | <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.engineVersion">EngineVersion</a></code> | <code>string</code> | The version of the runtime engine for the environment. |
 | <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.highAvailabilityConfig">HighAvailabilityConfig</a></code> | <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentHighAvailabilityConfig">M2EnvironmentHighAvailabilityConfig</a></code> | Defines the details of a high availability configuration. |
 | <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.kmsKeyId">KmsKeyId</a></code> | <code>string</code> | The ID or the Amazon Resource Name (ARN) of the customer managed KMS Key used for encrypting environment-related resources. |
-| <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.networkType">NetworkType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#network_type M2Environment#network_type}. |
+| <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.networkType">NetworkType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#network_type \| M2Environment#network_type}. |
 | <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.preferredMaintenanceWindow">PreferredMaintenanceWindow</a></code> | <code>string</code> | Configures a desired maintenance window for the environment. |
 | <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.publiclyAccessible">PubliclyAccessible</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Specifies whether the environment is publicly accessible. |
 | <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentConfig.property.securityGroupIds">SecurityGroupIds</a></code> | <code>string[]</code> | The list of security groups for the VPC associated with this environment. |
@@ -1303,7 +1305,7 @@ public string EngineType { get; set; }
 
 The target platform for the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#engine_type M2Environment#engine_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#engine_type | M2Environment#engine_type}
 
 ---
 
@@ -1317,7 +1319,7 @@ public string InstanceType { get; set; }
 
 The type of instance underlying the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#instance_type M2Environment#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#instance_type | M2Environment#instance_type}
 
 ---
 
@@ -1331,7 +1333,7 @@ public string Name { get; set; }
 
 The name of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#name M2Environment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#name | M2Environment#name}
 
 ---
 
@@ -1345,7 +1347,7 @@ public string Description { get; set; }
 
 The description of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#description M2Environment#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#description | M2Environment#description}
 
 ---
 
@@ -1359,7 +1361,7 @@ public string EngineVersion { get; set; }
 
 The version of the runtime engine for the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#engine_version M2Environment#engine_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#engine_version | M2Environment#engine_version}
 
 ---
 
@@ -1373,7 +1375,7 @@ public M2EnvironmentHighAvailabilityConfig HighAvailabilityConfig { get; set; }
 
 Defines the details of a high availability configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#high_availability_config M2Environment#high_availability_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#high_availability_config | M2Environment#high_availability_config}
 
 ---
 
@@ -1387,7 +1389,7 @@ public string KmsKeyId { get; set; }
 
 The ID or the Amazon Resource Name (ARN) of the customer managed KMS Key used for encrypting environment-related resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#kms_key_id M2Environment#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#kms_key_id | M2Environment#kms_key_id}
 
 ---
 
@@ -1399,7 +1401,7 @@ public string NetworkType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#network_type M2Environment#network_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#network_type | M2Environment#network_type}.
 
 ---
 
@@ -1415,7 +1417,7 @@ Configures a desired maintenance window for the environment.
 
 If you do not provide a value, a random system-generated value will be assigned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#preferred_maintenance_window M2Environment#preferred_maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#preferred_maintenance_window | M2Environment#preferred_maintenance_window}
 
 ---
 
@@ -1429,7 +1431,7 @@ public bool|IResolvable PubliclyAccessible { get; set; }
 
 Specifies whether the environment is publicly accessible.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#publicly_accessible M2Environment#publicly_accessible}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#publicly_accessible | M2Environment#publicly_accessible}
 
 ---
 
@@ -1443,7 +1445,7 @@ public string[] SecurityGroupIds { get; set; }
 
 The list of security groups for the VPC associated with this environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#security_group_ids M2Environment#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#security_group_ids | M2Environment#security_group_ids}
 
 ---
 
@@ -1457,7 +1459,7 @@ public IResolvable|M2EnvironmentStorageConfigurations[] StorageConfigurations { 
 
 The storage configurations defined for the runtime environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#storage_configurations M2Environment#storage_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#storage_configurations | M2Environment#storage_configurations}
 
 ---
 
@@ -1471,7 +1473,7 @@ public string[] SubnetIds { get; set; }
 
 The unique identifiers of the subnets assigned to this runtime environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#subnet_ids M2Environment#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#subnet_ids | M2Environment#subnet_ids}
 
 ---
 
@@ -1485,7 +1487,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 Tags associated to this environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#tags M2Environment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#tags | M2Environment#tags}
 
 ---
 
@@ -1505,7 +1507,7 @@ new M2EnvironmentHighAvailabilityConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentHighAvailabilityConfig.property.desiredCapacity">DesiredCapacity</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#desired_capacity M2Environment#desired_capacity}. |
+| <code><a href="#@cdktn/provider-awscc.m2Environment.M2EnvironmentHighAvailabilityConfig.property.desiredCapacity">DesiredCapacity</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#desired_capacity \| M2Environment#desired_capacity}. |
 
 ---
 
@@ -1517,7 +1519,7 @@ public double DesiredCapacity { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#desired_capacity M2Environment#desired_capacity}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#desired_capacity | M2Environment#desired_capacity}.
 
 ---
 
@@ -1553,7 +1555,7 @@ public M2EnvironmentStorageConfigurationsEfs Efs { get; set; }
 
 Defines the storage configuration for an Amazon EFS file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#efs M2Environment#efs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#efs | M2Environment#efs}
 
 ---
 
@@ -1567,7 +1569,7 @@ public M2EnvironmentStorageConfigurationsFsx Fsx { get; set; }
 
 Defines the storage configuration for an Amazon FSx file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#fsx M2Environment#fsx}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#fsx | M2Environment#fsx}
 
 ---
 
@@ -1603,7 +1605,7 @@ public string FileSystemId { get; set; }
 
 The file system identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#file_system_id M2Environment#file_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#file_system_id | M2Environment#file_system_id}
 
 ---
 
@@ -1617,7 +1619,7 @@ public string MountPoint { get; set; }
 
 The mount point for the file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#mount_point M2Environment#mount_point}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#mount_point | M2Environment#mount_point}
 
 ---
 
@@ -1653,7 +1655,7 @@ public string FileSystemId { get; set; }
 
 The file system identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#file_system_id M2Environment#file_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#file_system_id | M2Environment#file_system_id}
 
 ---
 
@@ -1667,13 +1669,15 @@ public string MountPoint { get; set; }
 
 The mount point for the file system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#mount_point M2Environment#mount_point}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/m2_environment#mount_point | M2Environment#mount_point}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### M2EnvironmentHighAvailabilityConfigOutputReference <a name="M2EnvironmentHighAvailabilityConfigOutputReference" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentHighAvailabilityConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentHighAvailabilityConfigOutputReference.Initializer"></a>
 
@@ -1952,6 +1956,8 @@ public IResolvable|M2EnvironmentHighAvailabilityConfig InternalValue { get; }
 
 
 ### M2EnvironmentStorageConfigurationsEfsOutputReference <a name="M2EnvironmentStorageConfigurationsEfsOutputReference" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentStorageConfigurationsEfsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentStorageConfigurationsEfsOutputReference.Initializer"></a>
 
@@ -2260,6 +2266,8 @@ public IResolvable|M2EnvironmentStorageConfigurationsEfs InternalValue { get; }
 
 ### M2EnvironmentStorageConfigurationsList <a name="M2EnvironmentStorageConfigurationsList" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentStorageConfigurationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentStorageConfigurationsList.Initializer"></a>
 
 ```csharp
@@ -2419,6 +2427,8 @@ public IResolvable|M2EnvironmentStorageConfigurations[] InternalValue { get; }
 
 
 ### M2EnvironmentStorageConfigurationsOutputReference <a name="M2EnvironmentStorageConfigurationsOutputReference" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentStorageConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.m2Environment.M2EnvironmentStorageConfigurationsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### TimestreamTable <a name="TimestreamTable" id="@cdktn/provider-awscc.timestreamTable.TimestreamTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table awscc_timestream_table}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table | awscc_timestream_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTable.Initializer"></a>
 
@@ -611,7 +613,7 @@ The construct id used in the generated config for the TimestreamTable to import.
 
 The id of the existing TimestreamTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1095,7 +1097,7 @@ public string DatabaseName { get; set; }
 
 The name for the database which the table to be created belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#database_name TimestreamTable#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#database_name | TimestreamTable#database_name}
 
 ---
 
@@ -1109,7 +1111,7 @@ public TimestreamTableMagneticStoreWriteProperties MagneticStoreWriteProperties 
 
 The properties that determine whether magnetic store writes are enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#magnetic_store_write_properties TimestreamTable#magnetic_store_write_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#magnetic_store_write_properties | TimestreamTable#magnetic_store_write_properties}
 
 ---
 
@@ -1123,7 +1125,7 @@ public TimestreamTableRetentionProperties RetentionProperties { get; set; }
 
 The retention duration of the memory store and the magnetic store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#retention_properties TimestreamTable#retention_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#retention_properties | TimestreamTable#retention_properties}
 
 ---
 
@@ -1137,7 +1139,7 @@ public TimestreamTableSchema Schema { get; set; }
 
 A Schema specifies the expected data model of the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#schema TimestreamTable#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#schema | TimestreamTable#schema}
 
 ---
 
@@ -1153,7 +1155,7 @@ The name for the table.
 
 If you don't specify a name, AWS CloudFormation generates a unique physical ID and uses that ID for the table name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#table_name TimestreamTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#table_name | TimestreamTable#table_name}
 
 ---
 
@@ -1167,7 +1169,7 @@ public IResolvable|TimestreamTableTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#tags TimestreamTable#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#tags | TimestreamTable#tags}
 
 ---
 
@@ -1203,7 +1205,7 @@ public bool|IResolvable EnableMagneticStoreWrites { get; set; }
 
 Boolean flag indicating whether magnetic store writes are enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#enable_magnetic_store_writes TimestreamTable#enable_magnetic_store_writes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#enable_magnetic_store_writes | TimestreamTable#enable_magnetic_store_writes}
 
 ---
 
@@ -1217,7 +1219,7 @@ public TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocat
 
 Location to store information about records that were asynchronously rejected during magnetic store writes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#magnetic_store_rejected_data_location TimestreamTable#magnetic_store_rejected_data_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#magnetic_store_rejected_data_location | TimestreamTable#magnetic_store_rejected_data_location}
 
 ---
 
@@ -1251,7 +1253,7 @@ public TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocat
 
 S3 configuration for location to store rejections from magnetic store writes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#s3_configuration TimestreamTable#s3_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#s3_configuration | TimestreamTable#s3_configuration}
 
 ---
 
@@ -1291,7 +1293,7 @@ public string BucketName { get; set; }
 
 The bucket name used to store the data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#bucket_name TimestreamTable#bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#bucket_name | TimestreamTable#bucket_name}
 
 ---
 
@@ -1305,7 +1307,7 @@ public string EncryptionOption { get; set; }
 
 Either SSE_KMS or SSE_S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#encryption_option TimestreamTable#encryption_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#encryption_option | TimestreamTable#encryption_option}
 
 ---
 
@@ -1319,7 +1321,7 @@ public string KmsKeyId { get; set; }
 
 Must be provided if SSE_KMS is specified as the encryption option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#kms_key_id TimestreamTable#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#kms_key_id | TimestreamTable#kms_key_id}
 
 ---
 
@@ -1333,7 +1335,7 @@ public string ObjectKeyPrefix { get; set; }
 
 String used to prefix all data in the bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#object_key_prefix TimestreamTable#object_key_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#object_key_prefix | TimestreamTable#object_key_prefix}
 
 ---
 
@@ -1369,7 +1371,7 @@ public string MagneticStoreRetentionPeriodInDays { get; set; }
 
 The duration for which data must be stored in the magnetic store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#magnetic_store_retention_period_in_days TimestreamTable#magnetic_store_retention_period_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#magnetic_store_retention_period_in_days | TimestreamTable#magnetic_store_retention_period_in_days}
 
 ---
 
@@ -1383,7 +1385,7 @@ public string MemoryStoreRetentionPeriodInHours { get; set; }
 
 The duration for which data must be stored in the memory store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#memory_store_retention_period_in_hours TimestreamTable#memory_store_retention_period_in_hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#memory_store_retention_period_in_hours | TimestreamTable#memory_store_retention_period_in_hours}
 
 ---
 
@@ -1419,7 +1421,7 @@ A list of partition keys defining the attributes used to partition the table dat
 
 The order of the list determines the partition hierarchy. The name and type of each partition key as well as the partition key order cannot be changed after the table is created. However, the enforcement level of each partition key can be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#composite_partition_key TimestreamTable#composite_partition_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#composite_partition_key | TimestreamTable#composite_partition_key}
 
 ---
 
@@ -1459,7 +1461,7 @@ The level of enforcement for the specification of a dimension key in ingested re
 
 Options are REQUIRED (dimension key must be specified) and OPTIONAL (dimension key does not have to be specified).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#enforcement_in_record TimestreamTable#enforcement_in_record}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#enforcement_in_record | TimestreamTable#enforcement_in_record}
 
 ---
 
@@ -1473,7 +1475,7 @@ public string Name { get; set; }
 
 The name of the attribute used for a dimension key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#name TimestreamTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#name | TimestreamTable#name}
 
 ---
 
@@ -1487,7 +1489,7 @@ public string Type { get; set; }
 
 The type of the partition key. Options are DIMENSION (dimension key) and MEASURE (measure key).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#type TimestreamTable#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#type | TimestreamTable#type}
 
 ---
 
@@ -1508,8 +1510,8 @@ new TimestreamTableTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.timestreamTable.TimestreamTableTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#key TimestreamTable#key}. |
-| <code><a href="#@cdktn/provider-awscc.timestreamTable.TimestreamTableTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#value TimestreamTable#value}. |
+| <code><a href="#@cdktn/provider-awscc.timestreamTable.TimestreamTableTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#key \| TimestreamTable#key}. |
+| <code><a href="#@cdktn/provider-awscc.timestreamTable.TimestreamTableTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#value \| TimestreamTable#value}. |
 
 ---
 
@@ -1521,7 +1523,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#key TimestreamTable#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#key | TimestreamTable#key}.
 
 ---
 
@@ -1533,13 +1535,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#value TimestreamTable#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/timestream_table#value | TimestreamTable#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationOutputReference <a name="TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationOutputReference" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationOutputReference.Initializer"></a>
 
@@ -1831,6 +1835,8 @@ public IResolvable|TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejec
 
 
 ### TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3ConfigurationOutputReference <a name="TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3ConfigurationOutputReference" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3ConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejectedDataLocationS3ConfigurationOutputReference.Initializer"></a>
 
@@ -2197,6 +2203,8 @@ public IResolvable|TimestreamTableMagneticStoreWritePropertiesMagneticStoreRejec
 
 ### TimestreamTableMagneticStoreWritePropertiesOutputReference <a name="TimestreamTableMagneticStoreWritePropertiesOutputReference" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableMagneticStoreWritePropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -2517,6 +2525,8 @@ public IResolvable|TimestreamTableMagneticStoreWriteProperties InternalValue { g
 
 ### TimestreamTableRetentionPropertiesOutputReference <a name="TimestreamTableRetentionPropertiesOutputReference" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableRetentionPropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableRetentionPropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -2824,6 +2834,8 @@ public IResolvable|TimestreamTableRetentionProperties InternalValue { get; }
 
 ### TimestreamTableSchemaCompositePartitionKeyList <a name="TimestreamTableSchemaCompositePartitionKeyList" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaCompositePartitionKeyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaCompositePartitionKeyList.Initializer"></a>
 
 ```csharp
@@ -2983,6 +2995,8 @@ public IResolvable|TimestreamTableSchemaCompositePartitionKey[] InternalValue { 
 
 
 ### TimestreamTableSchemaCompositePartitionKeyOutputReference <a name="TimestreamTableSchemaCompositePartitionKeyOutputReference" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaCompositePartitionKeyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaCompositePartitionKeyOutputReference.Initializer"></a>
 
@@ -3338,6 +3352,8 @@ public IResolvable|TimestreamTableSchemaCompositePartitionKey InternalValue { ge
 
 ### TimestreamTableSchemaOutputReference <a name="TimestreamTableSchemaOutputReference" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableSchemaOutputReference.Initializer"></a>
 
 ```csharp
@@ -3629,6 +3645,8 @@ public IResolvable|TimestreamTableSchema InternalValue { get; }
 
 ### TimestreamTableTagsList <a name="TimestreamTableTagsList" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableTagsList.Initializer"></a>
 
 ```csharp
@@ -3788,6 +3806,8 @@ public IResolvable|TimestreamTableTags[] InternalValue { get; }
 
 
 ### TimestreamTableTagsOutputReference <a name="TimestreamTableTagsOutputReference" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.timestreamTable.TimestreamTableTagsOutputReference.Initializer"></a>
 

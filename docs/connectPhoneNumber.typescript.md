@@ -4,7 +4,9 @@
 
 ### ConnectPhoneNumber <a name="ConnectPhoneNumber" id="@cdktn/provider-awscc.connectPhoneNumber.ConnectPhoneNumber"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number awscc_connect_phone_number}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number | awscc_connect_phone_number}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPhoneNumber.ConnectPhoneNumber.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the ConnectPhoneNumber to impo
 
 The id of the existing ConnectPhoneNumber that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly targetArn: string;
 
 The ARN of the target the phone number is claimed to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#target_arn ConnectPhoneNumber#target_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#target_arn | ConnectPhoneNumber#target_arn}
 
 ---
 
@@ -1086,7 +1088,7 @@ public readonly countryCode: string;
 
 The phone number country code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#country_code ConnectPhoneNumber#country_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#country_code | ConnectPhoneNumber#country_code}
 
 ---
 
@@ -1100,7 +1102,7 @@ public readonly description: string;
 
 The description of the phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#description ConnectPhoneNumber#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#description | ConnectPhoneNumber#description}
 
 ---
 
@@ -1114,7 +1116,7 @@ public readonly prefix: string;
 
 The phone number prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#prefix ConnectPhoneNumber#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#prefix | ConnectPhoneNumber#prefix}
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly sourcePhoneNumberArn: string;
 
 The source phone number arn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#source_phone_number_arn ConnectPhoneNumber#source_phone_number_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#source_phone_number_arn | ConnectPhoneNumber#source_phone_number_arn}
 
 ---
 
@@ -1142,7 +1144,7 @@ public readonly tags: IResolvable | ConnectPhoneNumberTags[];
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#tags ConnectPhoneNumber#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#tags | ConnectPhoneNumber#tags}
 
 ---
 
@@ -1156,7 +1158,7 @@ public readonly type: string;
 
 The phone number type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#type ConnectPhoneNumber#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#type | ConnectPhoneNumber#type}
 
 ---
 
@@ -1191,7 +1193,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#key ConnectPhoneNumber#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#key | ConnectPhoneNumber#key}
 
 ---
 
@@ -1207,13 +1209,15 @@ The value for the tag.
 
 You can specify a value that is 1 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#value ConnectPhoneNumber#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_phone_number#value | ConnectPhoneNumber#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConnectPhoneNumberTagsList <a name="ConnectPhoneNumberTagsList" id="@cdktn/provider-awscc.connectPhoneNumber.ConnectPhoneNumberTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPhoneNumber.ConnectPhoneNumberTagsList.Initializer"></a>
 
@@ -1374,6 +1378,8 @@ public readonly internalValue: IResolvable | ConnectPhoneNumberTags[];
 
 
 ### ConnectPhoneNumberTagsOutputReference <a name="ConnectPhoneNumberTagsOutputReference" id="@cdktn/provider-awscc.connectPhoneNumber.ConnectPhoneNumberTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectPhoneNumber.ConnectPhoneNumberTagsOutputReference.Initializer"></a>
 

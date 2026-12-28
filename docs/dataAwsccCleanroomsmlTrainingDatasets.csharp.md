@@ -4,7 +4,9 @@
 
 ### DataAwsccCleanroomsmlTrainingDatasets <a name="DataAwsccCleanroomsmlTrainingDatasets" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlTrainingDatasets.DataAwsccCleanroomsmlTrainingDatasets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanroomsml_training_datasets awscc_cleanroomsml_training_datasets}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanroomsml_training_datasets | awscc_cleanroomsml_training_datasets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCleanroomsmlTrainingDatasets.DataAwsccCleanroomsmlTrainingDatasets.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCleanroomsmlTrain
 
 The id of the existing DataAwsccCleanroomsmlTrainingDatasets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanroomsml_training_datasets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cleanroomsml_training_datasets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

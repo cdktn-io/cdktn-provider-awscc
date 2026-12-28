@@ -4,7 +4,9 @@
 
 ### MgnApplication <a name="MgnApplication" id="@cdktn/provider-awscc.mgnApplication.MgnApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application awscc_mgn_application}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application | awscc_mgn_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnApplication.MgnApplication.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the MgnApplication to import.
 
 The id of the existing MgnApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,7 +998,7 @@ public string Name { get; set; }
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#name MgnApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#name | MgnApplication#name}
 
 ---
 
@@ -1010,7 +1012,7 @@ public string Description { get; set; }
 
 The description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#description MgnApplication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#description | MgnApplication#description}
 
 ---
 
@@ -1024,7 +1026,7 @@ public IResolvable|MgnApplicationTags[] Tags { get; set; }
 
 A set of tags to associate with the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#tags MgnApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#tags | MgnApplication#tags}
 
 ---
 
@@ -1060,7 +1062,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#key MgnApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#key | MgnApplication#key}
 
 ---
 
@@ -1074,13 +1076,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#value MgnApplication#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/mgn_application#value | MgnApplication#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MgnApplicationTagsList <a name="MgnApplicationTagsList" id="@cdktn/provider-awscc.mgnApplication.MgnApplicationTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnApplication.MgnApplicationTagsList.Initializer"></a>
 
@@ -1241,6 +1245,8 @@ public IResolvable|MgnApplicationTags[] InternalValue { get; }
 
 
 ### MgnApplicationTagsOutputReference <a name="MgnApplicationTagsOutputReference" id="@cdktn/provider-awscc.mgnApplication.MgnApplicationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.mgnApplication.MgnApplicationTagsOutputReference.Initializer"></a>
 

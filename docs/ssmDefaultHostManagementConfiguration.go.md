@@ -4,7 +4,9 @@
 
 ### SsmDefaultHostManagementConfiguration <a name="SsmDefaultHostManagementConfiguration" id="@cdktn/provider-awscc.ssmDefaultHostManagementConfiguration.SsmDefaultHostManagementConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration awscc_ssm_default_host_management_configuration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration | awscc_ssm_default_host_management_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDefaultHostManagementConfiguration.SsmDefaultHostManagementConfiguration.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the SsmDefaultHostManagementCo
 
 The id of the existing SsmDefaultHostManagementConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -965,7 +967,7 @@ The permission model used to enable DHMC.
 
 SERVICE_MANAGED lets SSM create and manage the DHMC IAM role on your behalf. SELF_MANAGED registers an IAM role that you provide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration#permission_model SsmDefaultHostManagementConfiguration#permission_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration#permission_model | SsmDefaultHostManagementConfiguration#permission_model}
 
 ---
 
@@ -981,7 +983,7 @@ The ARN of the customer-provided IAM role to register for DHMC.
 
 Required when PermissionModel is SELF_MANAGED and must not be set when PermissionModel is SERVICE_MANAGED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration#customer_managed_role_arn SsmDefaultHostManagementConfiguration#customer_managed_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_default_host_management_configuration#customer_managed_role_arn | SsmDefaultHostManagementConfiguration#customer_managed_role_arn}
 
 ---
 

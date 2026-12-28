@@ -4,7 +4,9 @@
 
 ### DataAwsccNetworkmanagerLink <a name="DataAwsccNetworkmanagerLink" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLink"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_link awscc_networkmanager_link}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_link | awscc_networkmanager_link}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLink.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccNetworkmanagerLin
 
 The id of the existing DataAwsccNetworkmanagerLink that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_link#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_link#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -865,7 +867,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_link#id DataAwsccNetworkmanagerLink#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_link#id | DataAwsccNetworkmanagerLink#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -888,6 +890,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmanager/v3/dataawsccn
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccNetworkmanagerLinkBandwidthOutputReference <a name="DataAwsccNetworkmanagerLinkBandwidthOutputReference" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLinkBandwidthOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLinkBandwidthOutputReference.Initializer"></a>
 
@@ -1160,6 +1164,8 @@ func InternalValue() DataAwsccNetworkmanagerLinkBandwidth
 
 ### DataAwsccNetworkmanagerLinkTagsList <a name="DataAwsccNetworkmanagerLinkTagsList" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLinkTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLinkTagsList.Initializer"></a>
 
 ```go
@@ -1308,6 +1314,8 @@ func Fqn() *string
 
 
 ### DataAwsccNetworkmanagerLinkTagsOutputReference <a name="DataAwsccNetworkmanagerLinkTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLinkTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerLink.DataAwsccNetworkmanagerLinkTagsOutputReference.Initializer"></a>
 

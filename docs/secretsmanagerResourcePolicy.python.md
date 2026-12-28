@@ -4,7 +4,9 @@
 
 ### SecretsmanagerResourcePolicy <a name="SecretsmanagerResourcePolicy" id="@cdktn/provider-awscc.secretsmanagerResourcePolicy.SecretsmanagerResourcePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy awscc_secretsmanager_resource_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy | awscc_secretsmanager_resource_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.secretsmanagerResourcePolicy.SecretsmanagerResourcePolicy.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 A JSON-formatted string for an AWS resource-based policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#resource_policy SecretsmanagerResourcePolicy#resource_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#resource_policy | SecretsmanagerResourcePolicy#resource_policy}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN or name of the secret to attach the resource-based policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#secret_id SecretsmanagerResourcePolicy#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#secret_id | SecretsmanagerResourcePolicy#secret_id}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether to block resource-based policies that allow broad access to the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#block_public_policy SecretsmanagerResourcePolicy#block_public_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#block_public_policy | SecretsmanagerResourcePolicy#block_public_policy}
 
 ---
 
@@ -673,7 +675,7 @@ The construct id used in the generated config for the SecretsmanagerResourcePoli
 
 The id of the existing SecretsmanagerResourcePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1074,7 +1076,7 @@ resource_policy: str
 
 A JSON-formatted string for an AWS resource-based policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#resource_policy SecretsmanagerResourcePolicy#resource_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#resource_policy | SecretsmanagerResourcePolicy#resource_policy}
 
 ---
 
@@ -1088,7 +1090,7 @@ secret_id: str
 
 The ARN or name of the secret to attach the resource-based policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#secret_id SecretsmanagerResourcePolicy#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#secret_id | SecretsmanagerResourcePolicy#secret_id}
 
 ---
 
@@ -1102,7 +1104,7 @@ block_public_policy: bool | IResolvable
 
 Specifies whether to block resource-based policies that allow broad access to the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#block_public_policy SecretsmanagerResourcePolicy#block_public_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/secretsmanager_resource_policy#block_public_policy | SecretsmanagerResourcePolicy#block_public_policy}
 
 ---
 

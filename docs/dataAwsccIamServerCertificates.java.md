@@ -4,7 +4,9 @@
 
 ### DataAwsccIamServerCertificates <a name="DataAwsccIamServerCertificates" id="@cdktn/provider-awscc.dataAwsccIamServerCertificates.DataAwsccIamServerCertificates"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iam_server_certificates awscc_iam_server_certificates}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iam_server_certificates | awscc_iam_server_certificates}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIamServerCertificates.DataAwsccIamServerCertificates.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccIamServerCertific
 
 The id of the existing DataAwsccIamServerCertificates that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iam_server_certificates#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iam_server_certificates#import | import section} in the documentation of this resource for the id to use
 
 ---
 

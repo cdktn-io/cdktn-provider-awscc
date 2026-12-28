@@ -4,7 +4,9 @@
 
 ### SecurityagentIntegration <a name="SecurityagentIntegration" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration awscc_securityagent_integration}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration | awscc_securityagent_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegration.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The display name for the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#display_name SecurityagentIntegration#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#display_name | SecurityagentIntegration#display_name}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The integration provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_name SecurityagentIntegration#provider_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_name | SecurityagentIntegration#provider_name}
 
 ---
 
@@ -136,7 +138,7 @@ The identifier of the AWS KMS key to use for encrypting data associated with the
 
 Can be a key ID, key ARN, alias name, or alias ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#kms_key_id SecurityagentIntegration#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#kms_key_id | SecurityagentIntegration#kms_key_id}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of an active private connection used to reach a self-hosted provider instance over private networking.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#private_connection_name SecurityagentIntegration#private_connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#private_connection_name | SecurityagentIntegration#private_connection_name}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The provider-specific input required to create the integration. Exactly one of the provider input objects must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_input SecurityagentIntegration#provider_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_input | SecurityagentIntegration#provider_input}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags to associate with the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#tags SecurityagentIntegration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#tags | SecurityagentIntegration#tags}
 
 ---
 
@@ -704,7 +706,7 @@ The construct id used in the generated config for the SecurityagentIntegration t
 
 The id of the existing SecurityagentIntegration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1221,7 +1223,7 @@ public java.lang.String getDisplayName();
 
 The display name for the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#display_name SecurityagentIntegration#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#display_name | SecurityagentIntegration#display_name}
 
 ---
 
@@ -1235,7 +1237,7 @@ public java.lang.String getProviderName();
 
 The integration provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_name SecurityagentIntegration#provider_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_name | SecurityagentIntegration#provider_name}
 
 ---
 
@@ -1251,7 +1253,7 @@ The identifier of the AWS KMS key to use for encrypting data associated with the
 
 Can be a key ID, key ARN, alias name, or alias ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#kms_key_id SecurityagentIntegration#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#kms_key_id | SecurityagentIntegration#kms_key_id}
 
 ---
 
@@ -1265,7 +1267,7 @@ public java.lang.String getPrivateConnectionName();
 
 The name of an active private connection used to reach a self-hosted provider instance over private networking.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#private_connection_name SecurityagentIntegration#private_connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#private_connection_name | SecurityagentIntegration#private_connection_name}
 
 ---
 
@@ -1279,7 +1281,7 @@ public SecurityagentIntegrationProviderInput getProviderInput();
 
 The provider-specific input required to create the integration. Exactly one of the provider input objects must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_input SecurityagentIntegration#provider_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#provider_input | SecurityagentIntegration#provider_input}
 
 ---
 
@@ -1293,7 +1295,7 @@ public IResolvable|java.util.List<SecurityagentIntegrationTags> getTags();
 
 The tags to associate with the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#tags SecurityagentIntegration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#tags | SecurityagentIntegration#tags}
 
 ---
 
@@ -1333,7 +1335,7 @@ public SecurityagentIntegrationProviderInputBitbucket getBitbucket();
 
 The input required to create a Bitbucket integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#bitbucket SecurityagentIntegration#bitbucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#bitbucket | SecurityagentIntegration#bitbucket}
 
 ---
 
@@ -1347,7 +1349,7 @@ public SecurityagentIntegrationProviderInputConfluence getConfluence();
 
 The input required to create a Confluence integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#confluence SecurityagentIntegration#confluence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#confluence | SecurityagentIntegration#confluence}
 
 ---
 
@@ -1361,7 +1363,7 @@ public SecurityagentIntegrationProviderInputGithub getGithub();
 
 The input required to create a GitHub integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#github SecurityagentIntegration#github}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#github | SecurityagentIntegration#github}
 
 ---
 
@@ -1375,7 +1377,7 @@ public SecurityagentIntegrationProviderInputGitlab getGitlab();
 
 The input required to create a GitLab integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#gitlab SecurityagentIntegration#gitlab}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#gitlab | SecurityagentIntegration#gitlab}
 
 ---
 
@@ -1415,7 +1417,7 @@ public java.lang.String getCode();
 
 The OAuth 2.0 authorization code returned from the consent redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#code SecurityagentIntegration#code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#code | SecurityagentIntegration#code}
 
 ---
 
@@ -1429,7 +1431,7 @@ public java.lang.String getInstallationId();
 
 The Atlassian installation identifier, available from the Atlassian administration console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#installation_id SecurityagentIntegration#installation_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#installation_id | SecurityagentIntegration#installation_id}
 
 ---
 
@@ -1443,7 +1445,7 @@ public java.lang.String getState();
 
 The CSRF state token echoed back from the OAuth redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#state SecurityagentIntegration#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#state | SecurityagentIntegration#state}
 
 ---
 
@@ -1457,7 +1459,7 @@ public java.lang.String getWorkspace();
 
 The Bitbucket workspace slug that identifies the workspace to integrate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#workspace SecurityagentIntegration#workspace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#workspace | SecurityagentIntegration#workspace}
 
 ---
 
@@ -1497,7 +1499,7 @@ public java.lang.String getCode();
 
 The OAuth 2.0 authorization code returned from the consent redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#code SecurityagentIntegration#code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#code | SecurityagentIntegration#code}
 
 ---
 
@@ -1511,7 +1513,7 @@ public java.lang.String getInstallationId();
 
 The Atlassian installation identifier, available from the Atlassian administration console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#installation_id SecurityagentIntegration#installation_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#installation_id | SecurityagentIntegration#installation_id}
 
 ---
 
@@ -1525,7 +1527,7 @@ public java.lang.String getSiteUrl();
 
 The Confluence Cloud site URL, for example https://mysite.atlassian.net.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#site_url SecurityagentIntegration#site_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#site_url | SecurityagentIntegration#site_url}
 
 ---
 
@@ -1539,7 +1541,7 @@ public java.lang.String getState();
 
 The CSRF state token echoed back from the OAuth redirect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#state SecurityagentIntegration#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#state | SecurityagentIntegration#state}
 
 ---
 
@@ -1581,7 +1583,7 @@ public java.lang.String getCode();
 
 The OAuth authorization code received from GitHub.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#code SecurityagentIntegration#code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#code | SecurityagentIntegration#code}
 
 ---
 
@@ -1597,7 +1599,7 @@ The installation identifier provided by GitHub Enterprise Server on the install 
 
 Required for GitHub Enterprise Server integrations and ignored for GitHub.com.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#installation_id SecurityagentIntegration#installation_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#installation_id | SecurityagentIntegration#installation_id}
 
 ---
 
@@ -1611,7 +1613,7 @@ public java.lang.String getOrganizationName();
 
 The name of the GitHub organization to integrate with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#organization_name SecurityagentIntegration#organization_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#organization_name | SecurityagentIntegration#organization_name}
 
 ---
 
@@ -1625,7 +1627,7 @@ public java.lang.String getState();
 
 The CSRF state token for validating the OAuth flow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#state SecurityagentIntegration#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#state | SecurityagentIntegration#state}
 
 ---
 
@@ -1639,7 +1641,7 @@ public java.lang.String getTargetUrl();
 
 The HTTPS URL of a self-hosted GitHub Enterprise Server instance. Omit this value for GitHub.com.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#target_url SecurityagentIntegration#target_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#target_url | SecurityagentIntegration#target_url}
 
 ---
 
@@ -1679,7 +1681,7 @@ public java.lang.String getAccessToken();
 
 The GitLab access token used to authenticate. This can be a personal access token or a group access token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#access_token SecurityagentIntegration#access_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#access_token | SecurityagentIntegration#access_token}
 
 ---
 
@@ -1693,7 +1695,7 @@ public java.lang.String getGroupId();
 
 The identifier of the GitLab group. Required when TokenType is GROUP and ignored for personal tokens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#group_id SecurityagentIntegration#group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#group_id | SecurityagentIntegration#group_id}
 
 ---
 
@@ -1707,7 +1709,7 @@ public java.lang.String getTargetUrl();
 
 The HTTPS URL of a self-managed GitLab instance. Omit this value for GitLab SaaS (gitlab.com).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#target_url SecurityagentIntegration#target_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#target_url | SecurityagentIntegration#target_url}
 
 ---
 
@@ -1721,7 +1723,7 @@ public java.lang.String getTokenType();
 
 The type of GitLab access token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#token_type SecurityagentIntegration#token_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#token_type | SecurityagentIntegration#token_type}
 
 ---
 
@@ -1757,7 +1759,7 @@ public java.lang.String getKey();
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#key SecurityagentIntegration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#key | SecurityagentIntegration#key}
 
 ---
 
@@ -1771,13 +1773,15 @@ public java.lang.String getValue();
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#value SecurityagentIntegration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityagent_integration#value | SecurityagentIntegration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecurityagentIntegrationProviderInputBitbucketOutputReference <a name="SecurityagentIntegrationProviderInputBitbucketOutputReference" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputBitbucketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputBitbucketOutputReference.Initializer"></a>
 
@@ -2144,6 +2148,8 @@ public IResolvable|SecurityagentIntegrationProviderInputBitbucket getInternalVal
 
 ### SecurityagentIntegrationProviderInputConfluenceOutputReference <a name="SecurityagentIntegrationProviderInputConfluenceOutputReference" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputConfluenceOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputConfluenceOutputReference.Initializer"></a>
 
 ```java
@@ -2508,6 +2514,8 @@ public IResolvable|SecurityagentIntegrationProviderInputConfluence getInternalVa
 
 
 ### SecurityagentIntegrationProviderInputGithubOutputReference <a name="SecurityagentIntegrationProviderInputGithubOutputReference" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputGithubOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputGithubOutputReference.Initializer"></a>
 
@@ -2903,6 +2911,8 @@ public IResolvable|SecurityagentIntegrationProviderInputGithub getInternalValue(
 
 ### SecurityagentIntegrationProviderInputGitlabOutputReference <a name="SecurityagentIntegrationProviderInputGitlabOutputReference" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputGitlabOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputGitlabOutputReference.Initializer"></a>
 
 ```java
@@ -3267,6 +3277,8 @@ public IResolvable|SecurityagentIntegrationProviderInputGitlab getInternalValue(
 
 
 ### SecurityagentIntegrationProviderInputOutputReference <a name="SecurityagentIntegrationProviderInputOutputReference" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationProviderInputOutputReference.Initializer"></a>
 
@@ -3685,6 +3697,8 @@ public IResolvable|SecurityagentIntegrationProviderInput getInternalValue();
 
 ### SecurityagentIntegrationTagsList <a name="SecurityagentIntegrationTagsList" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationTagsList.Initializer"></a>
 
 ```java
@@ -3844,6 +3858,8 @@ public IResolvable|java.util.List<SecurityagentIntegrationTags> getInternalValue
 
 
 ### SecurityagentIntegrationTagsOutputReference <a name="SecurityagentIntegrationTagsOutputReference" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityagentIntegration.SecurityagentIntegrationTagsOutputReference.Initializer"></a>
 

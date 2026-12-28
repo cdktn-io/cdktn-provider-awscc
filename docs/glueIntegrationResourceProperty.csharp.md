@@ -4,7 +4,9 @@
 
 ### GlueIntegrationResourceProperty <a name="GlueIntegrationResourceProperty" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourceProperty"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property awscc_glue_integration_resource_property}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property | awscc_glue_integration_resource_property}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourceProperty.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the GlueIntegrationResourcePro
 
 The id of the existing GlueIntegrationResourceProperty that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1009,7 +1011,7 @@ public string ResourceArn { get; set; }
 
 The connection ARN of the source, or the database ARN of the target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#resource_arn GlueIntegrationResourceProperty#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#resource_arn | GlueIntegrationResourceProperty#resource_arn}
 
 ---
 
@@ -1023,7 +1025,7 @@ public GlueIntegrationResourcePropertySourceProcessingProperties SourceProcessin
 
 The resource properties associated with the integration source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#source_processing_properties GlueIntegrationResourceProperty#source_processing_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#source_processing_properties | GlueIntegrationResourceProperty#source_processing_properties}
 
 ---
 
@@ -1037,7 +1039,7 @@ public IResolvable|GlueIntegrationResourcePropertyTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#tags GlueIntegrationResourceProperty#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#tags | GlueIntegrationResourceProperty#tags}
 
 ---
 
@@ -1051,7 +1053,7 @@ public GlueIntegrationResourcePropertyTargetProcessingProperties TargetProcessin
 
 The resource properties associated with the integration target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#target_processing_properties GlueIntegrationResourceProperty#target_processing_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#target_processing_properties | GlueIntegrationResourceProperty#target_processing_properties}
 
 ---
 
@@ -1085,7 +1087,7 @@ public string RoleArn { get; set; }
 
 The IAM role to access the Glue connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#role_arn GlueIntegrationResourceProperty#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#role_arn | GlueIntegrationResourceProperty#role_arn}
 
 ---
 
@@ -1123,7 +1125,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#key GlueIntegrationResourceProperty#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#key | GlueIntegrationResourceProperty#key}
 
 ---
 
@@ -1139,7 +1141,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#value GlueIntegrationResourceProperty#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#value | GlueIntegrationResourceProperty#value}
 
 ---
 
@@ -1179,7 +1181,7 @@ public string ConnectionName { get; set; }
 
 The Glue network connection to configure the Glue job running in the customer VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#connection_name GlueIntegrationResourceProperty#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#connection_name | GlueIntegrationResourceProperty#connection_name}
 
 ---
 
@@ -1193,7 +1195,7 @@ public string EventBusArn { get; set; }
 
 The ARN of an Eventbridge event bus to receive the integration status notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#event_bus_arn GlueIntegrationResourceProperty#event_bus_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#event_bus_arn | GlueIntegrationResourceProperty#event_bus_arn}
 
 ---
 
@@ -1207,7 +1209,7 @@ public string KmsArn { get; set; }
 
 The ARN of the KMS key used for encryption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#kms_arn GlueIntegrationResourceProperty#kms_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#kms_arn | GlueIntegrationResourceProperty#kms_arn}
 
 ---
 
@@ -1221,13 +1223,15 @@ public string RoleArn { get; set; }
 
 The IAM role to access the Glue database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#role_arn GlueIntegrationResourceProperty#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_integration_resource_property#role_arn | GlueIntegrationResourceProperty#role_arn}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueIntegrationResourcePropertySourceProcessingPropertiesOutputReference <a name="GlueIntegrationResourcePropertySourceProcessingPropertiesOutputReference" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertySourceProcessingPropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertySourceProcessingPropertiesOutputReference.Initializer"></a>
 
@@ -1507,6 +1511,8 @@ public IResolvable|GlueIntegrationResourcePropertySourceProcessingProperties Int
 
 ### GlueIntegrationResourcePropertyTagsList <a name="GlueIntegrationResourcePropertyTagsList" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertyTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertyTagsList.Initializer"></a>
 
 ```csharp
@@ -1666,6 +1672,8 @@ public IResolvable|GlueIntegrationResourcePropertyTags[] InternalValue { get; }
 
 
 ### GlueIntegrationResourcePropertyTagsOutputReference <a name="GlueIntegrationResourcePropertyTagsOutputReference" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertyTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertyTagsOutputReference.Initializer"></a>
 
@@ -1991,6 +1999,8 @@ public IResolvable|GlueIntegrationResourcePropertyTags InternalValue { get; }
 
 
 ### GlueIntegrationResourcePropertyTargetProcessingPropertiesOutputReference <a name="GlueIntegrationResourcePropertyTargetProcessingPropertiesOutputReference" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertyTargetProcessingPropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueIntegrationResourceProperty.GlueIntegrationResourcePropertyTargetProcessingPropertiesOutputReference.Initializer"></a>
 

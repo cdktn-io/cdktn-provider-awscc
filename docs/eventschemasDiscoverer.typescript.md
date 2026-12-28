@@ -4,7 +4,9 @@
 
 ### EventschemasDiscoverer <a name="EventschemasDiscoverer" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscoverer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer awscc_eventschemas_discoverer}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer | awscc_eventschemas_discoverer}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscoverer.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the EventschemasDiscoverer to 
 
 The id of the existing EventschemasDiscoverer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -993,7 +995,7 @@ public readonly sourceArn: string;
 
 The ARN of the event bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#source_arn EventschemasDiscoverer#source_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#source_arn | EventschemasDiscoverer#source_arn}
 
 ---
 
@@ -1007,7 +1009,7 @@ public readonly crossAccount: boolean | IResolvable;
 
 Defines whether event schemas from other accounts are discovered. Default is True.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#cross_account EventschemasDiscoverer#cross_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#cross_account | EventschemasDiscoverer#cross_account}
 
 ---
 
@@ -1021,7 +1023,7 @@ public readonly description: string;
 
 A description for the discoverer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#description EventschemasDiscoverer#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#description | EventschemasDiscoverer#description}
 
 ---
 
@@ -1035,7 +1037,7 @@ public readonly tags: IResolvable | EventschemasDiscovererTags[];
 
 Tags associated with the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#tags EventschemasDiscoverer#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#tags | EventschemasDiscoverer#tags}
 
 ---
 
@@ -1053,8 +1055,8 @@ const eventschemasDiscovererTags: eventschemasDiscoverer.EventschemasDiscovererT
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key EventschemasDiscoverer#key}. |
-| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value EventschemasDiscoverer#value}. |
+| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key \| EventschemasDiscoverer#key}. |
+| <code><a href="#@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value \| EventschemasDiscoverer#value}. |
 
 ---
 
@@ -1066,7 +1068,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key EventschemasDiscoverer#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#key | EventschemasDiscoverer#key}.
 
 ---
 
@@ -1078,13 +1080,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value EventschemasDiscoverer#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventschemas_discoverer#value | EventschemasDiscoverer#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EventschemasDiscovererTagsList <a name="EventschemasDiscovererTagsList" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsList.Initializer"></a>
 
@@ -1245,6 +1249,8 @@ public readonly internalValue: IResolvable | EventschemasDiscovererTags[];
 
 
 ### EventschemasDiscovererTagsOutputReference <a name="EventschemasDiscovererTagsOutputReference" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventschemasDiscoverer.EventschemasDiscovererTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### Ec2InstanceEventWindow <a name="Ec2InstanceEventWindow" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindow"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window awscc_ec2_instance_event_window}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window | awscc_ec2_instance_event_window}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindow.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the Ec2InstanceEventWindow to 
 
 The id of the existing Ec2InstanceEventWindow that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1013,7 +1015,7 @@ public readonly cronExpression: string;
 
 The cron expression defined for the event window. Exactly one of TimeRanges or CronExpression must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#cron_expression Ec2InstanceEventWindow#cron_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#cron_expression | Ec2InstanceEventWindow#cron_expression}
 
 ---
 
@@ -1027,7 +1029,7 @@ public readonly name: string;
 
 The name of the event window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#name Ec2InstanceEventWindow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#name | Ec2InstanceEventWindow#name}
 
 ---
 
@@ -1041,7 +1043,7 @@ public readonly tags: IResolvable | Ec2InstanceEventWindowTags[];
 
 The tags applied to the event window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#tags Ec2InstanceEventWindow#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#tags | Ec2InstanceEventWindow#tags}
 
 ---
 
@@ -1055,7 +1057,7 @@ public readonly timeRanges: IResolvable | Ec2InstanceEventWindowTimeRanges[];
 
 The time ranges of the event window. Exactly one of TimeRanges or CronExpression must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#time_ranges Ec2InstanceEventWindow#time_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#time_ranges | Ec2InstanceEventWindow#time_ranges}
 
 ---
 
@@ -1088,7 +1090,7 @@ public readonly key: string;
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#key Ec2InstanceEventWindow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#key | Ec2InstanceEventWindow#key}
 
 ---
 
@@ -1102,7 +1104,7 @@ public readonly value: string;
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#value Ec2InstanceEventWindow#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#value | Ec2InstanceEventWindow#value}
 
 ---
 
@@ -1137,7 +1139,7 @@ public readonly endHour: number;
 
 The hour when the time range ends.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#end_hour Ec2InstanceEventWindow#end_hour}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#end_hour | Ec2InstanceEventWindow#end_hour}
 
 ---
 
@@ -1151,7 +1153,7 @@ public readonly endWeekDay: string;
 
 The day on which the time range ends.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#end_week_day Ec2InstanceEventWindow#end_week_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#end_week_day | Ec2InstanceEventWindow#end_week_day}
 
 ---
 
@@ -1165,7 +1167,7 @@ public readonly startHour: number;
 
 The hour when the time range begins.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#start_hour Ec2InstanceEventWindow#start_hour}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#start_hour | Ec2InstanceEventWindow#start_hour}
 
 ---
 
@@ -1179,13 +1181,15 @@ public readonly startWeekDay: string;
 
 The day on which the time range begins.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#start_week_day Ec2InstanceEventWindow#start_week_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance_event_window#start_week_day | Ec2InstanceEventWindow#start_week_day}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2InstanceEventWindowTagsList <a name="Ec2InstanceEventWindowTagsList" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTagsList.Initializer"></a>
 
@@ -1346,6 +1350,8 @@ public readonly internalValue: IResolvable | Ec2InstanceEventWindowTags[];
 
 
 ### Ec2InstanceEventWindowTagsOutputReference <a name="Ec2InstanceEventWindowTagsOutputReference" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTagsOutputReference.Initializer"></a>
 
@@ -1672,6 +1678,8 @@ public readonly internalValue: IResolvable | Ec2InstanceEventWindowTags;
 
 ### Ec2InstanceEventWindowTimeRangesList <a name="Ec2InstanceEventWindowTimeRangesList" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTimeRangesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTimeRangesList.Initializer"></a>
 
 ```typescript
@@ -1831,6 +1839,8 @@ public readonly internalValue: IResolvable | Ec2InstanceEventWindowTimeRanges[];
 
 
 ### Ec2InstanceEventWindowTimeRangesOutputReference <a name="Ec2InstanceEventWindowTimeRangesOutputReference" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTimeRangesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2InstanceEventWindow.Ec2InstanceEventWindowTimeRangesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2KeyPairs <a name="DataAwsccEc2KeyPairs" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairs"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_key_pairs awscc_ec2_key_pairs}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_key_pairs | awscc_ec2_key_pairs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2KeyPairs.DataAwsccEc2KeyPairs.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2KeyPairs to im
 
 The id of the existing DataAwsccEc2KeyPairs that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_key_pairs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_key_pairs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

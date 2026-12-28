@@ -4,7 +4,9 @@
 
 ### DataAwsccAutoscalingScheduledActions <a name="DataAwsccAutoscalingScheduledActions" id="@cdktn/provider-awscc.dataAwsccAutoscalingScheduledActions.DataAwsccAutoscalingScheduledActions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/autoscaling_scheduled_actions awscc_autoscaling_scheduled_actions}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/autoscaling_scheduled_actions | awscc_autoscaling_scheduled_actions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAutoscalingScheduledActions.DataAwsccAutoscalingScheduledActions.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccAutoscalingSchedu
 
 The id of the existing DataAwsccAutoscalingScheduledActions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/autoscaling_scheduled_actions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/autoscaling_scheduled_actions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

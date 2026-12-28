@@ -4,7 +4,9 @@
 
 ### DataAwsccRedshiftClusterSubnetGroup <a name="DataAwsccRedshiftClusterSubnetGroup" id="@cdktn/provider-awscc.dataAwsccRedshiftClusterSubnetGroup.DataAwsccRedshiftClusterSubnetGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group awscc_redshift_cluster_subnet_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group | awscc_redshift_cluster_subnet_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftClusterSubnetGroup.DataAwsccRedshiftClusterSubnetGroup.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group#id DataAwsccRedshiftClusterSubnetGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group#id | DataAwsccRedshiftClusterSubnetGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccRedshiftClusterSu
 
 The id of the existing DataAwsccRedshiftClusterSubnetGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group#id DataAwsccRedshiftClusterSubnetGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshift_cluster_subnet_group#id | DataAwsccRedshiftClusterSubnetGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -905,6 +907,8 @@ dataAwsccRedshiftClusterSubnetGroup.DataAwsccRedshiftClusterSubnetGroupTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccRedshiftClusterSubnetGroupTagsList <a name="DataAwsccRedshiftClusterSubnetGroupTagsList" id="@cdktn/provider-awscc.dataAwsccRedshiftClusterSubnetGroup.DataAwsccRedshiftClusterSubnetGroupTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftClusterSubnetGroup.DataAwsccRedshiftClusterSubnetGroupTagsList.Initializer"></a>
 
@@ -1064,6 +1068,8 @@ fqn: str
 
 
 ### DataAwsccRedshiftClusterSubnetGroupTagsOutputReference <a name="DataAwsccRedshiftClusterSubnetGroupTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccRedshiftClusterSubnetGroup.DataAwsccRedshiftClusterSubnetGroupTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftClusterSubnetGroup.DataAwsccRedshiftClusterSubnetGroupTagsOutputReference.Initializer"></a>
 

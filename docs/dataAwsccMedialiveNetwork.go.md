@@ -4,7 +4,9 @@
 
 ### DataAwsccMedialiveNetwork <a name="DataAwsccMedialiveNetwork" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetwork"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_network awscc_medialive_network}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_network | awscc_medialive_network}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetwork.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccMedialiveNetwork 
 
 The id of the existing DataAwsccMedialiveNetwork that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_network#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_network#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -819,7 +821,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_network#id DataAwsccMedialiveNetwork#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_network#id | DataAwsccMedialiveNetwork#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -868,6 +870,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/medialive/v3/dataawsccmedial
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccMedialiveNetworkIpPoolsList <a name="DataAwsccMedialiveNetworkIpPoolsList" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkIpPoolsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkIpPoolsList.Initializer"></a>
 
@@ -1017,6 +1021,8 @@ func Fqn() *string
 
 
 ### DataAwsccMedialiveNetworkIpPoolsOutputReference <a name="DataAwsccMedialiveNetworkIpPoolsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkIpPoolsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkIpPoolsOutputReference.Initializer"></a>
 
@@ -1296,6 +1302,8 @@ func InternalValue() DataAwsccMedialiveNetworkIpPools
 
 ### DataAwsccMedialiveNetworkRoutesList <a name="DataAwsccMedialiveNetworkRoutesList" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkRoutesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkRoutesList.Initializer"></a>
 
 ```go
@@ -1444,6 +1452,8 @@ func Fqn() *string
 
 
 ### DataAwsccMedialiveNetworkRoutesOutputReference <a name="DataAwsccMedialiveNetworkRoutesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkRoutesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkRoutesOutputReference.Initializer"></a>
 
@@ -1734,6 +1744,8 @@ func InternalValue() DataAwsccMedialiveNetworkRoutes
 
 ### DataAwsccMedialiveNetworkTagsList <a name="DataAwsccMedialiveNetworkTagsList" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkTagsList.Initializer"></a>
 
 ```go
@@ -1882,6 +1894,8 @@ func Fqn() *string
 
 
 ### DataAwsccMedialiveNetworkTagsOutputReference <a name="DataAwsccMedialiveNetworkTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveNetwork.DataAwsccMedialiveNetworkTagsOutputReference.Initializer"></a>
 

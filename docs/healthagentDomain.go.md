@@ -4,7 +4,9 @@
 
 ### HealthagentDomain <a name="HealthagentDomain" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain awscc_healthagent_domain}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain | awscc_healthagent_domain}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the HealthagentDomain to impor
 
 The id of the existing HealthagentDomain that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -965,7 +967,7 @@ Name *string
 
 The name of the Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#name HealthagentDomain#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#name | HealthagentDomain#name}
 
 ---
 
@@ -979,7 +981,7 @@ Tags interface{}
 
 Tags associated with the Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#tags HealthagentDomain#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#tags | HealthagentDomain#tags}
 
 ---
 
@@ -1013,8 +1015,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/healthagent/v3/healthagentdo
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key HealthagentDomain#key}. |
-| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value HealthagentDomain#value}. |
+| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key \| HealthagentDomain#key}. |
+| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value \| HealthagentDomain#value}. |
 
 ---
 
@@ -1026,7 +1028,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key HealthagentDomain#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key | HealthagentDomain#key}.
 
 ---
 
@@ -1038,13 +1040,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value HealthagentDomain#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value | HealthagentDomain#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### HealthagentDomainEncryptionContextOutputReference <a name="HealthagentDomainEncryptionContextOutputReference" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainEncryptionContextOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainEncryptionContextOutputReference.Initializer"></a>
 
@@ -1306,6 +1310,8 @@ func InternalValue() HealthagentDomainEncryptionContext
 
 ### HealthagentDomainTagsList <a name="HealthagentDomainTagsList" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsList.Initializer"></a>
 
 ```go
@@ -1465,6 +1471,8 @@ func InternalValue() interface{}
 
 
 ### HealthagentDomainTagsOutputReference <a name="HealthagentDomainTagsOutputReference" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsOutputReference.Initializer"></a>
 

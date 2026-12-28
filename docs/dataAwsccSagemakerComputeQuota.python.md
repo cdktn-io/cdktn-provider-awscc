@@ -4,7 +4,9 @@
 
 ### DataAwsccSagemakerComputeQuota <a name="DataAwsccSagemakerComputeQuota" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuota"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota awscc_sagemaker_compute_quota}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota | awscc_sagemaker_compute_quota}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuota.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota#id DataAwsccSagemakerComputeQuota#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota#id | DataAwsccSagemakerComputeQuota#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccSagemakerComputeQ
 
 The id of the existing DataAwsccSagemakerComputeQuota that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1060,7 +1062,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota#id DataAwsccSagemakerComputeQuota#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_compute_quota#id | DataAwsccSagemakerComputeQuota#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1081,6 +1083,8 @@ dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesAcceleratorPartitionOutputReference <a name="DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesAcceleratorPartitionOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesAcceleratorPartitionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesAcceleratorPartitionOutputReference.Initializer"></a>
 
@@ -1378,6 +1382,8 @@ internal_value: DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaReso
 
 ### DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesList <a name="DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesList" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesList.Initializer"></a>
 
 ```python
@@ -1536,6 +1542,8 @@ fqn: str
 
 
 ### DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesOutputReference <a name="DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaResourcesOutputReference.Initializer"></a>
 
@@ -1897,6 +1905,8 @@ internal_value: DataAwsccSagemakerComputeQuotaComputeQuotaConfigComputeQuotaReso
 
 ### DataAwsccSagemakerComputeQuotaComputeQuotaConfigOutputReference <a name="DataAwsccSagemakerComputeQuotaComputeQuotaConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigOutputReference.Initializer"></a>
 
 ```python
@@ -2203,6 +2213,8 @@ internal_value: DataAwsccSagemakerComputeQuotaComputeQuotaConfig
 
 
 ### DataAwsccSagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigOutputReference <a name="DataAwsccSagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaConfigResourceSharingConfigOutputReference.Initializer"></a>
 
@@ -2511,6 +2523,8 @@ internal_value: DataAwsccSagemakerComputeQuotaComputeQuotaConfigResourceSharingC
 
 ### DataAwsccSagemakerComputeQuotaComputeQuotaTargetOutputReference <a name="DataAwsccSagemakerComputeQuotaComputeQuotaTargetOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaTargetOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaComputeQuotaTargetOutputReference.Initializer"></a>
 
 ```python
@@ -2807,6 +2821,8 @@ internal_value: DataAwsccSagemakerComputeQuotaComputeQuotaTarget
 
 ### DataAwsccSagemakerComputeQuotaTagsList <a name="DataAwsccSagemakerComputeQuotaTagsList" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaTagsList.Initializer"></a>
 
 ```python
@@ -2965,6 +2981,8 @@ fqn: str
 
 
 ### DataAwsccSagemakerComputeQuotaTagsOutputReference <a name="DataAwsccSagemakerComputeQuotaTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerComputeQuota.DataAwsccSagemakerComputeQuotaTagsOutputReference.Initializer"></a>
 

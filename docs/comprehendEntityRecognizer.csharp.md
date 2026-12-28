@@ -4,7 +4,9 @@
 
 ### ComprehendEntityRecognizer <a name="ComprehendEntityRecognizer" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer awscc_comprehend_entity_recognizer}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer | awscc_comprehend_entity_recognizer}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizer.Initializer"></a>
 
@@ -605,7 +607,7 @@ The construct id used in the generated config for the ComprehendEntityRecognizer
 
 The id of the existing ComprehendEntityRecognizer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1174,7 +1176,7 @@ public string DataAccessRoleArn { get; set; }
 
 The Amazon Resource Name (ARN) of the IAM role that grants Amazon Comprehend read access to your input data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#data_access_role_arn ComprehendEntityRecognizer#data_access_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#data_access_role_arn | ComprehendEntityRecognizer#data_access_role_arn}
 
 ---
 
@@ -1190,7 +1192,7 @@ Specifies the format and location of the input data.
 
 The S3 bucket containing the input data must be located in the same Region as the entity recognizer being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#input_data_config ComprehendEntityRecognizer#input_data_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#input_data_config | ComprehendEntityRecognizer#input_data_config}
 
 ---
 
@@ -1204,7 +1206,7 @@ public string LanguageCode { get; set; }
 
 The language of the input documents. All documents must be in the same language.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#language_code ComprehendEntityRecognizer#language_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#language_code | ComprehendEntityRecognizer#language_code}
 
 ---
 
@@ -1218,7 +1220,7 @@ public string RecognizerName { get; set; }
 
 The name given to the entity recognizer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#recognizer_name ComprehendEntityRecognizer#recognizer_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#recognizer_name | ComprehendEntityRecognizer#recognizer_name}
 
 ---
 
@@ -1232,7 +1234,7 @@ public string ModelKmsKeyId { get; set; }
 
 ID for the AWS KMS key that Amazon Comprehend uses to encrypt trained custom models.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#model_kms_key_id ComprehendEntityRecognizer#model_kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#model_kms_key_id | ComprehendEntityRecognizer#model_kms_key_id}
 
 ---
 
@@ -1246,7 +1248,7 @@ public string ModelPolicy { get; set; }
 
 The JSON resource-based policy to attach to your custom entity recognizer model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#model_policy ComprehendEntityRecognizer#model_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#model_policy | ComprehendEntityRecognizer#model_policy}
 
 ---
 
@@ -1260,7 +1262,7 @@ public IResolvable|ComprehendEntityRecognizerTags[] Tags { get; set; }
 
 Tags to associate with the entity recognizer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#tags ComprehendEntityRecognizer#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#tags | ComprehendEntityRecognizer#tags}
 
 ---
 
@@ -1274,7 +1276,7 @@ public string VersionName { get; set; }
 
 The version name given to the entity recognizer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#version_name ComprehendEntityRecognizer#version_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#version_name | ComprehendEntityRecognizer#version_name}
 
 ---
 
@@ -1288,7 +1290,7 @@ public string VolumeKmsKeyId { get; set; }
 
 ID for the AWS KMS key that Amazon Comprehend uses to encrypt data on the storage volume attached to the ML compute instance(s).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#volume_kms_key_id ComprehendEntityRecognizer#volume_kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#volume_kms_key_id | ComprehendEntityRecognizer#volume_kms_key_id}
 
 ---
 
@@ -1302,7 +1304,7 @@ public ComprehendEntityRecognizerVpcConfig VpcConfig { get; set; }
 
 Configuration parameters for an optional private VPC containing the resources you are using for your custom entity recognizer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#vpc_config ComprehendEntityRecognizer#vpc_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#vpc_config | ComprehendEntityRecognizer#vpc_config}
 
 ---
 
@@ -1346,7 +1348,7 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigEntityTypes[] Entity
 
 The entity types in the labeled training data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#entity_types ComprehendEntityRecognizer#entity_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#entity_types | ComprehendEntityRecognizer#entity_types}
 
 ---
 
@@ -1360,7 +1362,7 @@ public ComprehendEntityRecognizerInputDataConfigAnnotations Annotations { get; s
 
 The S3 location of the CSV file that annotates your training documents.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#annotations ComprehendEntityRecognizer#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#annotations | ComprehendEntityRecognizer#annotations}
 
 ---
 
@@ -1374,7 +1376,7 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigAugmentedManifests[]
 
 A list of augmented manifest files that provide training data for a custom model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#augmented_manifests ComprehendEntityRecognizer#augmented_manifests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#augmented_manifests | ComprehendEntityRecognizer#augmented_manifests}
 
 ---
 
@@ -1388,7 +1390,7 @@ public string DataFormat { get; set; }
 
 The format of your training data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#data_format ComprehendEntityRecognizer#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#data_format | ComprehendEntityRecognizer#data_format}
 
 ---
 
@@ -1402,7 +1404,7 @@ public ComprehendEntityRecognizerInputDataConfigDocuments Documents { get; set; 
 
 The S3 location of the folder that contains the training documents.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#documents ComprehendEntityRecognizer#documents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#documents | ComprehendEntityRecognizer#documents}
 
 ---
 
@@ -1416,7 +1418,7 @@ public ComprehendEntityRecognizerInputDataConfigEntityListStruct EntityList { ge
 
 The S3 location of the CSV file that has the entity list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#entity_list ComprehendEntityRecognizer#entity_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#entity_list | ComprehendEntityRecognizer#entity_list}
 
 ---
 
@@ -1452,7 +1454,7 @@ public string S3Uri { get; set; }
 
 Specifies the Amazon S3 location where the annotations are located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri ComprehendEntityRecognizer#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri | ComprehendEntityRecognizer#s3_uri}
 
 ---
 
@@ -1466,7 +1468,7 @@ public string TestS3Uri { get; set; }
 
 Specifies the Amazon S3 location where the test annotations are located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#test_s3_uri ComprehendEntityRecognizer#test_s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#test_s3_uri | ComprehendEntityRecognizer#test_s3_uri}
 
 ---
 
@@ -1510,7 +1512,7 @@ public string AnnotationDataS3Uri { get; set; }
 
 The S3 prefix to the annotation files that are referred in the augmented manifest file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#annotation_data_s3_uri ComprehendEntityRecognizer#annotation_data_s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#annotation_data_s3_uri | ComprehendEntityRecognizer#annotation_data_s3_uri}
 
 ---
 
@@ -1524,7 +1526,7 @@ public string[] AttributeNames { get; set; }
 
 The JSON attribute that contains the annotations for your training documents.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#attribute_names ComprehendEntityRecognizer#attribute_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#attribute_names | ComprehendEntityRecognizer#attribute_names}
 
 ---
 
@@ -1538,7 +1540,7 @@ public string DocumentType { get; set; }
 
 The type of augmented manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#document_type ComprehendEntityRecognizer#document_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#document_type | ComprehendEntityRecognizer#document_type}
 
 ---
 
@@ -1552,7 +1554,7 @@ public string S3Uri { get; set; }
 
 The Amazon S3 location of the augmented manifest file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri ComprehendEntityRecognizer#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri | ComprehendEntityRecognizer#s3_uri}
 
 ---
 
@@ -1566,7 +1568,7 @@ public string SourceDocumentsS3Uri { get; set; }
 
 The S3 prefix to the source files (PDFs) that are referred to in the augmented manifest file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#source_documents_s3_uri ComprehendEntityRecognizer#source_documents_s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#source_documents_s3_uri | ComprehendEntityRecognizer#source_documents_s3_uri}
 
 ---
 
@@ -1580,7 +1582,7 @@ public string Split { get; set; }
 
 The purpose of the data you've provided in the augmented manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#split ComprehendEntityRecognizer#split}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#split | ComprehendEntityRecognizer#split}
 
 ---
 
@@ -1618,7 +1620,7 @@ public string InputFormat { get; set; }
 
 Specifies how the text in an input file should be processed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#input_format ComprehendEntityRecognizer#input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#input_format | ComprehendEntityRecognizer#input_format}
 
 ---
 
@@ -1632,7 +1634,7 @@ public string S3Uri { get; set; }
 
 Specifies the Amazon S3 location where the training documents are located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri ComprehendEntityRecognizer#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri | ComprehendEntityRecognizer#s3_uri}
 
 ---
 
@@ -1646,7 +1648,7 @@ public string TestS3Uri { get; set; }
 
 Specifies the Amazon S3 location where the test documents are located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#test_s3_uri ComprehendEntityRecognizer#test_s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#test_s3_uri | ComprehendEntityRecognizer#test_s3_uri}
 
 ---
 
@@ -1680,7 +1682,7 @@ public string S3Uri { get; set; }
 
 Specifies the Amazon S3 location where the entity list is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri ComprehendEntityRecognizer#s3_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#s3_uri | ComprehendEntityRecognizer#s3_uri}
 
 ---
 
@@ -1714,7 +1716,7 @@ public string Type { get; set; }
 
 An entity type within a labeled training dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#type ComprehendEntityRecognizer#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#type | ComprehendEntityRecognizer#type}
 
 ---
 
@@ -1750,7 +1752,7 @@ public string Key { get; set; }
 
 The key of the key-value pair that forms a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#key ComprehendEntityRecognizer#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#key | ComprehendEntityRecognizer#key}
 
 ---
 
@@ -1764,7 +1766,7 @@ public string Value { get; set; }
 
 The value of the key-value pair that forms a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#value ComprehendEntityRecognizer#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#value | ComprehendEntityRecognizer#value}
 
 ---
 
@@ -1800,7 +1802,7 @@ public string[] SecurityGroupIds { get; set; }
 
 The ID number for a security group on an instance of your private VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#security_group_ids ComprehendEntityRecognizer#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#security_group_ids | ComprehendEntityRecognizer#security_group_ids}
 
 ---
 
@@ -1814,13 +1816,15 @@ public string[] Subnets { get; set; }
 
 The ID for each subnet being used in your private VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#subnets ComprehendEntityRecognizer#subnets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/comprehend_entity_recognizer#subnets | ComprehendEntityRecognizer#subnets}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ComprehendEntityRecognizerInputDataConfigAnnotationsOutputReference <a name="ComprehendEntityRecognizerInputDataConfigAnnotationsOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigAnnotationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigAnnotationsOutputReference.Initializer"></a>
 
@@ -2129,6 +2133,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigAnnotations Internal
 
 ### ComprehendEntityRecognizerInputDataConfigAugmentedManifestsList <a name="ComprehendEntityRecognizerInputDataConfigAugmentedManifestsList" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigAugmentedManifestsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigAugmentedManifestsList.Initializer"></a>
 
 ```csharp
@@ -2288,6 +2294,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigAugmentedManifests[]
 
 
 ### ComprehendEntityRecognizerInputDataConfigAugmentedManifestsOutputReference <a name="ComprehendEntityRecognizerInputDataConfigAugmentedManifestsOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigAugmentedManifestsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigAugmentedManifestsOutputReference.Initializer"></a>
 
@@ -2730,6 +2738,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigAugmentedManifests I
 
 ### ComprehendEntityRecognizerInputDataConfigDocumentsOutputReference <a name="ComprehendEntityRecognizerInputDataConfigDocumentsOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigDocumentsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigDocumentsOutputReference.Initializer"></a>
 
 ```csharp
@@ -3066,6 +3076,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigDocuments InternalVa
 
 ### ComprehendEntityRecognizerInputDataConfigEntityListStructOutputReference <a name="ComprehendEntityRecognizerInputDataConfigEntityListStructOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigEntityListStructOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigEntityListStructOutputReference.Initializer"></a>
 
 ```csharp
@@ -3344,6 +3356,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigEntityListStruct Int
 
 ### ComprehendEntityRecognizerInputDataConfigEntityTypesList <a name="ComprehendEntityRecognizerInputDataConfigEntityTypesList" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigEntityTypesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigEntityTypesList.Initializer"></a>
 
 ```csharp
@@ -3503,6 +3517,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigEntityTypes[] Intern
 
 
 ### ComprehendEntityRecognizerInputDataConfigEntityTypesOutputReference <a name="ComprehendEntityRecognizerInputDataConfigEntityTypesOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigEntityTypesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigEntityTypesOutputReference.Initializer"></a>
 
@@ -3792,6 +3808,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfigEntityTypes Internal
 
 
 ### ComprehendEntityRecognizerInputDataConfigOutputReference <a name="ComprehendEntityRecognizerInputDataConfigOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerInputDataConfigOutputReference.Initializer"></a>
 
@@ -4274,6 +4292,8 @@ public IResolvable|ComprehendEntityRecognizerInputDataConfig InternalValue { get
 
 ### ComprehendEntityRecognizerTagsList <a name="ComprehendEntityRecognizerTagsList" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerTagsList.Initializer"></a>
 
 ```csharp
@@ -4433,6 +4453,8 @@ public IResolvable|ComprehendEntityRecognizerTags[] InternalValue { get; }
 
 
 ### ComprehendEntityRecognizerTagsOutputReference <a name="ComprehendEntityRecognizerTagsOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerTagsOutputReference.Initializer"></a>
 
@@ -4758,6 +4780,8 @@ public IResolvable|ComprehendEntityRecognizerTags InternalValue { get; }
 
 
 ### ComprehendEntityRecognizerVpcConfigOutputReference <a name="ComprehendEntityRecognizerVpcConfigOutputReference" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerVpcConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.comprehendEntityRecognizer.ComprehendEntityRecognizerVpcConfigOutputReference.Initializer"></a>
 

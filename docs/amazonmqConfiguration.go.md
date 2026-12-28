@@ -4,7 +4,9 @@
 
 ### AmazonmqConfiguration <a name="AmazonmqConfiguration" id="@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration awscc_amazonmq_configuration}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration | awscc_amazonmq_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfiguration.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the AmazonmqConfiguration to i
 
 The id of the existing AmazonmqConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1091,7 +1093,7 @@ EngineType *string
 
 The type of broker engine. Note: Currently, Amazon MQ only supports ACTIVEMQ for creating and editing broker configurations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#engine_type AmazonmqConfiguration#engine_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#engine_type | AmazonmqConfiguration#engine_type}
 
 ---
 
@@ -1105,7 +1107,7 @@ Name *string
 
 The name of the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#name AmazonmqConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#name | AmazonmqConfiguration#name}
 
 ---
 
@@ -1119,7 +1121,7 @@ AuthenticationStrategy *string
 
 The authentication strategy associated with the configuration. The default is SIMPLE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#authentication_strategy AmazonmqConfiguration#authentication_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#authentication_strategy | AmazonmqConfiguration#authentication_strategy}
 
 ---
 
@@ -1133,7 +1135,7 @@ Data *string
 
 The base64-encoded XML configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#data AmazonmqConfiguration#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#data | AmazonmqConfiguration#data}
 
 ---
 
@@ -1147,7 +1149,7 @@ Description *string
 
 The description of the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#description AmazonmqConfiguration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#description | AmazonmqConfiguration#description}
 
 ---
 
@@ -1161,7 +1163,7 @@ EngineVersion *string
 
 The version of the broker engine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#engine_version AmazonmqConfiguration#engine_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#engine_version | AmazonmqConfiguration#engine_version}
 
 ---
 
@@ -1175,7 +1177,7 @@ Tags interface{}
 
 Create tags when creating the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#tags AmazonmqConfiguration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#tags | AmazonmqConfiguration#tags}
 
 ---
 
@@ -1196,8 +1198,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/amazonmq/v3/amazonmqconfigur
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#key AmazonmqConfiguration#key}. |
-| <code><a href="#@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#value AmazonmqConfiguration#value}. |
+| <code><a href="#@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#key \| AmazonmqConfiguration#key}. |
+| <code><a href="#@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#value \| AmazonmqConfiguration#value}. |
 
 ---
 
@@ -1209,7 +1211,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#key AmazonmqConfiguration#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#key | AmazonmqConfiguration#key}.
 
 ---
 
@@ -1221,13 +1223,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#value AmazonmqConfiguration#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amazonmq_configuration#value | AmazonmqConfiguration#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AmazonmqConfigurationTagsList <a name="AmazonmqConfigurationTagsList" id="@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTagsList.Initializer"></a>
 
@@ -1388,6 +1392,8 @@ func InternalValue() interface{}
 
 
 ### AmazonmqConfigurationTagsOutputReference <a name="AmazonmqConfigurationTagsOutputReference" id="@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.amazonmqConfiguration.AmazonmqConfigurationTagsOutputReference.Initializer"></a>
 

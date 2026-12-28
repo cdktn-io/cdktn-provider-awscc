@@ -4,7 +4,9 @@
 
 ### DataAwsccB2BiCapabilities <a name="DataAwsccB2BiCapabilities" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilities"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/b2bi_capabilities awscc_b2bi_capabilities}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/b2bi_capabilities | awscc_b2bi_capabilities}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccB2BiCapabilities.DataAwsccB2BiCapabilities.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccB2BiCapabilities 
 
 The id of the existing DataAwsccB2BiCapabilities that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/b2bi_capabilities#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/b2bi_capabilities#import | import section} in the documentation of this resource for the id to use
 
 ---
 

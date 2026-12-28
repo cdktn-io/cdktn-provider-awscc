@@ -4,7 +4,9 @@
 
 ### DataAwsccNetworkflowmonitorScopes <a name="DataAwsccNetworkflowmonitorScopes" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkflowmonitor_scopes awscc_networkflowmonitor_scopes}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkflowmonitor_scopes | awscc_networkflowmonitor_scopes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkflowmonitorScopes.DataAwsccNetworkflowmonitorScopes.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccNetworkflowmonito
 
 The id of the existing DataAwsccNetworkflowmonitorScopes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkflowmonitor_scopes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkflowmonitor_scopes#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccTextractAdapter <a name="DataAwsccTextractAdapter" id="@cdktn/provider-awscc.dataAwsccTextractAdapter.DataAwsccTextractAdapter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter awscc_textract_adapter}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter | awscc_textract_adapter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTextractAdapter.DataAwsccTextractAdapter.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter#id DataAwsccTextractAdapter#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter#id | DataAwsccTextractAdapter#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccTextractAdapter t
 
 The id of the existing DataAwsccTextractAdapter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -928,7 +930,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter#id DataAwsccTextractAdapter#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/textract_adapter#id | DataAwsccTextractAdapter#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -949,6 +951,8 @@ dataAwsccTextractAdapter.DataAwsccTextractAdapterTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccTextractAdapterTagsList <a name="DataAwsccTextractAdapterTagsList" id="@cdktn/provider-awscc.dataAwsccTextractAdapter.DataAwsccTextractAdapterTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTextractAdapter.DataAwsccTextractAdapterTagsList.Initializer"></a>
 
@@ -1108,6 +1112,8 @@ fqn: str
 
 
 ### DataAwsccTextractAdapterTagsOutputReference <a name="DataAwsccTextractAdapterTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccTextractAdapter.DataAwsccTextractAdapterTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccTextractAdapter.DataAwsccTextractAdapterTagsOutputReference.Initializer"></a>
 

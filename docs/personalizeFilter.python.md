@@ -4,7 +4,9 @@
 
 ### PersonalizeFilter <a name="PersonalizeFilter" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter awscc_personalize_filter}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter | awscc_personalize_filter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilter.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The ARN of the dataset group that the filter belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#dataset_group_arn PersonalizeFilter#dataset_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#dataset_group_arn | PersonalizeFilter#dataset_group_arn}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The filter expression that defines which items are included or excluded from recommendations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#filter_expression PersonalizeFilter#filter_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#filter_expression | PersonalizeFilter#filter_expression}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#name PersonalizeFilter#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#name | PersonalizeFilter#name}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags to associate with the filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#tags PersonalizeFilter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#tags | PersonalizeFilter#tags}
 
 ---
 
@@ -700,7 +702,7 @@ The construct id used in the generated config for the PersonalizeFilter to impor
 
 The id of the existing PersonalizeFilter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1158,7 +1160,7 @@ dataset_group_arn: str
 
 The ARN of the dataset group that the filter belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#dataset_group_arn PersonalizeFilter#dataset_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#dataset_group_arn | PersonalizeFilter#dataset_group_arn}
 
 ---
 
@@ -1172,7 +1174,7 @@ filter_expression: str
 
 The filter expression that defines which items are included or excluded from recommendations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#filter_expression PersonalizeFilter#filter_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#filter_expression | PersonalizeFilter#filter_expression}
 
 ---
 
@@ -1186,7 +1188,7 @@ name: str
 
 The name of the filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#name PersonalizeFilter#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#name | PersonalizeFilter#name}
 
 ---
 
@@ -1200,7 +1202,7 @@ tags: IResolvable | typing.List[PersonalizeFilterTags]
 
 Tags to associate with the filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#tags PersonalizeFilter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#tags | PersonalizeFilter#tags}
 
 ---
 
@@ -1236,7 +1238,7 @@ key: str
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#key PersonalizeFilter#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#key | PersonalizeFilter#key}
 
 ---
 
@@ -1250,13 +1252,15 @@ value: str
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#value PersonalizeFilter#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_filter#value | PersonalizeFilter#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PersonalizeFilterTagsList <a name="PersonalizeFilterTagsList" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterTagsList.Initializer"></a>
 
@@ -1427,6 +1431,8 @@ internal_value: IResolvable | typing.List[PersonalizeFilterTags]
 
 
 ### PersonalizeFilterTagsOutputReference <a name="PersonalizeFilterTagsOutputReference" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeFilter.PersonalizeFilterTagsOutputReference.Initializer"></a>
 

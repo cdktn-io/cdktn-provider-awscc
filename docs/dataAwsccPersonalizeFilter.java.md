@@ -4,7 +4,9 @@
 
 ### DataAwsccPersonalizeFilter <a name="DataAwsccPersonalizeFilter" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilter.DataAwsccPersonalizeFilter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter awscc_personalize_filter}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter | awscc_personalize_filter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilter.DataAwsccPersonalizeFilter.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter#id DataAwsccPersonalizeFilter#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter#id | DataAwsccPersonalizeFilter#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccPersonalizeFilter
 
 The id of the existing DataAwsccPersonalizeFilter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter#id DataAwsccPersonalizeFilter#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_filter#id | DataAwsccPersonalizeFilter#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -906,6 +908,8 @@ DataAwsccPersonalizeFilterTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccPersonalizeFilterTagsList <a name="DataAwsccPersonalizeFilterTagsList" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilter.DataAwsccPersonalizeFilterTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilter.DataAwsccPersonalizeFilterTagsList.Initializer"></a>
 
@@ -1055,6 +1059,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccPersonalizeFilterTagsOutputReference <a name="DataAwsccPersonalizeFilterTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilter.DataAwsccPersonalizeFilterTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeFilter.DataAwsccPersonalizeFilterTagsOutputReference.Initializer"></a>
 

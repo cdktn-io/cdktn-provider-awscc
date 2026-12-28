@@ -4,7 +4,9 @@
 
 ### DataAwsccSecurityhubInsight <a name="DataAwsccSecurityhubInsight" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsight"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight awscc_securityhub_insight}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight | awscc_securityhub_insight}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsight.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSecurityhubInsigh
 
 The id of the existing DataAwsccSecurityhubInsight that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -775,7 +777,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id DataAwsccSecurityhubInsight#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id | DataAwsccSecurityhubInsight#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2294,6 +2296,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/securityhub/v3/dataawsccsecu
 
 ### DataAwsccSecurityhubInsightFiltersConfidenceList <a name="DataAwsccSecurityhubInsightFiltersConfidenceList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceList.Initializer"></a>
 
 ```go
@@ -2442,6 +2446,8 @@ func Fqn() *string
 
 
 ### DataAwsccSecurityhubInsightFiltersConfidenceOutputReference <a name="DataAwsccSecurityhubInsightFiltersConfidenceOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceOutputReference.Initializer"></a>
 
@@ -2743,6 +2749,8 @@ func InternalValue() DataAwsccSecurityhubInsightFiltersConfidence
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference <a name="DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference.Initializer"></a>
 
 ```go
@@ -3014,6 +3022,8 @@ func InternalValue() DataAwsccSecurityhubInsightFiltersCreatedAtDateRange
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtList <a name="DataAwsccSecurityhubInsightFiltersCreatedAtList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtList.Initializer"></a>
 
 ```go
@@ -3162,6 +3172,8 @@ func Fqn() *string
 
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference <a name="DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference.Initializer"></a>
 
@@ -3463,6 +3475,8 @@ func InternalValue() DataAwsccSecurityhubInsightFiltersCreatedAt
 
 ### DataAwsccSecurityhubInsightFiltersIdList <a name="DataAwsccSecurityhubInsightFiltersIdList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdList.Initializer"></a>
 
 ```go
@@ -3611,6 +3625,8 @@ func Fqn() *string
 
 
 ### DataAwsccSecurityhubInsightFiltersIdOutputReference <a name="DataAwsccSecurityhubInsightFiltersIdOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdOutputReference.Initializer"></a>
 
@@ -3901,6 +3917,8 @@ func InternalValue() DataAwsccSecurityhubInsightFiltersId
 
 ### DataAwsccSecurityhubInsightFiltersKeywordList <a name="DataAwsccSecurityhubInsightFiltersKeywordList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordList.Initializer"></a>
 
 ```go
@@ -4049,6 +4067,8 @@ func Fqn() *string
 
 
 ### DataAwsccSecurityhubInsightFiltersKeywordOutputReference <a name="DataAwsccSecurityhubInsightFiltersKeywordOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordOutputReference.Initializer"></a>
 
@@ -4328,6 +4348,8 @@ func InternalValue() DataAwsccSecurityhubInsightFiltersKeyword
 
 ### DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List <a name="DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List.Initializer"></a>
 
 ```go
@@ -4476,6 +4498,8 @@ func Fqn() *string
 
 
 ### DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference <a name="DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference.Initializer"></a>
 
@@ -4754,6 +4778,8 @@ func InternalValue() DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4
 
 
 ### DataAwsccSecurityhubInsightFiltersOutputReference <a name="DataAwsccSecurityhubInsightFiltersOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersOutputReference.Initializer"></a>
 
@@ -6148,6 +6174,8 @@ func InternalValue() DataAwsccSecurityhubInsightFilters
 
 ### DataAwsccSecurityhubInsightFiltersResourceTagsList <a name="DataAwsccSecurityhubInsightFiltersResourceTagsList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsList.Initializer"></a>
 
 ```go
@@ -6296,6 +6324,8 @@ func Fqn() *string
 
 
 ### DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference <a name="DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference.Initializer"></a>
 
@@ -6597,6 +6627,8 @@ func InternalValue() DataAwsccSecurityhubInsightFiltersResourceTags
 
 ### DataAwsccSecurityhubInsightFiltersSampleList <a name="DataAwsccSecurityhubInsightFiltersSampleList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleList.Initializer"></a>
 
 ```go
@@ -6745,6 +6777,8 @@ func Fqn() *string
 
 
 ### DataAwsccSecurityhubInsightFiltersSampleOutputReference <a name="DataAwsccSecurityhubInsightFiltersSampleOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleOutputReference.Initializer"></a>
 

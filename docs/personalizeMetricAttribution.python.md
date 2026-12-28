@@ -4,7 +4,9 @@
 
 ### PersonalizeMetricAttribution <a name="PersonalizeMetricAttribution" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttribution"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution awscc_personalize_metric_attribution}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution | awscc_personalize_metric_attribution}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttribution.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The ARN of the destination dataset group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#dataset_group_arn PersonalizeMetricAttribution#dataset_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#dataset_group_arn | PersonalizeMetricAttribution#dataset_group_arn}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of metric attributes for the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics PersonalizeMetricAttribution#metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics | PersonalizeMetricAttribution#metrics}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The output configuration details for the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics_output_config PersonalizeMetricAttribution#metrics_output_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics_output_config | PersonalizeMetricAttribution#metrics_output_config}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#name PersonalizeMetricAttribution#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#name | PersonalizeMetricAttribution#name}
 
 ---
 
@@ -595,7 +597,7 @@ def put_metrics_output_config(
 
 The ARN of the IAM role for the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#role_arn PersonalizeMetricAttribution#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#role_arn | PersonalizeMetricAttribution#role_arn}
 
 ---
 
@@ -605,7 +607,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The configuration details of an Amazon S3 output bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#s3_data_destination PersonalizeMetricAttribution#s3_data_destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#s3_data_destination | PersonalizeMetricAttribution#s3_data_destination}
 
 ---
 
@@ -723,7 +725,7 @@ The construct id used in the generated config for the PersonalizeMetricAttributi
 
 The id of the existing PersonalizeMetricAttribution that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1159,7 +1161,7 @@ dataset_group_arn: str
 
 The ARN of the destination dataset group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#dataset_group_arn PersonalizeMetricAttribution#dataset_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#dataset_group_arn | PersonalizeMetricAttribution#dataset_group_arn}
 
 ---
 
@@ -1173,7 +1175,7 @@ metrics: IResolvable | typing.List[PersonalizeMetricAttributionMetrics]
 
 A list of metric attributes for the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics PersonalizeMetricAttribution#metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics | PersonalizeMetricAttribution#metrics}
 
 ---
 
@@ -1187,7 +1189,7 @@ metrics_output_config: PersonalizeMetricAttributionMetricsOutputConfig
 
 The output configuration details for the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics_output_config PersonalizeMetricAttribution#metrics_output_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metrics_output_config | PersonalizeMetricAttribution#metrics_output_config}
 
 ---
 
@@ -1201,7 +1203,7 @@ name: str
 
 The name of the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#name PersonalizeMetricAttribution#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#name | PersonalizeMetricAttribution#name}
 
 ---
 
@@ -1239,7 +1241,7 @@ event_type: str
 
 The metric's event type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#event_type PersonalizeMetricAttribution#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#event_type | PersonalizeMetricAttribution#event_type}
 
 ---
 
@@ -1253,7 +1255,7 @@ expression: str
 
 The attribute's expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#expression PersonalizeMetricAttribution#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#expression | PersonalizeMetricAttribution#expression}
 
 ---
 
@@ -1267,7 +1269,7 @@ metric_name: str
 
 The metric's name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metric_name PersonalizeMetricAttribution#metric_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#metric_name | PersonalizeMetricAttribution#metric_name}
 
 ---
 
@@ -1303,7 +1305,7 @@ role_arn: str
 
 The ARN of the IAM role for the metric attribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#role_arn PersonalizeMetricAttribution#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#role_arn | PersonalizeMetricAttribution#role_arn}
 
 ---
 
@@ -1317,7 +1319,7 @@ s3_data_destination: PersonalizeMetricAttributionMetricsOutputConfigS3DataDestin
 
 The configuration details of an Amazon S3 output bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#s3_data_destination PersonalizeMetricAttribution#s3_data_destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#s3_data_destination | PersonalizeMetricAttribution#s3_data_destination}
 
 ---
 
@@ -1353,7 +1355,7 @@ kms_key_arn: str
 
 The ARN of the KMS key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#kms_key_arn PersonalizeMetricAttribution#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#kms_key_arn | PersonalizeMetricAttribution#kms_key_arn}
 
 ---
 
@@ -1367,13 +1369,15 @@ path: str
 
 The file path of the Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#path PersonalizeMetricAttribution#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#path | PersonalizeMetricAttribution#path}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PersonalizeMetricAttributionMetricsList <a name="PersonalizeMetricAttributionMetricsList" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsList.Initializer"></a>
 
@@ -1544,6 +1548,8 @@ internal_value: IResolvable | typing.List[PersonalizeMetricAttributionMetrics]
 
 
 ### PersonalizeMetricAttributionMetricsOutputConfigOutputReference <a name="PersonalizeMetricAttributionMetricsOutputConfigOutputReference" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsOutputConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsOutputConfigOutputReference.Initializer"></a>
 
@@ -1788,7 +1794,7 @@ def put_s3_data_destination(
 
 The ARN of the KMS key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#kms_key_arn PersonalizeMetricAttribution#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#kms_key_arn | PersonalizeMetricAttribution#kms_key_arn}
 
 ---
 
@@ -1798,7 +1804,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The file path of the Amazon S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#path PersonalizeMetricAttribution#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/personalize_metric_attribution#path | PersonalizeMetricAttribution#path}
 
 ---
 
@@ -1899,6 +1905,8 @@ internal_value: IResolvable | PersonalizeMetricAttributionMetricsOutputConfig
 
 
 ### PersonalizeMetricAttributionMetricsOutputConfigS3DataDestinationOutputReference <a name="PersonalizeMetricAttributionMetricsOutputConfigS3DataDestinationOutputReference" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsOutputConfigS3DataDestinationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsOutputConfigS3DataDestinationOutputReference.Initializer"></a>
 
@@ -2231,6 +2239,8 @@ internal_value: IResolvable | PersonalizeMetricAttributionMetricsOutputConfigS3D
 
 
 ### PersonalizeMetricAttributionMetricsOutputReference <a name="PersonalizeMetricAttributionMetricsOutputReference" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.personalizeMetricAttribution.PersonalizeMetricAttributionMetricsOutputReference.Initializer"></a>
 

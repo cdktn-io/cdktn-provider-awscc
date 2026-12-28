@@ -4,7 +4,9 @@
 
 ### BedrockGuardrailVersion <a name="BedrockGuardrailVersion" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version awscc_bedrock_guardrail_version}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version | awscc_bedrock_guardrail_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockGuardrailVersion.BedrockGuardrailVersion.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Identifier (GuardrailId or GuardrailArn) for the guardrail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#guardrail_identifier BedrockGuardrailVersion#guardrail_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#guardrail_identifier | BedrockGuardrailVersion#guardrail_identifier}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Description of the Guardrail version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#description BedrockGuardrailVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#description | BedrockGuardrailVersion#description}
 
 ---
 
@@ -607,7 +609,7 @@ The construct id used in the generated config for the BedrockGuardrailVersion to
 
 The id of the existing BedrockGuardrailVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1006,7 +1008,7 @@ public java.lang.String getGuardrailIdentifier();
 
 Identifier (GuardrailId or GuardrailArn) for the guardrail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#guardrail_identifier BedrockGuardrailVersion#guardrail_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#guardrail_identifier | BedrockGuardrailVersion#guardrail_identifier}
 
 ---
 
@@ -1020,7 +1022,7 @@ public java.lang.String getDescription();
 
 Description of the Guardrail version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#description BedrockGuardrailVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_guardrail_version#description | BedrockGuardrailVersion#description}
 
 ---
 

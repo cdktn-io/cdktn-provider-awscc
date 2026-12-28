@@ -4,7 +4,9 @@
 
 ### GlueRegistry <a name="GlueRegistry" id="@cdktn/provider-awscc.glueRegistry.GlueRegistry"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry awscc_glue_registry}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry | awscc_glue_registry}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueRegistry.GlueRegistry.Initializer"></a>
 
@@ -110,7 +112,7 @@ Name of the registry to be created of max length of 255, and may only contain le
 
 No whitespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#name GlueRegistry#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#name | GlueRegistry#name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the registry. If description is not provided, there will not be any default value for this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#description GlueRegistry#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#description | GlueRegistry#description}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 List of tags to tag the Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#tags GlueRegistry#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#tags | GlueRegistry#tags}
 
 ---
 
@@ -641,7 +643,7 @@ The construct id used in the generated config for the GlueRegistry to import.
 
 The id of the existing GlueRegistry that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1044,7 +1046,7 @@ Name of the registry to be created of max length of 255, and may only contain le
 
 No whitespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#name GlueRegistry#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#name | GlueRegistry#name}
 
 ---
 
@@ -1058,7 +1060,7 @@ public java.lang.String getDescription();
 
 A description of the registry. If description is not provided, there will not be any default value for this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#description GlueRegistry#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#description | GlueRegistry#description}
 
 ---
 
@@ -1072,7 +1074,7 @@ public IResolvable|java.util.List<GlueRegistryTags> getTags();
 
 List of tags to tag the Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#tags GlueRegistry#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#tags | GlueRegistry#tags}
 
 ---
 
@@ -1108,7 +1110,7 @@ public java.lang.String getKey();
 
 A key to identify the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#key GlueRegistry#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#key | GlueRegistry#key}
 
 ---
 
@@ -1122,13 +1124,15 @@ public java.lang.String getValue();
 
 Corresponding tag value for the key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#value GlueRegistry#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_registry#value | GlueRegistry#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueRegistryTagsList <a name="GlueRegistryTagsList" id="@cdktn/provider-awscc.glueRegistry.GlueRegistryTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueRegistry.GlueRegistryTagsList.Initializer"></a>
 
@@ -1289,6 +1293,8 @@ public IResolvable|java.util.List<GlueRegistryTags> getInternalValue();
 
 
 ### GlueRegistryTagsOutputReference <a name="GlueRegistryTagsOutputReference" id="@cdktn/provider-awscc.glueRegistry.GlueRegistryTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueRegistry.GlueRegistryTagsOutputReference.Initializer"></a>
 

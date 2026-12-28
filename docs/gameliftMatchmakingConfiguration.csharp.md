@@ -4,7 +4,9 @@
 
 ### GameliftMatchmakingConfiguration <a name="GameliftMatchmakingConfiguration" id="@cdktn/provider-awscc.gameliftMatchmakingConfiguration.GameliftMatchmakingConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration awscc_gamelift_matchmaking_configuration}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration | awscc_gamelift_matchmaking_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingConfiguration.GameliftMatchmakingConfiguration.Initializer"></a>
 
@@ -641,7 +643,7 @@ The construct id used in the generated config for the GameliftMatchmakingConfigu
 
 The id of the existing GameliftMatchmakingConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1378,7 +1380,7 @@ public bool|IResolvable AcceptanceRequired { get; set; }
 
 A flag that indicates whether a match that was created with this configuration must be accepted by the matched players.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#acceptance_required GameliftMatchmakingConfiguration#acceptance_required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#acceptance_required | GameliftMatchmakingConfiguration#acceptance_required}
 
 ---
 
@@ -1392,7 +1394,7 @@ public string Name { get; set; }
 
 A unique identifier for the matchmaking configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#name GameliftMatchmakingConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#name | GameliftMatchmakingConfiguration#name}
 
 ---
 
@@ -1406,7 +1408,7 @@ public double RequestTimeoutSeconds { get; set; }
 
 The maximum duration, in seconds, that a matchmaking ticket can remain in process before timing out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#request_timeout_seconds GameliftMatchmakingConfiguration#request_timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#request_timeout_seconds | GameliftMatchmakingConfiguration#request_timeout_seconds}
 
 ---
 
@@ -1420,7 +1422,7 @@ public string RuleSetName { get; set; }
 
 A unique identifier for the matchmaking rule set to use with this configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#rule_set_name GameliftMatchmakingConfiguration#rule_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#rule_set_name | GameliftMatchmakingConfiguration#rule_set_name}
 
 ---
 
@@ -1434,7 +1436,7 @@ public double AcceptanceTimeoutSeconds { get; set; }
 
 The length of time (in seconds) to wait for players to accept a proposed match, if acceptance is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#acceptance_timeout_seconds GameliftMatchmakingConfiguration#acceptance_timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#acceptance_timeout_seconds | GameliftMatchmakingConfiguration#acceptance_timeout_seconds}
 
 ---
 
@@ -1448,7 +1450,7 @@ public double AdditionalPlayerCount { get; set; }
 
 The number of player slots in a match to keep open for future players.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#additional_player_count GameliftMatchmakingConfiguration#additional_player_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#additional_player_count | GameliftMatchmakingConfiguration#additional_player_count}
 
 ---
 
@@ -1462,7 +1464,7 @@ public string BackfillMode { get; set; }
 
 The method used to backfill game sessions created with this matchmaking configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#backfill_mode GameliftMatchmakingConfiguration#backfill_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#backfill_mode | GameliftMatchmakingConfiguration#backfill_mode}
 
 ---
 
@@ -1476,7 +1478,7 @@ public string CreationTime { get; set; }
 
 A time stamp indicating when this data object was created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#creation_time GameliftMatchmakingConfiguration#creation_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#creation_time | GameliftMatchmakingConfiguration#creation_time}
 
 ---
 
@@ -1490,7 +1492,7 @@ public string CustomEventData { get; set; }
 
 Information to attach to all events related to the matchmaking configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#custom_event_data GameliftMatchmakingConfiguration#custom_event_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#custom_event_data | GameliftMatchmakingConfiguration#custom_event_data}
 
 ---
 
@@ -1504,7 +1506,7 @@ public string Description { get; set; }
 
 A descriptive label that is associated with matchmaking configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#description GameliftMatchmakingConfiguration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#description | GameliftMatchmakingConfiguration#description}
 
 ---
 
@@ -1518,7 +1520,7 @@ public string FlexMatchMode { get; set; }
 
 Indicates whether this matchmaking configuration is being used with Amazon GameLift hosting or as a standalone matchmaking solution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#flex_match_mode GameliftMatchmakingConfiguration#flex_match_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#flex_match_mode | GameliftMatchmakingConfiguration#flex_match_mode}
 
 ---
 
@@ -1532,7 +1534,7 @@ public IResolvable|GameliftMatchmakingConfigurationGameProperties[] GameProperti
 
 A set of custom properties for a game session, formatted as key:value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#game_properties GameliftMatchmakingConfiguration#game_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#game_properties | GameliftMatchmakingConfiguration#game_properties}
 
 ---
 
@@ -1546,7 +1548,7 @@ public string GameSessionData { get; set; }
 
 A set of custom game session properties, formatted as a single string value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#game_session_data GameliftMatchmakingConfiguration#game_session_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#game_session_data | GameliftMatchmakingConfiguration#game_session_data}
 
 ---
 
@@ -1560,7 +1562,7 @@ public string[] GameSessionQueueArns { get; set; }
 
 The Amazon Resource Name (ARN) that is assigned to a Amazon GameLift game session queue resource and uniquely identifies it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#game_session_queue_arns GameliftMatchmakingConfiguration#game_session_queue_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#game_session_queue_arns | GameliftMatchmakingConfiguration#game_session_queue_arns}
 
 ---
 
@@ -1574,7 +1576,7 @@ public string NotificationTarget { get; set; }
 
 An SNS topic ARN that is set up to receive matchmaking notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#notification_target GameliftMatchmakingConfiguration#notification_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#notification_target | GameliftMatchmakingConfiguration#notification_target}
 
 ---
 
@@ -1588,7 +1590,7 @@ public string RuleSetArn { get; set; }
 
 The Amazon Resource Name (ARN) associated with the GameLift matchmaking rule set resource that this configuration uses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#rule_set_arn GameliftMatchmakingConfiguration#rule_set_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#rule_set_arn | GameliftMatchmakingConfiguration#rule_set_arn}
 
 ---
 
@@ -1602,7 +1604,7 @@ public IResolvable|GameliftMatchmakingConfigurationTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#tags GameliftMatchmakingConfiguration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#tags | GameliftMatchmakingConfiguration#tags}
 
 ---
 
@@ -1638,7 +1640,7 @@ public string Key { get; set; }
 
 The game property identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#key GameliftMatchmakingConfiguration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#key | GameliftMatchmakingConfiguration#key}
 
 ---
 
@@ -1652,7 +1654,7 @@ public string Value { get; set; }
 
 The game property value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#value GameliftMatchmakingConfiguration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#value | GameliftMatchmakingConfiguration#value}
 
 ---
 
@@ -1690,7 +1692,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#key GameliftMatchmakingConfiguration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#key | GameliftMatchmakingConfiguration#key}
 
 ---
 
@@ -1704,13 +1706,15 @@ public string Value { get; set; }
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#value GameliftMatchmakingConfiguration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_matchmaking_configuration#value | GameliftMatchmakingConfiguration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GameliftMatchmakingConfigurationTagsList <a name="GameliftMatchmakingConfigurationTagsList" id="@cdktn/provider-awscc.gameliftMatchmakingConfiguration.GameliftMatchmakingConfigurationTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingConfiguration.GameliftMatchmakingConfigurationTagsList.Initializer"></a>
 
@@ -1871,6 +1875,8 @@ public IResolvable|GameliftMatchmakingConfigurationTags[] InternalValue { get; }
 
 
 ### GameliftMatchmakingConfigurationTagsOutputReference <a name="GameliftMatchmakingConfigurationTagsOutputReference" id="@cdktn/provider-awscc.gameliftMatchmakingConfiguration.GameliftMatchmakingConfigurationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftMatchmakingConfiguration.GameliftMatchmakingConfigurationTagsOutputReference.Initializer"></a>
 

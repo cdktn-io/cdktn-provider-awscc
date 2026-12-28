@@ -4,7 +4,9 @@
 
 ### DataAwsccIotSecurityProfile <a name="DataAwsccIotSecurityProfile" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile awscc_iot_security_profile}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile | awscc_iot_security_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfile.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile#id DataAwsccIotSecurityProfile#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile#id | DataAwsccIotSecurityProfile#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccIotSecurityProfil
 
 The id of the existing DataAwsccIotSecurityProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1038,7 +1040,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile#id DataAwsccIotSecurityProfile#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_security_profile#id | DataAwsccIotSecurityProfile#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1070,6 +1072,8 @@ dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2List <a name="DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2List" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2List"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2List.Initializer"></a>
 
@@ -1229,6 +1233,8 @@ fqn: str
 
 
 ### DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2OutputReference <a name="DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2OutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2OutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2OutputReference.Initializer"></a>
 
@@ -1557,6 +1563,8 @@ internal_value: DataAwsccIotSecurityProfileAdditionalMetricsToRetainV2
 
 ### DataAwsccIotSecurityProfileAlertTargetsMap <a name="DataAwsccIotSecurityProfileAlertTargetsMap" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAlertTargetsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAlertTargetsMap.Initializer"></a>
 
 ```python
@@ -1701,6 +1709,8 @@ fqn: str
 
 
 ### DataAwsccIotSecurityProfileAlertTargetsOutputReference <a name="DataAwsccIotSecurityProfileAlertTargetsOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAlertTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileAlertTargetsOutputReference.Initializer"></a>
 
@@ -2008,6 +2018,8 @@ internal_value: DataAwsccIotSecurityProfileAlertTargets
 
 ### DataAwsccIotSecurityProfileBehaviorsCriteriaMlDetectionConfigOutputReference <a name="DataAwsccIotSecurityProfileBehaviorsCriteriaMlDetectionConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaMlDetectionConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaMlDetectionConfigOutputReference.Initializer"></a>
 
 ```python
@@ -2292,6 +2304,8 @@ internal_value: DataAwsccIotSecurityProfileBehaviorsCriteriaMlDetectionConfig
 
 
 ### DataAwsccIotSecurityProfileBehaviorsCriteriaOutputReference <a name="DataAwsccIotSecurityProfileBehaviorsCriteriaOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaOutputReference.Initializer"></a>
 
@@ -2644,6 +2658,8 @@ internal_value: DataAwsccIotSecurityProfileBehaviorsCriteria
 
 ### DataAwsccIotSecurityProfileBehaviorsCriteriaStatisticalThresholdOutputReference <a name="DataAwsccIotSecurityProfileBehaviorsCriteriaStatisticalThresholdOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaStatisticalThresholdOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaStatisticalThresholdOutputReference.Initializer"></a>
 
 ```python
@@ -2928,6 +2944,8 @@ internal_value: DataAwsccIotSecurityProfileBehaviorsCriteriaStatisticalThreshold
 
 
 ### DataAwsccIotSecurityProfileBehaviorsCriteriaValueOutputReference <a name="DataAwsccIotSecurityProfileBehaviorsCriteriaValueOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaValueOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsCriteriaValueOutputReference.Initializer"></a>
 
@@ -3269,6 +3287,8 @@ internal_value: DataAwsccIotSecurityProfileBehaviorsCriteriaValue
 
 ### DataAwsccIotSecurityProfileBehaviorsList <a name="DataAwsccIotSecurityProfileBehaviorsList" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsList.Initializer"></a>
 
 ```python
@@ -3427,6 +3447,8 @@ fqn: str
 
 
 ### DataAwsccIotSecurityProfileBehaviorsMetricDimensionOutputReference <a name="DataAwsccIotSecurityProfileBehaviorsMetricDimensionOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsMetricDimensionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsMetricDimensionOutputReference.Initializer"></a>
 
@@ -3723,6 +3745,8 @@ internal_value: DataAwsccIotSecurityProfileBehaviorsMetricDimension
 
 
 ### DataAwsccIotSecurityProfileBehaviorsOutputReference <a name="DataAwsccIotSecurityProfileBehaviorsOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileBehaviorsOutputReference.Initializer"></a>
 
@@ -4084,6 +4108,8 @@ internal_value: DataAwsccIotSecurityProfileBehaviors
 
 ### DataAwsccIotSecurityProfileMetricsExportConfigOutputReference <a name="DataAwsccIotSecurityProfileMetricsExportConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileMetricsExportConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileMetricsExportConfigOutputReference.Initializer"></a>
 
 ```python
@@ -4380,6 +4406,8 @@ internal_value: DataAwsccIotSecurityProfileMetricsExportConfig
 
 ### DataAwsccIotSecurityProfileTagsList <a name="DataAwsccIotSecurityProfileTagsList" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileTagsList.Initializer"></a>
 
 ```python
@@ -4538,6 +4566,8 @@ fqn: str
 
 
 ### DataAwsccIotSecurityProfileTagsOutputReference <a name="DataAwsccIotSecurityProfileTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotSecurityProfile.DataAwsccIotSecurityProfileTagsOutputReference.Initializer"></a>
 

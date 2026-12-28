@@ -4,7 +4,9 @@
 
 ### DatazoneEnvironmentActions <a name="DatazoneEnvironmentActions" id="@cdktn/provider-awscc.datazoneEnvironmentActions.DatazoneEnvironmentActions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions awscc_datazone_environment_actions}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions | awscc_datazone_environment_actions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentActions.DatazoneEnvironmentActions.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the DatazoneEnvironmentActions
 
 The id of the existing DatazoneEnvironmentActions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1067,7 +1069,7 @@ public string Name { get; set; }
 
 The name of the environment action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#name DatazoneEnvironmentActions#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#name | DatazoneEnvironmentActions#name}
 
 ---
 
@@ -1081,7 +1083,7 @@ public string Description { get; set; }
 
 The description of the Amazon DataZone environment action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#description DatazoneEnvironmentActions#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#description | DatazoneEnvironmentActions#description}
 
 ---
 
@@ -1095,7 +1097,7 @@ public string DomainIdentifier { get; set; }
 
 The identifier of the Amazon DataZone domain in which the environment would be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#domain_identifier DatazoneEnvironmentActions#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#domain_identifier | DatazoneEnvironmentActions#domain_identifier}
 
 ---
 
@@ -1109,7 +1111,7 @@ public string EnvironmentIdentifier { get; set; }
 
 The identifier of the Amazon DataZone environment in which the action is taking place.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#environment_identifier DatazoneEnvironmentActions#environment_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#environment_identifier | DatazoneEnvironmentActions#environment_identifier}
 
 ---
 
@@ -1123,7 +1125,7 @@ public string Identifier { get; set; }
 
 The ID of the Amazon DataZone environment action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#identifier DatazoneEnvironmentActions#identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#identifier | DatazoneEnvironmentActions#identifier}
 
 ---
 
@@ -1137,7 +1139,7 @@ public DatazoneEnvironmentActionsParameters Parameters { get; set; }
 
 The parameters of the environment action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#parameters DatazoneEnvironmentActions#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#parameters | DatazoneEnvironmentActions#parameters}
 
 ---
 
@@ -1171,13 +1173,15 @@ public string Uri { get; set; }
 
 The URI of the console link specified as part of the environment action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#uri DatazoneEnvironmentActions#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_environment_actions#uri | DatazoneEnvironmentActions#uri}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatazoneEnvironmentActionsParametersOutputReference <a name="DatazoneEnvironmentActionsParametersOutputReference" id="@cdktn/provider-awscc.datazoneEnvironmentActions.DatazoneEnvironmentActionsParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneEnvironmentActions.DatazoneEnvironmentActionsParametersOutputReference.Initializer"></a>
 

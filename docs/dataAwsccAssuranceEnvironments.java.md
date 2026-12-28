@@ -4,7 +4,9 @@
 
 ### DataAwsccAssuranceEnvironments <a name="DataAwsccAssuranceEnvironments" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironments.DataAwsccAssuranceEnvironments"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/assurance_environments awscc_assurance_environments}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/assurance_environments | awscc_assurance_environments}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAssuranceEnvironments.DataAwsccAssuranceEnvironments.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccAssuranceEnvironm
 
 The id of the existing DataAwsccAssuranceEnvironments that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/assurance_environments#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/assurance_environments#import | import section} in the documentation of this resource for the id to use
 
 ---
 

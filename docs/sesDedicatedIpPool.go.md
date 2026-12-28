@@ -4,7 +4,9 @@
 
 ### SesDedicatedIpPool <a name="SesDedicatedIpPool" id="@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPool"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool awscc_ses_dedicated_ip_pool}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool | awscc_ses_dedicated_ip_pool}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPool.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SesDedicatedIpPool to impo
 
 The id of the existing SesDedicatedIpPool that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -948,7 +950,7 @@ PoolName *string
 
 The name of the dedicated IP pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#pool_name SesDedicatedIpPool#pool_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#pool_name | SesDedicatedIpPool#pool_name}
 
 ---
 
@@ -962,7 +964,7 @@ ScalingMode *string
 
 Specifies whether the dedicated IP pool is managed or not. The default value is STANDARD.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#scaling_mode SesDedicatedIpPool#scaling_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#scaling_mode | SesDedicatedIpPool#scaling_mode}
 
 ---
 
@@ -976,7 +978,7 @@ Tags interface{}
 
 The tags (keys and values) associated with the dedicated IP pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#tags SesDedicatedIpPool#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#tags | SesDedicatedIpPool#tags}
 
 ---
 
@@ -997,8 +999,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/ses/v3/sesdedicatedippool"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#key SesDedicatedIpPool#key}. |
-| <code><a href="#@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#value SesDedicatedIpPool#value}. |
+| <code><a href="#@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#key \| SesDedicatedIpPool#key}. |
+| <code><a href="#@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#value \| SesDedicatedIpPool#value}. |
 
 ---
 
@@ -1010,7 +1012,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#key SesDedicatedIpPool#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#key | SesDedicatedIpPool#key}.
 
 ---
 
@@ -1022,13 +1024,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#value SesDedicatedIpPool#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_dedicated_ip_pool#value | SesDedicatedIpPool#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SesDedicatedIpPoolTagsList <a name="SesDedicatedIpPoolTagsList" id="@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTagsList.Initializer"></a>
 
@@ -1189,6 +1193,8 @@ func InternalValue() interface{}
 
 
 ### SesDedicatedIpPoolTagsOutputReference <a name="SesDedicatedIpPoolTagsOutputReference" id="@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesDedicatedIpPool.SesDedicatedIpPoolTagsOutputReference.Initializer"></a>
 

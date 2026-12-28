@@ -4,7 +4,9 @@
 
 ### MedialiveInput <a name="MedialiveInput" id="@cdktn/provider-awscc.medialiveInput.MedialiveInput"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input awscc_medialive_input}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input | awscc_medialive_input}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInput.Initializer"></a>
 
@@ -753,7 +755,7 @@ The construct id used in the generated config for the MedialiveInput to import.
 
 The id of the existing MedialiveInput that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1565,7 +1567,7 @@ public IResolvable|MedialiveInputDestinations[] Destinations { get; set; }
 
 A list of the destinations of the input (PUSH-type).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#destinations MedialiveInput#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#destinations | MedialiveInput#destinations}
 
 ---
 
@@ -1579,7 +1581,7 @@ public IResolvable|MedialiveInputInputDevices[] InputDevices { get; set; }
 
 Settings for the input devices.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#input_devices MedialiveInput#input_devices}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#input_devices | MedialiveInput#input_devices}
 
 ---
 
@@ -1596,7 +1598,7 @@ The location of this input.
 AWS, for an input existing in the AWS Cloud, On-Prem for
 an input in a customer network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#input_network_location MedialiveInput#input_network_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#input_network_location | MedialiveInput#input_network_location}
 
 ---
 
@@ -1610,7 +1612,7 @@ public string[] InputSecurityGroups { get; set; }
 
 A list of security groups referenced by IDs to attach to the input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#input_security_groups MedialiveInput#input_security_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#input_security_groups | MedialiveInput#input_security_groups}
 
 ---
 
@@ -1624,7 +1626,7 @@ public IResolvable|MedialiveInputMediaConnectFlows[] MediaConnectFlows { get; se
 
 A list of MediaConnect Flows for this input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_connect_flows MedialiveInput#media_connect_flows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_connect_flows | MedialiveInput#media_connect_flows}
 
 ---
 
@@ -1638,7 +1640,7 @@ public MedialiveInputMulticastSettings MulticastSettings { get; set; }
 
 Multicast Input settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#multicast_settings MedialiveInput#multicast_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#multicast_settings | MedialiveInput#multicast_settings}
 
 ---
 
@@ -1652,7 +1654,7 @@ public string Name { get; set; }
 
 The user-assigned name (This is a mutable value).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#name MedialiveInput#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#name | MedialiveInput#name}
 
 ---
 
@@ -1666,7 +1668,7 @@ public string RoleArn { get; set; }
 
 The Amazon Resource Name (ARN) of the role this input assumes during and after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#role_arn MedialiveInput#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#role_arn | MedialiveInput#role_arn}
 
 ---
 
@@ -1680,7 +1682,7 @@ public MedialiveInputRouterSettings RouterSettings { get; set; }
 
 Information about the MediaConnect Router association for this input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#router_settings MedialiveInput#router_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#router_settings | MedialiveInput#router_settings}
 
 ---
 
@@ -1694,7 +1696,7 @@ public string[] SdiSources { get; set; }
 
 SDI Sources for this Input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdi_sources MedialiveInput#sdi_sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdi_sources | MedialiveInput#sdi_sources}
 
 ---
 
@@ -1708,7 +1710,7 @@ public MedialiveInputSmpte2110ReceiverGroupSettings Smpte2110ReceiverGroupSettin
 
 Include this parameter if the input is a SMPTE 2110 input, to identify the stream sources for this input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#smpte_2110_receiver_group_settings MedialiveInput#smpte_2110_receiver_group_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#smpte_2110_receiver_group_settings | MedialiveInput#smpte_2110_receiver_group_settings}
 
 ---
 
@@ -1722,7 +1724,7 @@ public IResolvable|MedialiveInputSources[] Sources { get; set; }
 
 A list of the sources of the input (PULL-type).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sources MedialiveInput#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sources | MedialiveInput#sources}
 
 ---
 
@@ -1736,7 +1738,7 @@ public MedialiveInputSrtSettings SrtSettings { get; set; }
 
 The settings associated with an SRT input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_settings MedialiveInput#srt_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_settings | MedialiveInput#srt_settings}
 
 ---
 
@@ -1750,7 +1752,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 A collection of key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#tags MedialiveInput#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#tags | MedialiveInput#tags}
 
 ---
 
@@ -1764,7 +1766,7 @@ public string Type { get; set; }
 
 The different types of inputs that AWS Elemental MediaLive supports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#type MedialiveInput#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#type | MedialiveInput#type}
 
 ---
 
@@ -1782,7 +1784,7 @@ When this property is specified, the input destination addresses will be created
 This property requires setting the roleArn property on Input creation.
 Not compatible with the inputSecurityGroups property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#vpc MedialiveInput#vpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#vpc | MedialiveInput#vpc}
 
 ---
 
@@ -1830,7 +1832,7 @@ public string Ip { get; set; }
 
 The system-generated static IP address of endpoint. It remains fixed for the lifetime of the input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#ip MedialiveInput#ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#ip | MedialiveInput#ip}
 
 ---
 
@@ -1844,7 +1846,7 @@ public string Network { get; set; }
 
 The ID of the attached network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#network MedialiveInput#network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#network | MedialiveInput#network}
 
 ---
 
@@ -1858,7 +1860,7 @@ public IResolvable|MedialiveInputDestinationsNetworkRoutes[] NetworkRoutes { get
 
 If the push input has an input location of ON-PREM it's a requirement to specify what the route of the input is going to be on the customer local network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#network_routes MedialiveInput#network_routes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#network_routes | MedialiveInput#network_routes}
 
 ---
 
@@ -1872,7 +1874,7 @@ public string Port { get; set; }
 
 The port number for the input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#port MedialiveInput#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#port | MedialiveInput#port}
 
 ---
 
@@ -1886,7 +1888,7 @@ public string StaticIpAddress { get; set; }
 
 The static IP address for the input destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#static_ip_address MedialiveInput#static_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#static_ip_address | MedialiveInput#static_ip_address}
 
 ---
 
@@ -1900,7 +1902,7 @@ public string StreamName { get; set; }
 
 The stream name for the input destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#stream_name MedialiveInput#stream_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#stream_name | MedialiveInput#stream_name}
 
 ---
 
@@ -1914,7 +1916,7 @@ public string Url { get; set; }
 
 This represents the endpoint that the customer stream will be pushed to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#url MedialiveInput#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#url | MedialiveInput#url}
 
 ---
 
@@ -1928,7 +1930,7 @@ public MedialiveInputDestinationsVpc Vpc { get; set; }
 
 The properties for a VPC type input destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#vpc MedialiveInput#vpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#vpc | MedialiveInput#vpc}
 
 ---
 
@@ -1964,7 +1966,7 @@ public string Cidr { get; set; }
 
 The CIDR of the route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#cidr MedialiveInput#cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#cidr | MedialiveInput#cidr}
 
 ---
 
@@ -1978,7 +1980,7 @@ public string Gateway { get; set; }
 
 An optional gateway for the route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#gateway MedialiveInput#gateway}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#gateway | MedialiveInput#gateway}
 
 ---
 
@@ -2014,7 +2016,7 @@ public string AvailabilityZone { get; set; }
 
 The availability zone of the Input destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#availability_zone MedialiveInput#availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#availability_zone | MedialiveInput#availability_zone}
 
 ---
 
@@ -2028,7 +2030,7 @@ public string NetworkInterfaceId { get; set; }
 
 The network interface ID of the Input destination in the VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#network_interface_id MedialiveInput#network_interface_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#network_interface_id | MedialiveInput#network_interface_id}
 
 ---
 
@@ -2062,7 +2064,7 @@ public string Id { get; set; }
 
 The unique ID for the device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#id MedialiveInput#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#id | MedialiveInput#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2099,7 +2101,7 @@ public string FlowArn { get; set; }
 
 The unique ARN of the MediaConnect Flow being used as a source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#flow_arn MedialiveInput#flow_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#flow_arn | MedialiveInput#flow_arn}
 
 ---
 
@@ -2133,7 +2135,7 @@ public IResolvable|MedialiveInputMulticastSettingsSources[] Sources { get; set; 
 
 Placeholder documentation for __listOfMulticastSource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sources MedialiveInput#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sources | MedialiveInput#sources}
 
 ---
 
@@ -2169,7 +2171,7 @@ public string SourceIp { get; set; }
 
 This represents the ip address of the device sending the multicast stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#source_ip MedialiveInput#source_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#source_ip | MedialiveInput#source_ip}
 
 ---
 
@@ -2183,7 +2185,7 @@ public string Url { get; set; }
 
 This represents the customer's source URL where multicast stream is pulled from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#url MedialiveInput#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#url | MedialiveInput#url}
 
 ---
 
@@ -2221,7 +2223,7 @@ public IResolvable|MedialiveInputRouterSettingsDestinations[] Destinations { get
 
 MediaConnect Router destinations associated with this input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#destinations MedialiveInput#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#destinations | MedialiveInput#destinations}
 
 ---
 
@@ -2235,7 +2237,7 @@ public string EncryptionType { get; set; }
 
 Encryption configuration for the MediaConnect Router association. AUTOMATIC uses a service-managed secret; SECRETS_MANAGER requires SecretArn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#encryption_type MedialiveInput#encryption_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#encryption_type | MedialiveInput#encryption_type}
 
 ---
 
@@ -2249,7 +2251,7 @@ public string SecretArn { get; set; }
 
 The ARN of the Secrets Manager secret used to encrypt this input. Required when EncryptionType is SECRETS_MANAGER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#secret_arn MedialiveInput#secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#secret_arn | MedialiveInput#secret_arn}
 
 ---
 
@@ -2285,7 +2287,7 @@ public string AvailabilityZoneName { get; set; }
 
 The Availability Zone (AZ) name this destination is created in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#availability_zone_name MedialiveInput#availability_zone_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#availability_zone_name | MedialiveInput#availability_zone_name}
 
 ---
 
@@ -2299,7 +2301,7 @@ public string RouterOutputArn { get; set; }
 
 The ARN of the MediaConnect Router output currently connected to this input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#router_output_arn MedialiveInput#router_output_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#router_output_arn | MedialiveInput#router_output_arn}
 
 ---
 
@@ -2333,7 +2335,7 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Receiver
 
 Placeholder documentation for __listOfSmpte2110ReceiverGroup.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#smpte_2110_receiver_groups MedialiveInput#smpte_2110_receiver_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#smpte_2110_receiver_groups | MedialiveInput#smpte_2110_receiver_groups}
 
 ---
 
@@ -2367,7 +2369,7 @@ public MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSet
 
 The single Smpte2110ReceiverGroupSdpSettings that identify the video, audio, and ancillary streams for this receiver group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_settings MedialiveInput#sdp_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_settings | MedialiveInput#sdp_settings}
 
 ---
 
@@ -2408,7 +2410,7 @@ A list of InputSdpLocations.
 Each item in the list specifies the SDP file and index for one ancillary SMPTE 2110 stream.
 Each stream encapsulates one captions stream (out of any number you can include) or the single SCTE 35 stream that you can include.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#ancillary_sdps MedialiveInput#ancillary_sdps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#ancillary_sdps | MedialiveInput#ancillary_sdps}
 
 ---
 
@@ -2424,7 +2426,7 @@ A list of InputSdpLocations.
 
 Each item in the list specifies the SDP file and index for one audio SMPTE 2110 stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#audio_sdps MedialiveInput#audio_sdps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#audio_sdps | MedialiveInput#audio_sdps}
 
 ---
 
@@ -2438,7 +2440,7 @@ public MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSet
 
 The InputSdpLocation that specifies the SDP file and index for the single video SMPTE 2110 stream for this 2110 input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#video_sdp MedialiveInput#video_sdp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#video_sdp | MedialiveInput#video_sdp}
 
 ---
 
@@ -2474,7 +2476,7 @@ public double MediaIndex { get; set; }
 
 The index of the media stream in the SDP file for one SMPTE 2110 stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_index MedialiveInput#media_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_index | MedialiveInput#media_index}
 
 ---
 
@@ -2488,7 +2490,7 @@ public string SdpUrl { get; set; }
 
 The URL of the SDP file for one SMPTE 2110 stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_url MedialiveInput#sdp_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_url | MedialiveInput#sdp_url}
 
 ---
 
@@ -2524,7 +2526,7 @@ public double MediaIndex { get; set; }
 
 The index of the media stream in the SDP file for one SMPTE 2110 stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_index MedialiveInput#media_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_index | MedialiveInput#media_index}
 
 ---
 
@@ -2538,7 +2540,7 @@ public string SdpUrl { get; set; }
 
 The URL of the SDP file for one SMPTE 2110 stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_url MedialiveInput#sdp_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_url | MedialiveInput#sdp_url}
 
 ---
 
@@ -2574,7 +2576,7 @@ public double MediaIndex { get; set; }
 
 The index of the media stream in the SDP file for one SMPTE 2110 stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_index MedialiveInput#media_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#media_index | MedialiveInput#media_index}
 
 ---
 
@@ -2588,7 +2590,7 @@ public string SdpUrl { get; set; }
 
 The URL of the SDP file for one SMPTE 2110 stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_url MedialiveInput#sdp_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#sdp_url | MedialiveInput#sdp_url}
 
 ---
 
@@ -2626,7 +2628,7 @@ public string PasswordParam { get; set; }
 
 The key used to extract the password from EC2 Parameter store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#password_param MedialiveInput#password_param}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#password_param | MedialiveInput#password_param}
 
 ---
 
@@ -2640,7 +2642,7 @@ public string Url { get; set; }
 
 This represents the customer's source URL where stream is pulled from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#url MedialiveInput#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#url | MedialiveInput#url}
 
 ---
 
@@ -2654,7 +2656,7 @@ public string Username { get; set; }
 
 The username for the input source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#username MedialiveInput#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#username | MedialiveInput#username}
 
 ---
 
@@ -2690,7 +2692,7 @@ public IResolvable|MedialiveInputSrtSettingsSrtCallerSources[] SrtCallerSources 
 
 Placeholder documentation for __listOfSrtCallerSource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_caller_sources MedialiveInput#srt_caller_sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_caller_sources | MedialiveInput#srt_caller_sources}
 
 ---
 
@@ -2704,7 +2706,7 @@ public MedialiveInputSrtSettingsSrtListenerSettings SrtListenerSettings { get; s
 
 Settings for an SRT listener input. Configured only when the input uses the SRT_LISTENER input type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_listener_settings MedialiveInput#srt_listener_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_listener_settings | MedialiveInput#srt_listener_settings}
 
 ---
 
@@ -2746,7 +2748,7 @@ public MedialiveInputSrtSettingsSrtCallerSourcesDecryption Decryption { get; set
 
 The decryption settings for the SRT caller source. Present only if the source has decryption enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#decryption MedialiveInput#decryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#decryption | MedialiveInput#decryption}
 
 ---
 
@@ -2760,7 +2762,7 @@ public double MinimumLatency { get; set; }
 
 The preferred latency (in milliseconds) for implementing packet loss and recovery. Packet recovery is a key feature of SRT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#minimum_latency MedialiveInput#minimum_latency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#minimum_latency | MedialiveInput#minimum_latency}
 
 ---
 
@@ -2774,7 +2776,7 @@ public string SrtListenerAddress { get; set; }
 
 The IP address at the upstream system (the listener) that MediaLive (the caller) connects to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_listener_address MedialiveInput#srt_listener_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_listener_address | MedialiveInput#srt_listener_address}
 
 ---
 
@@ -2788,7 +2790,7 @@ public string SrtListenerPort { get; set; }
 
 The port at the upstream system (the listener) that MediaLive (the caller) connects to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_listener_port MedialiveInput#srt_listener_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#srt_listener_port | MedialiveInput#srt_listener_port}
 
 ---
 
@@ -2802,7 +2804,7 @@ public string StreamId { get; set; }
 
 The stream ID, if the upstream system uses this identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#stream_id MedialiveInput#stream_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#stream_id | MedialiveInput#stream_id}
 
 ---
 
@@ -2838,7 +2840,7 @@ public string Algorithm { get; set; }
 
 The algorithm used to encrypt content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#algorithm MedialiveInput#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#algorithm | MedialiveInput#algorithm}
 
 ---
 
@@ -2854,7 +2856,7 @@ The ARN for the secret in Secrets Manager.
 
 Someone in your organization must create a secret and provide you with its ARN. The secret holds the passphrase that MediaLive uses to decrypt the source content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#passphrase_secret_arn MedialiveInput#passphrase_secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#passphrase_secret_arn | MedialiveInput#passphrase_secret_arn}
 
 ---
 
@@ -2892,7 +2894,7 @@ public MedialiveInputSrtSettingsSrtListenerSettingsDecryption Decryption { get; 
 
 The decryption settings for the SRT listener source. Present only if the source has decryption enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#decryption MedialiveInput#decryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#decryption | MedialiveInput#decryption}
 
 ---
 
@@ -2906,7 +2908,7 @@ public double MinimumLatency { get; set; }
 
 The preferred latency (in milliseconds) for implementing packet loss and recovery. Packet recovery is a key feature of SRT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#minimum_latency MedialiveInput#minimum_latency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#minimum_latency | MedialiveInput#minimum_latency}
 
 ---
 
@@ -2920,7 +2922,7 @@ public string StreamId { get; set; }
 
 The stream ID, if the upstream system uses this identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#stream_id MedialiveInput#stream_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#stream_id | MedialiveInput#stream_id}
 
 ---
 
@@ -2956,7 +2958,7 @@ public string Algorithm { get; set; }
 
 The algorithm used to encrypt content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#algorithm MedialiveInput#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#algorithm | MedialiveInput#algorithm}
 
 ---
 
@@ -2972,7 +2974,7 @@ The ARN for the secret in Secrets Manager.
 
 Someone in your organization must create a secret and provide you with its ARN. The secret holds the passphrase that MediaLive uses to decrypt the source content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#passphrase_secret_arn MedialiveInput#passphrase_secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#passphrase_secret_arn | MedialiveInput#passphrase_secret_arn}
 
 ---
 
@@ -3010,7 +3012,7 @@ A list of up to 5 EC2 VPC security group IDs to attach to the Input VPC network 
 
 Requires subnetIds. If none are specified then the VPC default security group will be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#security_group_ids MedialiveInput#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#security_group_ids | MedialiveInput#security_group_ids}
 
 ---
 
@@ -3026,13 +3028,15 @@ A list of 2 VPC subnet IDs from the same VPC.
 
 Subnet IDs must be mapped to two unique availability zones (AZ).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#subnet_ids MedialiveInput#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_input#subnet_ids | MedialiveInput#subnet_ids}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MedialiveInputDestinationsList <a name="MedialiveInputDestinationsList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsList.Initializer"></a>
 
@@ -3194,6 +3198,8 @@ public IResolvable|MedialiveInputDestinations[] InternalValue { get; }
 
 ### MedialiveInputDestinationsNetworkRoutesList <a name="MedialiveInputDestinationsNetworkRoutesList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsNetworkRoutesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsNetworkRoutesList.Initializer"></a>
 
 ```csharp
@@ -3353,6 +3359,8 @@ public IResolvable|MedialiveInputDestinationsNetworkRoutes[] InternalValue { get
 
 
 ### MedialiveInputDestinationsNetworkRoutesOutputReference <a name="MedialiveInputDestinationsNetworkRoutesOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsNetworkRoutesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsNetworkRoutesOutputReference.Initializer"></a>
 
@@ -3678,6 +3686,8 @@ public IResolvable|MedialiveInputDestinationsNetworkRoutes InternalValue { get; 
 
 
 ### MedialiveInputDestinationsOutputReference <a name="MedialiveInputDestinationsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsOutputReference.Initializer"></a>
 
@@ -4204,6 +4214,8 @@ public IResolvable|MedialiveInputDestinations InternalValue { get; }
 
 ### MedialiveInputDestinationsVpcOutputReference <a name="MedialiveInputDestinationsVpcOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsVpcOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputDestinationsVpcOutputReference.Initializer"></a>
 
 ```csharp
@@ -4511,6 +4523,8 @@ public IResolvable|MedialiveInputDestinationsVpc InternalValue { get; }
 
 ### MedialiveInputInputDevicesList <a name="MedialiveInputInputDevicesList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputInputDevicesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputInputDevicesList.Initializer"></a>
 
 ```csharp
@@ -4670,6 +4684,8 @@ public IResolvable|MedialiveInputInputDevices[] InternalValue { get; }
 
 
 ### MedialiveInputInputDevicesOutputReference <a name="MedialiveInputInputDevicesOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputInputDevicesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputInputDevicesOutputReference.Initializer"></a>
 
@@ -4967,6 +4983,8 @@ public IResolvable|MedialiveInputInputDevices InternalValue { get; }
 
 ### MedialiveInputMediaConnectFlowsList <a name="MedialiveInputMediaConnectFlowsList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMediaConnectFlowsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMediaConnectFlowsList.Initializer"></a>
 
 ```csharp
@@ -5126,6 +5144,8 @@ public IResolvable|MedialiveInputMediaConnectFlows[] InternalValue { get; }
 
 
 ### MedialiveInputMediaConnectFlowsOutputReference <a name="MedialiveInputMediaConnectFlowsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMediaConnectFlowsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMediaConnectFlowsOutputReference.Initializer"></a>
 
@@ -5423,6 +5443,8 @@ public IResolvable|MedialiveInputMediaConnectFlows InternalValue { get; }
 
 ### MedialiveInputMulticastSettingsOutputReference <a name="MedialiveInputMulticastSettingsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMulticastSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMulticastSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -5714,6 +5736,8 @@ public IResolvable|MedialiveInputMulticastSettings InternalValue { get; }
 
 ### MedialiveInputMulticastSettingsSourcesList <a name="MedialiveInputMulticastSettingsSourcesList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMulticastSettingsSourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMulticastSettingsSourcesList.Initializer"></a>
 
 ```csharp
@@ -5873,6 +5897,8 @@ public IResolvable|MedialiveInputMulticastSettingsSources[] InternalValue { get;
 
 
 ### MedialiveInputMulticastSettingsSourcesOutputReference <a name="MedialiveInputMulticastSettingsSourcesOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMulticastSettingsSourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputMulticastSettingsSourcesOutputReference.Initializer"></a>
 
@@ -6199,6 +6225,8 @@ public IResolvable|MedialiveInputMulticastSettingsSources InternalValue { get; }
 
 ### MedialiveInputRouterSettingsDestinationsList <a name="MedialiveInputRouterSettingsDestinationsList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputRouterSettingsDestinationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputRouterSettingsDestinationsList.Initializer"></a>
 
 ```csharp
@@ -6358,6 +6386,8 @@ public IResolvable|MedialiveInputRouterSettingsDestinations[] InternalValue { ge
 
 
 ### MedialiveInputRouterSettingsDestinationsOutputReference <a name="MedialiveInputRouterSettingsDestinationsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputRouterSettingsDestinationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputRouterSettingsDestinationsOutputReference.Initializer"></a>
 
@@ -6683,6 +6713,8 @@ public IResolvable|MedialiveInputRouterSettingsDestinations InternalValue { get;
 
 
 ### MedialiveInputRouterSettingsOutputReference <a name="MedialiveInputRouterSettingsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputRouterSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputRouterSettingsOutputReference.Initializer"></a>
 
@@ -7033,6 +7065,8 @@ public IResolvable|MedialiveInputRouterSettings InternalValue { get; }
 
 ### MedialiveInputSmpte2110ReceiverGroupSettingsOutputReference <a name="MedialiveInputSmpte2110ReceiverGroupSettingsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -7324,6 +7358,8 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettings InternalValue { 
 
 ### MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList <a name="MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList.Initializer"></a>
 
 ```csharp
@@ -7483,6 +7519,8 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Receiver
 
 
 ### MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference <a name="MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference.Initializer"></a>
 
@@ -7793,6 +7831,8 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Receiver
 
 ### MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList <a name="MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList.Initializer"></a>
 
 ```csharp
@@ -7952,6 +7992,8 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Receiver
 
 
 ### MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference <a name="MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference.Initializer"></a>
 
@@ -8277,6 +8319,8 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Receiver
 
 
 ### MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference <a name="MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference.Initializer"></a>
 
@@ -8653,6 +8697,8 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Receiver
 
 ### MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference <a name="MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference.Initializer"></a>
 
 ```csharp
@@ -8960,6 +9006,8 @@ public IResolvable|MedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Receiver
 
 ### MedialiveInputSourcesList <a name="MedialiveInputSourcesList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSourcesList.Initializer"></a>
 
 ```csharp
@@ -9119,6 +9167,8 @@ public IResolvable|MedialiveInputSources[] InternalValue { get; }
 
 
 ### MedialiveInputSourcesOutputReference <a name="MedialiveInputSourcesOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSourcesOutputReference.Initializer"></a>
 
@@ -9474,6 +9524,8 @@ public IResolvable|MedialiveInputSources InternalValue { get; }
 
 ### MedialiveInputSrtSettingsOutputReference <a name="MedialiveInputSrtSettingsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -9807,6 +9859,8 @@ public IResolvable|MedialiveInputSrtSettings InternalValue { get; }
 
 ### MedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference <a name="MedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference.Initializer"></a>
 
 ```csharp
@@ -10114,6 +10168,8 @@ public IResolvable|MedialiveInputSrtSettingsSrtCallerSourcesDecryption InternalV
 
 ### MedialiveInputSrtSettingsSrtCallerSourcesList <a name="MedialiveInputSrtSettingsSrtCallerSourcesList" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtCallerSourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtCallerSourcesList.Initializer"></a>
 
 ```csharp
@@ -10273,6 +10329,8 @@ public IResolvable|MedialiveInputSrtSettingsSrtCallerSources[] InternalValue { g
 
 
 ### MedialiveInputSrtSettingsSrtCallerSourcesOutputReference <a name="MedialiveInputSrtSettingsSrtCallerSourcesOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtCallerSourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtCallerSourcesOutputReference.Initializer"></a>
 
@@ -10699,6 +10757,8 @@ public IResolvable|MedialiveInputSrtSettingsSrtCallerSources InternalValue { get
 
 ### MedialiveInputSrtSettingsSrtListenerSettingsOutputReference <a name="MedialiveInputSrtSettingsSrtListenerSettingsOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtListenerSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputSrtSettingsSrtListenerSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -11047,6 +11107,8 @@ public IResolvable|MedialiveInputSrtSettingsSrtListenerSettings InternalValue { 
 
 
 ### MedialiveInputVpcOutputReference <a name="MedialiveInputVpcOutputReference" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputVpcOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveInput.MedialiveInputVpcOutputReference.Initializer"></a>
 

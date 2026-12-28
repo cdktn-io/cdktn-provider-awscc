@@ -4,7 +4,9 @@
 
 ### CodedeployApplication <a name="CodedeployApplication" id="@cdktn/provider-awscc.codedeployApplication.CodedeployApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application awscc_codedeploy_application}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application | awscc_codedeploy_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codedeployApplication.CodedeployApplication.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the CodedeployApplication to i
 
 The id of the existing CodedeployApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -939,7 +941,7 @@ A name for the application.
 
 If you don't specify a name, AWS CloudFormation generates a unique physical ID and uses that ID for the application name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#application_name CodedeployApplication#application_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#application_name | CodedeployApplication#application_name}
 
 ---
 
@@ -953,7 +955,7 @@ public readonly computePlatform: string;
 
 The compute platform that CodeDeploy deploys the application to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#compute_platform CodedeployApplication#compute_platform}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#compute_platform | CodedeployApplication#compute_platform}
 
 ---
 
@@ -969,7 +971,7 @@ The metadata that you apply to CodeDeploy applications to help you organize and 
 
 Each tag consists of a key and an optional value, both of which you define. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#tags CodedeployApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#tags | CodedeployApplication#tags}
 
 ---
 
@@ -987,8 +989,8 @@ const codedeployApplicationTags: codedeployApplication.CodedeployApplicationTags
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#key CodedeployApplication#key}. |
-| <code><a href="#@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#value CodedeployApplication#value}. |
+| <code><a href="#@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#key \| CodedeployApplication#key}. |
+| <code><a href="#@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#value \| CodedeployApplication#value}. |
 
 ---
 
@@ -1000,7 +1002,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#key CodedeployApplication#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#key | CodedeployApplication#key}.
 
 ---
 
@@ -1012,13 +1014,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#value CodedeployApplication#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codedeploy_application#value | CodedeployApplication#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CodedeployApplicationTagsList <a name="CodedeployApplicationTagsList" id="@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTagsList.Initializer"></a>
 
@@ -1179,6 +1183,8 @@ public readonly internalValue: IResolvable | CodedeployApplicationTags[];
 
 
 ### CodedeployApplicationTagsOutputReference <a name="CodedeployApplicationTagsOutputReference" id="@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codedeployApplication.CodedeployApplicationTagsOutputReference.Initializer"></a>
 

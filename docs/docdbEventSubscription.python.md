@@ -4,7 +4,9 @@
 
 ### DocdbEventSubscription <a name="DocdbEventSubscription" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscription"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription awscc_docdb_event_subscription}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription | awscc_docdb_event_subscription}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.docdbEventSubscription.DocdbEventSubscription.Initializer"></a>
 
@@ -118,7 +120,7 @@ The Amazon Resource Name (ARN) of the SNS topic created for event notification.
 
 Amazon SNS creates the ARN when you create a topic and subscribe to it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#sns_topic_arn DocdbEventSubscription#sns_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#sns_topic_arn | DocdbEventSubscription#sns_topic_arn}
 
 ---
 
@@ -130,7 +132,7 @@ A Boolean value;
 
 set to true to activate the subscription, set to false to create the subscription but not active it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#enabled DocdbEventSubscription#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#enabled | DocdbEventSubscription#enabled}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of event categories for a SourceType that you want to subscribe to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#event_categories DocdbEventSubscription#event_categories}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#event_categories | DocdbEventSubscription#event_categories}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The list of identifiers of the event sources for which events are returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_ids DocdbEventSubscription#source_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_ids | DocdbEventSubscription#source_ids}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of source that is generating the events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_type DocdbEventSubscription#source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_type | DocdbEventSubscription#source_type}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#subscription_name DocdbEventSubscription#subscription_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#subscription_name | DocdbEventSubscription#subscription_name}
 
 ---
 
@@ -741,7 +743,7 @@ The construct id used in the generated config for the DocdbEventSubscription to 
 
 The id of the existing DocdbEventSubscription that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1205,7 +1207,7 @@ The Amazon Resource Name (ARN) of the SNS topic created for event notification.
 
 Amazon SNS creates the ARN when you create a topic and subscribe to it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#sns_topic_arn DocdbEventSubscription#sns_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#sns_topic_arn | DocdbEventSubscription#sns_topic_arn}
 
 ---
 
@@ -1221,7 +1223,7 @@ A Boolean value;
 
 set to true to activate the subscription, set to false to create the subscription but not active it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#enabled DocdbEventSubscription#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#enabled | DocdbEventSubscription#enabled}
 
 ---
 
@@ -1235,7 +1237,7 @@ event_categories: typing.List[str]
 
 A list of event categories for a SourceType that you want to subscribe to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#event_categories DocdbEventSubscription#event_categories}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#event_categories | DocdbEventSubscription#event_categories}
 
 ---
 
@@ -1249,7 +1251,7 @@ source_ids: typing.List[str]
 
 The list of identifiers of the event sources for which events are returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_ids DocdbEventSubscription#source_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_ids | DocdbEventSubscription#source_ids}
 
 ---
 
@@ -1263,7 +1265,7 @@ source_type: str
 
 The type of source that is generating the events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_type DocdbEventSubscription#source_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#source_type | DocdbEventSubscription#source_type}
 
 ---
 
@@ -1277,7 +1279,7 @@ subscription_name: str
 
 The name of the subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#subscription_name DocdbEventSubscription#subscription_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/docdb_event_subscription#subscription_name | DocdbEventSubscription#subscription_name}
 
 ---
 

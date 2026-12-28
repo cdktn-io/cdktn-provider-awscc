@@ -4,7 +4,9 @@
 
 ### CodeconnectionsHost <a name="CodeconnectionsHost" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host awscc_codeconnections_host}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host | awscc_codeconnections_host}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHost.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the CodeconnectionsHost to imp
 
 The id of the existing CodeconnectionsHost that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1035,7 +1037,7 @@ Name *string
 
 The name of the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#name CodeconnectionsHost#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#name | CodeconnectionsHost#name}
 
 ---
 
@@ -1049,7 +1051,7 @@ ProviderEndpoint *string
 
 The endpoint of the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_endpoint CodeconnectionsHost#provider_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_endpoint | CodeconnectionsHost#provider_endpoint}
 
 ---
 
@@ -1063,7 +1065,7 @@ ProviderType *string
 
 The name of the installed provider to be associated with your connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_type CodeconnectionsHost#provider_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#provider_type | CodeconnectionsHost#provider_type}
 
 ---
 
@@ -1077,7 +1079,7 @@ Tags interface{}
 
 Tags to apply to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tags CodeconnectionsHost#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tags | CodeconnectionsHost#tags}
 
 ---
 
@@ -1091,7 +1093,7 @@ VpcConfiguration CodeconnectionsHostVpcConfiguration
 
 The VPC configuration provisioned for the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_configuration CodeconnectionsHost#vpc_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_configuration | CodeconnectionsHost#vpc_configuration}
 
 ---
 
@@ -1127,7 +1129,7 @@ Key *string
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#key CodeconnectionsHost#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#key | CodeconnectionsHost#key}
 
 ---
 
@@ -1141,7 +1143,7 @@ Value *string
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#value CodeconnectionsHost#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#value | CodeconnectionsHost#value}
 
 ---
 
@@ -1181,7 +1183,7 @@ SecurityGroupIds *[]*string
 
 The ID of the security group or security groups associated with the Amazon VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#security_group_ids CodeconnectionsHost#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#security_group_ids | CodeconnectionsHost#security_group_ids}
 
 ---
 
@@ -1195,7 +1197,7 @@ SubnetIds *[]*string
 
 The ID of the subnet or subnets associated with the Amazon VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#subnet_ids CodeconnectionsHost#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#subnet_ids | CodeconnectionsHost#subnet_ids}
 
 ---
 
@@ -1209,7 +1211,7 @@ TlsCertificate *string
 
 The value of the Transport Layer Security (TLS) certificate associated with the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tls_certificate CodeconnectionsHost#tls_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#tls_certificate | CodeconnectionsHost#tls_certificate}
 
 ---
 
@@ -1223,13 +1225,15 @@ VpcId *string
 
 The ID of the Amazon VPC connected to the infrastructure where your provider type is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_id CodeconnectionsHost#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codeconnections_host#vpc_id | CodeconnectionsHost#vpc_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CodeconnectionsHostTagsList <a name="CodeconnectionsHostTagsList" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsList.Initializer"></a>
 
@@ -1390,6 +1394,8 @@ func InternalValue() interface{}
 
 
 ### CodeconnectionsHostTagsOutputReference <a name="CodeconnectionsHostTagsOutputReference" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostTagsOutputReference.Initializer"></a>
 
@@ -1715,6 +1721,8 @@ func InternalValue() interface{}
 
 
 ### CodeconnectionsHostVpcConfigurationOutputReference <a name="CodeconnectionsHostVpcConfigurationOutputReference" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostVpcConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codeconnectionsHost.CodeconnectionsHostVpcConfigurationOutputReference.Initializer"></a>
 

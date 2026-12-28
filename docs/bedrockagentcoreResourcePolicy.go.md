@@ -4,7 +4,9 @@
 
 ### BedrockagentcoreResourcePolicy <a name="BedrockagentcoreResourcePolicy" id="@cdktn/provider-awscc.bedrockagentcoreResourcePolicy.BedrockagentcoreResourcePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy awscc_bedrockagentcore_resource_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy | awscc_bedrockagentcore_resource_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockagentcoreResourcePolicy.BedrockagentcoreResourcePolicy.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the BedrockagentcoreResourcePo
 
 The id of the existing BedrockagentcoreResourcePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ Policy *string
 
 The resource policy to create or update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy#policy BedrockagentcoreResourcePolicy#policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy#policy | BedrockagentcoreResourcePolicy#policy}
 
 ---
 
@@ -904,7 +906,7 @@ ResourceArn *string
 
 The Amazon Resource Name (ARN) of the resource for which to create or update the resource policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy#resource_arn BedrockagentcoreResourcePolicy#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrockagentcore_resource_policy#resource_arn | BedrockagentcoreResourcePolicy#resource_arn}
 
 ---
 

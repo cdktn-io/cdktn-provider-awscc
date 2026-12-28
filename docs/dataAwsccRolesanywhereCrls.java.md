@@ -4,7 +4,9 @@
 
 ### DataAwsccRolesanywhereCrls <a name="DataAwsccRolesanywhereCrls" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrls.DataAwsccRolesanywhereCrls"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rolesanywhere_crls awscc_rolesanywhere_crls}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rolesanywhere_crls | awscc_rolesanywhere_crls}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRolesanywhereCrls.DataAwsccRolesanywhereCrls.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccRolesanywhereCrls
 
 The id of the existing DataAwsccRolesanywhereCrls that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rolesanywhere_crls#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rolesanywhere_crls#import | import section} in the documentation of this resource for the id to use
 
 ---
 

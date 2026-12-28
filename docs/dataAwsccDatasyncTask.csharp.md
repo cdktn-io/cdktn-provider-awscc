@@ -4,7 +4,9 @@
 
 ### DataAwsccDatasyncTask <a name="DataAwsccDatasyncTask" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTask"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_task awscc_datasync_task}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_task | awscc_datasync_task}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTask.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccDatasyncTask to i
 
 The id of the existing DataAwsccDatasyncTask that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_task#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_task#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -907,7 +909,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_task#id DataAwsccDatasyncTask#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/datasync_task#id | DataAwsccDatasyncTask#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1126,6 +1128,8 @@ new DataAwsccDatasyncTaskTaskReportConfigOverridesVerified {
 
 ### DataAwsccDatasyncTaskExcludesList <a name="DataAwsccDatasyncTaskExcludesList" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskExcludesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskExcludesList.Initializer"></a>
 
 ```csharp
@@ -1274,6 +1278,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccDatasyncTaskExcludesOutputReference <a name="DataAwsccDatasyncTaskExcludesOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskExcludesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskExcludesOutputReference.Initializer"></a>
 
@@ -1564,6 +1570,8 @@ public DataAwsccDatasyncTaskExcludes InternalValue { get; }
 
 ### DataAwsccDatasyncTaskManifestConfigOutputReference <a name="DataAwsccDatasyncTaskManifestConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskManifestConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskManifestConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -1846,6 +1854,8 @@ public DataAwsccDatasyncTaskManifestConfig InternalValue { get; }
 
 ### DataAwsccDatasyncTaskManifestConfigSourceOutputReference <a name="DataAwsccDatasyncTaskManifestConfigSourceOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskManifestConfigSourceOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskManifestConfigSourceOutputReference.Initializer"></a>
 
 ```csharp
@@ -2105,6 +2115,8 @@ public DataAwsccDatasyncTaskManifestConfigSource InternalValue { get; }
 
 
 ### DataAwsccDatasyncTaskManifestConfigSourceS3OutputReference <a name="DataAwsccDatasyncTaskManifestConfigSourceS3OutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskManifestConfigSourceS3OutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskManifestConfigSourceS3OutputReference.Initializer"></a>
 
@@ -2398,6 +2410,8 @@ public DataAwsccDatasyncTaskManifestConfigSourceS3 InternalValue { get; }
 
 
 ### DataAwsccDatasyncTaskOptionsOutputReference <a name="DataAwsccDatasyncTaskOptionsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskOptionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskOptionsOutputReference.Initializer"></a>
 
@@ -2824,6 +2838,8 @@ public DataAwsccDatasyncTaskOptions InternalValue { get; }
 
 ### DataAwsccDatasyncTaskScheduleOutputReference <a name="DataAwsccDatasyncTaskScheduleOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskScheduleOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskScheduleOutputReference.Initializer"></a>
 
 ```csharp
@@ -3095,6 +3111,8 @@ public DataAwsccDatasyncTaskSchedule InternalValue { get; }
 
 ### DataAwsccDatasyncTaskTagsList <a name="DataAwsccDatasyncTaskTagsList" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTagsList.Initializer"></a>
 
 ```csharp
@@ -3243,6 +3261,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccDatasyncTaskTagsOutputReference <a name="DataAwsccDatasyncTaskTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTagsOutputReference.Initializer"></a>
 
@@ -3533,6 +3553,8 @@ public DataAwsccDatasyncTaskTags InternalValue { get; }
 
 ### DataAwsccDatasyncTaskTaskReportConfigDestinationOutputReference <a name="DataAwsccDatasyncTaskTaskReportConfigDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigDestinationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigDestinationOutputReference.Initializer"></a>
 
 ```csharp
@@ -3792,6 +3814,8 @@ public DataAwsccDatasyncTaskTaskReportConfigDestination InternalValue { get; }
 
 
 ### DataAwsccDatasyncTaskTaskReportConfigDestinationS3OutputReference <a name="DataAwsccDatasyncTaskTaskReportConfigDestinationS3OutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigDestinationS3OutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigDestinationS3OutputReference.Initializer"></a>
 
@@ -4074,6 +4098,8 @@ public DataAwsccDatasyncTaskTaskReportConfigDestinationS3 InternalValue { get; }
 
 
 ### DataAwsccDatasyncTaskTaskReportConfigOutputReference <a name="DataAwsccDatasyncTaskTaskReportConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigOutputReference.Initializer"></a>
 
@@ -4379,6 +4405,8 @@ public DataAwsccDatasyncTaskTaskReportConfig InternalValue { get; }
 
 ### DataAwsccDatasyncTaskTaskReportConfigOverridesDeletedOutputReference <a name="DataAwsccDatasyncTaskTaskReportConfigOverridesDeletedOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigOverridesDeletedOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigOverridesDeletedOutputReference.Initializer"></a>
 
 ```csharp
@@ -4638,6 +4666,8 @@ public DataAwsccDatasyncTaskTaskReportConfigOverridesDeleted InternalValue { get
 
 
 ### DataAwsccDatasyncTaskTaskReportConfigOverridesOutputReference <a name="DataAwsccDatasyncTaskTaskReportConfigOverridesOutputReference" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigOverridesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDatasyncTask.DataAwsccDatasyncTaskTaskReportConfigOverridesOutputReference.Initializer"></a>
 

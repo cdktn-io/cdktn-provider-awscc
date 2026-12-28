@@ -4,7 +4,9 @@
 
 ### MedialiveEventBridgeRuleTemplate <a name="MedialiveEventBridgeRuleTemplate" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplate.MedialiveEventBridgeRuleTemplate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template awscc_medialive_event_bridge_rule_template}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template | awscc_medialive_event_bridge_rule_template}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplate.MedialiveEventBridgeRuleTemplate.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the MedialiveEventBridgeRuleTe
 
 The id of the existing MedialiveEventBridgeRuleTemplate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1093,7 +1095,7 @@ EventType *string
 
 The type of event to match with the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#event_type MedialiveEventBridgeRuleTemplate#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#event_type | MedialiveEventBridgeRuleTemplate#event_type}
 
 ---
 
@@ -1107,7 +1109,7 @@ Name *string
 
 A resource's name. Names must be unique within the scope of a resource type in a specific region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#name MedialiveEventBridgeRuleTemplate#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#name | MedialiveEventBridgeRuleTemplate#name}
 
 ---
 
@@ -1121,7 +1123,7 @@ Description *string
 
 A resource's optional description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#description MedialiveEventBridgeRuleTemplate#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#description | MedialiveEventBridgeRuleTemplate#description}
 
 ---
 
@@ -1135,7 +1137,7 @@ EventTargets interface{}
 
 Placeholder documentation for __listOfEventBridgeRuleTemplateTarget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#event_targets MedialiveEventBridgeRuleTemplate#event_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#event_targets | MedialiveEventBridgeRuleTemplate#event_targets}
 
 ---
 
@@ -1149,7 +1151,7 @@ GroupIdentifier *string
 
 An eventbridge rule template group's identifier. Can be either be its id or current name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#group_identifier MedialiveEventBridgeRuleTemplate#group_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#group_identifier | MedialiveEventBridgeRuleTemplate#group_identifier}
 
 ---
 
@@ -1163,7 +1165,7 @@ Tags *map[string]*string
 
 Represents the tags associated with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#tags MedialiveEventBridgeRuleTemplate#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#tags | MedialiveEventBridgeRuleTemplate#tags}
 
 ---
 
@@ -1197,13 +1199,15 @@ Arn *string
 
 Target ARNs must be either an SNS topic or CloudWatch log group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#arn MedialiveEventBridgeRuleTemplate#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_event_bridge_rule_template#arn | MedialiveEventBridgeRuleTemplate#arn}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MedialiveEventBridgeRuleTemplateEventTargetsList <a name="MedialiveEventBridgeRuleTemplateEventTargetsList" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplate.MedialiveEventBridgeRuleTemplateEventTargetsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplate.MedialiveEventBridgeRuleTemplateEventTargetsList.Initializer"></a>
 
@@ -1364,6 +1368,8 @@ func InternalValue() interface{}
 
 
 ### MedialiveEventBridgeRuleTemplateEventTargetsOutputReference <a name="MedialiveEventBridgeRuleTemplateEventTargetsOutputReference" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplate.MedialiveEventBridgeRuleTemplateEventTargetsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveEventBridgeRuleTemplate.MedialiveEventBridgeRuleTemplateEventTargetsOutputReference.Initializer"></a>
 

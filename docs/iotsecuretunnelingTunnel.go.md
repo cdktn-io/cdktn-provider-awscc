@@ -4,7 +4,9 @@
 
 ### IotsecuretunnelingTunnel <a name="IotsecuretunnelingTunnel" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel awscc_iotsecuretunneling_tunnel}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel | awscc_iotsecuretunneling_tunnel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnel.Initializer"></a>
 
@@ -591,7 +593,7 @@ The construct id used in the generated config for the IotsecuretunnelingTunnel t
 
 The id of the existing IotsecuretunnelingTunnel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1038,7 +1040,7 @@ Description *string
 
 A short text description of the tunnel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#description IotsecuretunnelingTunnel#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#description | IotsecuretunnelingTunnel#description}
 
 ---
 
@@ -1052,7 +1054,7 @@ DestinationConfig IotsecuretunnelingTunnelDestinationConfig
 
 The destination configuration for the tunnel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#destination_config IotsecuretunnelingTunnel#destination_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#destination_config | IotsecuretunnelingTunnel#destination_config}
 
 ---
 
@@ -1066,7 +1068,7 @@ Tags interface{}
 
 A collection of tag metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#tags IotsecuretunnelingTunnel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#tags | IotsecuretunnelingTunnel#tags}
 
 ---
 
@@ -1080,7 +1082,7 @@ TimeoutConfig IotsecuretunnelingTunnelTimeoutConfig
 
 Timeout configuration for the tunnel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#timeout_config IotsecuretunnelingTunnel#timeout_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#timeout_config | IotsecuretunnelingTunnel#timeout_config}
 
 ---
 
@@ -1116,7 +1118,7 @@ Services *[]*string
 
 A list of service names that identify the target application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#services IotsecuretunnelingTunnel#services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#services | IotsecuretunnelingTunnel#services}
 
 ---
 
@@ -1130,7 +1132,7 @@ ThingName *string
 
 The name of the IoT thing to which you want to connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#thing_name IotsecuretunnelingTunnel#thing_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#thing_name | IotsecuretunnelingTunnel#thing_name}
 
 ---
 
@@ -1166,7 +1168,7 @@ Key *string
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#key IotsecuretunnelingTunnel#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#key | IotsecuretunnelingTunnel#key}
 
 ---
 
@@ -1180,7 +1182,7 @@ Value *string
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#value IotsecuretunnelingTunnel#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#value | IotsecuretunnelingTunnel#value}
 
 ---
 
@@ -1214,13 +1216,15 @@ MaxLifetimeTimeoutMinutes *f64
 
 The maximum amount of time (in minutes) a tunnel can remain open.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#max_lifetime_timeout_minutes IotsecuretunnelingTunnel#max_lifetime_timeout_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iotsecuretunneling_tunnel#max_lifetime_timeout_minutes | IotsecuretunnelingTunnel#max_lifetime_timeout_minutes}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotsecuretunnelingTunnelDestinationConfigOutputReference <a name="IotsecuretunnelingTunnelDestinationConfigOutputReference" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelDestinationConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelDestinationConfigOutputReference.Initializer"></a>
 
@@ -1529,6 +1533,8 @@ func InternalValue() interface{}
 
 ### IotsecuretunnelingTunnelTagsList <a name="IotsecuretunnelingTunnelTagsList" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTagsList.Initializer"></a>
 
 ```go
@@ -1688,6 +1694,8 @@ func InternalValue() interface{}
 
 
 ### IotsecuretunnelingTunnelTagsOutputReference <a name="IotsecuretunnelingTunnelTagsOutputReference" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTagsOutputReference.Initializer"></a>
 
@@ -2013,6 +2021,8 @@ func InternalValue() interface{}
 
 
 ### IotsecuretunnelingTunnelTimeoutConfigOutputReference <a name="IotsecuretunnelingTunnelTimeoutConfigOutputReference" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTimeoutConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotsecuretunnelingTunnel.IotsecuretunnelingTunnelTimeoutConfigOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### LambdaEventSourceMapping <a name="LambdaEventSourceMapping" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping awscc_lambda_event_source_mapping}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping | awscc_lambda_event_source_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMapping.Initializer"></a>
 
@@ -869,7 +871,7 @@ The construct id used in the generated config for the LambdaEventSourceMapping t
 
 The id of the existing LambdaEventSourceMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1747,7 +1749,7 @@ The identifier for the Kafka consumer group to join.
 
 The consumer group ID must be unique among all your Kafka event sources. After creating a Kafka event source mapping with the consumer group ID specified, you cannot update this value. For more information, see [Customizable consumer group ID](https://docs.aws.amazon.com/lambda/latest/dg/with-msk.html#services-msk-consumer-group-id).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#consumer_group_id LambdaEventSourceMapping#consumer_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#consumer_group_id | LambdaEventSourceMapping#consumer_group_id}
 
 ---
 
@@ -1761,7 +1763,7 @@ public LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSchemaRegistry
 
 Specific configuration settings for a Kafka schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_config LambdaEventSourceMapping#schema_registry_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_config | LambdaEventSourceMapping#schema_registry_config}
 
 ---
 
@@ -1801,7 +1803,7 @@ public IResolvable|LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSc
 
 An array of access configuration objects that tell Lambda how to authenticate with your schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#access_configs LambdaEventSourceMapping#access_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#access_configs | LambdaEventSourceMapping#access_configs}
 
 ---
 
@@ -1818,7 +1820,7 @@ The record format that Lambda delivers to your function after schema validation.
 * Choose `JSON` to have Lambda deliver the record to your function as a standard JSON object.
 * Choose `SOURCE` to have Lambda deliver the record to your function in its original source format. Lambda removes all schema metadata, such as the schema ID, before sending the record to your function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#event_record_format LambdaEventSourceMapping#event_record_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#event_record_format | LambdaEventSourceMapping#event_record_format}
 
 ---
 
@@ -1837,7 +1839,7 @@ The correct URI format depends on the type of schema registry you're using.
 * For GLU schema registries, use the ARN of the registry.
 * For Confluent schema registries, use the URL of the registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_uri LambdaEventSourceMapping#schema_registry_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_uri | LambdaEventSourceMapping#schema_registry_uri}
 
 ---
 
@@ -1851,7 +1853,7 @@ public IResolvable|LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigSc
 
 An array of schema validation configuration objects, which tell Lambda the message attributes you want to validate and filter using your schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_validation_configs LambdaEventSourceMapping#schema_validation_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_validation_configs | LambdaEventSourceMapping#schema_validation_configs}
 
 ---
 
@@ -1892,7 +1894,7 @@ The type of authentication Lambda uses to access your schema registry.
 * `SERVER_ROOT_CA_CERTIFICATE` – The Secrets Manager ARN of your secret key containing the root CA certificate (X.509 PEM) used for TLS encryption with your Confluent schema registry.
 * `OAUTHBEARER_AUTH` – The Secrets Manager ARN of your secret key containing the OAuth 2.0 credentials that Lambda uses to acquire an access token for your Confluent schema registry. For the contents of the secret, see [Configuring the OAuth secret](https://docs.aws.amazon.com/lambda/latest/dg/kafka-cluster-auth.html#smaa-auth-oauth-secret).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#type LambdaEventSourceMapping#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#type | LambdaEventSourceMapping#type}
 
 ---
 
@@ -1906,7 +1908,7 @@ public string Uri { get; set; }
 
 The URI of the secret (Secrets Manager secret ARN) to authenticate with your schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#uri LambdaEventSourceMapping#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#uri | LambdaEventSourceMapping#uri}
 
 ---
 
@@ -1942,7 +1944,7 @@ The attributes you want your schema registry to validate and filter for.
 
 If you selected `JSON` as the `EventRecordFormat`, Lambda also deserializes the selected message attributes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#attribute LambdaEventSourceMapping#attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#attribute | LambdaEventSourceMapping#attribute}
 
 ---
 
@@ -2123,7 +2125,7 @@ The name or ARN of the Lambda function.
 
 The length constraint applies only to the full ARN. If you specify only the function name, it's limited to 64 characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#function_name LambdaEventSourceMapping#function_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#function_name | LambdaEventSourceMapping#function_name}
 
 ---
 
@@ -2137,7 +2139,7 @@ public LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfig AmazonManaged
 
 Specific configuration settings for an Amazon Managed Streaming for Apache Kafka (Amazon MSK) event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#amazon_managed_kafka_event_source_config LambdaEventSourceMapping#amazon_managed_kafka_event_source_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#amazon_managed_kafka_event_source_config | LambdaEventSourceMapping#amazon_managed_kafka_event_source_config}
 
 ---
 
@@ -2161,7 +2163,7 @@ Lambda passes all of the records in the batch to the function in a single call, 
 * *Amazon MQ (ActiveMQ and RabbitMQ)* – Default 100. Max 10,000.
 * *DocumentDB* – Default 100. Max 10,000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#batch_size LambdaEventSourceMapping#batch_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#batch_size | LambdaEventSourceMapping#batch_size}
 
 ---
 
@@ -2178,7 +2180,7 @@ public bool|IResolvable BisectBatchOnFunctionError { get; set; }
 The default value is false.
 When using `BisectBatchOnFunctionError`, check the `BatchSize` parameter in the `OnFailure` destination message's metadata. The `BatchSize` could be greater than 1 since LAM consolidates failed messages metadata when writing to the `OnFailure` destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#bisect_batch_on_function_error LambdaEventSourceMapping#bisect_batch_on_function_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#bisect_batch_on_function_error | LambdaEventSourceMapping#bisect_batch_on_function_error}
 
 ---
 
@@ -2192,7 +2194,7 @@ public LambdaEventSourceMappingDestinationConfig DestinationConfig { get; set; }
 
 (Kinesis, DynamoDB Streams, Amazon MSK, and self-managed Apache Kafka) A configuration object that specifies the destination of an event after Lambda processes it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#destination_config LambdaEventSourceMapping#destination_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#destination_config | LambdaEventSourceMapping#destination_config}
 
 ---
 
@@ -2206,7 +2208,7 @@ public LambdaEventSourceMappingDocumentDbEventSourceConfig DocumentDbEventSource
 
 Specific configuration settings for a DocumentDB event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#document_db_event_source_config LambdaEventSourceMapping#document_db_event_source_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#document_db_event_source_config | LambdaEventSourceMapping#document_db_event_source_config}
 
 ---
 
@@ -2220,7 +2222,7 @@ public bool|IResolvable Enabled { get; set; }
 
 When true, the event source mapping is active. When false, Lambda pauses polling and invocation.  Default: True.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#enabled LambdaEventSourceMapping#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#enabled | LambdaEventSourceMapping#enabled}
 
 ---
 
@@ -2241,7 +2243,7 @@ The Amazon Resource Name (ARN) of the event source.
 * *Amazon MQ* – The ARN of the broker.
 * *Amazon DocumentDB* – The ARN of the DocumentDB change stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#event_source_arn LambdaEventSourceMapping#event_source_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#event_source_arn | LambdaEventSourceMapping#event_source_arn}
 
 ---
 
@@ -2257,7 +2259,7 @@ An object that defines the filter criteria that determine whether Lambda should 
 
 For more information, see [Lambda event filtering](https://docs.aws.amazon.com/lambda/latest/dg/invocation-eventfiltering.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#filter_criteria LambdaEventSourceMapping#filter_criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#filter_criteria | LambdaEventSourceMapping#filter_criteria}
 
 ---
 
@@ -2273,7 +2275,7 @@ public string[] FunctionResponseTypes { get; set; }
 
 Valid Values: `ReportBatchItemFailures`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#function_response_types LambdaEventSourceMapping#function_response_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#function_response_types | LambdaEventSourceMapping#function_response_types}
 
 ---
 
@@ -2287,7 +2289,7 @@ public string KmsKeyArn { get; set; }
 
 The ARN of the KMSlong (KMS) customer managed key that Lambda uses to encrypt your function's [filter criteria](https://docs.aws.amazon.com/lambda/latest/dg/invocation-eventfiltering.html#filtering-basics).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#kms_key_arn LambdaEventSourceMapping#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#kms_key_arn | LambdaEventSourceMapping#kms_key_arn}
 
 ---
 
@@ -2303,7 +2305,7 @@ public LambdaEventSourceMappingLoggingConfig LoggingConfig { get; set; }
 
 For more information, see [Event source mapping logging](https://docs.aws.amazon.com/lambda/latest/dg/esm-logging.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#logging_config LambdaEventSourceMapping#logging_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#logging_config | LambdaEventSourceMapping#logging_config}
 
 ---
 
@@ -2321,7 +2323,7 @@ The maximum amount of time, in seconds, that Lambda spends gathering records bef
 *Default (, Kafka, , event sources)*: 500 ms
 *Related setting:* For SQS event sources, when you set `BatchSize` to a value greater than 10, you must set `MaximumBatchingWindowInSeconds` to at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_batching_window_in_seconds LambdaEventSourceMapping#maximum_batching_window_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_batching_window_in_seconds | LambdaEventSourceMapping#maximum_batching_window_in_seconds}
 
 ---
 
@@ -2338,7 +2340,7 @@ public double MaximumRecordAgeInSeconds { get; set; }
 The default value is -1, which sets the maximum age to infinite. When the value is set to infinite, Lambda never discards old records.
 The minimum valid value for maximum record age is 60s. Although values less than 60 and greater than -1 fall within the parameter's absolute range, they are not allowed
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_record_age_in_seconds LambdaEventSourceMapping#maximum_record_age_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_record_age_in_seconds | LambdaEventSourceMapping#maximum_record_age_in_seconds}
 
 ---
 
@@ -2354,7 +2356,7 @@ public double MaximumRetryAttempts { get; set; }
 
 The default value is -1, which sets the maximum number of retries to infinite. When MaximumRetryAttempts is infinite, Lambda retries failed records until the record expires in the event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_retry_attempts LambdaEventSourceMapping#maximum_retry_attempts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_retry_attempts | LambdaEventSourceMapping#maximum_retry_attempts}
 
 ---
 
@@ -2368,7 +2370,7 @@ public LambdaEventSourceMappingMetricsConfig MetricsConfig { get; set; }
 
 The metrics configuration for your event source. For more information, see [Event source mapping metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html#event-source-mapping-metrics).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#metrics_config LambdaEventSourceMapping#metrics_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#metrics_config | LambdaEventSourceMapping#metrics_config}
 
 ---
 
@@ -2384,7 +2386,7 @@ public double ParallelizationFactor { get; set; }
 
 The default value is 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#parallelization_factor LambdaEventSourceMapping#parallelization_factor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#parallelization_factor | LambdaEventSourceMapping#parallelization_factor}
 
 ---
 
@@ -2400,7 +2402,7 @@ public LambdaEventSourceMappingProvisionedPollerConfig ProvisionedPollerConfig {
 
 For more information, see [provisioned mode](https://docs.aws.amazon.com/lambda/latest/dg/invocation-eventsourcemapping.html#invocation-eventsourcemapping-provisioned-mode).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#provisioned_poller_config LambdaEventSourceMapping#provisioned_poller_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#provisioned_poller_config | LambdaEventSourceMapping#provisioned_poller_config}
 
 ---
 
@@ -2414,7 +2416,7 @@ public string[] Queues { get; set; }
 
 (Amazon MQ) The name of the Amazon MQ broker destination queue to consume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#queues LambdaEventSourceMapping#queues}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#queues | LambdaEventSourceMapping#queues}
 
 ---
 
@@ -2430,7 +2432,7 @@ This property is for Amazon SQS event sources only.
 
 You cannot use `ProvisionedPollerConfig` while using `ScalingConfig`. These options are mutually exclusive. To remove the scaling configuration, pass an empty value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#scaling_config LambdaEventSourceMapping#scaling_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#scaling_config | LambdaEventSourceMapping#scaling_config}
 
 ---
 
@@ -2444,7 +2446,7 @@ public LambdaEventSourceMappingSelfManagedEventSource SelfManagedEventSource { g
 
 The self-managed Apache Kafka cluster for your event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#self_managed_event_source LambdaEventSourceMapping#self_managed_event_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#self_managed_event_source | LambdaEventSourceMapping#self_managed_event_source}
 
 ---
 
@@ -2458,7 +2460,7 @@ public LambdaEventSourceMappingSelfManagedKafkaEventSourceConfig SelfManagedKafk
 
 Specific configuration settings for a self-managed Apache Kafka event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#self_managed_kafka_event_source_config LambdaEventSourceMapping#self_managed_kafka_event_source_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#self_managed_kafka_event_source_config | LambdaEventSourceMapping#self_managed_kafka_event_source_config}
 
 ---
 
@@ -2472,7 +2474,7 @@ public IResolvable|LambdaEventSourceMappingSourceAccessConfigurations[] SourceAc
 
 An array of the authentication protocol, VPC components, or virtual host to secure and define your event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#source_access_configurations LambdaEventSourceMapping#source_access_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#source_access_configurations | LambdaEventSourceMapping#source_access_configurations}
 
 ---
 
@@ -2492,7 +2494,7 @@ Required for Amazon Kinesis and Amazon DynamoDB.
 * *TRIM_HORIZON* - Process all available records.
 * *AT_TIMESTAMP* - Specify a time from which to start reading records.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#starting_position LambdaEventSourceMapping#starting_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#starting_position | LambdaEventSourceMapping#starting_position}
 
 ---
 
@@ -2508,7 +2510,7 @@ With ``StartingPosition`` set to ``AT_TIMESTAMP``, the time from which to start 
 
 `StartingPositionTimestamp` cannot be in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#starting_position_timestamp LambdaEventSourceMapping#starting_position_timestamp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#starting_position_timestamp | LambdaEventSourceMapping#starting_position_timestamp}
 
 ---
 
@@ -2524,7 +2526,7 @@ A list of tags to add to the event source mapping.
 
 You must have the `lambda:TagResource`, `lambda:UntagResource`, and `lambda:ListTags` permissions for your [principal](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_terms-and-concepts.html) to manage the CFN stack. If you don't have these permissions, there might be unexpected behavior with stack-level tags propagating to the resource during resource creation and update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#tags LambdaEventSourceMapping#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#tags | LambdaEventSourceMapping#tags}
 
 ---
 
@@ -2538,7 +2540,7 @@ public string[] Topics { get; set; }
 
 The name of the Kafka topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#topics LambdaEventSourceMapping#topics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#topics | LambdaEventSourceMapping#topics}
 
 ---
 
@@ -2554,7 +2556,7 @@ public double TumblingWindowInSeconds { get; set; }
 
 A value of 0 seconds indicates no tumbling window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#tumbling_window_in_seconds LambdaEventSourceMapping#tumbling_window_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#tumbling_window_in_seconds | LambdaEventSourceMapping#tumbling_window_in_seconds}
 
 ---
 
@@ -2588,7 +2590,7 @@ public LambdaEventSourceMappingDestinationConfigOnFailure OnFailure { get; set; 
 
 The destination configuration for failed invocations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#on_failure LambdaEventSourceMapping#on_failure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#on_failure | LambdaEventSourceMapping#on_failure}
 
 ---
 
@@ -2626,7 +2628,7 @@ To retain records of failed invocations from [Kinesis](https://docs.aws.amazon.c
 Amazon SNS destinations have a message size limit of 256 KB. If the combined size of the function request and response payload exceeds the limit, Lambda will drop the payload when sending `OnFailure` event to the destination. For details on this behavior, refer to [Retaining records of asynchronous invocations](https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-retain-records.html).
 To retain records of failed invocations from [Kinesis](https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html), [DynamoDB](https://docs.aws.amazon.com/lambda/latest/dg/with-ddb.html), [self-managed Kafka](https://docs.aws.amazon.com/lambda/latest/dg/with-kafka.html#services-smaa-onfailure-destination) or [Amazon MSK](https://docs.aws.amazon.com/lambda/latest/dg/with-msk.html#services-msk-onfailure-destination), you can configure an Amazon SNS topic, Amazon SQS queue, or Amazon S3 bucket as the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#destination LambdaEventSourceMapping#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#destination | LambdaEventSourceMapping#destination}
 
 ---
 
@@ -2666,7 +2668,7 @@ The name of the collection to consume within the database.
 
 If you do not specify a collection, Lambda consumes all collections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#collection_name LambdaEventSourceMapping#collection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#collection_name | LambdaEventSourceMapping#collection_name}
 
 ---
 
@@ -2680,7 +2682,7 @@ public string DatabaseName { get; set; }
 
 The name of the database to consume within the DocumentDB cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#database_name LambdaEventSourceMapping#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#database_name | LambdaEventSourceMapping#database_name}
 
 ---
 
@@ -2696,7 +2698,7 @@ Determines what DocumentDB sends to your event stream during document update ope
 
 If set to UpdateLookup, DocumentDB sends a delta describing the changes, along with a copy of the entire document. Otherwise, DocumentDB sends only a partial document that contains the changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#full_document LambdaEventSourceMapping#full_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#full_document | LambdaEventSourceMapping#full_document}
 
 ---
 
@@ -2730,7 +2732,7 @@ public IResolvable|LambdaEventSourceMappingFilterCriteriaFilters[] Filters { get
 
 A list of filters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#filters LambdaEventSourceMapping#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#filters | LambdaEventSourceMapping#filters}
 
 ---
 
@@ -2764,7 +2766,7 @@ public string Pattern { get; set; }
 
 A filter pattern. For more information on the syntax of a filter pattern, see [Filter rule syntax](https://docs.aws.amazon.com/lambda/latest/dg/invocation-eventfiltering.html#filtering-syntax).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#pattern LambdaEventSourceMapping#pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#pattern | LambdaEventSourceMapping#pattern}
 
 ---
 
@@ -2800,7 +2802,7 @@ Set this property to filter the system logs for your function that Lambda sends 
 
 Lambda only sends system logs at the selected level of detail and lower, where `DEBUG` is the highest level and `WARN` is the lowest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#system_log_level LambdaEventSourceMapping#system_log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#system_log_level | LambdaEventSourceMapping#system_log_level}
 
 ---
 
@@ -2840,7 +2842,7 @@ The metrics you want your event source mapping to produce, including ``EventCoun
 
 For more information about these metrics, see [Event source mapping metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html#event-source-mapping-metrics).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#metrics LambdaEventSourceMapping#metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#metrics | LambdaEventSourceMapping#metrics}
 
 ---
 
@@ -2880,7 +2882,7 @@ The maximum number of event pollers this event source can scale up to.
 
 For Amazon SQS event source mappings, the accepted range is between 2 and 10,000, with a default of 200. For Amazon MSK and self-managed Apache Kafka event source mappings, the accepted range is between 1 and 2,000, with a default of 200.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_pollers LambdaEventSourceMapping#maximum_pollers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_pollers | LambdaEventSourceMapping#maximum_pollers}
 
 ---
 
@@ -2896,7 +2898,7 @@ The minimum number of event pollers this event source can scale down to.
 
 For Amazon SQS events source mappings, default is 2, and minimum 2 required. For Amazon MSK and self-managed Apache Kafka event source mappings, default is 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#minimum_pollers LambdaEventSourceMapping#minimum_pollers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#minimum_pollers | LambdaEventSourceMapping#minimum_pollers}
 
 ---
 
@@ -2912,7 +2914,7 @@ public string PollerGroupName { get; set; }
 
 Use this option to group multiple ESMs within the event source's VPC to share Event Poller Unit (EPU) capacity. You can use this option to optimize Provisioned mode costs for your ESMs. You can group up to 100 ESMs per poller group and aggregate maximum pollers across all ESMs in a group cannot exceed 2000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#poller_group_name LambdaEventSourceMapping#poller_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#poller_group_name | LambdaEventSourceMapping#poller_group_name}
 
 ---
 
@@ -2946,7 +2948,7 @@ public double MaximumConcurrency { get; set; }
 
 Limits the number of concurrent instances that the SQS event source can invoke.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_concurrency LambdaEventSourceMapping#maximum_concurrency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#maximum_concurrency | LambdaEventSourceMapping#maximum_concurrency}
 
 ---
 
@@ -2980,7 +2982,7 @@ public LambdaEventSourceMappingSelfManagedEventSourceEndpoints Endpoints { get; 
 
 The list of bootstrap servers for your Kafka brokers in the following format: ``"KafkaBootstrapServers": ["abc.xyz.com:xxxx","abc2.xyz.com:xxxx"]``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#endpoints LambdaEventSourceMapping#endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#endpoints | LambdaEventSourceMapping#endpoints}
 
 ---
 
@@ -3014,7 +3016,7 @@ public string[] KafkaBootstrapServers { get; set; }
 
 The list of bootstrap servers for your Kafka brokers in the following format: ``"KafkaBootstrapServers": ["abc.xyz.com:xxxx","abc2.xyz.com:xxxx"]``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#kafka_bootstrap_servers LambdaEventSourceMapping#kafka_bootstrap_servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#kafka_bootstrap_servers | LambdaEventSourceMapping#kafka_bootstrap_servers}
 
 ---
 
@@ -3054,7 +3056,7 @@ The identifier for the Kafka consumer group to join.
 
 The consumer group ID must be unique among all your Kafka event sources. After creating a Kafka event source mapping with the consumer group ID specified, you cannot update this value. For more information, see [Customizable consumer group ID](https://docs.aws.amazon.com/lambda/latest/dg/with-kafka-process.html#services-smaa-topic-add).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#consumer_group_id LambdaEventSourceMapping#consumer_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#consumer_group_id | LambdaEventSourceMapping#consumer_group_id}
 
 ---
 
@@ -3070,7 +3072,7 @@ The mode that determines how Lambda reads from a Kafka topic.
 
 Use Stream for ordered processing or Queue for higher throughput when ordering is not required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#consumption_mode LambdaEventSourceMapping#consumption_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#consumption_mode | LambdaEventSourceMapping#consumption_mode}
 
 ---
 
@@ -3084,7 +3086,7 @@ public LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryCo
 
 Specific configuration settings for a Kafka schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_config LambdaEventSourceMapping#schema_registry_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_config | LambdaEventSourceMapping#schema_registry_config}
 
 ---
 
@@ -3124,7 +3126,7 @@ public IResolvable|LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSche
 
 An array of access configuration objects that tell Lambda how to authenticate with your schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#access_configs LambdaEventSourceMapping#access_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#access_configs | LambdaEventSourceMapping#access_configs}
 
 ---
 
@@ -3141,7 +3143,7 @@ The record format that Lambda delivers to your function after schema validation.
 * Choose `JSON` to have Lambda deliver the record to your function as a standard JSON object.
 * Choose `SOURCE` to have Lambda deliver the record to your function in its original source format. Lambda removes all schema metadata, such as the schema ID, before sending the record to your function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#event_record_format LambdaEventSourceMapping#event_record_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#event_record_format | LambdaEventSourceMapping#event_record_format}
 
 ---
 
@@ -3160,7 +3162,7 @@ The correct URI format depends on the type of schema registry you're using.
 * For GLU schema registries, use the ARN of the registry.
 * For Confluent schema registries, use the URL of the registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_uri LambdaEventSourceMapping#schema_registry_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_registry_uri | LambdaEventSourceMapping#schema_registry_uri}
 
 ---
 
@@ -3174,7 +3176,7 @@ public IResolvable|LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSche
 
 An array of schema validation configuration objects, which tell Lambda the message attributes you want to validate and filter using your schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_validation_configs LambdaEventSourceMapping#schema_validation_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#schema_validation_configs | LambdaEventSourceMapping#schema_validation_configs}
 
 ---
 
@@ -3215,7 +3217,7 @@ The type of authentication Lambda uses to access your schema registry.
 * `SERVER_ROOT_CA_CERTIFICATE` – The Secrets Manager ARN of your secret key containing the root CA certificate (X.509 PEM) used for TLS encryption with your Confluent schema registry.
 * `OAUTHBEARER_AUTH` – The Secrets Manager ARN of your secret key containing the OAuth 2.0 credentials that Lambda uses to acquire an access token for your Confluent schema registry. For the contents of the secret, see [Configuring the OAuth secret](https://docs.aws.amazon.com/lambda/latest/dg/kafka-cluster-auth.html#smaa-auth-oauth-secret).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#type LambdaEventSourceMapping#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#type | LambdaEventSourceMapping#type}
 
 ---
 
@@ -3229,7 +3231,7 @@ public string Uri { get; set; }
 
 The URI of the secret (Secrets Manager secret ARN) to authenticate with your schema registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#uri LambdaEventSourceMapping#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#uri | LambdaEventSourceMapping#uri}
 
 ---
 
@@ -3265,7 +3267,7 @@ The attributes you want your schema registry to validate and filter for.
 
 If you selected `JSON` as the `EventRecordFormat`, Lambda also deserializes the selected message attributes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#attribute LambdaEventSourceMapping#attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#attribute | LambdaEventSourceMapping#attribute}
 
 ---
 
@@ -3320,7 +3322,7 @@ For example: `"Type":"SASL_SCRAM_512_AUTH"`.
 * `IAM_AUTH` – (Self-managed Apache Kafka) Authenticate with IAMlong (IAM). Your function's execution role signs each connection, so there is no secret to provide. Omit the `URI` field for this type.
 * `IAM_OAUTHBEARER_AUTH` – (Self-managed Apache Kafka) Authenticate with an AWS web identity token over SASL/OAUTHBEARER. Lambda requests the token for your function's execution role, so there is no secret to provide. Omit the `URI` field for this type. This type requires `OAUTHBEARER_AUDIENCE` and does not support the other `OAUTHBEARER` types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#type LambdaEventSourceMapping#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#type | LambdaEventSourceMapping#type}
 
 ---
 
@@ -3334,7 +3336,7 @@ public string Uri { get; set; }
 
 The value for your chosen configuration in ``Type``. For example: ``"URI": "arn:aws:secretsmanager:us-east-1:01234567890:secret:MyBrokerSecretName"``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#uri LambdaEventSourceMapping#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#uri | LambdaEventSourceMapping#uri}
 
 ---
 
@@ -3370,7 +3372,7 @@ public string Key { get; set; }
 
 The key for this tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#key LambdaEventSourceMapping#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#key | LambdaEventSourceMapping#key}
 
 ---
 
@@ -3384,13 +3386,15 @@ public string Value { get; set; }
 
 The value for this tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#value LambdaEventSourceMapping#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_event_source_mapping#value | LambdaEventSourceMapping#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigOutputReference <a name="LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfigOutputReference.Initializer"></a>
 
@@ -3712,6 +3716,8 @@ public IResolvable|LambdaEventSourceMappingAmazonManagedKafkaEventSourceConfig I
 
 ### LambdaEventSourceMappingDestinationConfigOnFailureOutputReference <a name="LambdaEventSourceMappingDestinationConfigOnFailureOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingDestinationConfigOnFailureOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingDestinationConfigOnFailureOutputReference.Initializer"></a>
 
 ```csharp
@@ -3989,6 +3995,8 @@ public IResolvable|LambdaEventSourceMappingDestinationConfigOnFailure InternalVa
 
 
 ### LambdaEventSourceMappingDestinationConfigOutputReference <a name="LambdaEventSourceMappingDestinationConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingDestinationConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingDestinationConfigOutputReference.Initializer"></a>
 
@@ -4280,6 +4288,8 @@ public IResolvable|LambdaEventSourceMappingDestinationConfig InternalValue { get
 
 
 ### LambdaEventSourceMappingDocumentDbEventSourceConfigOutputReference <a name="LambdaEventSourceMappingDocumentDbEventSourceConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingDocumentDbEventSourceConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingDocumentDbEventSourceConfigOutputReference.Initializer"></a>
 
@@ -4617,6 +4627,8 @@ public IResolvable|LambdaEventSourceMappingDocumentDbEventSourceConfig InternalV
 
 ### LambdaEventSourceMappingFilterCriteriaFiltersList <a name="LambdaEventSourceMappingFilterCriteriaFiltersList" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingFilterCriteriaFiltersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingFilterCriteriaFiltersList.Initializer"></a>
 
 ```csharp
@@ -4776,6 +4788,8 @@ public IResolvable|LambdaEventSourceMappingFilterCriteriaFilters[] InternalValue
 
 
 ### LambdaEventSourceMappingFilterCriteriaFiltersOutputReference <a name="LambdaEventSourceMappingFilterCriteriaFiltersOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingFilterCriteriaFiltersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingFilterCriteriaFiltersOutputReference.Initializer"></a>
 
@@ -5073,6 +5087,8 @@ public IResolvable|LambdaEventSourceMappingFilterCriteriaFilters InternalValue {
 
 ### LambdaEventSourceMappingFilterCriteriaOutputReference <a name="LambdaEventSourceMappingFilterCriteriaOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingFilterCriteriaOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingFilterCriteriaOutputReference.Initializer"></a>
 
 ```csharp
@@ -5364,6 +5380,8 @@ public IResolvable|LambdaEventSourceMappingFilterCriteria InternalValue { get; }
 
 ### LambdaEventSourceMappingLoggingConfigOutputReference <a name="LambdaEventSourceMappingLoggingConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingLoggingConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingLoggingConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -5642,6 +5660,8 @@ public IResolvable|LambdaEventSourceMappingLoggingConfig InternalValue { get; }
 
 ### LambdaEventSourceMappingMetricsConfigOutputReference <a name="LambdaEventSourceMappingMetricsConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingMetricsConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingMetricsConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -5919,6 +5939,8 @@ public IResolvable|LambdaEventSourceMappingMetricsConfig InternalValue { get; }
 
 
 ### LambdaEventSourceMappingProvisionedPollerConfigOutputReference <a name="LambdaEventSourceMappingProvisionedPollerConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingProvisionedPollerConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingProvisionedPollerConfigOutputReference.Initializer"></a>
 
@@ -6256,6 +6278,8 @@ public IResolvable|LambdaEventSourceMappingProvisionedPollerConfig InternalValue
 
 ### LambdaEventSourceMappingScalingConfigOutputReference <a name="LambdaEventSourceMappingScalingConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingScalingConfigOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingScalingConfigOutputReference.Initializer"></a>
 
 ```csharp
@@ -6534,6 +6558,8 @@ public IResolvable|LambdaEventSourceMappingScalingConfig InternalValue { get; }
 
 ### LambdaEventSourceMappingSelfManagedEventSourceEndpointsOutputReference <a name="LambdaEventSourceMappingSelfManagedEventSourceEndpointsOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedEventSourceEndpointsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedEventSourceEndpointsOutputReference.Initializer"></a>
 
 ```csharp
@@ -6811,6 +6837,8 @@ public IResolvable|LambdaEventSourceMappingSelfManagedEventSourceEndpoints Inter
 
 
 ### LambdaEventSourceMappingSelfManagedEventSourceOutputReference <a name="LambdaEventSourceMappingSelfManagedEventSourceOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedEventSourceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedEventSourceOutputReference.Initializer"></a>
 
@@ -7102,6 +7130,8 @@ public IResolvable|LambdaEventSourceMappingSelfManagedEventSource InternalValue 
 
 
 ### LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigOutputReference <a name="LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigOutputReference.Initializer"></a>
 
@@ -7451,6 +7481,8 @@ public IResolvable|LambdaEventSourceMappingSelfManagedKafkaEventSourceConfig Int
 
 
 ### LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigOutputReference <a name="LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigOutputReference.Initializer"></a>
 
@@ -7843,6 +7875,8 @@ public IResolvable|LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSche
 
 ### LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsList <a name="LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsList" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsList.Initializer"></a>
 
 ```csharp
@@ -8002,6 +8036,8 @@ public IResolvable|LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSche
 
 
 ### LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsOutputReference <a name="LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSchemaRegistryConfigSchemaValidationConfigsOutputReference.Initializer"></a>
 
@@ -8299,6 +8335,8 @@ public IResolvable|LambdaEventSourceMappingSelfManagedKafkaEventSourceConfigSche
 
 ### LambdaEventSourceMappingSourceAccessConfigurationsList <a name="LambdaEventSourceMappingSourceAccessConfigurationsList" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSourceAccessConfigurationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSourceAccessConfigurationsList.Initializer"></a>
 
 ```csharp
@@ -8458,6 +8496,8 @@ public IResolvable|LambdaEventSourceMappingSourceAccessConfigurations[] Internal
 
 
 ### LambdaEventSourceMappingSourceAccessConfigurationsOutputReference <a name="LambdaEventSourceMappingSourceAccessConfigurationsOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSourceAccessConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingSourceAccessConfigurationsOutputReference.Initializer"></a>
 
@@ -8784,6 +8824,8 @@ public IResolvable|LambdaEventSourceMappingSourceAccessConfigurations InternalVa
 
 ### LambdaEventSourceMappingTagsList <a name="LambdaEventSourceMappingTagsList" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingTagsList.Initializer"></a>
 
 ```csharp
@@ -8943,6 +8985,8 @@ public IResolvable|LambdaEventSourceMappingTags[] InternalValue { get; }
 
 
 ### LambdaEventSourceMappingTagsOutputReference <a name="LambdaEventSourceMappingTagsOutputReference" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaEventSourceMapping.LambdaEventSourceMappingTagsOutputReference.Initializer"></a>
 

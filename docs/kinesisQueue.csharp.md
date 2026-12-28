@@ -4,7 +4,9 @@
 
 ### KinesisQueue <a name="KinesisQueue" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue awscc_kinesis_queue}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue | awscc_kinesis_queue}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueue.Initializer"></a>
 
@@ -577,7 +579,7 @@ The construct id used in the generated config for the KinesisQueue to import.
 
 The id of the existing KinesisQueue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1024,7 +1026,7 @@ public string QueueName { get; set; }
 
 The name of the queue. The name's uniqueness is scoped per AWS account and region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#queue_name KinesisQueue#queue_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#queue_name | KinesisQueue#queue_name}
 
 ---
 
@@ -1040,7 +1042,7 @@ List of stream configurations associated with the queue.
 
 v1 supports a single element; the list shape allows future extensibility to fan in from multiple streams.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#stream_configuration_list KinesisQueue#stream_configuration_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#stream_configuration_list | KinesisQueue#stream_configuration_list}
 
 ---
 
@@ -1054,7 +1056,7 @@ public KinesisQueueQueueAttributes QueueAttributes { get; set; }
 
 Mutable attributes that control queue consumption behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#queue_attributes KinesisQueue#queue_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#queue_attributes | KinesisQueue#queue_attributes}
 
 ---
 
@@ -1068,7 +1070,7 @@ public IResolvable|KinesisQueueTags[] Tags { get; set; }
 
 An arbitrary set of tags (key-value pairs) to associate with the Kinesis queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#tags KinesisQueue#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#tags | KinesisQueue#tags}
 
 ---
 
@@ -1104,7 +1106,7 @@ public KinesisQueueQueueAttributesDeadLetterConfiguration DeadLetterConfiguratio
 
 The dead-letter configuration applied to records that exceed the maximum receive count.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#dead_letter_configuration KinesisQueue#dead_letter_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#dead_letter_configuration | KinesisQueue#dead_letter_configuration}
 
 ---
 
@@ -1120,7 +1122,7 @@ The duration, in seconds, that a received record is hidden from subsequent recei
 
 Defaults to 30 seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#visibility_timeout_seconds KinesisQueue#visibility_timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#visibility_timeout_seconds | KinesisQueue#visibility_timeout_seconds}
 
 ---
 
@@ -1158,7 +1160,7 @@ The maximum number of times a record can be received before it is moved to the d
 
 Required when TargetType is BUILT_IN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#max_receive_count KinesisQueue#max_receive_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#max_receive_count | KinesisQueue#max_receive_count}
 
 ---
 
@@ -1172,7 +1174,7 @@ public string TargetType { get; set; }
 
 The dead-letter target type. BUILT_IN uses a service-managed dead-letter target; NONE disables dead-lettering.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#target_type KinesisQueue#target_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#target_type | KinesisQueue#target_type}
 
 ---
 
@@ -1208,7 +1210,7 @@ public string Timestamp { get; set; }
 
 The timestamp to start reading from. Required when Type is AT_TIMESTAMP; the timestamp must not be in the future.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#timestamp KinesisQueue#timestamp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#timestamp | KinesisQueue#timestamp}
 
 ---
 
@@ -1222,7 +1224,7 @@ public string Type { get; set; }
 
 The starting position type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#type KinesisQueue#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#type | KinesisQueue#type}
 
 ---
 
@@ -1258,7 +1260,7 @@ public string StreamArn { get; set; }
 
 The Amazon resource name (ARN) of the Kinesis data stream that the queue reads from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#stream_arn KinesisQueue#stream_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#stream_arn | KinesisQueue#stream_arn}
 
 ---
 
@@ -1272,7 +1274,7 @@ public KinesisQueueStreamConfigurationListStartingPosition StartingPosition { ge
 
 The position in the stream from which the queue starts reading records.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#starting_position KinesisQueue#starting_position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#starting_position | KinesisQueue#starting_position}
 
 ---
 
@@ -1310,7 +1312,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#key KinesisQueue#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#key | KinesisQueue#key}
 
 ---
 
@@ -1326,13 +1328,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 255 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#value KinesisQueue#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_queue#value | KinesisQueue#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### KinesisQueueQueueAttributesDeadLetterConfigurationOutputReference <a name="KinesisQueueQueueAttributesDeadLetterConfigurationOutputReference" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributesDeadLetterConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributesDeadLetterConfigurationOutputReference.Initializer"></a>
 
@@ -1640,6 +1644,8 @@ public IResolvable|KinesisQueueQueueAttributesDeadLetterConfiguration InternalVa
 
 
 ### KinesisQueueQueueAttributesOutputReference <a name="KinesisQueueQueueAttributesOutputReference" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueQueueAttributesOutputReference.Initializer"></a>
 
@@ -1961,6 +1967,8 @@ public IResolvable|KinesisQueueQueueAttributes InternalValue { get; }
 
 ### KinesisQueueStreamConfigurationListStartingPositionOutputReference <a name="KinesisQueueStreamConfigurationListStartingPositionOutputReference" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStartingPositionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStartingPositionOutputReference.Initializer"></a>
 
 ```csharp
@@ -2268,6 +2276,8 @@ public IResolvable|KinesisQueueStreamConfigurationListStartingPosition InternalV
 
 ### KinesisQueueStreamConfigurationListStructList <a name="KinesisQueueStreamConfigurationListStructList" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStructList.Initializer"></a>
 
 ```csharp
@@ -2427,6 +2437,8 @@ public IResolvable|KinesisQueueStreamConfigurationListStruct[] InternalValue { g
 
 
 ### KinesisQueueStreamConfigurationListStructOutputReference <a name="KinesisQueueStreamConfigurationListStructOutputReference" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueStreamConfigurationListStructOutputReference.Initializer"></a>
 
@@ -2759,6 +2771,8 @@ public IResolvable|KinesisQueueStreamConfigurationListStruct InternalValue { get
 
 ### KinesisQueueTagsList <a name="KinesisQueueTagsList" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueTagsList.Initializer"></a>
 
 ```csharp
@@ -2918,6 +2932,8 @@ public IResolvable|KinesisQueueTags[] InternalValue { get; }
 
 
 ### KinesisQueueTagsOutputReference <a name="KinesisQueueTagsOutputReference" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisQueue.KinesisQueueTagsOutputReference.Initializer"></a>
 

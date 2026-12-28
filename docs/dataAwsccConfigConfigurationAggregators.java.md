@@ -4,7 +4,9 @@
 
 ### DataAwsccConfigConfigurationAggregators <a name="DataAwsccConfigConfigurationAggregators" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregators.DataAwsccConfigConfigurationAggregators"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_aggregators awscc_config_configuration_aggregators}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_aggregators | awscc_config_configuration_aggregators}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationAggregators.DataAwsccConfigConfigurationAggregators.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccConfigConfigurati
 
 The id of the existing DataAwsccConfigConfigurationAggregators that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_aggregators#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_aggregators#import | import section} in the documentation of this resource for the id to use
 
 ---
 

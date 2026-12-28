@@ -4,7 +4,9 @@
 
 ### OsisPipelineEndpoint <a name="OsisPipelineEndpoint" id="@cdktn/provider-awscc.osisPipelineEndpoint.OsisPipelineEndpoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint awscc_osis_pipeline_endpoint}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint | awscc_osis_pipeline_endpoint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipelineEndpoint.OsisPipelineEndpoint.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Name (ARN) of the pipeline to create the endpoint for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#pipeline_arn OsisPipelineEndpoint#pipeline_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#pipeline_arn | OsisPipelineEndpoint#pipeline_arn}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration settings for the VPC endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#vpc_options OsisPipelineEndpoint#vpc_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#vpc_options | OsisPipelineEndpoint#vpc_options}
 
 ---
 
@@ -613,7 +615,7 @@ The construct id used in the generated config for the OsisPipelineEndpoint to im
 
 The id of the existing OsisPipelineEndpoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1034,7 +1036,7 @@ public java.lang.String getPipelineArn();
 
 The Amazon Resource Name (ARN) of the pipeline to create the endpoint for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#pipeline_arn OsisPipelineEndpoint#pipeline_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#pipeline_arn | OsisPipelineEndpoint#pipeline_arn}
 
 ---
 
@@ -1048,7 +1050,7 @@ public OsisPipelineEndpointVpcOptions getVpcOptions();
 
 Configuration settings for the VPC endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#vpc_options OsisPipelineEndpoint#vpc_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#vpc_options | OsisPipelineEndpoint#vpc_options}
 
 ---
 
@@ -1084,7 +1086,7 @@ public java.util.List<java.lang.String> getSecurityGroupIds();
 
 A list of security group IDs that control network access to the pipeline endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#security_group_ids OsisPipelineEndpoint#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#security_group_ids | OsisPipelineEndpoint#security_group_ids}
 
 ---
 
@@ -1098,13 +1100,15 @@ public java.util.List<java.lang.String> getSubnetIds();
 
 A list of subnet IDs where the pipeline endpoint network interfaces are created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#subnet_ids OsisPipelineEndpoint#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/osis_pipeline_endpoint#subnet_ids | OsisPipelineEndpoint#subnet_ids}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OsisPipelineEndpointVpcOptionsOutputReference <a name="OsisPipelineEndpointVpcOptionsOutputReference" id="@cdktn/provider-awscc.osisPipelineEndpoint.OsisPipelineEndpointVpcOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.osisPipelineEndpoint.OsisPipelineEndpointVpcOptionsOutputReference.Initializer"></a>
 

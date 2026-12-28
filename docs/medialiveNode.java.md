@@ -4,7 +4,9 @@
 
 ### MedialiveNode <a name="MedialiveNode" id="@cdktn/provider-awscc.medialiveNode.MedialiveNode"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node awscc_medialive_node}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node | awscc_medialive_node}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNode.MedialiveNode.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the Cluster that the Node belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#cluster_id MedialiveNode#cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#cluster_id | MedialiveNode#cluster_id}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The user-specified name of the Node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#name MedialiveNode#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#name | MedialiveNode#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of interface mappings for the Node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#node_interface_mappings MedialiveNode#node_interface_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#node_interface_mappings | MedialiveNode#node_interface_mappings}
 
 ---
 
@@ -146,7 +148,7 @@ The role of the Node in the Cluster.
 
 ACTIVE means the Node is available for encoding. BACKUP means the Node is a redundant Node and might get used if an ACTIVE Node fails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#role MedialiveNode#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#role | MedialiveNode#role}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of SDI source mappings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#sdi_source_mappings MedialiveNode#sdi_source_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#sdi_source_mappings | MedialiveNode#sdi_source_mappings}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A collection of key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#tags MedialiveNode#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#tags | MedialiveNode#tags}
 
 ---
 
@@ -724,7 +726,7 @@ The construct id used in the generated config for the MedialiveNode to import.
 
 The id of the existing MedialiveNode that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1252,7 +1254,7 @@ public java.lang.String getClusterId();
 
 The ID of the Cluster that the Node belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#cluster_id MedialiveNode#cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#cluster_id | MedialiveNode#cluster_id}
 
 ---
 
@@ -1266,7 +1268,7 @@ public java.lang.String getName();
 
 The user-specified name of the Node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#name MedialiveNode#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#name | MedialiveNode#name}
 
 ---
 
@@ -1280,7 +1282,7 @@ public IResolvable|java.util.List<MedialiveNodeNodeInterfaceMappings> getNodeInt
 
 An array of interface mappings for the Node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#node_interface_mappings MedialiveNode#node_interface_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#node_interface_mappings | MedialiveNode#node_interface_mappings}
 
 ---
 
@@ -1296,7 +1298,7 @@ The role of the Node in the Cluster.
 
 ACTIVE means the Node is available for encoding. BACKUP means the Node is a redundant Node and might get used if an ACTIVE Node fails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#role MedialiveNode#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#role | MedialiveNode#role}
 
 ---
 
@@ -1310,7 +1312,7 @@ public IResolvable|java.util.List<MedialiveNodeSdiSourceMappings> getSdiSourceMa
 
 An array of SDI source mappings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#sdi_source_mappings MedialiveNode#sdi_source_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#sdi_source_mappings | MedialiveNode#sdi_source_mappings}
 
 ---
 
@@ -1324,7 +1326,7 @@ public IResolvable|java.util.List<MedialiveNodeTags> getTags();
 
 A collection of key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#tags MedialiveNode#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#tags | MedialiveNode#tags}
 
 ---
 
@@ -1362,7 +1364,7 @@ public java.lang.String getLogicalInterfaceName();
 
 The logical name for this interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#logical_interface_name MedialiveNode#logical_interface_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#logical_interface_name | MedialiveNode#logical_interface_name}
 
 ---
 
@@ -1376,7 +1378,7 @@ public java.lang.String getNetworkInterfaceMode();
 
 The network interface mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#network_interface_mode MedialiveNode#network_interface_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#network_interface_mode | MedialiveNode#network_interface_mode}
 
 ---
 
@@ -1390,7 +1392,7 @@ public java.lang.String getPhysicalInterfaceName();
 
 The physical interface name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#physical_interface_name MedialiveNode#physical_interface_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#physical_interface_name | MedialiveNode#physical_interface_name}
 
 ---
 
@@ -1428,7 +1430,7 @@ public java.lang.Number getCardNumber();
 
 The card number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#card_number MedialiveNode#card_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#card_number | MedialiveNode#card_number}
 
 ---
 
@@ -1442,7 +1444,7 @@ public java.lang.Number getChannelNumber();
 
 The channel number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#channel_number MedialiveNode#channel_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#channel_number | MedialiveNode#channel_number}
 
 ---
 
@@ -1456,7 +1458,7 @@ public java.lang.String getSdiSource();
 
 The SDI source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#sdi_source MedialiveNode#sdi_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#sdi_source | MedialiveNode#sdi_source}
 
 ---
 
@@ -1492,7 +1494,7 @@ public java.lang.String getKey();
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#key MedialiveNode#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#key | MedialiveNode#key}
 
 ---
 
@@ -1506,13 +1508,15 @@ public java.lang.String getValue();
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#value MedialiveNode#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/medialive_node#value | MedialiveNode#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MedialiveNodeNodeInterfaceMappingsList <a name="MedialiveNodeNodeInterfaceMappingsList" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeNodeInterfaceMappingsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeNodeInterfaceMappingsList.Initializer"></a>
 
@@ -1673,6 +1677,8 @@ public IResolvable|java.util.List<MedialiveNodeNodeInterfaceMappings> getInterna
 
 
 ### MedialiveNodeNodeInterfaceMappingsOutputReference <a name="MedialiveNodeNodeInterfaceMappingsOutputReference" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeNodeInterfaceMappingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeNodeInterfaceMappingsOutputReference.Initializer"></a>
 
@@ -2028,6 +2034,8 @@ public IResolvable|MedialiveNodeNodeInterfaceMappings getInternalValue();
 
 ### MedialiveNodeSdiSourceMappingsList <a name="MedialiveNodeSdiSourceMappingsList" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeSdiSourceMappingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeSdiSourceMappingsList.Initializer"></a>
 
 ```java
@@ -2187,6 +2195,8 @@ public IResolvable|java.util.List<MedialiveNodeSdiSourceMappings> getInternalVal
 
 
 ### MedialiveNodeSdiSourceMappingsOutputReference <a name="MedialiveNodeSdiSourceMappingsOutputReference" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeSdiSourceMappingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeSdiSourceMappingsOutputReference.Initializer"></a>
 
@@ -2542,6 +2552,8 @@ public IResolvable|MedialiveNodeSdiSourceMappings getInternalValue();
 
 ### MedialiveNodeTagsList <a name="MedialiveNodeTagsList" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeTagsList.Initializer"></a>
 
 ```java
@@ -2701,6 +2713,8 @@ public IResolvable|java.util.List<MedialiveNodeTags> getInternalValue();
 
 
 ### MedialiveNodeTagsOutputReference <a name="MedialiveNodeTagsOutputReference" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.medialiveNode.MedialiveNodeTagsOutputReference.Initializer"></a>
 

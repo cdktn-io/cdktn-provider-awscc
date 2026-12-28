@@ -4,7 +4,9 @@
 
 ### LexBotVersion <a name="LexBotVersion" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version awscc_lex_bot_version}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version | awscc_lex_bot_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersion.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the LexBotVersion to import.
 
 The id of the existing LexBotVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -859,7 +861,7 @@ BotVersionLocaleDetails LexBotVersionBotVersionLocaleSpecificationBotVersionLoca
 
 The version of a bot used for a bot locale.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#bot_version_locale_details LexBotVersion#bot_version_locale_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#bot_version_locale_details | LexBotVersion#bot_version_locale_details}
 
 ---
 
@@ -873,7 +875,7 @@ LocaleId *string
 
 The identifier of the language and locale that the bot will be used in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#locale_id LexBotVersion#locale_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#locale_id | LexBotVersion#locale_id}
 
 ---
 
@@ -907,7 +909,7 @@ SourceBotVersion *string
 
 The version of a bot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#source_bot_version LexBotVersion#source_bot_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#source_bot_version | LexBotVersion#source_bot_version}
 
 ---
 
@@ -1029,7 +1031,7 @@ BotId *string
 
 Unique ID of resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#bot_id LexBotVersion#bot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#bot_id | LexBotVersion#bot_id}
 
 ---
 
@@ -1045,7 +1047,7 @@ Specifies the locales that Amazon Lex adds to this version.
 
 You can choose the Draft version or any other previously published version for each locale.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#bot_version_locale_specification LexBotVersion#bot_version_locale_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#bot_version_locale_specification | LexBotVersion#bot_version_locale_specification}
 
 ---
 
@@ -1059,13 +1061,15 @@ Description *string
 
 A description of the version. Use the description to help identify the version in lists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#description LexBotVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lex_bot_version#description | LexBotVersion#description}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetailsOutputReference <a name="LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetailsOutputReference" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetailsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationBotVersionLocaleDetailsOutputReference.Initializer"></a>
 
@@ -1338,6 +1342,8 @@ func InternalValue() interface{}
 
 ### LexBotVersionBotVersionLocaleSpecificationList <a name="LexBotVersionBotVersionLocaleSpecificationList" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationList.Initializer"></a>
 
 ```go
@@ -1497,6 +1503,8 @@ func InternalValue() interface{}
 
 
 ### LexBotVersionBotVersionLocaleSpecificationOutputReference <a name="LexBotVersionBotVersionLocaleSpecificationOutputReference" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lexBotVersion.LexBotVersionBotVersionLocaleSpecificationOutputReference.Initializer"></a>
 

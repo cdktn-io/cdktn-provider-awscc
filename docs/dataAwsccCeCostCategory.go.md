@@ -4,7 +4,9 @@
 
 ### DataAwsccCeCostCategory <a name="DataAwsccCeCostCategory" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategory"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ce_cost_category awscc_ce_cost_category}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ce_cost_category | awscc_ce_cost_category}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategory.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCeCostCategory to
 
 The id of the existing DataAwsccCeCostCategory that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ce_cost_category#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ce_cost_category#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -819,7 +821,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ce_cost_category#id DataAwsccCeCostCategory#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ce_cost_category#id | DataAwsccCeCostCategory#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -842,6 +844,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/ce/v3/dataawscccecostcategor
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccCeCostCategoryTagsList <a name="DataAwsccCeCostCategoryTagsList" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryTagsList.Initializer"></a>
 
@@ -991,6 +995,8 @@ func Fqn() *string
 
 
 ### DataAwsccCeCostCategoryTagsOutputReference <a name="DataAwsccCeCostCategoryTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCeCostCategory.DataAwsccCeCostCategoryTagsOutputReference.Initializer"></a>
 

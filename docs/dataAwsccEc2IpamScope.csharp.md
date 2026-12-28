@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2IpamScope <a name="DataAwsccEc2IpamScope" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScope"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scope awscc_ec2_ipam_scope}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scope | awscc_ec2_ipam_scope}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScope.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2IpamScope to i
 
 The id of the existing DataAwsccEc2IpamScope that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scope#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scope#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -841,7 +843,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scope#id DataAwsccEc2IpamScope#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scope#id | DataAwsccEc2IpamScope#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -877,6 +879,8 @@ new DataAwsccEc2IpamScopeTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEc2IpamScopeExternalAuthorityConfigurationOutputReference <a name="DataAwsccEc2IpamScopeExternalAuthorityConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScopeExternalAuthorityConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScopeExternalAuthorityConfigurationOutputReference.Initializer"></a>
 
@@ -1149,6 +1153,8 @@ public DataAwsccEc2IpamScopeExternalAuthorityConfiguration InternalValue { get; 
 
 ### DataAwsccEc2IpamScopeTagsList <a name="DataAwsccEc2IpamScopeTagsList" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScopeTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScopeTagsList.Initializer"></a>
 
 ```csharp
@@ -1297,6 +1303,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2IpamScopeTagsOutputReference <a name="DataAwsccEc2IpamScopeTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScopeTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamScope.DataAwsccEc2IpamScopeTagsOutputReference.Initializer"></a>
 

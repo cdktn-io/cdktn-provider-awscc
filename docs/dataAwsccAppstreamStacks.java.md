@@ -4,7 +4,9 @@
 
 ### DataAwsccAppstreamStacks <a name="DataAwsccAppstreamStacks" id="@cdktn/provider-awscc.dataAwsccAppstreamStacks.DataAwsccAppstreamStacks"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_stacks awscc_appstream_stacks}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_stacks | awscc_appstream_stacks}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamStacks.DataAwsccAppstreamStacks.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccAppstreamStacks t
 
 The id of the existing DataAwsccAppstreamStacks that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_stacks#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_stacks#import | import section} in the documentation of this resource for the id to use
 
 ---
 

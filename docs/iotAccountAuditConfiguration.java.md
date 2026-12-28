@@ -4,7 +4,9 @@
 
 ### IotAccountAuditConfiguration <a name="IotAccountAuditConfiguration" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration awscc_iot_account_audit_configuration}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration | awscc_iot_account_audit_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfiguration.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Your 12-digit account ID (used as the primary identifier for the CloudFormation resource).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#account_id IotAccountAuditConfiguration#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#account_id | IotAccountAuditConfiguration#account_id}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies which audit checks are enabled and disabled for this account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_check_configurations IotAccountAuditConfiguration#audit_check_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_check_configurations | IotAccountAuditConfiguration#audit_check_configurations}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the role that grants permission to AWS IoT to access information about your devices, policies, certificates and other items as required when performing an audit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#role_arn IotAccountAuditConfiguration#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#role_arn | IotAccountAuditConfiguration#role_arn}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Information about the targets to which audit notifications are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_notification_target_configurations IotAccountAuditConfiguration#audit_notification_target_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_notification_target_configurations | IotAccountAuditConfiguration#audit_notification_target_configurations}
 
 ---
 
@@ -657,7 +659,7 @@ The construct id used in the generated config for the IotAccountAuditConfigurati
 
 The id of the existing IotAccountAuditConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1013,7 +1015,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsAuthenticatedCognitoR
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#authenticated_cognito_role_overly_permissive_check IotAccountAuditConfiguration#authenticated_cognito_role_overly_permissive_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#authenticated_cognito_role_overly_permissive_check | IotAccountAuditConfiguration#authenticated_cognito_role_overly_permissive_check}
 
 ---
 
@@ -1027,7 +1029,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateExpiring
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#ca_certificate_expiring_check IotAccountAuditConfiguration#ca_certificate_expiring_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#ca_certificate_expiring_check | IotAccountAuditConfiguration#ca_certificate_expiring_check}
 
 ---
 
@@ -1041,7 +1043,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsCaCertificateKeyQuali
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#ca_certificate_key_quality_check IotAccountAuditConfiguration#ca_certificate_key_quality_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#ca_certificate_key_quality_check | IotAccountAuditConfiguration#ca_certificate_key_quality_check}
 
 ---
 
@@ -1055,7 +1057,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsConflictingClientIdsC
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#conflicting_client_ids_check IotAccountAuditConfiguration#conflicting_client_ids_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#conflicting_client_ids_check | IotAccountAuditConfiguration#conflicting_client_ids_check}
 
 ---
 
@@ -1069,7 +1071,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeC
 
 A structure containing the configName and corresponding configValue for configuring DeviceCertAgeCheck.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_age_check IotAccountAuditConfiguration#device_certificate_age_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_age_check | IotAccountAuditConfiguration#device_certificate_age_check}
 
 ---
 
@@ -1083,7 +1085,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpi
 
 A structure containing the configName and corresponding configValue for configuring DeviceCertExpirationCheck.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_expiring_check IotAccountAuditConfiguration#device_certificate_expiring_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_expiring_check | IotAccountAuditConfiguration#device_certificate_expiring_check}
 
 ---
 
@@ -1097,7 +1099,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateKeyQ
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_key_quality_check IotAccountAuditConfiguration#device_certificate_key_quality_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_key_quality_check | IotAccountAuditConfiguration#device_certificate_key_quality_check}
 
 ---
 
@@ -1111,7 +1113,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateShar
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_shared_check IotAccountAuditConfiguration#device_certificate_shared_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#device_certificate_shared_check | IotAccountAuditConfiguration#device_certificate_shared_check}
 
 ---
 
@@ -1125,7 +1127,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsIntermediateCaRevoked
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#intermediate_ca_revoked_for_active_device_certificates_check IotAccountAuditConfiguration#intermediate_ca_revoked_for_active_device_certificates_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#intermediate_ca_revoked_for_active_device_certificates_check | IotAccountAuditConfiguration#intermediate_ca_revoked_for_active_device_certificates_check}
 
 ---
 
@@ -1139,7 +1141,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsIotPolicyOverlyPermis
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#iot_policy_overly_permissive_check IotAccountAuditConfiguration#iot_policy_overly_permissive_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#iot_policy_overly_permissive_check | IotAccountAuditConfiguration#iot_policy_overly_permissive_check}
 
 ---
 
@@ -1153,7 +1155,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsIoTPolicyPotentialMis
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#io_t_policy_potential_mis_configuration_check IotAccountAuditConfiguration#io_t_policy_potential_mis_configuration_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#io_t_policy_potential_mis_configuration_check | IotAccountAuditConfiguration#io_t_policy_potential_mis_configuration_check}
 
 ---
 
@@ -1167,7 +1169,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasAllowsAcc
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#iot_role_alias_allows_access_to_unused_services_check IotAccountAuditConfiguration#iot_role_alias_allows_access_to_unused_services_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#iot_role_alias_allows_access_to_unused_services_check | IotAccountAuditConfiguration#iot_role_alias_allows_access_to_unused_services_check}
 
 ---
 
@@ -1181,7 +1183,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsIotRoleAliasOverlyPer
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#iot_role_alias_overly_permissive_check IotAccountAuditConfiguration#iot_role_alias_overly_permissive_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#iot_role_alias_overly_permissive_check | IotAccountAuditConfiguration#iot_role_alias_overly_permissive_check}
 
 ---
 
@@ -1195,7 +1197,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheck 
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#logging_disabled_check IotAccountAuditConfiguration#logging_disabled_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#logging_disabled_check | IotAccountAuditConfiguration#logging_disabled_check}
 
 ---
 
@@ -1209,7 +1211,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsRevokedCaCertificateS
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#revoked_ca_certificate_still_active_check IotAccountAuditConfiguration#revoked_ca_certificate_still_active_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#revoked_ca_certificate_still_active_check | IotAccountAuditConfiguration#revoked_ca_certificate_still_active_check}
 
 ---
 
@@ -1223,7 +1225,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsRevokedDeviceCertific
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#revoked_device_certificate_still_active_check IotAccountAuditConfiguration#revoked_device_certificate_still_active_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#revoked_device_certificate_still_active_check | IotAccountAuditConfiguration#revoked_device_certificate_still_active_check}
 
 ---
 
@@ -1237,7 +1239,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsUnauthenticatedCognit
 
 The configuration for a specific audit check.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#unauthenticated_cognito_role_overly_permissive_check IotAccountAuditConfiguration#unauthenticated_cognito_role_overly_permissive_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#unauthenticated_cognito_role_overly_permissive_check | IotAccountAuditConfiguration#unauthenticated_cognito_role_overly_permissive_check}
 
 ---
 
@@ -1271,7 +1273,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1305,7 +1307,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1339,7 +1341,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1373,7 +1375,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1409,7 +1411,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeC
 
 A structure containing the configName and corresponding configValue for configuring audit checks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#configuration IotAccountAuditConfiguration#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#configuration | IotAccountAuditConfiguration#configuration}
 
 ---
 
@@ -1423,7 +1425,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1457,7 +1459,7 @@ public java.lang.String getCertAgeThresholdInDays();
 
 The configValue for configuring audit checks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#cert_age_threshold_in_days IotAccountAuditConfiguration#cert_age_threshold_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#cert_age_threshold_in_days | IotAccountAuditConfiguration#cert_age_threshold_in_days}
 
 ---
 
@@ -1493,7 +1495,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpi
 
 A structure containing the configName and corresponding configValue for configuring audit checks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#configuration IotAccountAuditConfiguration#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#configuration | IotAccountAuditConfiguration#configuration}
 
 ---
 
@@ -1507,7 +1509,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1541,7 +1543,7 @@ public java.lang.String getCertExpirationThresholdInDays();
 
 The configValue for configuring audit checks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#cert_expiration_threshold_in_days IotAccountAuditConfiguration#cert_expiration_threshold_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#cert_expiration_threshold_in_days | IotAccountAuditConfiguration#cert_expiration_threshold_in_days}
 
 ---
 
@@ -1575,7 +1577,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1609,7 +1611,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1643,7 +1645,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1677,7 +1679,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1711,7 +1713,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1745,7 +1747,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1779,7 +1781,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1813,7 +1815,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1847,7 +1849,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1881,7 +1883,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1915,7 +1917,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if the check is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1935,7 +1937,7 @@ IotAccountAuditConfigurationAuditNotificationTargetConfigurations.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurations.property.sns">sns</a></code> | <code><a href="#@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSns">IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSns</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#sns IotAccountAuditConfiguration#sns}. |
+| <code><a href="#@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurations.property.sns">sns</a></code> | <code><a href="#@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSns">IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSns</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#sns \| IotAccountAuditConfiguration#sns}. |
 
 ---
 
@@ -1947,7 +1949,7 @@ public IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSns getS
 
 - *Type:* <a href="#@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSns">IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSns</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#sns IotAccountAuditConfiguration#sns}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#sns | IotAccountAuditConfiguration#sns}.
 
 ---
 
@@ -1985,7 +1987,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 True if notifications to the target are enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled IotAccountAuditConfiguration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#enabled | IotAccountAuditConfiguration#enabled}
 
 ---
 
@@ -1999,7 +2001,7 @@ public java.lang.String getRoleArn();
 
 The ARN of the role that grants permission to send notifications to the target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#role_arn IotAccountAuditConfiguration#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#role_arn | IotAccountAuditConfiguration#role_arn}
 
 ---
 
@@ -2013,7 +2015,7 @@ public java.lang.String getTargetArn();
 
 The ARN of the target (SNS topic) to which audit notifications are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#target_arn IotAccountAuditConfiguration#target_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#target_arn | IotAccountAuditConfiguration#target_arn}
 
 ---
 
@@ -2137,7 +2139,7 @@ public java.lang.String getAccountId();
 
 Your 12-digit account ID (used as the primary identifier for the CloudFormation resource).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#account_id IotAccountAuditConfiguration#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#account_id | IotAccountAuditConfiguration#account_id}
 
 ---
 
@@ -2151,7 +2153,7 @@ public IotAccountAuditConfigurationAuditCheckConfigurations getAuditCheckConfigu
 
 Specifies which audit checks are enabled and disabled for this account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_check_configurations IotAccountAuditConfiguration#audit_check_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_check_configurations | IotAccountAuditConfiguration#audit_check_configurations}
 
 ---
 
@@ -2165,7 +2167,7 @@ public java.lang.String getRoleArn();
 
 The ARN of the role that grants permission to AWS IoT to access information about your devices, policies, certificates and other items as required when performing an audit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#role_arn IotAccountAuditConfiguration#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#role_arn | IotAccountAuditConfiguration#role_arn}
 
 ---
 
@@ -2179,13 +2181,15 @@ public IotAccountAuditConfigurationAuditNotificationTargetConfigurations getAudi
 
 Information about the targets to which audit notifications are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_notification_target_configurations IotAccountAuditConfiguration#audit_notification_target_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_account_audit_configuration#audit_notification_target_configurations | IotAccountAuditConfiguration#audit_notification_target_configurations}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckConfigurationOutputReference <a name="IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckConfigurationOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckConfigurationOutputReference.Initializer"></a>
 
@@ -2464,6 +2468,8 @@ public IResolvable|IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCer
 
 
 ### IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckOutputReference <a name="IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateAgeCheckOutputReference.Initializer"></a>
 
@@ -2785,6 +2791,8 @@ public IResolvable|IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCer
 
 ### IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckConfigurationOutputReference <a name="IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckConfigurationOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -3062,6 +3070,8 @@ public IResolvable|IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCer
 
 
 ### IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckOutputReference <a name="IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCertificateExpiringCheckOutputReference.Initializer"></a>
 
@@ -3383,6 +3393,8 @@ public IResolvable|IotAccountAuditConfigurationAuditCheckConfigurationsDeviceCer
 
 ### IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference <a name="IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDisabledCheckOutputReference.Initializer"></a>
 
 ```java
@@ -3660,6 +3672,8 @@ public IResolvable|IotAccountAuditConfigurationAuditCheckConfigurationsLoggingDi
 
 
 ### IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference <a name="IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditCheckConfigurationsOutputReference.Initializer"></a>
 
@@ -4624,6 +4638,8 @@ public IResolvable|IotAccountAuditConfigurationAuditCheckConfigurations getInter
 
 ### IotAccountAuditConfigurationAuditNotificationTargetConfigurationsOutputReference <a name="IotAccountAuditConfigurationAuditNotificationTargetConfigurationsOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurationsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurationsOutputReference.Initializer"></a>
 
 ```java
@@ -4914,6 +4930,8 @@ public IResolvable|IotAccountAuditConfigurationAuditNotificationTargetConfigurat
 
 
 ### IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSnsOutputReference <a name="IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSnsOutputReference" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSnsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotAccountAuditConfiguration.IotAccountAuditConfigurationAuditNotificationTargetConfigurationsSnsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### PcsCluster <a name="PcsCluster" id="@cdktn/provider-awscc.pcsCluster.PcsCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster awscc_pcs_cluster}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster | awscc_pcs_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the PcsCluster to import.
 
 The id of the existing PcsCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1101,7 +1103,7 @@ public PcsClusterNetworking Networking { get; set; }
 
 The networking configuration for the cluster's control plane.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#networking PcsCluster#networking}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#networking | PcsCluster#networking}
 
 ---
 
@@ -1115,7 +1117,7 @@ public PcsClusterScheduler Scheduler { get; set; }
 
 The cluster management and job scheduling software associated with the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#scheduler PcsCluster#scheduler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#scheduler | PcsCluster#scheduler}
 
 ---
 
@@ -1129,7 +1131,7 @@ public string Size { get; set; }
 
 The size of the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#size PcsCluster#size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#size | PcsCluster#size}
 
 ---
 
@@ -1143,7 +1145,7 @@ public string Name { get; set; }
 
 The name that identifies the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#name PcsCluster#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#name | PcsCluster#name}
 
 ---
 
@@ -1157,7 +1159,7 @@ public PcsClusterSlurmConfiguration SlurmConfiguration { get; set; }
 
 Additional options related to the Slurm scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_configuration PcsCluster#slurm_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_configuration | PcsCluster#slurm_configuration}
 
 ---
 
@@ -1173,7 +1175,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 Each tag consists of a tag key and tag value. The tag value is optional and can be an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#tags PcsCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#tags | PcsCluster#tags}
 
 ---
 
@@ -1237,7 +1239,7 @@ public string NetworkType { get; set; }
 
 The IP of the cluster (IPV4 or IPV6).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#network_type PcsCluster#network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#network_type | PcsCluster#network_type}
 
 ---
 
@@ -1251,7 +1253,7 @@ public string[] SecurityGroupIds { get; set; }
 
 The list of security group IDs associated with the Elastic Network Interface (ENI) created in subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#security_group_ids PcsCluster#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#security_group_ids | PcsCluster#security_group_ids}
 
 ---
 
@@ -1267,7 +1269,7 @@ The list of subnet IDs where AWS PCS creates an Elastic Network Interface (ENI) 
 
 The subnet must have an available IP address, cannot reside in AWS Outposts, AWS Wavelength, or an AWS Local Zone. AWS PCS currently supports only 1 subnet in this list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#subnet_ids PcsCluster#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#subnet_ids | PcsCluster#subnet_ids}
 
 ---
 
@@ -1303,7 +1305,7 @@ public string Type { get; set; }
 
 The software AWS PCS uses to manage cluster scaling and job scheduling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#type PcsCluster#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#type | PcsCluster#type}
 
 ---
 
@@ -1317,7 +1319,7 @@ public string Version { get; set; }
 
 The version of the specified scheduling software that AWS PCS uses to manage cluster scaling and job scheduling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#version PcsCluster#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#version | PcsCluster#version}
 
 ---
 
@@ -1365,7 +1367,7 @@ public PcsClusterSlurmConfigurationAccounting Accounting { get; set; }
 
 The accounting configuration includes configurable settings for Slurm accounting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#accounting PcsCluster#accounting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#accounting | PcsCluster#accounting}
 
 ---
 
@@ -1379,7 +1381,7 @@ public PcsClusterSlurmConfigurationAuthKey AuthKey { get; set; }
 
 The shared Slurm key for authentication, also known as the cluster secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#auth_key PcsCluster#auth_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#auth_key | PcsCluster#auth_key}
 
 ---
 
@@ -1393,7 +1395,7 @@ public IResolvable|PcsClusterSlurmConfigurationCgroupCustomSettings[] CgroupCust
 
 Additional cgroup-specific configuration that directly maps to cgroup.conf settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#cgroup_custom_settings PcsCluster#cgroup_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#cgroup_custom_settings | PcsCluster#cgroup_custom_settings}
 
 ---
 
@@ -1407,7 +1409,7 @@ public PcsClusterSlurmConfigurationJwtAuth JwtAuth { get; set; }
 
 JWT authentication configuration for Slurm.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#jwt_auth PcsCluster#jwt_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#jwt_auth | PcsCluster#jwt_auth}
 
 ---
 
@@ -1421,7 +1423,7 @@ public double ScaleDownIdleTimeInSeconds { get; set; }
 
 The time before an idle node is scaled down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#scale_down_idle_time_in_seconds PcsCluster#scale_down_idle_time_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#scale_down_idle_time_in_seconds | PcsCluster#scale_down_idle_time_in_seconds}
 
 ---
 
@@ -1435,7 +1437,7 @@ public IResolvable|PcsClusterSlurmConfigurationSlurmCustomSettings[] SlurmCustom
 
 Additional Slurm-specific configuration that directly maps to Slurm settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_custom_settings PcsCluster#slurm_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_custom_settings | PcsCluster#slurm_custom_settings}
 
 ---
 
@@ -1449,7 +1451,7 @@ public IResolvable|PcsClusterSlurmConfigurationSlurmdbdCustomSettings[] Slurmdbd
 
 Additional slurmdbd-specific configuration that directly maps to slurmdbd.conf settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurmdbd_custom_settings PcsCluster#slurmdbd_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurmdbd_custom_settings | PcsCluster#slurmdbd_custom_settings}
 
 ---
 
@@ -1463,7 +1465,7 @@ public PcsClusterSlurmConfigurationSlurmRest SlurmRest { get; set; }
 
 The SlurmRest configuration includes configurable settings for Slurm Rest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_rest PcsCluster#slurm_rest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_rest | PcsCluster#slurm_rest}
 
 ---
 
@@ -1499,7 +1501,7 @@ public double DefaultPurgeTimeInDays { get; set; }
 
 The default value for all purge settings for `slurmdbd.conf`. For more information, see the [slurmdbd.conf documentation at SchedMD](https://slurm.schedmd.com/slurmdbd.conf.html). The default value is `-1`. A value of `-1` means there is no purge time and records persist as long as the cluster exists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#default_purge_time_in_days PcsCluster#default_purge_time_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#default_purge_time_in_days | PcsCluster#default_purge_time_in_days}
 
 ---
 
@@ -1513,7 +1515,7 @@ public string Mode { get; set; }
 
 The default value is `NONE`. A value of `STANDARD` means that Slurm accounting is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#mode PcsCluster#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#mode | PcsCluster#mode}
 
 ---
 
@@ -1549,7 +1551,7 @@ public string SecretArn { get; set; }
 
 The Amazon Resource Name (ARN) of the the shared Slurm key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_arn PcsCluster#secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_arn | PcsCluster#secret_arn}
 
 ---
 
@@ -1563,7 +1565,7 @@ public string SecretVersion { get; set; }
 
 The version of the shared Slurm key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_version PcsCluster#secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_version | PcsCluster#secret_version}
 
 ---
 
@@ -1599,7 +1601,7 @@ public string ParameterName { get; set; }
 
 The cgroup.conf parameter name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name | PcsCluster#parameter_name}
 
 ---
 
@@ -1613,7 +1615,7 @@ public string ParameterValue { get; set; }
 
 The value for the cgroup.conf parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value | PcsCluster#parameter_value}
 
 ---
 
@@ -1647,7 +1649,7 @@ public PcsClusterSlurmConfigurationJwtAuthJwtKey JwtKey { get; set; }
 
 JWT key configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#jwt_key PcsCluster#jwt_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#jwt_key | PcsCluster#jwt_key}
 
 ---
 
@@ -1683,7 +1685,7 @@ public string SecretArn { get; set; }
 
 The Amazon Resource Name (ARN) of the JWT key secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_arn PcsCluster#secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_arn | PcsCluster#secret_arn}
 
 ---
 
@@ -1697,7 +1699,7 @@ public string SecretVersion { get; set; }
 
 The version of the JWT key secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_version PcsCluster#secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_version | PcsCluster#secret_version}
 
 ---
 
@@ -1733,7 +1735,7 @@ public string ParameterName { get; set; }
 
 AWS PCS supports configuration of the following Slurm parameters for clusters: Prolog, Epilog, and SelectTypeParameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name | PcsCluster#parameter_name}
 
 ---
 
@@ -1747,7 +1749,7 @@ public string ParameterValue { get; set; }
 
 The value for the configured Slurm setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value | PcsCluster#parameter_value}
 
 ---
 
@@ -1783,7 +1785,7 @@ public string ParameterName { get; set; }
 
 The slurmdbd.conf parameter name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name | PcsCluster#parameter_name}
 
 ---
 
@@ -1797,7 +1799,7 @@ public string ParameterValue { get; set; }
 
 The value for the slurmdbd.conf parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value | PcsCluster#parameter_value}
 
 ---
 
@@ -1831,13 +1833,15 @@ public string Mode { get; set; }
 
 The default value is `NONE`. A value of `STANDARD` means that Slurm Rest is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#mode PcsCluster#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#mode | PcsCluster#mode}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PcsClusterEndpointsList <a name="PcsClusterEndpointsList" id="@cdktn/provider-awscc.pcsCluster.PcsClusterEndpointsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterEndpointsList.Initializer"></a>
 
@@ -1987,6 +1991,8 @@ public string Fqn { get; }
 
 
 ### PcsClusterEndpointsOutputReference <a name="PcsClusterEndpointsOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterEndpointsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterEndpointsOutputReference.Initializer"></a>
 
@@ -2310,6 +2316,8 @@ public PcsClusterEndpoints InternalValue { get; }
 
 ### PcsClusterErrorInfoList <a name="PcsClusterErrorInfoList" id="@cdktn/provider-awscc.pcsCluster.PcsClusterErrorInfoList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterErrorInfoList.Initializer"></a>
 
 ```csharp
@@ -2458,6 +2466,8 @@ public string Fqn { get; }
 
 
 ### PcsClusterErrorInfoOutputReference <a name="PcsClusterErrorInfoOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterErrorInfoOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterErrorInfoOutputReference.Initializer"></a>
 
@@ -2747,6 +2757,8 @@ public PcsClusterErrorInfo InternalValue { get; }
 
 
 ### PcsClusterNetworkingOutputReference <a name="PcsClusterNetworkingOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterNetworkingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterNetworkingOutputReference.Initializer"></a>
 
@@ -3084,6 +3096,8 @@ public IResolvable|PcsClusterNetworking InternalValue { get; }
 
 ### PcsClusterSchedulerOutputReference <a name="PcsClusterSchedulerOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSchedulerOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSchedulerOutputReference.Initializer"></a>
 
 ```csharp
@@ -3376,6 +3390,8 @@ public IResolvable|PcsClusterScheduler InternalValue { get; }
 
 
 ### PcsClusterSlurmConfigurationAccountingOutputReference <a name="PcsClusterSlurmConfigurationAccountingOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationAccountingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationAccountingOutputReference.Initializer"></a>
 
@@ -3684,6 +3700,8 @@ public IResolvable|PcsClusterSlurmConfigurationAccounting InternalValue { get; }
 
 ### PcsClusterSlurmConfigurationAuthKeyOutputReference <a name="PcsClusterSlurmConfigurationAuthKeyOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationAuthKeyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationAuthKeyOutputReference.Initializer"></a>
 
 ```csharp
@@ -3991,6 +4009,8 @@ public IResolvable|PcsClusterSlurmConfigurationAuthKey InternalValue { get; }
 
 ### PcsClusterSlurmConfigurationJwtAuthOutputReference <a name="PcsClusterSlurmConfigurationJwtAuthOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationJwtAuthOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationJwtAuthOutputReference.Initializer"></a>
 
 ```csharp
@@ -4281,6 +4301,8 @@ public IResolvable|PcsClusterSlurmConfigurationJwtAuth InternalValue { get; }
 
 
 ### PcsClusterSlurmConfigurationOutputReference <a name="PcsClusterSlurmConfigurationOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationOutputReference.Initializer"></a>
 
@@ -4854,6 +4876,8 @@ public IResolvable|PcsClusterSlurmConfiguration InternalValue { get; }
 
 ### PcsClusterSlurmConfigurationSlurmCustomSettingsList <a name="PcsClusterSlurmConfigurationSlurmCustomSettingsList" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationSlurmCustomSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationSlurmCustomSettingsList.Initializer"></a>
 
 ```csharp
@@ -5013,6 +5037,8 @@ public IResolvable|PcsClusterSlurmConfigurationSlurmCustomSettings[] InternalVal
 
 
 ### PcsClusterSlurmConfigurationSlurmCustomSettingsOutputReference <a name="PcsClusterSlurmConfigurationSlurmCustomSettingsOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationSlurmCustomSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationSlurmCustomSettingsOutputReference.Initializer"></a>
 
@@ -5338,6 +5364,8 @@ public IResolvable|PcsClusterSlurmConfigurationSlurmCustomSettings InternalValue
 
 
 ### PcsClusterSlurmConfigurationSlurmRestOutputReference <a name="PcsClusterSlurmConfigurationSlurmRestOutputReference" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationSlurmRestOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsClusterSlurmConfigurationSlurmRestOutputReference.Initializer"></a>
 

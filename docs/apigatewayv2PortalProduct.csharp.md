@@ -4,7 +4,9 @@
 
 ### Apigatewayv2PortalProduct <a name="Apigatewayv2PortalProduct" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProduct"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product awscc_apigatewayv2_portal_product}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product | awscc_apigatewayv2_portal_product}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProduct.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the Apigatewayv2PortalProduct 
 
 The id of the existing Apigatewayv2PortalProduct that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -974,7 +976,7 @@ public string DisplayName { get; set; }
 
 The name of the portal product as it appears in a published portal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#display_name Apigatewayv2PortalProduct#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#display_name | Apigatewayv2PortalProduct#display_name}
 
 ---
 
@@ -988,7 +990,7 @@ public string Description { get; set; }
 
 A description of the portal product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#description Apigatewayv2PortalProduct#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#description | Apigatewayv2PortalProduct#description}
 
 ---
 
@@ -1002,7 +1004,7 @@ public IResolvable|Apigatewayv2PortalProductTags[] Tags { get; set; }
 
 The collection of tags associated with the portal product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#tags Apigatewayv2PortalProduct#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#tags | Apigatewayv2PortalProduct#tags}
 
 ---
 
@@ -1038,7 +1040,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#key Apigatewayv2PortalProduct#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#key | Apigatewayv2PortalProduct#key}
 
 ---
 
@@ -1052,13 +1054,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#value Apigatewayv2PortalProduct#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_portal_product#value | Apigatewayv2PortalProduct#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Apigatewayv2PortalProductTagsList <a name="Apigatewayv2PortalProductTagsList" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductTagsList.Initializer"></a>
 
@@ -1219,6 +1223,8 @@ public IResolvable|Apigatewayv2PortalProductTags[] InternalValue { get; }
 
 
 ### Apigatewayv2PortalProductTagsOutputReference <a name="Apigatewayv2PortalProductTagsOutputReference" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2PortalProduct.Apigatewayv2PortalProductTagsOutputReference.Initializer"></a>
 

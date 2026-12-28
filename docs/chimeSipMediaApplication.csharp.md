@@ -4,7 +4,9 @@
 
 ### ChimeSipMediaApplication <a name="ChimeSipMediaApplication" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application awscc_chime_sip_media_application}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application | awscc_chime_sip_media_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplication.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the ChimeSipMediaApplication t
 
 The id of the existing ChimeSipMediaApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1015,7 +1017,7 @@ public string AwsRegion { get; set; }
 
 The AWS Region in which the SIP media application is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#aws_region ChimeSipMediaApplication#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#aws_region | ChimeSipMediaApplication#aws_region}
 
 ---
 
@@ -1029,7 +1031,7 @@ public IResolvable|ChimeSipMediaApplicationEndpoints[] Endpoints { get; set; }
 
 List of endpoints (Lambda ARNs) specified for the SIP media application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#endpoints ChimeSipMediaApplication#endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#endpoints | ChimeSipMediaApplication#endpoints}
 
 ---
 
@@ -1043,7 +1045,7 @@ public string Name { get; set; }
 
 The name of the SIP media application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#name ChimeSipMediaApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#name | ChimeSipMediaApplication#name}
 
 ---
 
@@ -1057,7 +1059,7 @@ public IResolvable|ChimeSipMediaApplicationTags[] Tags { get; set; }
 
 Tags assigned to the SIP media application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#tags ChimeSipMediaApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#tags | ChimeSipMediaApplication#tags}
 
 ---
 
@@ -1091,7 +1093,7 @@ public string LambdaArn { get; set; }
 
 Valid Amazon Resource Name (ARN) of the Lambda function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#lambda_arn ChimeSipMediaApplication#lambda_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#lambda_arn | ChimeSipMediaApplication#lambda_arn}
 
 ---
 
@@ -1127,7 +1129,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#key ChimeSipMediaApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#key | ChimeSipMediaApplication#key}
 
 ---
 
@@ -1141,13 +1143,15 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#value ChimeSipMediaApplication#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_sip_media_application#value | ChimeSipMediaApplication#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChimeSipMediaApplicationEndpointsList <a name="ChimeSipMediaApplicationEndpointsList" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationEndpointsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationEndpointsList.Initializer"></a>
 
@@ -1308,6 +1312,8 @@ public IResolvable|ChimeSipMediaApplicationEndpoints[] InternalValue { get; }
 
 
 ### ChimeSipMediaApplicationEndpointsOutputReference <a name="ChimeSipMediaApplicationEndpointsOutputReference" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationEndpointsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationEndpointsOutputReference.Initializer"></a>
 
@@ -1598,6 +1604,8 @@ public IResolvable|ChimeSipMediaApplicationEndpoints InternalValue { get; }
 
 ### ChimeSipMediaApplicationTagsList <a name="ChimeSipMediaApplicationTagsList" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationTagsList.Initializer"></a>
 
 ```csharp
@@ -1757,6 +1765,8 @@ public IResolvable|ChimeSipMediaApplicationTags[] InternalValue { get; }
 
 
 ### ChimeSipMediaApplicationTagsOutputReference <a name="ChimeSipMediaApplicationTagsOutputReference" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeSipMediaApplication.ChimeSipMediaApplicationTagsOutputReference.Initializer"></a>
 

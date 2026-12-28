@@ -4,7 +4,9 @@
 
 ### DataAwsccMedialiveInput <a name="DataAwsccMedialiveInput" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInput"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input awscc_medialive_input}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input | awscc_medialive_input}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInput.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#id DataAwsccMedialiveInput#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#id | DataAwsccMedialiveInput#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccMedialiveInput to
 
 The id of the existing DataAwsccMedialiveInput that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1126,7 +1128,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#id DataAwsccMedialiveInput#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/medialive_input#id | DataAwsccMedialiveInput#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1379,6 +1381,8 @@ dataAwsccMedialiveInput.DataAwsccMedialiveInputVpc()
 
 ### DataAwsccMedialiveInputDestinationsList <a name="DataAwsccMedialiveInputDestinationsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsList.Initializer"></a>
 
 ```python
@@ -1538,6 +1542,8 @@ fqn: str
 
 ### DataAwsccMedialiveInputDestinationsNetworkRoutesList <a name="DataAwsccMedialiveInputDestinationsNetworkRoutesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesList.Initializer"></a>
 
 ```python
@@ -1696,6 +1702,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference <a name="DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsNetworkRoutesOutputReference.Initializer"></a>
 
@@ -2012,6 +2020,8 @@ internal_value: DataAwsccMedialiveInputDestinationsNetworkRoutes
 
 
 ### DataAwsccMedialiveInputDestinationsOutputReference <a name="DataAwsccMedialiveInputDestinationsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsOutputReference.Initializer"></a>
 
@@ -2395,6 +2405,8 @@ internal_value: DataAwsccMedialiveInputDestinations
 
 ### DataAwsccMedialiveInputDestinationsVpcOutputReference <a name="DataAwsccMedialiveInputDestinationsVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsVpcOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputDestinationsVpcOutputReference.Initializer"></a>
 
 ```python
@@ -2691,6 +2703,8 @@ internal_value: DataAwsccMedialiveInputDestinationsVpc
 
 ### DataAwsccMedialiveInputInputDevicesList <a name="DataAwsccMedialiveInputInputDevicesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesList.Initializer"></a>
 
 ```python
@@ -2849,6 +2863,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputInputDevicesOutputReference <a name="DataAwsccMedialiveInputInputDevicesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputInputDevicesOutputReference.Initializer"></a>
 
@@ -3155,6 +3171,8 @@ internal_value: DataAwsccMedialiveInputInputDevices
 
 ### DataAwsccMedialiveInputMediaConnectFlowsList <a name="DataAwsccMedialiveInputMediaConnectFlowsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsList.Initializer"></a>
 
 ```python
@@ -3313,6 +3331,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputMediaConnectFlowsOutputReference <a name="DataAwsccMedialiveInputMediaConnectFlowsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMediaConnectFlowsOutputReference.Initializer"></a>
 
@@ -3619,6 +3639,8 @@ internal_value: DataAwsccMedialiveInputMediaConnectFlows
 
 ### DataAwsccMedialiveInputMulticastSettingsOutputReference <a name="DataAwsccMedialiveInputMulticastSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsOutputReference.Initializer"></a>
 
 ```python
@@ -3904,6 +3926,8 @@ internal_value: DataAwsccMedialiveInputMulticastSettings
 
 ### DataAwsccMedialiveInputMulticastSettingsSourcesList <a name="DataAwsccMedialiveInputMulticastSettingsSourcesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesList.Initializer"></a>
 
 ```python
@@ -4062,6 +4086,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference <a name="DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputMulticastSettingsSourcesOutputReference.Initializer"></a>
 
@@ -4379,6 +4405,8 @@ internal_value: DataAwsccMedialiveInputMulticastSettingsSources
 
 ### DataAwsccMedialiveInputRouterSettingsDestinationsList <a name="DataAwsccMedialiveInputRouterSettingsDestinationsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsList.Initializer"></a>
 
 ```python
@@ -4537,6 +4565,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference <a name="DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsDestinationsOutputReference.Initializer"></a>
 
@@ -4854,6 +4884,8 @@ internal_value: DataAwsccMedialiveInputRouterSettingsDestinations
 
 ### DataAwsccMedialiveInputRouterSettingsOutputReference <a name="DataAwsccMedialiveInputRouterSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputRouterSettingsOutputReference.Initializer"></a>
 
 ```python
@@ -5161,6 +5193,8 @@ internal_value: DataAwsccMedialiveInputRouterSettings
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsOutputReference.Initializer"></a>
 
 ```python
@@ -5446,6 +5480,8 @@ internal_value: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettings
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsList.Initializer"></a>
 
 ```python
@@ -5604,6 +5640,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsOutputReference.Initializer"></a>
 
@@ -5910,6 +5948,8 @@ internal_value: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Re
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList.Initializer"></a>
 
 ```python
@@ -6068,6 +6108,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsOutputReference.Initializer"></a>
 
@@ -6385,6 +6427,8 @@ internal_value: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Re
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsOutputReference.Initializer"></a>
 
 ```python
@@ -6692,6 +6736,8 @@ internal_value: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Re
 
 ### DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference <a name="DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsVideoSdpOutputReference.Initializer"></a>
 
 ```python
@@ -6988,6 +7034,8 @@ internal_value: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Re
 
 ### DataAwsccMedialiveInputSourcesList <a name="DataAwsccMedialiveInputSourcesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesList.Initializer"></a>
 
 ```python
@@ -7146,6 +7194,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputSourcesOutputReference <a name="DataAwsccMedialiveInputSourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSourcesOutputReference.Initializer"></a>
 
@@ -7474,6 +7524,8 @@ internal_value: DataAwsccMedialiveInputSources
 
 ### DataAwsccMedialiveInputSrtSettingsOutputReference <a name="DataAwsccMedialiveInputSrtSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsOutputReference.Initializer"></a>
 
 ```python
@@ -7769,6 +7821,8 @@ internal_value: DataAwsccMedialiveInputSrtSettings
 
 
 ### DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference <a name="DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference.Initializer"></a>
 
@@ -8066,6 +8120,8 @@ internal_value: DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryption
 
 ### DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList <a name="DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesList.Initializer"></a>
 
 ```python
@@ -8224,6 +8280,8 @@ fqn: str
 
 
 ### DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference <a name="DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesOutputReference.Initializer"></a>
 
@@ -8574,6 +8632,8 @@ internal_value: DataAwsccMedialiveInputSrtSettingsSrtCallerSources
 
 ### DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference <a name="DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReference.Initializer"></a>
 
 ```python
@@ -8880,6 +8940,8 @@ internal_value: DataAwsccMedialiveInputSrtSettingsSrtListenerSettings
 
 
 ### DataAwsccMedialiveInputVpcOutputReference <a name="DataAwsccMedialiveInputVpcOutputReference" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputVpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMedialiveInput.DataAwsccMedialiveInputVpcOutputReference.Initializer"></a>
 

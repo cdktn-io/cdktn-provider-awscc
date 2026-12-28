@@ -4,7 +4,9 @@
 
 ### SesContactList <a name="SesContactList" id="@cdktn/provider-awscc.sesContactList.SesContactList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list awscc_ses_contact_list}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list | awscc_ses_contact_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactList.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the SesContactList to import.
 
 The id of the existing SesContactList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -992,7 +994,7 @@ public string ContactListName { get; set; }
 
 The name of the contact list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#contact_list_name SesContactList#contact_list_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#contact_list_name | SesContactList#contact_list_name}
 
 ---
 
@@ -1006,7 +1008,7 @@ public string Description { get; set; }
 
 The description of the contact list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#description SesContactList#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#description | SesContactList#description}
 
 ---
 
@@ -1020,7 +1022,7 @@ public IResolvable|SesContactListTags[] Tags { get; set; }
 
 The tags (keys and values) associated with the contact list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#tags SesContactList#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#tags | SesContactList#tags}
 
 ---
 
@@ -1034,7 +1036,7 @@ public IResolvable|SesContactListTopics[] Topics { get; set; }
 
 The topics associated with the contact list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#topics SesContactList#topics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#topics | SesContactList#topics}
 
 ---
 
@@ -1055,8 +1057,8 @@ new SesContactListTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#key SesContactList#key}. |
-| <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#value SesContactList#value}. |
+| <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#key \| SesContactList#key}. |
+| <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#value \| SesContactList#value}. |
 
 ---
 
@@ -1068,7 +1070,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#key SesContactList#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#key | SesContactList#key}.
 
 ---
 
@@ -1080,7 +1082,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#value SesContactList#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#value | SesContactList#value}.
 
 ---
 
@@ -1103,7 +1105,7 @@ new SesContactListTopics {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTopics.property.defaultSubscriptionStatus">DefaultSubscriptionStatus</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#default_subscription_status SesContactList#default_subscription_status}. |
+| <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTopics.property.defaultSubscriptionStatus">DefaultSubscriptionStatus</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#default_subscription_status \| SesContactList#default_subscription_status}. |
 | <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTopics.property.description">Description</a></code> | <code>string</code> | The description of the topic. |
 | <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTopics.property.displayName">DisplayName</a></code> | <code>string</code> | The display name of the topic. |
 | <code><a href="#@cdktn/provider-awscc.sesContactList.SesContactListTopics.property.topicName">TopicName</a></code> | <code>string</code> | The name of the topic. |
@@ -1118,7 +1120,7 @@ public string DefaultSubscriptionStatus { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#default_subscription_status SesContactList#default_subscription_status}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#default_subscription_status | SesContactList#default_subscription_status}.
 
 ---
 
@@ -1132,7 +1134,7 @@ public string Description { get; set; }
 
 The description of the topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#description SesContactList#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#description | SesContactList#description}
 
 ---
 
@@ -1146,7 +1148,7 @@ public string DisplayName { get; set; }
 
 The display name of the topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#display_name SesContactList#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#display_name | SesContactList#display_name}
 
 ---
 
@@ -1160,13 +1162,15 @@ public string TopicName { get; set; }
 
 The name of the topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#topic_name SesContactList#topic_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_contact_list#topic_name | SesContactList#topic_name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SesContactListTagsList <a name="SesContactListTagsList" id="@cdktn/provider-awscc.sesContactList.SesContactListTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTagsList.Initializer"></a>
 
@@ -1327,6 +1331,8 @@ public IResolvable|SesContactListTags[] InternalValue { get; }
 
 
 ### SesContactListTagsOutputReference <a name="SesContactListTagsOutputReference" id="@cdktn/provider-awscc.sesContactList.SesContactListTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTagsOutputReference.Initializer"></a>
 
@@ -1653,6 +1659,8 @@ public IResolvable|SesContactListTags InternalValue { get; }
 
 ### SesContactListTopicsList <a name="SesContactListTopicsList" id="@cdktn/provider-awscc.sesContactList.SesContactListTopicsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTopicsList.Initializer"></a>
 
 ```csharp
@@ -1812,6 +1820,8 @@ public IResolvable|SesContactListTopics[] InternalValue { get; }
 
 
 ### SesContactListTopicsOutputReference <a name="SesContactListTopicsOutputReference" id="@cdktn/provider-awscc.sesContactList.SesContactListTopicsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesContactList.SesContactListTopicsOutputReference.Initializer"></a>
 

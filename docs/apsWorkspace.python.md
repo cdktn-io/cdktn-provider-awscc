@@ -4,7 +4,9 @@
 
 ### ApsWorkspace <a name="ApsWorkspace" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace awscc_aps_workspace}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace | awscc_aps_workspace}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspace.Initializer"></a>
 
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The AMP Workspace alert manager definition data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition ApsWorkspace#alert_manager_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition | ApsWorkspace#alert_manager_definition}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 AMP Workspace alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias ApsWorkspace#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias | ApsWorkspace#alias}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 KMS Key ARN used to encrypt and decrypt AMP workspace data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn ApsWorkspace#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn | ApsWorkspace#kms_key_arn}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration ApsWorkspace#logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration | ApsWorkspace#logging_configuration}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Query logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration ApsWorkspace#query_logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration | ApsWorkspace#query_logging_configuration}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags ApsWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags | ApsWorkspace#tags}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Workspace configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration ApsWorkspace#workspace_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration | ApsWorkspace#workspace_configuration}
 
 ---
 
@@ -625,7 +627,7 @@ def put_logging_configuration(
 
 CloudWatch log group ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn ApsWorkspace#log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn | ApsWorkspace#log_group_arn}
 
 ---
 
@@ -643,7 +645,7 @@ def put_query_logging_configuration(
 
 The destinations configuration for query logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#destinations ApsWorkspace#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#destinations | ApsWorkspace#destinations}
 
 ---
 
@@ -678,7 +680,7 @@ def put_workspace_configuration(
 
 An array of label set and associated limits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits_per_label_sets ApsWorkspace#limits_per_label_sets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits_per_label_sets | ApsWorkspace#limits_per_label_sets}
 
 ---
 
@@ -688,7 +690,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The time window in seconds for accepting out-of-order samples.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#out_of_order_time_window_in_seconds ApsWorkspace#out_of_order_time_window_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#out_of_order_time_window_in_seconds | ApsWorkspace#out_of_order_time_window_in_seconds}
 
 ---
 
@@ -698,7 +700,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 How many days that metrics are retained in the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#retention_period_in_days ApsWorkspace#retention_period_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#retention_period_in_days | ApsWorkspace#retention_period_in_days}
 
 ---
 
@@ -708,7 +710,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Duration in seconds to offset rule evaluation queries into the past.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#rule_query_offset_in_seconds ApsWorkspace#rule_query_offset_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#rule_query_offset_in_seconds | ApsWorkspace#rule_query_offset_in_seconds}
 
 ---
 
@@ -868,7 +870,7 @@ The construct id used in the generated config for the ApsWorkspace to import.
 
 The id of the existing ApsWorkspace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1387,7 +1389,7 @@ alert_manager_definition: str
 
 The AMP Workspace alert manager definition data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition ApsWorkspace#alert_manager_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alert_manager_definition | ApsWorkspace#alert_manager_definition}
 
 ---
 
@@ -1401,7 +1403,7 @@ alias: str
 
 AMP Workspace alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias ApsWorkspace#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#alias | ApsWorkspace#alias}
 
 ---
 
@@ -1415,7 +1417,7 @@ kms_key_arn: str
 
 KMS Key ARN used to encrypt and decrypt AMP workspace data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn ApsWorkspace#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#kms_key_arn | ApsWorkspace#kms_key_arn}
 
 ---
 
@@ -1429,7 +1431,7 @@ logging_configuration: ApsWorkspaceLoggingConfiguration
 
 Logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration ApsWorkspace#logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#logging_configuration | ApsWorkspace#logging_configuration}
 
 ---
 
@@ -1443,7 +1445,7 @@ query_logging_configuration: ApsWorkspaceQueryLoggingConfiguration
 
 Query logging configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration ApsWorkspace#query_logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#query_logging_configuration | ApsWorkspace#query_logging_configuration}
 
 ---
 
@@ -1457,7 +1459,7 @@ tags: IResolvable | typing.List[ApsWorkspaceTags]
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags ApsWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#tags | ApsWorkspace#tags}
 
 ---
 
@@ -1471,7 +1473,7 @@ workspace_configuration: ApsWorkspaceWorkspaceConfiguration
 
 Workspace configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration ApsWorkspace#workspace_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#workspace_configuration | ApsWorkspace#workspace_configuration}
 
 ---
 
@@ -1505,7 +1507,7 @@ log_group_arn: str
 
 CloudWatch log group ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn ApsWorkspace#log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn | ApsWorkspace#log_group_arn}
 
 ---
 
@@ -1539,7 +1541,7 @@ destinations: IResolvable | typing.List[ApsWorkspaceQueryLoggingConfigurationDes
 
 The destinations configuration for query logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#destinations ApsWorkspace#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#destinations | ApsWorkspace#destinations}
 
 ---
 
@@ -1575,7 +1577,7 @@ cloudwatch_logs: ApsWorkspaceQueryLoggingConfigurationDestinationsCloudwatchLogs
 
 Represents a cloudwatch logs destination for query logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#cloudwatch_logs ApsWorkspace#cloudwatch_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#cloudwatch_logs | ApsWorkspace#cloudwatch_logs}
 
 ---
 
@@ -1589,7 +1591,7 @@ filters: ApsWorkspaceQueryLoggingConfigurationDestinationsFilters
 
 Filters for logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#filters ApsWorkspace#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#filters | ApsWorkspace#filters}
 
 ---
 
@@ -1623,7 +1625,7 @@ log_group_arn: str
 
 The ARN of the CloudWatch Logs log group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn ApsWorkspace#log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn | ApsWorkspace#log_group_arn}
 
 ---
 
@@ -1657,7 +1659,7 @@ qsp_threshold: typing.Union[int, float]
 
 Query logs with QSP above this limit are vended.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#qsp_threshold ApsWorkspace#qsp_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#qsp_threshold | ApsWorkspace#qsp_threshold}
 
 ---
 
@@ -1695,7 +1697,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#key ApsWorkspace#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#key | ApsWorkspace#key}
 
 ---
 
@@ -1711,7 +1713,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value ApsWorkspace#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value | ApsWorkspace#value}
 
 ---
 
@@ -1751,7 +1753,7 @@ limits_per_label_sets: IResolvable | typing.List[ApsWorkspaceWorkspaceConfigurat
 
 An array of label set and associated limits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits_per_label_sets ApsWorkspace#limits_per_label_sets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits_per_label_sets | ApsWorkspace#limits_per_label_sets}
 
 ---
 
@@ -1765,7 +1767,7 @@ out_of_order_time_window_in_seconds: typing.Union[int, float]
 
 The time window in seconds for accepting out-of-order samples.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#out_of_order_time_window_in_seconds ApsWorkspace#out_of_order_time_window_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#out_of_order_time_window_in_seconds | ApsWorkspace#out_of_order_time_window_in_seconds}
 
 ---
 
@@ -1779,7 +1781,7 @@ retention_period_in_days: typing.Union[int, float]
 
 How many days that metrics are retained in the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#retention_period_in_days ApsWorkspace#retention_period_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#retention_period_in_days | ApsWorkspace#retention_period_in_days}
 
 ---
 
@@ -1793,7 +1795,7 @@ rule_query_offset_in_seconds: typing.Union[int, float]
 
 Duration in seconds to offset rule evaluation queries into the past.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#rule_query_offset_in_seconds ApsWorkspace#rule_query_offset_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#rule_query_offset_in_seconds | ApsWorkspace#rule_query_offset_in_seconds}
 
 ---
 
@@ -1829,7 +1831,7 @@ label_set: IResolvable | typing.List[ApsWorkspaceWorkspaceConfigurationLimitsPer
 
 An array of series labels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#label_set ApsWorkspace#label_set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#label_set | ApsWorkspace#label_set}
 
 ---
 
@@ -1843,7 +1845,7 @@ limits: ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimits
 
 Limits that can be applied to a label set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits ApsWorkspace#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#limits | ApsWorkspace#limits}
 
 ---
 
@@ -1879,7 +1881,7 @@ name: str
 
 Name of the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#name ApsWorkspace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#name | ApsWorkspace#name}
 
 ---
 
@@ -1893,7 +1895,7 @@ value: str
 
 Value of the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value ApsWorkspace#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#value | ApsWorkspace#value}
 
 ---
 
@@ -1927,13 +1929,15 @@ max_series: typing.Union[int, float]
 
 The maximum number of active series that can be ingested for this label set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#max_series ApsWorkspace#max_series}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#max_series | ApsWorkspace#max_series}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ApsWorkspaceLoggingConfigurationOutputReference <a name="ApsWorkspaceLoggingConfigurationOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceLoggingConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceLoggingConfigurationOutputReference.Initializer"></a>
 
@@ -2238,6 +2242,8 @@ internal_value: IResolvable | ApsWorkspaceLoggingConfiguration
 
 ### ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference <a name="ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsFiltersOutputReference.Initializer"></a>
 
 ```python
@@ -2541,6 +2547,8 @@ internal_value: IResolvable | ApsWorkspaceQueryLoggingConfigurationDestinationsF
 
 ### ApsWorkspaceQueryLoggingConfigurationDestinationsList <a name="ApsWorkspaceQueryLoggingConfigurationDestinationsList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsList.Initializer"></a>
 
 ```python
@@ -2710,6 +2718,8 @@ internal_value: IResolvable | typing.List[ApsWorkspaceQueryLoggingConfigurationD
 
 
 ### ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference <a name="ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationDestinationsOutputReference.Initializer"></a>
 
@@ -2975,7 +2985,7 @@ def put_cloudwatch_logs(
 
 The ARN of the CloudWatch Logs log group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn ApsWorkspace#log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#log_group_arn | ApsWorkspace#log_group_arn}
 
 ---
 
@@ -2993,7 +3003,7 @@ def put_filters(
 
 Query logs with QSP above this limit are vended.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#qsp_threshold ApsWorkspace#qsp_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#qsp_threshold | ApsWorkspace#qsp_threshold}
 
 ---
 
@@ -3100,6 +3110,8 @@ internal_value: IResolvable | ApsWorkspaceQueryLoggingConfigurationDestinations
 
 
 ### ApsWorkspaceQueryLoggingConfigurationOutputReference <a name="ApsWorkspaceQueryLoggingConfigurationOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceQueryLoggingConfigurationOutputReference.Initializer"></a>
 
@@ -3419,6 +3431,8 @@ internal_value: IResolvable | ApsWorkspaceQueryLoggingConfiguration
 
 ### ApsWorkspaceTagsList <a name="ApsWorkspaceTagsList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsList.Initializer"></a>
 
 ```python
@@ -3588,6 +3602,8 @@ internal_value: IResolvable | typing.List[ApsWorkspaceTags]
 
 
 ### ApsWorkspaceTagsOutputReference <a name="ApsWorkspaceTagsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceTagsOutputReference.Initializer"></a>
 
@@ -3941,6 +3957,8 @@ internal_value: IResolvable | ApsWorkspaceTags
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetList.Initializer"></a>
 
 ```python
@@ -4110,6 +4128,8 @@ internal_value: IResolvable | typing.List[ApsWorkspaceWorkspaceConfigurationLimi
 
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLabelSetOutputReference.Initializer"></a>
 
@@ -4463,6 +4483,8 @@ internal_value: IResolvable | ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSe
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsLimitsOutputReference.Initializer"></a>
 
 ```python
@@ -4766,6 +4788,8 @@ internal_value: IResolvable | ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSe
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsList.Initializer"></a>
 
 ```python
@@ -4935,6 +4959,8 @@ internal_value: IResolvable | typing.List[ApsWorkspaceWorkspaceConfigurationLimi
 
 
 ### ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference <a name="ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSetsOutputReference.Initializer"></a>
 
@@ -5214,7 +5240,7 @@ def put_limits(
 
 The maximum number of active series that can be ingested for this label set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#max_series ApsWorkspace#max_series}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/aps_workspace#max_series | ApsWorkspace#max_series}
 
 ---
 
@@ -5321,6 +5347,8 @@ internal_value: IResolvable | ApsWorkspaceWorkspaceConfigurationLimitsPerLabelSe
 
 
 ### ApsWorkspaceWorkspaceConfigurationOutputReference <a name="ApsWorkspaceWorkspaceConfigurationOutputReference" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apsWorkspace.ApsWorkspaceWorkspaceConfigurationOutputReference.Initializer"></a>
 

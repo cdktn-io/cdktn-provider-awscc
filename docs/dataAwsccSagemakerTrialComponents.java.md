@@ -4,7 +4,9 @@
 
 ### DataAwsccSagemakerTrialComponents <a name="DataAwsccSagemakerTrialComponents" id="@cdktn/provider-awscc.dataAwsccSagemakerTrialComponents.DataAwsccSagemakerTrialComponents"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_trial_components awscc_sagemaker_trial_components}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_trial_components | awscc_sagemaker_trial_components}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerTrialComponents.DataAwsccSagemakerTrialComponents.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccSagemakerTrialCom
 
 The id of the existing DataAwsccSagemakerTrialComponents that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_trial_components#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_trial_components#import | import section} in the documentation of this resource for the id to use
 
 ---
 

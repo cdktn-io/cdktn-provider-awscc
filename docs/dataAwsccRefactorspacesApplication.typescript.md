@@ -4,7 +4,9 @@
 
 ### DataAwsccRefactorspacesApplication <a name="DataAwsccRefactorspacesApplication" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/refactorspaces_application awscc_refactorspaces_application}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/refactorspaces_application | awscc_refactorspaces_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplication.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRefactorspacesApp
 
 The id of the existing DataAwsccRefactorspacesApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/refactorspaces_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/refactorspaces_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -887,7 +889,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/refactorspaces_application#id DataAwsccRefactorspacesApplication#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/refactorspaces_application#id | DataAwsccRefactorspacesApplication#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -908,6 +910,8 @@ const dataAwsccRefactorspacesApplicationTags: dataAwsccRefactorspacesApplication
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccRefactorspacesApplicationApiGatewayProxyOutputReference <a name="DataAwsccRefactorspacesApplicationApiGatewayProxyOutputReference" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplicationApiGatewayProxyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplicationApiGatewayProxyOutputReference.Initializer"></a>
 
@@ -1180,6 +1184,8 @@ public readonly internalValue: DataAwsccRefactorspacesApplicationApiGatewayProxy
 
 ### DataAwsccRefactorspacesApplicationTagsList <a name="DataAwsccRefactorspacesApplicationTagsList" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplicationTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplicationTagsList.Initializer"></a>
 
 ```typescript
@@ -1328,6 +1334,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccRefactorspacesApplicationTagsOutputReference <a name="DataAwsccRefactorspacesApplicationTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplicationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRefactorspacesApplication.DataAwsccRefactorspacesApplicationTagsOutputReference.Initializer"></a>
 

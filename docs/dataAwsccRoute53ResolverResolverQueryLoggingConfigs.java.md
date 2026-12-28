@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53ResolverResolverQueryLoggingConfigs <a name="DataAwsccRoute53ResolverResolverQueryLoggingConfigs" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigs.DataAwsccRoute53ResolverResolverQueryLoggingConfigs"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_resolver_query_logging_configs awscc_route53resolver_resolver_query_logging_configs}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_resolver_query_logging_configs | awscc_route53resolver_resolver_query_logging_configs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53ResolverResolverQueryLoggingConfigs.DataAwsccRoute53ResolverResolverQueryLoggingConfigs.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccRoute53ResolverRe
 
 The id of the existing DataAwsccRoute53ResolverResolverQueryLoggingConfigs that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_resolver_query_logging_configs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53resolver_resolver_query_logging_configs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

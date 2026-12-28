@@ -4,7 +4,9 @@
 
 ### DataAwsccNotificationscontactsEmailContacts <a name="DataAwsccNotificationscontactsEmailContacts" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContacts.DataAwsccNotificationscontactsEmailContacts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/notificationscontacts_email_contacts awscc_notificationscontacts_email_contacts}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/notificationscontacts_email_contacts | awscc_notificationscontacts_email_contacts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNotificationscontactsEmailContacts.DataAwsccNotificationscontactsEmailContacts.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccNotificationscont
 
 The id of the existing DataAwsccNotificationscontactsEmailContacts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/notificationscontacts_email_contacts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/notificationscontacts_email_contacts#import | import section} in the documentation of this resource for the id to use
 
 ---
 

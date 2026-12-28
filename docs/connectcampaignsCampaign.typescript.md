@@ -4,7 +4,9 @@
 
 ### ConnectcampaignsCampaign <a name="ConnectcampaignsCampaign" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaign"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign awscc_connectcampaigns_campaign}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign | awscc_connectcampaigns_campaign}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaign.Initializer"></a>
 
@@ -570,7 +572,7 @@ The construct id used in the generated config for the ConnectcampaignsCampaign t
 
 The id of the existing ConnectcampaignsCampaign that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1006,7 +1008,7 @@ public readonly connectInstanceArn: string;
 
 Amazon Connect Instance Arn.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_instance_arn ConnectcampaignsCampaign#connect_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_instance_arn | ConnectcampaignsCampaign#connect_instance_arn}
 
 ---
 
@@ -1020,7 +1022,7 @@ public readonly dialerConfig: ConnectcampaignsCampaignDialerConfig;
 
 The possible types of dialer config parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialer_config ConnectcampaignsCampaign#dialer_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialer_config | ConnectcampaignsCampaign#dialer_config}
 
 ---
 
@@ -1034,7 +1036,7 @@ public readonly name: string;
 
 Amazon Connect Campaign Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#name ConnectcampaignsCampaign#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#name | ConnectcampaignsCampaign#name}
 
 ---
 
@@ -1048,7 +1050,7 @@ public readonly outboundCallConfig: ConnectcampaignsCampaignOutboundCallConfig;
 
 The configuration used for outbound calls.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#outbound_call_config ConnectcampaignsCampaign#outbound_call_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#outbound_call_config | ConnectcampaignsCampaign#outbound_call_config}
 
 ---
 
@@ -1062,7 +1064,7 @@ public readonly tags: IResolvable | ConnectcampaignsCampaignTags[];
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#tags ConnectcampaignsCampaign#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#tags | ConnectcampaignsCampaign#tags}
 
 ---
 
@@ -1096,7 +1098,7 @@ public readonly agentlessDialerConfig: ConnectcampaignsCampaignDialerConfigAgent
 
 Agentless Dialer config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#agentless_dialer_config ConnectcampaignsCampaign#agentless_dialer_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#agentless_dialer_config | ConnectcampaignsCampaign#agentless_dialer_config}
 
 ---
 
@@ -1110,7 +1112,7 @@ public readonly predictiveDialerConfig: ConnectcampaignsCampaignDialerConfigPred
 
 Predictive Dialer config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#predictive_dialer_config ConnectcampaignsCampaign#predictive_dialer_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#predictive_dialer_config | ConnectcampaignsCampaign#predictive_dialer_config}
 
 ---
 
@@ -1124,7 +1126,7 @@ public readonly progressiveDialerConfig: ConnectcampaignsCampaignDialerConfigPro
 
 Progressive Dialer config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#progressive_dialer_config ConnectcampaignsCampaign#progressive_dialer_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#progressive_dialer_config | ConnectcampaignsCampaign#progressive_dialer_config}
 
 ---
 
@@ -1156,7 +1158,7 @@ public readonly dialingCapacity: number;
 
 Allocates dialing capacity for this campaign between multiple active campaigns.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialing_capacity ConnectcampaignsCampaign#dialing_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialing_capacity | ConnectcampaignsCampaign#dialing_capacity}
 
 ---
 
@@ -1189,7 +1191,7 @@ public readonly bandwidthAllocation: number;
 
 The bandwidth allocation of a queue resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#bandwidth_allocation ConnectcampaignsCampaign#bandwidth_allocation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#bandwidth_allocation | ConnectcampaignsCampaign#bandwidth_allocation}
 
 ---
 
@@ -1203,7 +1205,7 @@ public readonly dialingCapacity: number;
 
 Allocates dialing capacity for this campaign between multiple active campaigns.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialing_capacity ConnectcampaignsCampaign#dialing_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialing_capacity | ConnectcampaignsCampaign#dialing_capacity}
 
 ---
 
@@ -1236,7 +1238,7 @@ public readonly bandwidthAllocation: number;
 
 The bandwidth allocation of a queue resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#bandwidth_allocation ConnectcampaignsCampaign#bandwidth_allocation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#bandwidth_allocation | ConnectcampaignsCampaign#bandwidth_allocation}
 
 ---
 
@@ -1250,7 +1252,7 @@ public readonly dialingCapacity: number;
 
 Allocates dialing capacity for this campaign between multiple active campaigns.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialing_capacity ConnectcampaignsCampaign#dialing_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#dialing_capacity | ConnectcampaignsCampaign#dialing_capacity}
 
 ---
 
@@ -1285,7 +1287,7 @@ public readonly connectContactFlowArn: string;
 
 The identifier of the contact flow for the outbound call.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_contact_flow_arn ConnectcampaignsCampaign#connect_contact_flow_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_contact_flow_arn | ConnectcampaignsCampaign#connect_contact_flow_arn}
 
 ---
 
@@ -1299,7 +1301,7 @@ public readonly answerMachineDetectionConfig: ConnectcampaignsCampaignOutboundCa
 
 The configuration used for answering machine detection during outbound calls.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#answer_machine_detection_config ConnectcampaignsCampaign#answer_machine_detection_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#answer_machine_detection_config | ConnectcampaignsCampaign#answer_machine_detection_config}
 
 ---
 
@@ -1315,7 +1317,7 @@ The queue for the call.
 
 If you specify a queue, the phone displayed for caller ID is the phone number specified in the queue. If you do not specify a queue, the queue defined in the contact flow is used. If you do not specify a queue, you must specify a source phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_queue_arn ConnectcampaignsCampaign#connect_queue_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_queue_arn | ConnectcampaignsCampaign#connect_queue_arn}
 
 ---
 
@@ -1329,7 +1331,7 @@ public readonly connectSourcePhoneNumber: string;
 
 The phone number associated with the Amazon Connect instance, in E.164 format. If you do not specify a source phone number, you must specify a queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_source_phone_number ConnectcampaignsCampaign#connect_source_phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#connect_source_phone_number | ConnectcampaignsCampaign#connect_source_phone_number}
 
 ---
 
@@ -1362,7 +1364,7 @@ public readonly awaitAnswerMachinePrompt: boolean | IResolvable;
 
 Enables detection of prompts (e.g., beep after after a voicemail greeting).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#await_answer_machine_prompt ConnectcampaignsCampaign#await_answer_machine_prompt}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#await_answer_machine_prompt | ConnectcampaignsCampaign#await_answer_machine_prompt}
 
 ---
 
@@ -1376,7 +1378,7 @@ public readonly enableAnswerMachineDetection: boolean | IResolvable;
 
 Flag to decided whether outbound calls should have answering machine detection enabled or not.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#enable_answer_machine_detection ConnectcampaignsCampaign#enable_answer_machine_detection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#enable_answer_machine_detection | ConnectcampaignsCampaign#enable_answer_machine_detection}
 
 ---
 
@@ -1411,7 +1413,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#key ConnectcampaignsCampaign#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#key | ConnectcampaignsCampaign#key}
 
 ---
 
@@ -1425,13 +1427,15 @@ public readonly value: string;
 
 The value for the tag. You can specify a value that's 1 to 256 characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#value ConnectcampaignsCampaign#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connectcampaigns_campaign#value | ConnectcampaignsCampaign#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConnectcampaignsCampaignDialerConfigAgentlessDialerConfigOutputReference <a name="ConnectcampaignsCampaignDialerConfigAgentlessDialerConfigOutputReference" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignDialerConfigAgentlessDialerConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignDialerConfigAgentlessDialerConfigOutputReference.Initializer"></a>
 
@@ -1710,6 +1714,8 @@ public readonly internalValue: IResolvable | ConnectcampaignsCampaignDialerConfi
 
 
 ### ConnectcampaignsCampaignDialerConfigOutputReference <a name="ConnectcampaignsCampaignDialerConfigOutputReference" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignDialerConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignDialerConfigOutputReference.Initializer"></a>
 
@@ -2086,6 +2092,8 @@ public readonly internalValue: IResolvable | ConnectcampaignsCampaignDialerConfi
 
 ### ConnectcampaignsCampaignDialerConfigPredictiveDialerConfigOutputReference <a name="ConnectcampaignsCampaignDialerConfigPredictiveDialerConfigOutputReference" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignDialerConfigPredictiveDialerConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignDialerConfigPredictiveDialerConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -2393,6 +2401,8 @@ public readonly internalValue: IResolvable | ConnectcampaignsCampaignDialerConfi
 
 ### ConnectcampaignsCampaignOutboundCallConfigAnswerMachineDetectionConfigOutputReference <a name="ConnectcampaignsCampaignOutboundCallConfigAnswerMachineDetectionConfigOutputReference" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignOutboundCallConfigAnswerMachineDetectionConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignOutboundCallConfigAnswerMachineDetectionConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -2699,6 +2709,8 @@ public readonly internalValue: IResolvable | ConnectcampaignsCampaignOutboundCal
 
 
 ### ConnectcampaignsCampaignOutboundCallConfigOutputReference <a name="ConnectcampaignsCampaignOutboundCallConfigOutputReference" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignOutboundCallConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignOutboundCallConfigOutputReference.Initializer"></a>
 
@@ -3071,6 +3083,8 @@ public readonly internalValue: IResolvable | ConnectcampaignsCampaignOutboundCal
 
 ### ConnectcampaignsCampaignTagsList <a name="ConnectcampaignsCampaignTagsList" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignTagsList.Initializer"></a>
 
 ```typescript
@@ -3230,6 +3244,8 @@ public readonly internalValue: IResolvable | ConnectcampaignsCampaignTags[];
 
 
 ### ConnectcampaignsCampaignTagsOutputReference <a name="ConnectcampaignsCampaignTagsOutputReference" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectcampaignsCampaign.ConnectcampaignsCampaignTagsOutputReference.Initializer"></a>
 

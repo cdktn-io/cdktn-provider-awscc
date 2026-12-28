@@ -4,7 +4,9 @@
 
 ### DataAwsccLightsailDisk <a name="DataAwsccLightsailDisk" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDisk"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk awscc_lightsail_disk}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk | awscc_lightsail_disk}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDisk.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk#id DataAwsccLightsailDisk#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk#id | DataAwsccLightsailDisk#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccLightsailDisk to 
 
 The id of the existing DataAwsccLightsailDisk that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1027,7 +1029,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk#id DataAwsccLightsailDisk#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_disk#id | DataAwsccLightsailDisk#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1059,6 +1061,8 @@ dataAwsccLightsailDisk.DataAwsccLightsailDiskTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccLightsailDiskAddOnsAutoSnapshotAddOnRequestOutputReference <a name="DataAwsccLightsailDiskAddOnsAutoSnapshotAddOnRequestOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskAddOnsAutoSnapshotAddOnRequestOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskAddOnsAutoSnapshotAddOnRequestOutputReference.Initializer"></a>
 
@@ -1345,6 +1349,8 @@ internal_value: DataAwsccLightsailDiskAddOnsAutoSnapshotAddOnRequest
 
 ### DataAwsccLightsailDiskAddOnsList <a name="DataAwsccLightsailDiskAddOnsList" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskAddOnsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskAddOnsList.Initializer"></a>
 
 ```python
@@ -1503,6 +1509,8 @@ fqn: str
 
 
 ### DataAwsccLightsailDiskAddOnsOutputReference <a name="DataAwsccLightsailDiskAddOnsOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskAddOnsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskAddOnsOutputReference.Initializer"></a>
 
@@ -1831,6 +1839,8 @@ internal_value: DataAwsccLightsailDiskAddOns
 
 ### DataAwsccLightsailDiskLocationOutputReference <a name="DataAwsccLightsailDiskLocationOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskLocationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskLocationOutputReference.Initializer"></a>
 
 ```python
@@ -2127,6 +2137,8 @@ internal_value: DataAwsccLightsailDiskLocation
 
 ### DataAwsccLightsailDiskTagsList <a name="DataAwsccLightsailDiskTagsList" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskTagsList.Initializer"></a>
 
 ```python
@@ -2285,6 +2297,8 @@ fqn: str
 
 
 ### DataAwsccLightsailDiskTagsOutputReference <a name="DataAwsccLightsailDiskTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailDisk.DataAwsccLightsailDiskTagsOutputReference.Initializer"></a>
 

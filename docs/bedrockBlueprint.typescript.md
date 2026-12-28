@@ -4,7 +4,9 @@
 
 ### BedrockBlueprint <a name="BedrockBlueprint" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint awscc_bedrock_blueprint}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint | awscc_bedrock_blueprint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprint.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the BedrockBlueprint to import
 
 The id of the existing BedrockBlueprint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1050,7 +1052,7 @@ public readonly blueprintName: string;
 
 Name of the Blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#blueprint_name BedrockBlueprint#blueprint_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#blueprint_name | BedrockBlueprint#blueprint_name}
 
 ---
 
@@ -1064,7 +1066,7 @@ public readonly schema: string;
 
 Schema of the blueprint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#schema BedrockBlueprint#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#schema | BedrockBlueprint#schema}
 
 ---
 
@@ -1078,7 +1080,7 @@ public readonly type: string;
 
 Modality Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#type BedrockBlueprint#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#type | BedrockBlueprint#type}
 
 ---
 
@@ -1092,7 +1094,7 @@ public readonly kmsEncryptionContext: {[ key: string ]: string};
 
 KMS encryption context.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#kms_encryption_context BedrockBlueprint#kms_encryption_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#kms_encryption_context | BedrockBlueprint#kms_encryption_context}
 
 ---
 
@@ -1106,7 +1108,7 @@ public readonly kmsKeyId: string;
 
 KMS key identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#kms_key_id BedrockBlueprint#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#kms_key_id | BedrockBlueprint#kms_key_id}
 
 ---
 
@@ -1120,7 +1122,7 @@ public readonly tags: IResolvable | BedrockBlueprintTags[];
 
 List of Tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#tags BedrockBlueprint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#tags | BedrockBlueprint#tags}
 
 ---
 
@@ -1153,7 +1155,7 @@ public readonly key: string;
 
 Key for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#key BedrockBlueprint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#key | BedrockBlueprint#key}
 
 ---
 
@@ -1167,13 +1169,15 @@ public readonly value: string;
 
 Value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#value BedrockBlueprint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/bedrock_blueprint#value | BedrockBlueprint#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BedrockBlueprintTagsList <a name="BedrockBlueprintTagsList" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintTagsList.Initializer"></a>
 
@@ -1334,6 +1338,8 @@ public readonly internalValue: IResolvable | BedrockBlueprintTags[];
 
 
 ### BedrockBlueprintTagsOutputReference <a name="BedrockBlueprintTagsOutputReference" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.bedrockBlueprint.BedrockBlueprintTagsOutputReference.Initializer"></a>
 

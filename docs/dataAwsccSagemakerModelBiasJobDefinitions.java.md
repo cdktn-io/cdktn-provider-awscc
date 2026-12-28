@@ -4,7 +4,9 @@
 
 ### DataAwsccSagemakerModelBiasJobDefinitions <a name="DataAwsccSagemakerModelBiasJobDefinitions" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_model_bias_job_definitions awscc_sagemaker_model_bias_job_definitions}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_model_bias_job_definitions | awscc_sagemaker_model_bias_job_definitions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerModelBiasJobDefinitions.DataAwsccSagemakerModelBiasJobDefinitions.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccSagemakerModelBia
 
 The id of the existing DataAwsccSagemakerModelBiasJobDefinitions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_model_bias_job_definitions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_model_bias_job_definitions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

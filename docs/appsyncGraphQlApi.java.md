@@ -4,7 +4,9 @@
 
 ### AppsyncGraphQlApi <a name="AppsyncGraphQlApi" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApi"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api awscc_appsync_graph_ql_api}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api | awscc_appsync_graph_ql_api}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApi.Initializer"></a>
 
@@ -138,7 +140,7 @@ Must be unique amongst siblings in the same scope
 
 Security configuration for your GraphQL API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authentication_type AppsyncGraphQlApi#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authentication_type | AppsyncGraphQlApi#authentication_type}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The API name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#name AppsyncGraphQlApi#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#name | AppsyncGraphQlApi#name}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of additional authentication providers for the GraphqlApi API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#additional_authentication_providers AppsyncGraphQlApi#additional_authentication_providers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#additional_authentication_providers | AppsyncGraphQlApi#additional_authentication_providers}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value that indicates whether the GraphQL API is a standard API (GRAPHQL) or merged API (MERGED).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#api_type AppsyncGraphQlApi#api_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#api_type | AppsyncGraphQlApi#api_type}
 
 ---
 
@@ -180,7 +182,7 @@ Enables and controls the enhanced metrics feature.
 
 Enhanced metrics emit granular data on API usage and performance such as AppSync request and error counts, latency, and cache hits/misses. All enhanced metric data is sent to your CloudWatch account, and you can configure the types of data that will be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#enhanced_metrics_config AppsyncGraphQlApi#enhanced_metrics_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#enhanced_metrics_config | AppsyncGraphQlApi#enhanced_metrics_config}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A map containing the list of resources with their properties and environment variables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#environment_variables AppsyncGraphQlApi#environment_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#environment_variables | AppsyncGraphQlApi#environment_variables}
 
 ---
 
@@ -202,7 +204,7 @@ Sets the value of the GraphQL API to enable (ENABLED) or disable (DISABLED) intr
 
 If no value is provided, the introspection configuration will be set to ENABLED by default. This field will produce an error if the operation attempts to use the introspection feature while this field is disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#introspection_config AppsyncGraphQlApi#introspection_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#introspection_config | AppsyncGraphQlApi#introspection_config}
 
 ---
 
@@ -214,7 +216,7 @@ A LambdaAuthorizerConfig holds configuration on how to authorize AWS AppSync API
 
 Be aware that an AWS AppSync API may have only one Lambda authorizer configured at a time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config AppsyncGraphQlApi#lambda_authorizer_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config | AppsyncGraphQlApi#lambda_authorizer_config}
 
 ---
 
@@ -224,7 +226,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon CloudWatch Logs configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#log_config AppsyncGraphQlApi#log_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#log_config | AppsyncGraphQlApi#log_config}
 
 ---
 
@@ -234,7 +236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The AWS Identity and Access Management service role ARN for a merged API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#merged_api_execution_role_arn AppsyncGraphQlApi#merged_api_execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#merged_api_execution_role_arn | AppsyncGraphQlApi#merged_api_execution_role_arn}
 
 ---
 
@@ -244,7 +246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The OpenID Connect configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config AppsyncGraphQlApi#open_id_connect_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config | AppsyncGraphQlApi#open_id_connect_config}
 
 ---
 
@@ -254,7 +256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The owner contact information for an API resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#owner_contact AppsyncGraphQlApi#owner_contact}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#owner_contact | AppsyncGraphQlApi#owner_contact}
 
 ---
 
@@ -266,7 +268,7 @@ The maximum depth a query can have in a single request.
 
 Depth refers to the amount of nested levels allowed in the body of query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#query_depth_limit AppsyncGraphQlApi#query_depth_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#query_depth_limit | AppsyncGraphQlApi#query_depth_limit}
 
 ---
 
@@ -276,7 +278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The maximum number of resolvers that can be invoked in a single request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#resolver_count_limit AppsyncGraphQlApi#resolver_count_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#resolver_count_limit | AppsyncGraphQlApi#resolver_count_limit}
 
 ---
 
@@ -286,7 +288,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An arbitrary set of tags (key-value pairs) for this GraphQL API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#tags AppsyncGraphQlApi#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#tags | AppsyncGraphQlApi#tags}
 
 ---
 
@@ -296,7 +298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Optional authorization configuration for using Amazon Cognito user pools with your GraphQL endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config AppsyncGraphQlApi#user_pool_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config | AppsyncGraphQlApi#user_pool_config}
 
 ---
 
@@ -308,7 +310,7 @@ Sets the scope of the GraphQL API to public (GLOBAL) or private (PRIVATE).
 
 By default, the scope is set to Global if no value is provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#visibility AppsyncGraphQlApi#visibility}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#visibility | AppsyncGraphQlApi#visibility}
 
 ---
 
@@ -318,7 +320,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A flag indicating whether to use AWS X-Ray tracing for this GraphqlApi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#xray_enabled AppsyncGraphQlApi#xray_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#xray_enabled | AppsyncGraphQlApi#xray_enabled}
 
 ---
 
@@ -1005,7 +1007,7 @@ The construct id used in the generated config for the AppsyncGraphQlApi to impor
 
 The id of the existing AppsyncGraphQlApi that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1704,9 +1706,9 @@ AppsyncGraphQlApiAdditionalAuthenticationProviders.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProviders.property.authenticationType">authenticationType</a></code> | <code>java.lang.String</code> | The authentication type for API key, AWS Identity and Access Management, OIDC, Amazon Cognito user pools, or AWS Lambda. |
-| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProviders.property.lambdaAuthorizerConfig">lambdaAuthorizerConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config AppsyncGraphQlApi#lambda_authorizer_config}. |
-| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProviders.property.openIdConnectConfig">openIdConnectConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config AppsyncGraphQlApi#open_id_connect_config}. |
-| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProviders.property.userPoolConfig">userPoolConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config AppsyncGraphQlApi#user_pool_config}. |
+| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProviders.property.lambdaAuthorizerConfig">lambdaAuthorizerConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config \| AppsyncGraphQlApi#lambda_authorizer_config}. |
+| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProviders.property.openIdConnectConfig">openIdConnectConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config \| AppsyncGraphQlApi#open_id_connect_config}. |
+| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProviders.property.userPoolConfig">userPoolConfig</a></code> | <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config \| AppsyncGraphQlApi#user_pool_config}. |
 
 ---
 
@@ -1720,7 +1722,7 @@ public java.lang.String getAuthenticationType();
 
 The authentication type for API key, AWS Identity and Access Management, OIDC, Amazon Cognito user pools, or AWS Lambda.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authentication_type AppsyncGraphQlApi#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authentication_type | AppsyncGraphQlApi#authentication_type}
 
 ---
 
@@ -1732,7 +1734,7 @@ public AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig 
 
 - *Type:* <a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config AppsyncGraphQlApi#lambda_authorizer_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config | AppsyncGraphQlApi#lambda_authorizer_config}.
 
 ---
 
@@ -1744,7 +1746,7 @@ public AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig get
 
 - *Type:* <a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config AppsyncGraphQlApi#open_id_connect_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config | AppsyncGraphQlApi#open_id_connect_config}.
 
 ---
 
@@ -1756,7 +1758,7 @@ public AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig getUserP
 
 - *Type:* <a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig">AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config AppsyncGraphQlApi#user_pool_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config | AppsyncGraphQlApi#user_pool_config}.
 
 ---
 
@@ -1794,7 +1796,7 @@ public java.lang.Number getAuthorizerResultTtlInSeconds();
 
 The number of seconds a response should be cached for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_result_ttl_in_seconds AppsyncGraphQlApi#authorizer_result_ttl_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_result_ttl_in_seconds | AppsyncGraphQlApi#authorizer_result_ttl_in_seconds}
 
 ---
 
@@ -1808,7 +1810,7 @@ public java.lang.String getAuthorizerUri();
 
 The ARN of the Lambda function to be called for authorization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_uri AppsyncGraphQlApi#authorizer_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_uri | AppsyncGraphQlApi#authorizer_uri}
 
 ---
 
@@ -1822,7 +1824,7 @@ public java.lang.String getIdentityValidationExpression();
 
 A regular expression for validation of tokens before the Lambda function is called.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#identity_validation_expression AppsyncGraphQlApi#identity_validation_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#identity_validation_expression | AppsyncGraphQlApi#identity_validation_expression}
 
 ---
 
@@ -1862,7 +1864,7 @@ public java.lang.Number getAuthTtl();
 
 The number of milliseconds that a token is valid after being authenticated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#auth_ttl AppsyncGraphQlApi#auth_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#auth_ttl | AppsyncGraphQlApi#auth_ttl}
 
 ---
 
@@ -1876,7 +1878,7 @@ public java.lang.String getClientId();
 
 The client identifier of the Relying party at the OpenID identity provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#client_id AppsyncGraphQlApi#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#client_id | AppsyncGraphQlApi#client_id}
 
 ---
 
@@ -1890,7 +1892,7 @@ public java.lang.Number getIatTtl();
 
 The number of milliseconds that a token is valid after it's issued to a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#iat_ttl AppsyncGraphQlApi#iat_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#iat_ttl | AppsyncGraphQlApi#iat_ttl}
 
 ---
 
@@ -1904,7 +1906,7 @@ public java.lang.String getIssuer();
 
 The issuer for the OIDC configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#issuer AppsyncGraphQlApi#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#issuer | AppsyncGraphQlApi#issuer}
 
 ---
 
@@ -1942,7 +1944,7 @@ public java.lang.String getAppIdClientRegex();
 
 A regular expression for validating the incoming Amazon Cognito user pool app client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#app_id_client_regex AppsyncGraphQlApi#app_id_client_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#app_id_client_regex | AppsyncGraphQlApi#app_id_client_regex}
 
 ---
 
@@ -1956,7 +1958,7 @@ public java.lang.String getAwsRegion();
 
 The AWS Region in which the user pool was created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#aws_region AppsyncGraphQlApi#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#aws_region | AppsyncGraphQlApi#aws_region}
 
 ---
 
@@ -1970,7 +1972,7 @@ public java.lang.String getUserPoolId();
 
 The user pool ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_id AppsyncGraphQlApi#user_pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_id | AppsyncGraphQlApi#user_pool_id}
 
 ---
 
@@ -2122,7 +2124,7 @@ public java.lang.String getAuthenticationType();
 
 Security configuration for your GraphQL API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authentication_type AppsyncGraphQlApi#authentication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authentication_type | AppsyncGraphQlApi#authentication_type}
 
 ---
 
@@ -2136,7 +2138,7 @@ public java.lang.String getName();
 
 The API name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#name AppsyncGraphQlApi#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#name | AppsyncGraphQlApi#name}
 
 ---
 
@@ -2150,7 +2152,7 @@ public IResolvable|java.util.List<AppsyncGraphQlApiAdditionalAuthenticationProvi
 
 A list of additional authentication providers for the GraphqlApi API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#additional_authentication_providers AppsyncGraphQlApi#additional_authentication_providers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#additional_authentication_providers | AppsyncGraphQlApi#additional_authentication_providers}
 
 ---
 
@@ -2164,7 +2166,7 @@ public java.lang.String getApiType();
 
 The value that indicates whether the GraphQL API is a standard API (GRAPHQL) or merged API (MERGED).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#api_type AppsyncGraphQlApi#api_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#api_type | AppsyncGraphQlApi#api_type}
 
 ---
 
@@ -2180,7 +2182,7 @@ Enables and controls the enhanced metrics feature.
 
 Enhanced metrics emit granular data on API usage and performance such as AppSync request and error counts, latency, and cache hits/misses. All enhanced metric data is sent to your CloudWatch account, and you can configure the types of data that will be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#enhanced_metrics_config AppsyncGraphQlApi#enhanced_metrics_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#enhanced_metrics_config | AppsyncGraphQlApi#enhanced_metrics_config}
 
 ---
 
@@ -2194,7 +2196,7 @@ public java.util.Map<java.lang.String, java.lang.String> getEnvironmentVariables
 
 A map containing the list of resources with their properties and environment variables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#environment_variables AppsyncGraphQlApi#environment_variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#environment_variables | AppsyncGraphQlApi#environment_variables}
 
 ---
 
@@ -2210,7 +2212,7 @@ Sets the value of the GraphQL API to enable (ENABLED) or disable (DISABLED) intr
 
 If no value is provided, the introspection configuration will be set to ENABLED by default. This field will produce an error if the operation attempts to use the introspection feature while this field is disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#introspection_config AppsyncGraphQlApi#introspection_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#introspection_config | AppsyncGraphQlApi#introspection_config}
 
 ---
 
@@ -2226,7 +2228,7 @@ A LambdaAuthorizerConfig holds configuration on how to authorize AWS AppSync API
 
 Be aware that an AWS AppSync API may have only one Lambda authorizer configured at a time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config AppsyncGraphQlApi#lambda_authorizer_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#lambda_authorizer_config | AppsyncGraphQlApi#lambda_authorizer_config}
 
 ---
 
@@ -2240,7 +2242,7 @@ public AppsyncGraphQlApiLogConfig getLogConfig();
 
 The Amazon CloudWatch Logs configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#log_config AppsyncGraphQlApi#log_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#log_config | AppsyncGraphQlApi#log_config}
 
 ---
 
@@ -2254,7 +2256,7 @@ public java.lang.String getMergedApiExecutionRoleArn();
 
 The AWS Identity and Access Management service role ARN for a merged API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#merged_api_execution_role_arn AppsyncGraphQlApi#merged_api_execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#merged_api_execution_role_arn | AppsyncGraphQlApi#merged_api_execution_role_arn}
 
 ---
 
@@ -2268,7 +2270,7 @@ public AppsyncGraphQlApiOpenIdConnectConfig getOpenIdConnectConfig();
 
 The OpenID Connect configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config AppsyncGraphQlApi#open_id_connect_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#open_id_connect_config | AppsyncGraphQlApi#open_id_connect_config}
 
 ---
 
@@ -2282,7 +2284,7 @@ public java.lang.String getOwnerContact();
 
 The owner contact information for an API resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#owner_contact AppsyncGraphQlApi#owner_contact}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#owner_contact | AppsyncGraphQlApi#owner_contact}
 
 ---
 
@@ -2298,7 +2300,7 @@ The maximum depth a query can have in a single request.
 
 Depth refers to the amount of nested levels allowed in the body of query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#query_depth_limit AppsyncGraphQlApi#query_depth_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#query_depth_limit | AppsyncGraphQlApi#query_depth_limit}
 
 ---
 
@@ -2312,7 +2314,7 @@ public java.lang.Number getResolverCountLimit();
 
 The maximum number of resolvers that can be invoked in a single request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#resolver_count_limit AppsyncGraphQlApi#resolver_count_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#resolver_count_limit | AppsyncGraphQlApi#resolver_count_limit}
 
 ---
 
@@ -2326,7 +2328,7 @@ public IResolvable|java.util.List<AppsyncGraphQlApiTags> getTags();
 
 An arbitrary set of tags (key-value pairs) for this GraphQL API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#tags AppsyncGraphQlApi#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#tags | AppsyncGraphQlApi#tags}
 
 ---
 
@@ -2340,7 +2342,7 @@ public AppsyncGraphQlApiUserPoolConfig getUserPoolConfig();
 
 Optional authorization configuration for using Amazon Cognito user pools with your GraphQL endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config AppsyncGraphQlApi#user_pool_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_config | AppsyncGraphQlApi#user_pool_config}
 
 ---
 
@@ -2356,7 +2358,7 @@ Sets the scope of the GraphQL API to public (GLOBAL) or private (PRIVATE).
 
 By default, the scope is set to Global if no value is provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#visibility AppsyncGraphQlApi#visibility}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#visibility | AppsyncGraphQlApi#visibility}
 
 ---
 
@@ -2370,7 +2372,7 @@ public java.lang.Boolean|IResolvable getXrayEnabled();
 
 A flag indicating whether to use AWS X-Ray tracing for this GraphqlApi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#xray_enabled AppsyncGraphQlApi#xray_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#xray_enabled | AppsyncGraphQlApi#xray_enabled}
 
 ---
 
@@ -2408,7 +2410,7 @@ public java.lang.String getDataSourceLevelMetricsBehavior();
 
 Controls how data source metrics will be emitted to CloudWatch. Data source metrics include:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#data_source_level_metrics_behavior AppsyncGraphQlApi#data_source_level_metrics_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#data_source_level_metrics_behavior | AppsyncGraphQlApi#data_source_level_metrics_behavior}
 
 ---
 
@@ -2422,7 +2424,7 @@ public java.lang.String getOperationLevelMetricsConfig();
 
 Controls how operation metrics will be emitted to CloudWatch. Operation metrics include:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#operation_level_metrics_config AppsyncGraphQlApi#operation_level_metrics_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#operation_level_metrics_config | AppsyncGraphQlApi#operation_level_metrics_config}
 
 ---
 
@@ -2436,7 +2438,7 @@ public java.lang.String getResolverLevelMetricsBehavior();
 
 Controls how resolver metrics will be emitted to CloudWatch. Resolver metrics include:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#resolver_level_metrics_behavior AppsyncGraphQlApi#resolver_level_metrics_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#resolver_level_metrics_behavior | AppsyncGraphQlApi#resolver_level_metrics_behavior}
 
 ---
 
@@ -2474,7 +2476,7 @@ public java.lang.Number getAuthorizerResultTtlInSeconds();
 
 The number of seconds a response should be cached for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_result_ttl_in_seconds AppsyncGraphQlApi#authorizer_result_ttl_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_result_ttl_in_seconds | AppsyncGraphQlApi#authorizer_result_ttl_in_seconds}
 
 ---
 
@@ -2488,7 +2490,7 @@ public java.lang.String getAuthorizerUri();
 
 The ARN of the Lambda function to be called for authorization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_uri AppsyncGraphQlApi#authorizer_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#authorizer_uri | AppsyncGraphQlApi#authorizer_uri}
 
 ---
 
@@ -2502,7 +2504,7 @@ public java.lang.String getIdentityValidationExpression();
 
 A regular expression for validation of tokens before the Lambda function is called.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#identity_validation_expression AppsyncGraphQlApi#identity_validation_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#identity_validation_expression | AppsyncGraphQlApi#identity_validation_expression}
 
 ---
 
@@ -2540,7 +2542,7 @@ public java.lang.String getCloudwatchLogsRoleArn();
 
 The service role that AWS AppSync will assume to publish to Amazon CloudWatch Logs in your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#cloudwatch_logs_role_arn AppsyncGraphQlApi#cloudwatch_logs_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#cloudwatch_logs_role_arn | AppsyncGraphQlApi#cloudwatch_logs_role_arn}
 
 ---
 
@@ -2554,7 +2556,7 @@ public java.lang.Boolean|IResolvable getExcludeVerboseContent();
 
 Set to TRUE to exclude sections that contain information such as headers, context, and evaluated mapping templates, regardless of logging level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#exclude_verbose_content AppsyncGraphQlApi#exclude_verbose_content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#exclude_verbose_content | AppsyncGraphQlApi#exclude_verbose_content}
 
 ---
 
@@ -2568,7 +2570,7 @@ public java.lang.String getFieldLogLevel();
 
 The field logging level. Values can be NONE, ERROR, INFO, DEBUG, or ALL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#field_log_level AppsyncGraphQlApi#field_log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#field_log_level | AppsyncGraphQlApi#field_log_level}
 
 ---
 
@@ -2608,7 +2610,7 @@ public java.lang.Number getAuthTtl();
 
 The number of milliseconds that a token is valid after being authenticated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#auth_ttl AppsyncGraphQlApi#auth_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#auth_ttl | AppsyncGraphQlApi#auth_ttl}
 
 ---
 
@@ -2622,7 +2624,7 @@ public java.lang.String getClientId();
 
 The client identifier of the Relying party at the OpenID identity provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#client_id AppsyncGraphQlApi#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#client_id | AppsyncGraphQlApi#client_id}
 
 ---
 
@@ -2636,7 +2638,7 @@ public java.lang.Number getIatTtl();
 
 The number of milliseconds that a token is valid after it's issued to a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#iat_ttl AppsyncGraphQlApi#iat_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#iat_ttl | AppsyncGraphQlApi#iat_ttl}
 
 ---
 
@@ -2650,7 +2652,7 @@ public java.lang.String getIssuer();
 
 The issuer for the OIDC configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#issuer AppsyncGraphQlApi#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#issuer | AppsyncGraphQlApi#issuer}
 
 ---
 
@@ -2671,8 +2673,8 @@ AppsyncGraphQlApiTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#key AppsyncGraphQlApi#key}. |
-| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#value AppsyncGraphQlApi#value}. |
+| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#key \| AppsyncGraphQlApi#key}. |
+| <code><a href="#@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#value \| AppsyncGraphQlApi#value}. |
 
 ---
 
@@ -2684,7 +2686,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#key AppsyncGraphQlApi#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#key | AppsyncGraphQlApi#key}.
 
 ---
 
@@ -2696,7 +2698,7 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#value AppsyncGraphQlApi#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#value | AppsyncGraphQlApi#value}.
 
 ---
 
@@ -2736,7 +2738,7 @@ public java.lang.String getAppIdClientRegex();
 
 A regular expression for validating the incoming Amazon Cognito user pool app client ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#app_id_client_regex AppsyncGraphQlApi#app_id_client_regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#app_id_client_regex | AppsyncGraphQlApi#app_id_client_regex}
 
 ---
 
@@ -2750,7 +2752,7 @@ public java.lang.String getAwsRegion();
 
 The AWS Region in which the user pool was created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#aws_region AppsyncGraphQlApi#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#aws_region | AppsyncGraphQlApi#aws_region}
 
 ---
 
@@ -2764,7 +2766,7 @@ public java.lang.String getDefaultAction();
 
 The action that you want your GraphQL API to take when a request that uses Amazon Cognito user pool authentication doesn't match the Amazon Cognito user pool configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#default_action AppsyncGraphQlApi#default_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#default_action | AppsyncGraphQlApi#default_action}
 
 ---
 
@@ -2778,13 +2780,15 @@ public java.lang.String getUserPoolId();
 
 The user pool ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_id AppsyncGraphQlApi#user_pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appsync_graph_ql_api#user_pool_id | AppsyncGraphQlApi#user_pool_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppsyncGraphQlApiAdditionalAuthenticationProvidersList <a name="AppsyncGraphQlApiAdditionalAuthenticationProvidersList" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersList.Initializer"></a>
 
@@ -2945,6 +2949,8 @@ public IResolvable|java.util.List<AppsyncGraphQlApiAdditionalAuthenticationProvi
 
 
 ### AppsyncGraphQlApiAdditionalAuthenticationProvidersOutputReference <a name="AppsyncGraphQlApiAdditionalAuthenticationProvidersOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersOutputReference.Initializer"></a>
 
@@ -3368,6 +3374,8 @@ public IResolvable|AppsyncGraphQlApiAdditionalAuthenticationProviders getInterna
 
 ### AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfigOutputReference <a name="AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfigOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfigOutputReference.Initializer"></a>
 
 ```java
@@ -3703,6 +3711,8 @@ public IResolvable|AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolCon
 
 
 ### AppsyncGraphQlApiEnhancedMetricsConfigOutputReference <a name="AppsyncGraphQlApiEnhancedMetricsConfigOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiEnhancedMetricsConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiEnhancedMetricsConfigOutputReference.Initializer"></a>
 
@@ -4040,6 +4050,8 @@ public IResolvable|AppsyncGraphQlApiEnhancedMetricsConfig getInternalValue();
 
 ### AppsyncGraphQlApiLambdaAuthorizerConfigOutputReference <a name="AppsyncGraphQlApiLambdaAuthorizerConfigOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiLambdaAuthorizerConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiLambdaAuthorizerConfigOutputReference.Initializer"></a>
 
 ```java
@@ -4376,6 +4388,8 @@ public IResolvable|AppsyncGraphQlApiLambdaAuthorizerConfig getInternalValue();
 
 ### AppsyncGraphQlApiLogConfigOutputReference <a name="AppsyncGraphQlApiLogConfigOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiLogConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiLogConfigOutputReference.Initializer"></a>
 
 ```java
@@ -4711,6 +4725,8 @@ public IResolvable|AppsyncGraphQlApiLogConfig getInternalValue();
 
 
 ### AppsyncGraphQlApiOpenIdConnectConfigOutputReference <a name="AppsyncGraphQlApiOpenIdConnectConfigOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiOpenIdConnectConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiOpenIdConnectConfigOutputReference.Initializer"></a>
 
@@ -5077,6 +5093,8 @@ public IResolvable|AppsyncGraphQlApiOpenIdConnectConfig getInternalValue();
 
 ### AppsyncGraphQlApiTagsList <a name="AppsyncGraphQlApiTagsList" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTagsList.Initializer"></a>
 
 ```java
@@ -5236,6 +5254,8 @@ public IResolvable|java.util.List<AppsyncGraphQlApiTags> getInternalValue();
 
 
 ### AppsyncGraphQlApiTagsOutputReference <a name="AppsyncGraphQlApiTagsOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiTagsOutputReference.Initializer"></a>
 
@@ -5561,6 +5581,8 @@ public IResolvable|AppsyncGraphQlApiTags getInternalValue();
 
 
 ### AppsyncGraphQlApiUserPoolConfigOutputReference <a name="AppsyncGraphQlApiUserPoolConfigOutputReference" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiUserPoolConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appsyncGraphQlApi.AppsyncGraphQlApiUserPoolConfigOutputReference.Initializer"></a>
 

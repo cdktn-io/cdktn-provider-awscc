@@ -4,7 +4,9 @@
 
 ### DataAwsccS3OutpostsAccessPoints <a name="DataAwsccS3OutpostsAccessPoints" id="@cdktn/provider-awscc.dataAwsccS3OutpostsAccessPoints.DataAwsccS3OutpostsAccessPoints"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3outposts_access_points awscc_s3outposts_access_points}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3outposts_access_points | awscc_s3outposts_access_points}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3OutpostsAccessPoints.DataAwsccS3OutpostsAccessPoints.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccS3OutpostsAccessP
 
 The id of the existing DataAwsccS3OutpostsAccessPoints that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3outposts_access_points#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3outposts_access_points#import | import section} in the documentation of this resource for the id to use
 
 ---
 

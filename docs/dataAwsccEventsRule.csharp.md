@@ -4,7 +4,9 @@
 
 ### DataAwsccEventsRule <a name="DataAwsccEventsRule" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/events_rule awscc_events_rule}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/events_rule | awscc_events_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRule.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEventsRule to imp
 
 The id of the existing DataAwsccEventsRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/events_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/events_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,7 +854,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/events_rule#id DataAwsccEventsRule#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/events_rule#id | DataAwsccEventsRule#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1175,6 +1177,8 @@ new DataAwsccEventsRuleTargetsSqsParameters {
 
 ### DataAwsccEventsRuleTagsList <a name="DataAwsccEventsRuleTagsList" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTagsList.Initializer"></a>
 
 ```csharp
@@ -1323,6 +1327,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEventsRuleTagsOutputReference <a name="DataAwsccEventsRuleTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTagsOutputReference.Initializer"></a>
 
@@ -1613,6 +1619,8 @@ public DataAwsccEventsRuleTags InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsAppSyncParametersOutputReference <a name="DataAwsccEventsRuleTargetsAppSyncParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsAppSyncParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsAppSyncParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -1873,6 +1881,8 @@ public DataAwsccEventsRuleTargetsAppSyncParameters InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsBatchParametersArrayPropertiesOutputReference <a name="DataAwsccEventsRuleTargetsBatchParametersArrayPropertiesOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsBatchParametersArrayPropertiesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsBatchParametersArrayPropertiesOutputReference.Initializer"></a>
 
 ```csharp
@@ -2132,6 +2142,8 @@ public DataAwsccEventsRuleTargetsBatchParametersArrayProperties InternalValue { 
 
 
 ### DataAwsccEventsRuleTargetsBatchParametersOutputReference <a name="DataAwsccEventsRuleTargetsBatchParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsBatchParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsBatchParametersOutputReference.Initializer"></a>
 
@@ -2426,6 +2438,8 @@ public DataAwsccEventsRuleTargetsBatchParameters InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsBatchParametersRetryStrategyOutputReference <a name="DataAwsccEventsRuleTargetsBatchParametersRetryStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsBatchParametersRetryStrategyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsBatchParametersRetryStrategyOutputReference.Initializer"></a>
 
 ```csharp
@@ -2685,6 +2699,8 @@ public DataAwsccEventsRuleTargetsBatchParametersRetryStrategy InternalValue { ge
 
 
 ### DataAwsccEventsRuleTargetsDeadLetterConfigOutputReference <a name="DataAwsccEventsRuleTargetsDeadLetterConfigOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsDeadLetterConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsDeadLetterConfigOutputReference.Initializer"></a>
 
@@ -2946,6 +2962,8 @@ public DataAwsccEventsRuleTargetsDeadLetterConfig InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyList <a name="DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyList" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyList.Initializer"></a>
 
 ```csharp
@@ -3094,6 +3112,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyOutputReference <a name="DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategyOutputReference.Initializer"></a>
 
@@ -3395,6 +3415,8 @@ public DataAwsccEventsRuleTargetsEcsParametersCapacityProviderStrategy InternalV
 
 ### DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationAwsVpcConfigurationOutputReference <a name="DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationAwsVpcConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationAwsVpcConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationAwsVpcConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -3677,6 +3699,8 @@ public DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationAwsVpcConfigur
 
 ### DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationOutputReference <a name="DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersNetworkConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -3936,6 +3960,8 @@ public DataAwsccEventsRuleTargetsEcsParametersNetworkConfiguration InternalValue
 
 
 ### DataAwsccEventsRuleTargetsEcsParametersOutputReference <a name="DataAwsccEventsRuleTargetsEcsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersOutputReference.Initializer"></a>
 
@@ -4340,6 +4366,8 @@ public DataAwsccEventsRuleTargetsEcsParameters InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsList <a name="DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsList" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsList.Initializer"></a>
 
 ```csharp
@@ -4488,6 +4516,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsOutputReference <a name="DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementConstraintsOutputReference.Initializer"></a>
 
@@ -4778,6 +4808,8 @@ public DataAwsccEventsRuleTargetsEcsParametersPlacementConstraints InternalValue
 
 ### DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesList <a name="DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesList" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesList.Initializer"></a>
 
 ```csharp
@@ -4926,6 +4958,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesOutputReference <a name="DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsEcsParametersPlacementStrategiesOutputReference.Initializer"></a>
 
@@ -5216,6 +5250,8 @@ public DataAwsccEventsRuleTargetsEcsParametersPlacementStrategies InternalValue 
 
 ### DataAwsccEventsRuleTargetsHttpParametersOutputReference <a name="DataAwsccEventsRuleTargetsHttpParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsHttpParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsHttpParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -5498,6 +5534,8 @@ public DataAwsccEventsRuleTargetsHttpParameters InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsInputTransformerOutputReference <a name="DataAwsccEventsRuleTargetsInputTransformerOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsInputTransformerOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsInputTransformerOutputReference.Initializer"></a>
 
 ```csharp
@@ -5769,6 +5807,8 @@ public DataAwsccEventsRuleTargetsInputTransformer InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsKinesisParametersOutputReference <a name="DataAwsccEventsRuleTargetsKinesisParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsKinesisParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsKinesisParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -6029,6 +6069,8 @@ public DataAwsccEventsRuleTargetsKinesisParameters InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsList <a name="DataAwsccEventsRuleTargetsList" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsList.Initializer"></a>
 
 ```csharp
@@ -6177,6 +6219,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEventsRuleTargetsOutputReference <a name="DataAwsccEventsRuleTargetsOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsOutputReference.Initializer"></a>
 
@@ -6632,6 +6676,8 @@ public DataAwsccEventsRuleTargets InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsRedshiftDataParametersOutputReference <a name="DataAwsccEventsRuleTargetsRedshiftDataParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRedshiftDataParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRedshiftDataParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -6958,6 +7004,8 @@ public DataAwsccEventsRuleTargetsRedshiftDataParameters InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsRetryPolicyOutputReference <a name="DataAwsccEventsRuleTargetsRetryPolicyOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRetryPolicyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRetryPolicyOutputReference.Initializer"></a>
 
 ```csharp
@@ -7229,6 +7277,8 @@ public DataAwsccEventsRuleTargetsRetryPolicy InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsRunCommandParametersOutputReference <a name="DataAwsccEventsRuleTargetsRunCommandParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRunCommandParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRunCommandParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -7489,6 +7539,8 @@ public DataAwsccEventsRuleTargetsRunCommandParameters InternalValue { get; }
 
 ### DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsList <a name="DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsList" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsList.Initializer"></a>
 
 ```csharp
@@ -7637,6 +7689,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsOutputReference <a name="DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargetsOutputReference.Initializer"></a>
 
@@ -7927,6 +7981,8 @@ public DataAwsccEventsRuleTargetsRunCommandParametersRunCommandTargets InternalV
 
 ### DataAwsccEventsRuleTargetsSageMakerPipelineParametersOutputReference <a name="DataAwsccEventsRuleTargetsSageMakerPipelineParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSageMakerPipelineParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSageMakerPipelineParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -8187,6 +8243,8 @@ public DataAwsccEventsRuleTargetsSageMakerPipelineParameters InternalValue { get
 
 ### DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructList <a name="DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructList" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructList.Initializer"></a>
 
 ```csharp
@@ -8335,6 +8393,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructOutputReference <a name="DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterListStructOutputReference.Initializer"></a>
 
@@ -8624,6 +8684,8 @@ public DataAwsccEventsRuleTargetsSageMakerPipelineParametersPipelineParameterLis
 
 
 ### DataAwsccEventsRuleTargetsSqsParametersOutputReference <a name="DataAwsccEventsRuleTargetsSqsParametersOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSqsParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsRule.DataAwsccEventsRuleTargetsSqsParametersOutputReference.Initializer"></a>
 

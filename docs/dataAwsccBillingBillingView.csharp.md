@@ -4,7 +4,9 @@
 
 ### DataAwsccBillingBillingView <a name="DataAwsccBillingBillingView" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingView"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billing_billing_view awscc_billing_billing_view}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billing_billing_view | awscc_billing_billing_view}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingView.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccBillingBillingVie
 
 The id of the existing DataAwsccBillingBillingView that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billing_billing_view#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billing_billing_view#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -841,7 +843,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billing_billing_view#id DataAwsccBillingBillingView#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/billing_billing_view#id | DataAwsccBillingBillingView#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -916,6 +918,8 @@ new DataAwsccBillingBillingViewTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccBillingBillingViewDataFilterExpressionOutputReference <a name="DataAwsccBillingBillingViewDataFilterExpressionOutputReference" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewDataFilterExpressionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewDataFilterExpressionOutputReference.Initializer"></a>
 
@@ -1199,6 +1203,8 @@ public DataAwsccBillingBillingViewDataFilterExpression InternalValue { get; }
 
 ### DataAwsccBillingBillingViewDataFilterExpressionTagsOutputReference <a name="DataAwsccBillingBillingViewDataFilterExpressionTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewDataFilterExpressionTagsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewDataFilterExpressionTagsOutputReference.Initializer"></a>
 
 ```csharp
@@ -1469,6 +1475,8 @@ public DataAwsccBillingBillingViewDataFilterExpressionTags InternalValue { get; 
 
 
 ### DataAwsccBillingBillingViewDataFilterExpressionTimeRangeOutputReference <a name="DataAwsccBillingBillingViewDataFilterExpressionTimeRangeOutputReference" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewDataFilterExpressionTimeRangeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewDataFilterExpressionTimeRangeOutputReference.Initializer"></a>
 
@@ -1741,6 +1749,8 @@ public DataAwsccBillingBillingViewDataFilterExpressionTimeRange InternalValue { 
 
 ### DataAwsccBillingBillingViewTagsList <a name="DataAwsccBillingBillingViewTagsList" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewTagsList.Initializer"></a>
 
 ```csharp
@@ -1889,6 +1899,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccBillingBillingViewTagsOutputReference <a name="DataAwsccBillingBillingViewTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBillingBillingView.DataAwsccBillingBillingViewTagsOutputReference.Initializer"></a>
 

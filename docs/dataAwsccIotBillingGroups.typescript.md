@@ -4,7 +4,9 @@
 
 ### DataAwsccIotBillingGroups <a name="DataAwsccIotBillingGroups" id="@cdktn/provider-awscc.dataAwsccIotBillingGroups.DataAwsccIotBillingGroups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_billing_groups awscc_iot_billing_groups}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_billing_groups | awscc_iot_billing_groups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotBillingGroups.DataAwsccIotBillingGroups.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccIotBillingGroups 
 
 The id of the existing DataAwsccIotBillingGroups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_billing_groups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_billing_groups#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### IdentitystoreGroupMembership <a name="IdentitystoreGroupMembership" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembership"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership awscc_identitystore_group_membership}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership | awscc_identitystore_group_membership}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembership.Initializer"></a>
 
@@ -537,7 +539,7 @@ The construct id used in the generated config for the IdentitystoreGroupMembersh
 
 The id of the existing IdentitystoreGroupMembership that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -927,7 +929,7 @@ public readonly groupId: string;
 
 The unique identifier for a group in the identity store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#group_id IdentitystoreGroupMembership#group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#group_id | IdentitystoreGroupMembership#group_id}
 
 ---
 
@@ -941,7 +943,7 @@ public readonly identityStoreId: string;
 
 The globally unique identifier for the identity store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#identity_store_id IdentitystoreGroupMembership#identity_store_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#identity_store_id | IdentitystoreGroupMembership#identity_store_id}
 
 ---
 
@@ -955,7 +957,7 @@ public readonly memberId: IdentitystoreGroupMembershipMemberId;
 
 An object containing the identifier of a group member.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#member_id IdentitystoreGroupMembership#member_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#member_id | IdentitystoreGroupMembership#member_id}
 
 ---
 
@@ -987,13 +989,15 @@ public readonly userId: string;
 
 The identifier for a user in the identity store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#user_id IdentitystoreGroupMembership#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_group_membership#user_id | IdentitystoreGroupMembership#user_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IdentitystoreGroupMembershipMemberIdOutputReference <a name="IdentitystoreGroupMembershipMemberIdOutputReference" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembershipMemberIdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.identitystoreGroupMembership.IdentitystoreGroupMembershipMemberIdOutputReference.Initializer"></a>
 

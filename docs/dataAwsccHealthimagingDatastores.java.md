@@ -4,7 +4,9 @@
 
 ### DataAwsccHealthimagingDatastores <a name="DataAwsccHealthimagingDatastores" id="@cdktn/provider-awscc.dataAwsccHealthimagingDatastores.DataAwsccHealthimagingDatastores"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthimaging_datastores awscc_healthimaging_datastores}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthimaging_datastores | awscc_healthimaging_datastores}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccHealthimagingDatastores.DataAwsccHealthimagingDatastores.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccHealthimagingData
 
 The id of the existing DataAwsccHealthimagingDatastores that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthimaging_datastores#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/healthimaging_datastores#import | import section} in the documentation of this resource for the id to use
 
 ---
 

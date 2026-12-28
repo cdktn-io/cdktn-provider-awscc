@@ -4,7 +4,9 @@
 
 ### DatazoneSubscriptionTarget <a name="DatazoneSubscriptionTarget" id="@cdktn/provider-awscc.datazoneSubscriptionTarget.DatazoneSubscriptionTarget"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target awscc_datazone_subscription_target}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target | awscc_datazone_subscription_target}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneSubscriptionTarget.DatazoneSubscriptionTarget.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the DatazoneSubscriptionTarget
 
 The id of the existing DatazoneSubscriptionTarget that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1173,7 +1175,7 @@ public string[] ApplicableAssetTypes { get; set; }
 
 The asset types that can be included in the subscription target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#applicable_asset_types DatazoneSubscriptionTarget#applicable_asset_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#applicable_asset_types | DatazoneSubscriptionTarget#applicable_asset_types}
 
 ---
 
@@ -1187,7 +1189,7 @@ public string[] AuthorizedPrincipals { get; set; }
 
 The authorized principals of the subscription target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#authorized_principals DatazoneSubscriptionTarget#authorized_principals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#authorized_principals | DatazoneSubscriptionTarget#authorized_principals}
 
 ---
 
@@ -1201,7 +1203,7 @@ public string DomainIdentifier { get; set; }
 
 The ID of the Amazon DataZone domain in which subscription target would be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#domain_identifier DatazoneSubscriptionTarget#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#domain_identifier | DatazoneSubscriptionTarget#domain_identifier}
 
 ---
 
@@ -1215,7 +1217,7 @@ public string EnvironmentIdentifier { get; set; }
 
 The ID of the environment in which subscription target would be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#environment_identifier DatazoneSubscriptionTarget#environment_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#environment_identifier | DatazoneSubscriptionTarget#environment_identifier}
 
 ---
 
@@ -1229,7 +1231,7 @@ public string Name { get; set; }
 
 The name of the subscription target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#name DatazoneSubscriptionTarget#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#name | DatazoneSubscriptionTarget#name}
 
 ---
 
@@ -1243,7 +1245,7 @@ public IResolvable|DatazoneSubscriptionTargetSubscriptionTargetConfig[] Subscrip
 
 The configuration of the subscription target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#subscription_target_config DatazoneSubscriptionTarget#subscription_target_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#subscription_target_config | DatazoneSubscriptionTarget#subscription_target_config}
 
 ---
 
@@ -1257,7 +1259,7 @@ public string Type { get; set; }
 
 The type of the subscription target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#type DatazoneSubscriptionTarget#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#type | DatazoneSubscriptionTarget#type}
 
 ---
 
@@ -1271,7 +1273,7 @@ public string ManageAccessRole { get; set; }
 
 The manage access role that is used to create the subscription target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#manage_access_role DatazoneSubscriptionTarget#manage_access_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#manage_access_role | DatazoneSubscriptionTarget#manage_access_role}
 
 ---
 
@@ -1285,7 +1287,7 @@ public string ProviderName { get; set; }
 
 The provider of the subscription target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#provider_name DatazoneSubscriptionTarget#provider_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#provider_name | DatazoneSubscriptionTarget#provider_name}
 
 ---
 
@@ -1321,7 +1323,7 @@ public string Content { get; set; }
 
 The content of the subscription target configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#content DatazoneSubscriptionTarget#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#content | DatazoneSubscriptionTarget#content}
 
 ---
 
@@ -1335,13 +1337,15 @@ public string FormName { get; set; }
 
 The form name included in the subscription target configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#form_name DatazoneSubscriptionTarget#form_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_subscription_target#form_name | DatazoneSubscriptionTarget#form_name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatazoneSubscriptionTargetSubscriptionTargetConfigList <a name="DatazoneSubscriptionTargetSubscriptionTargetConfigList" id="@cdktn/provider-awscc.datazoneSubscriptionTarget.DatazoneSubscriptionTargetSubscriptionTargetConfigList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneSubscriptionTarget.DatazoneSubscriptionTargetSubscriptionTargetConfigList.Initializer"></a>
 
@@ -1502,6 +1506,8 @@ public IResolvable|DatazoneSubscriptionTargetSubscriptionTargetConfig[] Internal
 
 
 ### DatazoneSubscriptionTargetSubscriptionTargetConfigOutputReference <a name="DatazoneSubscriptionTargetSubscriptionTargetConfigOutputReference" id="@cdktn/provider-awscc.datazoneSubscriptionTarget.DatazoneSubscriptionTargetSubscriptionTargetConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneSubscriptionTarget.DatazoneSubscriptionTargetSubscriptionTargetConfigOutputReference.Initializer"></a>
 

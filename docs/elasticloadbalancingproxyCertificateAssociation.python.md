@@ -4,7 +4,9 @@
 
 ### ElasticloadbalancingproxyCertificateAssociation <a name="ElasticloadbalancingproxyCertificateAssociation" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association awscc_elasticloadbalancingproxy_certificate_association}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association | awscc_elasticloadbalancingproxy_certificate_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticloadbalancingproxyCertificateAssociation.ElasticloadbalancingproxyCertificateAssociation.Initializer"></a>
 
@@ -110,7 +112,7 @@ The ARN of the ACM certificate to associate with the proxy.
 
 The certificate must be in the same account and Region as the proxy. A certificate from another account fails as not found.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#certificate_arn ElasticloadbalancingproxyCertificateAssociation#certificate_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#certificate_arn | ElasticloadbalancingproxyCertificateAssociation#certificate_arn}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the proxy to associate the certificate with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#proxy_arn ElasticloadbalancingproxyCertificateAssociation#proxy_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#proxy_arn | ElasticloadbalancingproxyCertificateAssociation#proxy_arn}
 
 ---
 
@@ -656,7 +658,7 @@ The construct id used in the generated config for the ElasticloadbalancingproxyC
 
 The id of the existing ElasticloadbalancingproxyCertificateAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1090,7 +1092,7 @@ The ARN of the ACM certificate to associate with the proxy.
 
 The certificate must be in the same account and Region as the proxy. A certificate from another account fails as not found.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#certificate_arn ElasticloadbalancingproxyCertificateAssociation#certificate_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#certificate_arn | ElasticloadbalancingproxyCertificateAssociation#certificate_arn}
 
 ---
 
@@ -1104,7 +1106,7 @@ proxy_arn: str
 
 The ARN of the proxy to associate the certificate with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#proxy_arn ElasticloadbalancingproxyCertificateAssociation#proxy_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticloadbalancingproxy_certificate_association#proxy_arn | ElasticloadbalancingproxyCertificateAssociation#proxy_arn}
 
 ---
 

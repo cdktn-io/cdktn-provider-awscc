@@ -4,7 +4,9 @@
 
 ### DataAwsccQuicksightRefreshSchedules <a name="DataAwsccQuicksightRefreshSchedules" id="@cdktn/provider-awscc.dataAwsccQuicksightRefreshSchedules.DataAwsccQuicksightRefreshSchedules"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_refresh_schedules awscc_quicksight_refresh_schedules}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_refresh_schedules | awscc_quicksight_refresh_schedules}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightRefreshSchedules.DataAwsccQuicksightRefreshSchedules.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccQuicksightRefresh
 
 The id of the existing DataAwsccQuicksightRefreshSchedules that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_refresh_schedules#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_refresh_schedules#import | import section} in the documentation of this resource for the id to use
 
 ---
 

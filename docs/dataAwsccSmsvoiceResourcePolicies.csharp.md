@@ -4,7 +4,9 @@
 
 ### DataAwsccSmsvoiceResourcePolicies <a name="DataAwsccSmsvoiceResourcePolicies" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicies.DataAwsccSmsvoiceResourcePolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/smsvoice_resource_policies awscc_smsvoice_resource_policies}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/smsvoice_resource_policies | awscc_smsvoice_resource_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSmsvoiceResourcePolicies.DataAwsccSmsvoiceResourcePolicies.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSmsvoiceResourceP
 
 The id of the existing DataAwsccSmsvoiceResourcePolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/smsvoice_resource_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/smsvoice_resource_policies#import | import section} in the documentation of this resource for the id to use
 
 ---
 

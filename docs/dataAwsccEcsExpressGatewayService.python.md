@@ -4,7 +4,9 @@
 
 ### DataAwsccEcsExpressGatewayService <a name="DataAwsccEcsExpressGatewayService" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayService"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service awscc_ecs_express_gateway_service}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service | awscc_ecs_express_gateway_service}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayService.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service#id DataAwsccEcsExpressGatewayService#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service#id | DataAwsccEcsExpressGatewayService#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccEcsExpressGateway
 
 The id of the existing DataAwsccEcsExpressGatewayService that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1159,7 +1161,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service#id DataAwsccEcsExpressGatewayService#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ecs_express_gateway_service#id | DataAwsccEcsExpressGatewayService#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1301,6 +1303,8 @@ dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsList <a name="DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsList" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsList.Initializer"></a>
 
@@ -1460,6 +1464,8 @@ fqn: str
 
 
 ### DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsOutputReference <a name="DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPathsOutputReference.Initializer"></a>
 
@@ -1777,6 +1783,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsIngressPath
 
 ### DataAwsccEcsExpressGatewayServiceActiveConfigurationsList <a name="DataAwsccEcsExpressGatewayServiceActiveConfigurationsList" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsList.Initializer"></a>
 
 ```python
@@ -1935,6 +1943,8 @@ fqn: str
 
 
 ### DataAwsccEcsExpressGatewayServiceActiveConfigurationsOutputReference <a name="DataAwsccEcsExpressGatewayServiceActiveConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceActiveConfigurationsOutputReference.Initializer"></a>
 
@@ -2362,6 +2372,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceActiveConfigurations
 
 ### DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsAutoScalingOutputReference <a name="DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsAutoScalingOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsAutoScalingOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsAutoScalingOutputReference.Initializer"></a>
 
 ```python
@@ -2657,6 +2669,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsAutoScali
 
 
 ### DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsIngressPathOutputReference <a name="DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsIngressPathOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsIngressPathOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsIngressPathOutputReference.Initializer"></a>
 
@@ -2998,6 +3012,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsIngressPa
 
 ### DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsOutputReference <a name="DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceEcsManagedResourceArnsOutputReference.Initializer"></a>
 
 ```python
@@ -3327,6 +3343,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceEcsManagedResourceArns
 
 ### DataAwsccEcsExpressGatewayServiceNetworkConfigurationOutputReference <a name="DataAwsccEcsExpressGatewayServiceNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceNetworkConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceNetworkConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -3622,6 +3640,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceNetworkConfiguration
 
 
 ### DataAwsccEcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationOutputReference <a name="DataAwsccEcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationOutputReference.Initializer"></a>
 
@@ -3919,6 +3939,8 @@ internal_value: DataAwsccEcsExpressGatewayServicePrimaryContainerAwsLogsConfigur
 
 ### DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentList <a name="DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentList" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentList.Initializer"></a>
 
 ```python
@@ -4077,6 +4099,8 @@ fqn: str
 
 
 ### DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentOutputReference <a name="DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentOutputReference.Initializer"></a>
 
@@ -4393,6 +4417,8 @@ internal_value: DataAwsccEcsExpressGatewayServicePrimaryContainerEnvironment
 
 
 ### DataAwsccEcsExpressGatewayServicePrimaryContainerOutputReference <a name="DataAwsccEcsExpressGatewayServicePrimaryContainerOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerOutputReference.Initializer"></a>
 
@@ -4745,6 +4771,8 @@ internal_value: DataAwsccEcsExpressGatewayServicePrimaryContainer
 
 ### DataAwsccEcsExpressGatewayServicePrimaryContainerRepositoryCredentialsOutputReference <a name="DataAwsccEcsExpressGatewayServicePrimaryContainerRepositoryCredentialsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerRepositoryCredentialsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerRepositoryCredentialsOutputReference.Initializer"></a>
 
 ```python
@@ -5030,6 +5058,8 @@ internal_value: DataAwsccEcsExpressGatewayServicePrimaryContainerRepositoryCrede
 
 ### DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsList <a name="DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsList" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsList.Initializer"></a>
 
 ```python
@@ -5188,6 +5218,8 @@ fqn: str
 
 
 ### DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsOutputReference <a name="DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServicePrimaryContainerSecretsOutputReference.Initializer"></a>
 
@@ -5504,6 +5536,8 @@ internal_value: DataAwsccEcsExpressGatewayServicePrimaryContainerSecrets
 
 
 ### DataAwsccEcsExpressGatewayServiceScalingTargetOutputReference <a name="DataAwsccEcsExpressGatewayServiceScalingTargetOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceScalingTargetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceScalingTargetOutputReference.Initializer"></a>
 
@@ -5823,6 +5857,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceScalingTarget
 
 ### DataAwsccEcsExpressGatewayServiceStatusOutputReference <a name="DataAwsccEcsExpressGatewayServiceStatusOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceStatusOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceStatusOutputReference.Initializer"></a>
 
 ```python
@@ -6108,6 +6144,8 @@ internal_value: DataAwsccEcsExpressGatewayServiceStatus
 
 ### DataAwsccEcsExpressGatewayServiceTagsList <a name="DataAwsccEcsExpressGatewayServiceTagsList" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceTagsList.Initializer"></a>
 
 ```python
@@ -6266,6 +6304,8 @@ fqn: str
 
 
 ### DataAwsccEcsExpressGatewayServiceTagsOutputReference <a name="DataAwsccEcsExpressGatewayServiceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEcsExpressGatewayService.DataAwsccEcsExpressGatewayServiceTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### MemorydbMultiRegionCluster <a name="MemorydbMultiRegionCluster" id="@cdktn/provider-awscc.memorydbMultiRegionCluster.MemorydbMultiRegionCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster awscc_memorydb_multi_region_cluster}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster | awscc_memorydb_multi_region_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbMultiRegionCluster.MemorydbMultiRegionCluster.Initializer"></a>
 
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 The compute and memory capacity of the nodes in the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#node_type MemorydbMultiRegionCluster#node_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#node_type | MemorydbMultiRegionCluster#node_type}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Description of the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#description MemorydbMultiRegionCluster#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#description | MemorydbMultiRegionCluster#description}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The engine type used by the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine MemorydbMultiRegionCluster#engine}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine | MemorydbMultiRegionCluster#engine}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Redis engine version used by the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine_version MemorydbMultiRegionCluster#engine_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine_version | MemorydbMultiRegionCluster#engine_version}
 
 ---
 
@@ -166,7 +168,7 @@ The name of the Multi Region cluster.
 
 This value must be unique as it also serves as the multi region cluster identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_cluster_name_suffix MemorydbMultiRegionCluster#multi_region_cluster_name_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_cluster_name_suffix | MemorydbMultiRegionCluster#multi_region_cluster_name_suffix}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the parameter group associated with the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_parameter_group_name MemorydbMultiRegionCluster#multi_region_parameter_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_parameter_group_name | MemorydbMultiRegionCluster#multi_region_parameter_group_name}
 
 ---
 
@@ -186,7 +188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The number of shards the multi region cluster will contain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#num_shards MemorydbMultiRegionCluster#num_shards}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#num_shards | MemorydbMultiRegionCluster#num_shards}
 
 ---
 
@@ -196,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tags MemorydbMultiRegionCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tags | MemorydbMultiRegionCluster#tags}
 
 ---
 
@@ -208,7 +210,7 @@ A flag that enables in-transit encryption when set to true.
 
 You cannot modify the value of TransitEncryptionEnabled after the cluster is created. To enable in-transit encryption on a cluster you must set TransitEncryptionEnabled to true when you create a cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tls_enabled MemorydbMultiRegionCluster#tls_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tls_enabled | MemorydbMultiRegionCluster#tls_enabled}
 
 ---
 
@@ -220,7 +222,7 @@ An enum string value that determines the update strategy for scaling.
 
 Possible values are 'COORDINATED' and 'UNCOORDINATED'. Default is 'COORDINATED'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#update_strategy MemorydbMultiRegionCluster#update_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#update_strategy | MemorydbMultiRegionCluster#update_strategy}
 
 ---
 
@@ -834,7 +836,7 @@ The construct id used in the generated config for the MemorydbMultiRegionCluster
 
 The id of the existing MemorydbMultiRegionCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1425,7 +1427,7 @@ node_type: str
 
 The compute and memory capacity of the nodes in the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#node_type MemorydbMultiRegionCluster#node_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#node_type | MemorydbMultiRegionCluster#node_type}
 
 ---
 
@@ -1439,7 +1441,7 @@ description: str
 
 Description of the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#description MemorydbMultiRegionCluster#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#description | MemorydbMultiRegionCluster#description}
 
 ---
 
@@ -1453,7 +1455,7 @@ engine: str
 
 The engine type used by the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine MemorydbMultiRegionCluster#engine}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine | MemorydbMultiRegionCluster#engine}
 
 ---
 
@@ -1467,7 +1469,7 @@ engine_version: str
 
 The Redis engine version used by the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine_version MemorydbMultiRegionCluster#engine_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#engine_version | MemorydbMultiRegionCluster#engine_version}
 
 ---
 
@@ -1483,7 +1485,7 @@ The name of the Multi Region cluster.
 
 This value must be unique as it also serves as the multi region cluster identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_cluster_name_suffix MemorydbMultiRegionCluster#multi_region_cluster_name_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_cluster_name_suffix | MemorydbMultiRegionCluster#multi_region_cluster_name_suffix}
 
 ---
 
@@ -1497,7 +1499,7 @@ multi_region_parameter_group_name: str
 
 The name of the parameter group associated with the multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_parameter_group_name MemorydbMultiRegionCluster#multi_region_parameter_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#multi_region_parameter_group_name | MemorydbMultiRegionCluster#multi_region_parameter_group_name}
 
 ---
 
@@ -1511,7 +1513,7 @@ num_shards: typing.Union[int, float]
 
 The number of shards the multi region cluster will contain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#num_shards MemorydbMultiRegionCluster#num_shards}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#num_shards | MemorydbMultiRegionCluster#num_shards}
 
 ---
 
@@ -1525,7 +1527,7 @@ tags: IResolvable | typing.List[MemorydbMultiRegionClusterTags]
 
 An array of key-value pairs to apply to this multi region cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tags MemorydbMultiRegionCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tags | MemorydbMultiRegionCluster#tags}
 
 ---
 
@@ -1541,7 +1543,7 @@ A flag that enables in-transit encryption when set to true.
 
 You cannot modify the value of TransitEncryptionEnabled after the cluster is created. To enable in-transit encryption on a cluster you must set TransitEncryptionEnabled to true when you create a cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tls_enabled MemorydbMultiRegionCluster#tls_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#tls_enabled | MemorydbMultiRegionCluster#tls_enabled}
 
 ---
 
@@ -1557,7 +1559,7 @@ An enum string value that determines the update strategy for scaling.
 
 Possible values are 'COORDINATED' and 'UNCOORDINATED'. Default is 'COORDINATED'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#update_strategy MemorydbMultiRegionCluster#update_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#update_strategy | MemorydbMultiRegionCluster#update_strategy}
 
 ---
 
@@ -1593,7 +1595,7 @@ key: str
 
 The key for the tag. May not be null.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#key MemorydbMultiRegionCluster#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#key | MemorydbMultiRegionCluster#key}
 
 ---
 
@@ -1607,13 +1609,15 @@ value: str
 
 The tag's value. May be null.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#value MemorydbMultiRegionCluster#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/memorydb_multi_region_cluster#value | MemorydbMultiRegionCluster#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MemorydbMultiRegionClusterTagsList <a name="MemorydbMultiRegionClusterTagsList" id="@cdktn/provider-awscc.memorydbMultiRegionCluster.MemorydbMultiRegionClusterTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbMultiRegionCluster.MemorydbMultiRegionClusterTagsList.Initializer"></a>
 
@@ -1784,6 +1788,8 @@ internal_value: IResolvable | typing.List[MemorydbMultiRegionClusterTags]
 
 
 ### MemorydbMultiRegionClusterTagsOutputReference <a name="MemorydbMultiRegionClusterTagsOutputReference" id="@cdktn/provider-awscc.memorydbMultiRegionCluster.MemorydbMultiRegionClusterTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.memorydbMultiRegionCluster.MemorydbMultiRegionClusterTagsOutputReference.Initializer"></a>
 

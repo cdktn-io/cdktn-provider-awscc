@@ -4,7 +4,9 @@
 
 ### Ec2IPv4Pool <a name="Ec2IPv4Pool" id="@cdktn/provider-awscc.ec2IPv4Pool.Ec2IPv4Pool"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool awscc_ec2_i_pv_4_pool}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool | awscc_ec2_i_pv_4_pool}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IPv4Pool.Ec2IPv4Pool.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the Ec2IPv4Pool to import.
 
 The id of the existing Ec2IPv4Pool that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -952,7 +954,7 @@ Tags interface{}
 
 Any tags assigned to the public IPv4 pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#tags Ec2IPv4Pool#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#tags | Ec2IPv4Pool#tags}
 
 ---
 
@@ -988,7 +990,7 @@ Key *string
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#key Ec2IPv4Pool#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#key | Ec2IPv4Pool#key}
 
 ---
 
@@ -1002,13 +1004,15 @@ Value *string
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#value Ec2IPv4Pool#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_i_pv_4_pool#value | Ec2IPv4Pool#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2IPv4PoolTagsList <a name="Ec2IPv4PoolTagsList" id="@cdktn/provider-awscc.ec2IPv4Pool.Ec2IPv4PoolTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IPv4Pool.Ec2IPv4PoolTagsList.Initializer"></a>
 
@@ -1169,6 +1173,8 @@ func InternalValue() interface{}
 
 
 ### Ec2IPv4PoolTagsOutputReference <a name="Ec2IPv4PoolTagsOutputReference" id="@cdktn/provider-awscc.ec2IPv4Pool.Ec2IPv4PoolTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IPv4Pool.Ec2IPv4PoolTagsOutputReference.Initializer"></a>
 

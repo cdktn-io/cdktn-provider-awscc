@@ -4,7 +4,9 @@
 
 ### IotDimension <a name="IotDimension" id="@cdktn/provider-awscc.iotDimension.IotDimension"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension awscc_iot_dimension}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension | awscc_iot_dimension}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDimension.IotDimension.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the IotDimension to import.
 
 The id of the existing IotDimension that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -976,7 +978,7 @@ StringValues *[]*string
 
 Specifies the value or list of values for the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#string_values IotDimension#string_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#string_values | IotDimension#string_values}
 
 ---
 
@@ -990,7 +992,7 @@ Type *string
 
 Specifies the type of the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#type IotDimension#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#type | IotDimension#type}
 
 ---
 
@@ -1004,7 +1006,7 @@ Name *string
 
 A unique identifier for the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#name IotDimension#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#name | IotDimension#name}
 
 ---
 
@@ -1018,7 +1020,7 @@ Tags interface{}
 
 Metadata that can be used to manage the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#tags IotDimension#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#tags | IotDimension#tags}
 
 ---
 
@@ -1054,7 +1056,7 @@ Key *string
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#key IotDimension#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#key | IotDimension#key}
 
 ---
 
@@ -1068,13 +1070,15 @@ Value *string
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#value IotDimension#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_dimension#value | IotDimension#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotDimensionTagsList <a name="IotDimensionTagsList" id="@cdktn/provider-awscc.iotDimension.IotDimensionTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDimension.IotDimensionTagsList.Initializer"></a>
 
@@ -1235,6 +1239,8 @@ func InternalValue() interface{}
 
 
 ### IotDimensionTagsOutputReference <a name="IotDimensionTagsOutputReference" id="@cdktn/provider-awscc.iotDimension.IotDimensionTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotDimension.IotDimensionTagsOutputReference.Initializer"></a>
 

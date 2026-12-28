@@ -4,7 +4,9 @@
 
 ### SagemakerWorkteam <a name="SagemakerWorkteam" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteam"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam awscc_sagemaker_workteam}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam | awscc_sagemaker_workteam}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteam.Initializer"></a>
 
@@ -591,7 +593,7 @@ The construct id used in the generated config for the SagemakerWorkteam to impor
 
 The id of the existing SagemakerWorkteam that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1064,7 +1066,7 @@ public string Description { get; set; }
 
 A description of the work team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#description SagemakerWorkteam#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#description | SagemakerWorkteam#description}
 
 ---
 
@@ -1078,7 +1080,7 @@ public IResolvable|SagemakerWorkteamMemberDefinitions[] MemberDefinitions { get;
 
 A list of MemberDefinition objects that contains objects that identify the workers that make up the work team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#member_definitions SagemakerWorkteam#member_definitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#member_definitions | SagemakerWorkteam#member_definitions}
 
 ---
 
@@ -1092,7 +1094,7 @@ public SagemakerWorkteamNotificationConfiguration NotificationConfiguration { ge
 
 Configures SNS notifications of available or expiring work items for work teams.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#notification_configuration SagemakerWorkteam#notification_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#notification_configuration | SagemakerWorkteam#notification_configuration}
 
 ---
 
@@ -1106,7 +1108,7 @@ public IResolvable|SagemakerWorkteamTags[] Tags { get; set; }
 
 An array of key-value pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#tags SagemakerWorkteam#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#tags | SagemakerWorkteam#tags}
 
 ---
 
@@ -1120,7 +1122,7 @@ public string WorkforceName { get; set; }
 
 The name of the Workforce.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#workforce_name SagemakerWorkteam#workforce_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#workforce_name | SagemakerWorkteam#workforce_name}
 
 ---
 
@@ -1134,7 +1136,7 @@ public string WorkteamName { get; set; }
 
 The name of the work team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#workteam_name SagemakerWorkteam#workteam_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#workteam_name | SagemakerWorkteam#workteam_name}
 
 ---
 
@@ -1170,7 +1172,7 @@ public SagemakerWorkteamMemberDefinitionsCognitoMemberDefinition CognitoMemberDe
 
 The Amazon Cognito user group that is part of the work team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_member_definition SagemakerWorkteam#cognito_member_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_member_definition | SagemakerWorkteam#cognito_member_definition}
 
 ---
 
@@ -1184,7 +1186,7 @@ public SagemakerWorkteamMemberDefinitionsOidcMemberDefinition OidcMemberDefiniti
 
 A list user groups that exist in your OIDC Identity Provider (IdP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#oidc_member_definition SagemakerWorkteam#oidc_member_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#oidc_member_definition | SagemakerWorkteam#oidc_member_definition}
 
 ---
 
@@ -1222,7 +1224,7 @@ public string CognitoClientId { get; set; }
 
 An identifier for an application client. You must create the app client ID using Amazon Cognito.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_client_id SagemakerWorkteam#cognito_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_client_id | SagemakerWorkteam#cognito_client_id}
 
 ---
 
@@ -1236,7 +1238,7 @@ public string CognitoUserGroup { get; set; }
 
 An identifier for a user group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_user_group SagemakerWorkteam#cognito_user_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_user_group | SagemakerWorkteam#cognito_user_group}
 
 ---
 
@@ -1252,7 +1254,7 @@ An identifier for a user pool.
 
 The user pool must be in the same region as the service that you are calling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_user_pool SagemakerWorkteam#cognito_user_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#cognito_user_pool | SagemakerWorkteam#cognito_user_pool}
 
 ---
 
@@ -1286,7 +1288,7 @@ public string[] OidcGroups { get; set; }
 
 A list of OIDC group names whose members will be part of this workteam.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#oidc_groups SagemakerWorkteam#oidc_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#oidc_groups | SagemakerWorkteam#oidc_groups}
 
 ---
 
@@ -1320,7 +1322,7 @@ public string NotificationTopicArn { get; set; }
 
 The Amazon Resource Name (ARN) of the Amazon SNS topic to which notifications should be published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#notification_topic_arn SagemakerWorkteam#notification_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#notification_topic_arn | SagemakerWorkteam#notification_topic_arn}
 
 ---
 
@@ -1356,7 +1358,7 @@ public string Key { get; set; }
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#key SagemakerWorkteam#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#key | SagemakerWorkteam#key}
 
 ---
 
@@ -1370,13 +1372,15 @@ public string Value { get; set; }
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#value SagemakerWorkteam#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_workteam#value | SagemakerWorkteam#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SagemakerWorkteamMemberDefinitionsCognitoMemberDefinitionOutputReference <a name="SagemakerWorkteamMemberDefinitionsCognitoMemberDefinitionOutputReference" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsCognitoMemberDefinitionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsCognitoMemberDefinitionOutputReference.Initializer"></a>
 
@@ -1714,6 +1718,8 @@ public IResolvable|SagemakerWorkteamMemberDefinitionsCognitoMemberDefinition Int
 
 ### SagemakerWorkteamMemberDefinitionsList <a name="SagemakerWorkteamMemberDefinitionsList" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsList.Initializer"></a>
 
 ```csharp
@@ -1873,6 +1879,8 @@ public IResolvable|SagemakerWorkteamMemberDefinitions[] InternalValue { get; }
 
 
 ### SagemakerWorkteamMemberDefinitionsOidcMemberDefinitionOutputReference <a name="SagemakerWorkteamMemberDefinitionsOidcMemberDefinitionOutputReference" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOidcMemberDefinitionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOidcMemberDefinitionOutputReference.Initializer"></a>
 
@@ -2151,6 +2159,8 @@ public IResolvable|SagemakerWorkteamMemberDefinitionsOidcMemberDefinition Intern
 
 
 ### SagemakerWorkteamMemberDefinitionsOutputReference <a name="SagemakerWorkteamMemberDefinitionsOutputReference" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamMemberDefinitionsOutputReference.Initializer"></a>
 
@@ -2503,6 +2513,8 @@ public IResolvable|SagemakerWorkteamMemberDefinitions InternalValue { get; }
 
 ### SagemakerWorkteamNotificationConfigurationOutputReference <a name="SagemakerWorkteamNotificationConfigurationOutputReference" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamNotificationConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamNotificationConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -2781,6 +2793,8 @@ public IResolvable|SagemakerWorkteamNotificationConfiguration InternalValue { ge
 
 ### SagemakerWorkteamTagsList <a name="SagemakerWorkteamTagsList" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamTagsList.Initializer"></a>
 
 ```csharp
@@ -2940,6 +2954,8 @@ public IResolvable|SagemakerWorkteamTags[] InternalValue { get; }
 
 
 ### SagemakerWorkteamTagsOutputReference <a name="SagemakerWorkteamTagsOutputReference" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerWorkteam.SagemakerWorkteamTagsOutputReference.Initializer"></a>
 

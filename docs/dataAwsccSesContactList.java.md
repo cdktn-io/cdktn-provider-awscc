@@ -4,7 +4,9 @@
 
 ### DataAwsccSesContactList <a name="DataAwsccSesContactList" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list awscc_ses_contact_list}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list | awscc_ses_contact_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactList.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list#id DataAwsccSesContactList#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list#id | DataAwsccSesContactList#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccSesContactList to
 
 The id of the existing DataAwsccSesContactList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -840,7 +842,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list#id DataAwsccSesContactList#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_contact_list#id | DataAwsccSesContactList#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -874,6 +876,8 @@ DataAwsccSesContactListTopics.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSesContactListTagsList <a name="DataAwsccSesContactListTagsList" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTagsList.Initializer"></a>
 
@@ -1023,6 +1027,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSesContactListTagsOutputReference <a name="DataAwsccSesContactListTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTagsOutputReference.Initializer"></a>
 
@@ -1313,6 +1319,8 @@ public DataAwsccSesContactListTags getInternalValue();
 
 ### DataAwsccSesContactListTopicsList <a name="DataAwsccSesContactListTopicsList" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTopicsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTopicsList.Initializer"></a>
 
 ```java
@@ -1461,6 +1469,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccSesContactListTopicsOutputReference <a name="DataAwsccSesContactListTopicsOutputReference" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTopicsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesContactList.DataAwsccSesContactListTopicsOutputReference.Initializer"></a>
 

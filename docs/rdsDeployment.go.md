@@ -4,7 +4,9 @@
 
 ### RdsDeployment <a name="RdsDeployment" id="@cdktn/provider-awscc.rdsDeployment.RdsDeployment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment awscc_rds_deployment}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment | awscc_rds_deployment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeployment.Initializer"></a>
 
@@ -607,7 +609,7 @@ The construct id used in the generated config for the RdsDeployment to import.
 
 The id of the existing RdsDeployment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1290,7 +1292,7 @@ BlueGreenDeploymentName *string
 
 The name of the Blue/Green Deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#blue_green_deployment_name RdsDeployment#blue_green_deployment_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#blue_green_deployment_name | RdsDeployment#blue_green_deployment_name}
 
 ---
 
@@ -1304,7 +1306,7 @@ Source *string
 
 The ARN of the source production database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#source RdsDeployment#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#source | RdsDeployment#source}
 
 ---
 
@@ -1318,7 +1320,7 @@ Tags interface{}
 
 The tags assigned to the Blue/Green Deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#tags RdsDeployment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#tags | RdsDeployment#tags}
 
 ---
 
@@ -1332,7 +1334,7 @@ TargetAllocatedStorage *f64
 
 The allocated storage size in GiB for the target DB instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_allocated_storage RdsDeployment#target_allocated_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_allocated_storage | RdsDeployment#target_allocated_storage}
 
 ---
 
@@ -1346,7 +1348,7 @@ TargetDbClusterParameterGroupName *string
 
 The DB cluster parameter group for the target Aurora DB cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_db_cluster_parameter_group_name RdsDeployment#target_db_cluster_parameter_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_db_cluster_parameter_group_name | RdsDeployment#target_db_cluster_parameter_group_name}
 
 ---
 
@@ -1360,7 +1362,7 @@ TargetDbInstanceClass *string
 
 The DB instance class for target RDS DB instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_db_instance_class RdsDeployment#target_db_instance_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_db_instance_class | RdsDeployment#target_db_instance_class}
 
 ---
 
@@ -1374,7 +1376,7 @@ TargetDbParameterGroupName *string
 
 The DB parameter group for the target DB instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_db_parameter_group_name RdsDeployment#target_db_parameter_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_db_parameter_group_name | RdsDeployment#target_db_parameter_group_name}
 
 ---
 
@@ -1388,7 +1390,7 @@ TargetEngineVersion *string
 
 The DB engine version for the target database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_engine_version RdsDeployment#target_engine_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_engine_version | RdsDeployment#target_engine_version}
 
 ---
 
@@ -1402,7 +1404,7 @@ TargetIops *f64
 
 The Provisioned IOPS value for the target DB instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_iops RdsDeployment#target_iops}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_iops | RdsDeployment#target_iops}
 
 ---
 
@@ -1416,7 +1418,7 @@ TargetStorageThroughput *f64
 
 The storage throughput value for the target DB instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_storage_throughput RdsDeployment#target_storage_throughput}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_storage_throughput | RdsDeployment#target_storage_throughput}
 
 ---
 
@@ -1430,7 +1432,7 @@ TargetStorageType *string
 
 The storage type for the target DB instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_storage_type RdsDeployment#target_storage_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#target_storage_type | RdsDeployment#target_storage_type}
 
 ---
 
@@ -1444,7 +1446,7 @@ UpgradeTargetStorageConfig interface{}
 
 Whether to upgrade the storage file system configuration on the target database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#upgrade_target_storage_config RdsDeployment#upgrade_target_storage_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#upgrade_target_storage_config | RdsDeployment#upgrade_target_storage_config}
 
 ---
 
@@ -1493,7 +1495,7 @@ Key *string
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#key RdsDeployment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#key | RdsDeployment#key}
 
 ---
 
@@ -1507,7 +1509,7 @@ Value *string
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#value RdsDeployment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_deployment#value | RdsDeployment#value}
 
 ---
 
@@ -1527,6 +1529,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/rds/v3/rdsdeployment"
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RdsDeploymentSwitchoverDetailsList <a name="RdsDeploymentSwitchoverDetailsList" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentSwitchoverDetailsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentSwitchoverDetailsList.Initializer"></a>
 
@@ -1676,6 +1680,8 @@ func Fqn() *string
 
 
 ### RdsDeploymentSwitchoverDetailsOutputReference <a name="RdsDeploymentSwitchoverDetailsOutputReference" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentSwitchoverDetailsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentSwitchoverDetailsOutputReference.Initializer"></a>
 
@@ -1977,6 +1983,8 @@ func InternalValue() RdsDeploymentSwitchoverDetails
 
 ### RdsDeploymentTagsList <a name="RdsDeploymentTagsList" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTagsList.Initializer"></a>
 
 ```go
@@ -2136,6 +2144,8 @@ func InternalValue() interface{}
 
 
 ### RdsDeploymentTagsOutputReference <a name="RdsDeploymentTagsOutputReference" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTagsOutputReference.Initializer"></a>
 
@@ -2462,6 +2472,8 @@ func InternalValue() interface{}
 
 ### RdsDeploymentTasksList <a name="RdsDeploymentTasksList" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTasksList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTasksList.Initializer"></a>
 
 ```go
@@ -2610,6 +2622,8 @@ func Fqn() *string
 
 
 ### RdsDeploymentTasksOutputReference <a name="RdsDeploymentTasksOutputReference" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTasksOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDeployment.RdsDeploymentTasksOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### IvsPublicKey <a name="IvsPublicKey" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key awscc_ivs_public_key}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key | awscc_ivs_public_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKey.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 Name of the public key to be imported. The value does not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#name IvsPublicKey#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#name | IvsPublicKey#name}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The public portion of a customer-generated key pair. This field is required to create the AWS::IVS::PublicKey resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#public_key_material IvsPublicKey#public_key_material}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#public_key_material | IvsPublicKey#public_key_material}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of key-value pairs that contain metadata for the asset model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#tags IvsPublicKey#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#tags | IvsPublicKey#tags}
 
 ---
 
@@ -646,7 +648,7 @@ The construct id used in the generated config for the IvsPublicKey to import.
 
 The id of the existing IvsPublicKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1058,7 +1060,7 @@ public java.lang.String getName();
 
 Name of the public key to be imported. The value does not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#name IvsPublicKey#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#name | IvsPublicKey#name}
 
 ---
 
@@ -1072,7 +1074,7 @@ public java.lang.String getPublicKeyMaterial();
 
 The public portion of a customer-generated key pair. This field is required to create the AWS::IVS::PublicKey resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#public_key_material IvsPublicKey#public_key_material}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#public_key_material | IvsPublicKey#public_key_material}
 
 ---
 
@@ -1086,7 +1088,7 @@ public IResolvable|java.util.List<IvsPublicKeyTags> getTags();
 
 A list of key-value pairs that contain metadata for the asset model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#tags IvsPublicKey#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#tags | IvsPublicKey#tags}
 
 ---
 
@@ -1107,8 +1109,8 @@ IvsPublicKeyTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key IvsPublicKey#key}. |
-| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value IvsPublicKey#value}. |
+| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key \| IvsPublicKey#key}. |
+| <code><a href="#@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value \| IvsPublicKey#value}. |
 
 ---
 
@@ -1120,7 +1122,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key IvsPublicKey#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#key | IvsPublicKey#key}.
 
 ---
 
@@ -1132,13 +1134,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value IvsPublicKey#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_public_key#value | IvsPublicKey#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IvsPublicKeyTagsList <a name="IvsPublicKeyTagsList" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsList.Initializer"></a>
 
@@ -1299,6 +1303,8 @@ public IResolvable|java.util.List<IvsPublicKeyTags> getInternalValue();
 
 
 ### IvsPublicKeyTagsOutputReference <a name="IvsPublicKeyTagsOutputReference" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPublicKey.IvsPublicKeyTagsOutputReference.Initializer"></a>
 

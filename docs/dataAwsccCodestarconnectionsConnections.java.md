@@ -4,7 +4,9 @@
 
 ### DataAwsccCodestarconnectionsConnections <a name="DataAwsccCodestarconnectionsConnections" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsConnections.DataAwsccCodestarconnectionsConnections"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codestarconnections_connections awscc_codestarconnections_connections}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codestarconnections_connections | awscc_codestarconnections_connections}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCodestarconnectionsConnections.DataAwsccCodestarconnectionsConnections.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccCodestarconnectio
 
 The id of the existing DataAwsccCodestarconnectionsConnections that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codestarconnections_connections#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/codestarconnections_connections#import | import section} in the documentation of this resource for the id to use
 
 ---
 

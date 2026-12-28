@@ -4,7 +4,9 @@
 
 ### DataAwsccEventsv2EventBus <a name="DataAwsccEventsv2EventBus" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBus"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventsv2_event_bus awscc_eventsv2_event_bus}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventsv2_event_bus | awscc_eventsv2_event_bus}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBus.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEventsv2EventBus 
 
 The id of the existing DataAwsccEventsv2EventBus that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventsv2_event_bus#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventsv2_event_bus#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -821,7 +823,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventsv2_event_bus#id DataAwsccEventsv2EventBus#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventsv2_event_bus#id | DataAwsccEventsv2EventBus#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -864,6 +866,8 @@ const dataAwsccEventsv2EventBusTags: dataAwsccEventsv2EventBus.DataAwsccEventsv2
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEventsv2EventBusEncryptionConfigurationOutputReference <a name="DataAwsccEventsv2EventBusEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -1125,6 +1129,8 @@ public readonly internalValue: DataAwsccEventsv2EventBusEncryptionConfiguration;
 
 ### DataAwsccEventsv2EventBusStorageConfigurationOutputReference <a name="DataAwsccEventsv2EventBusStorageConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusStorageConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusStorageConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -1385,6 +1391,8 @@ public readonly internalValue: DataAwsccEventsv2EventBusStorageConfiguration;
 
 ### DataAwsccEventsv2EventBusTagsList <a name="DataAwsccEventsv2EventBusTagsList" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusTagsList.Initializer"></a>
 
 ```typescript
@@ -1533,6 +1541,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccEventsv2EventBusTagsOutputReference <a name="DataAwsccEventsv2EventBusTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventsv2EventBus.DataAwsccEventsv2EventBusTagsOutputReference.Initializer"></a>
 

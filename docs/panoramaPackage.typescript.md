@@ -4,7 +4,9 @@
 
 ### PanoramaPackage <a name="PanoramaPackage" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package awscc_panorama_package}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package | awscc_panorama_package}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackage.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the PanoramaPackage to import.
 
 The id of the existing PanoramaPackage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -976,7 +978,7 @@ public readonly packageName: string;
 
 A name for the package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#package_name PanoramaPackage#package_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#package_name | PanoramaPackage#package_name}
 
 ---
 
@@ -990,7 +992,7 @@ public readonly storageLocation: PanoramaPackageStorageLocation;
 
 A storage location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#storage_location PanoramaPackage#storage_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#storage_location | PanoramaPackage#storage_location}
 
 ---
 
@@ -1004,7 +1006,7 @@ public readonly tags: IResolvable | PanoramaPackageTags[];
 
 Tags for the package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#tags PanoramaPackage#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#tags | PanoramaPackage#tags}
 
 ---
 
@@ -1033,8 +1035,8 @@ const panoramaPackageTags: panoramaPackage.PanoramaPackageTags = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#key PanoramaPackage#key}. |
-| <code><a href="#@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#value PanoramaPackage#value}. |
+| <code><a href="#@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#key \| PanoramaPackage#key}. |
+| <code><a href="#@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#value \| PanoramaPackage#value}. |
 
 ---
 
@@ -1046,7 +1048,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#key PanoramaPackage#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#key | PanoramaPackage#key}.
 
 ---
 
@@ -1058,13 +1060,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#value PanoramaPackage#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package#value | PanoramaPackage#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PanoramaPackageStorageLocationOutputReference <a name="PanoramaPackageStorageLocationOutputReference" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackageStorageLocationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackageStorageLocationOutputReference.Initializer"></a>
 
@@ -1370,6 +1374,8 @@ public readonly internalValue: IResolvable | PanoramaPackageStorageLocation;
 
 ### PanoramaPackageTagsList <a name="PanoramaPackageTagsList" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTagsList.Initializer"></a>
 
 ```typescript
@@ -1529,6 +1535,8 @@ public readonly internalValue: IResolvable | PanoramaPackageTags[];
 
 
 ### PanoramaPackageTagsOutputReference <a name="PanoramaPackageTagsOutputReference" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaPackage.PanoramaPackageTagsOutputReference.Initializer"></a>
 

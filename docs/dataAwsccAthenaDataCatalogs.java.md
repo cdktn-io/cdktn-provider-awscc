@@ -4,7 +4,9 @@
 
 ### DataAwsccAthenaDataCatalogs <a name="DataAwsccAthenaDataCatalogs" id="@cdktn/provider-awscc.dataAwsccAthenaDataCatalogs.DataAwsccAthenaDataCatalogs"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_data_catalogs awscc_athena_data_catalogs}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_data_catalogs | awscc_athena_data_catalogs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAthenaDataCatalogs.DataAwsccAthenaDataCatalogs.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccAthenaDataCatalog
 
 The id of the existing DataAwsccAthenaDataCatalogs that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_data_catalogs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_data_catalogs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

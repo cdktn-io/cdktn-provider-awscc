@@ -4,7 +4,9 @@
 
 ### RdsDbProxy <a name="RdsDbProxy" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy awscc_rds_db_proxy}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy | awscc_rds_db_proxy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxy.Initializer"></a>
 
@@ -130,7 +132,7 @@ The identifier for the proxy.
 
 This name must be unique for all proxies owned by your AWS account in the specified AWS Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#db_proxy_name RdsDbProxy#db_proxy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#db_proxy_name | RdsDbProxy#db_proxy_name}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The kinds of databases that the proxy can connect to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#engine_family RdsDbProxy#engine_family}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#engine_family | RdsDbProxy#engine_family}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of the IAM role that the proxy uses to access secrets in AWS Secrets Manager.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#role_arn RdsDbProxy#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#role_arn | RdsDbProxy#role_arn}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 VPC subnet IDs to associate with the new proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_subnet_ids RdsDbProxy#vpc_subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_subnet_ids | RdsDbProxy#vpc_subnet_ids}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The authorization mechanism that the proxy uses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#auth RdsDbProxy#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#auth | RdsDbProxy#auth}
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Whether the proxy includes detailed information about SQL statements in its logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#debug_logging RdsDbProxy#debug_logging}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#debug_logging | RdsDbProxy#debug_logging}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The default authentication scheme that the proxy uses for client connections to the proxy and connections from the proxy to the underlying database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#default_auth_scheme RdsDbProxy#default_auth_scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#default_auth_scheme | RdsDbProxy#default_auth_scheme}
 
 ---
 
@@ -202,7 +204,7 @@ The network type of the DB proxy endpoint.
 
 The network type determines the IP version that the proxy endpoint supports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#endpoint_network_type RdsDbProxy#endpoint_network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#endpoint_network_type | RdsDbProxy#endpoint_network_type}
 
 ---
 
@@ -212,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The number of seconds that a connection to the proxy can be inactive before the proxy disconnects it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#idle_client_timeout RdsDbProxy#idle_client_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#idle_client_timeout | RdsDbProxy#idle_client_timeout}
 
 ---
 
@@ -222,7 +224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A Boolean parameter that specifies whether Transport Layer Security (TLS) encryption is required for connections to the proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#require_tls RdsDbProxy#require_tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#require_tls | RdsDbProxy#require_tls}
 
 ---
 
@@ -232,7 +234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An optional set of key-value pairs to associate arbitrary data of your choosing with the proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#tags RdsDbProxy#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#tags | RdsDbProxy#tags}
 
 ---
 
@@ -244,7 +246,7 @@ The network type that the proxy uses to connect to the target database.
 
 The network type determines the IP version that the proxy uses for connections to the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#target_connection_network_type RdsDbProxy#target_connection_network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#target_connection_network_type | RdsDbProxy#target_connection_network_type}
 
 ---
 
@@ -254,7 +256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 VPC security group IDs to associate with the new proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_security_group_ids RdsDbProxy#vpc_security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_security_group_ids | RdsDbProxy#vpc_security_group_ids}
 
 ---
 
@@ -827,7 +829,7 @@ The construct id used in the generated config for the RdsDbProxy to import.
 
 The id of the existing RdsDbProxy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1390,7 +1392,7 @@ public java.lang.String getAuthScheme();
 
 The type of authentication that the proxy uses for connections from the proxy to the underlying database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#auth_scheme RdsDbProxy#auth_scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#auth_scheme | RdsDbProxy#auth_scheme}
 
 ---
 
@@ -1404,7 +1406,7 @@ public java.lang.String getClientPasswordAuthType();
 
 The type of authentication the proxy uses for connections from clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#client_password_auth_type RdsDbProxy#client_password_auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#client_password_auth_type | RdsDbProxy#client_password_auth_type}
 
 ---
 
@@ -1418,7 +1420,7 @@ public java.lang.String getDescription();
 
 A user-specified description about the authentication used by a proxy to log in as a specific database user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#description RdsDbProxy#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#description | RdsDbProxy#description}
 
 ---
 
@@ -1434,7 +1436,7 @@ Whether to require or disallow Amazon Web Services Identity and Access Managemen
 
 The ENABLED value is valid only for proxies with RDS for Microsoft SQL Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#iam_auth RdsDbProxy#iam_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#iam_auth | RdsDbProxy#iam_auth}
 
 ---
 
@@ -1450,7 +1452,7 @@ The Amazon Resource Name (ARN) representing the secret that the proxy uses to au
 
 These secrets are stored within Amazon Secrets Manager.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#secret_arn RdsDbProxy#secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#secret_arn | RdsDbProxy#secret_arn}
 
 ---
 
@@ -1594,7 +1596,7 @@ The identifier for the proxy.
 
 This name must be unique for all proxies owned by your AWS account in the specified AWS Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#db_proxy_name RdsDbProxy#db_proxy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#db_proxy_name | RdsDbProxy#db_proxy_name}
 
 ---
 
@@ -1608,7 +1610,7 @@ public java.lang.String getEngineFamily();
 
 The kinds of databases that the proxy can connect to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#engine_family RdsDbProxy#engine_family}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#engine_family | RdsDbProxy#engine_family}
 
 ---
 
@@ -1622,7 +1624,7 @@ public java.lang.String getRoleArn();
 
 The Amazon Resource Name (ARN) of the IAM role that the proxy uses to access secrets in AWS Secrets Manager.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#role_arn RdsDbProxy#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#role_arn | RdsDbProxy#role_arn}
 
 ---
 
@@ -1636,7 +1638,7 @@ public java.util.List<java.lang.String> getVpcSubnetIds();
 
 VPC subnet IDs to associate with the new proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_subnet_ids RdsDbProxy#vpc_subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_subnet_ids | RdsDbProxy#vpc_subnet_ids}
 
 ---
 
@@ -1650,7 +1652,7 @@ public IResolvable|java.util.List<RdsDbProxyAuth> getAuth();
 
 The authorization mechanism that the proxy uses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#auth RdsDbProxy#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#auth | RdsDbProxy#auth}
 
 ---
 
@@ -1664,7 +1666,7 @@ public java.lang.Boolean|IResolvable getDebugLogging();
 
 Whether the proxy includes detailed information about SQL statements in its logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#debug_logging RdsDbProxy#debug_logging}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#debug_logging | RdsDbProxy#debug_logging}
 
 ---
 
@@ -1678,7 +1680,7 @@ public java.lang.String getDefaultAuthScheme();
 
 The default authentication scheme that the proxy uses for client connections to the proxy and connections from the proxy to the underlying database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#default_auth_scheme RdsDbProxy#default_auth_scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#default_auth_scheme | RdsDbProxy#default_auth_scheme}
 
 ---
 
@@ -1694,7 +1696,7 @@ The network type of the DB proxy endpoint.
 
 The network type determines the IP version that the proxy endpoint supports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#endpoint_network_type RdsDbProxy#endpoint_network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#endpoint_network_type | RdsDbProxy#endpoint_network_type}
 
 ---
 
@@ -1708,7 +1710,7 @@ public java.lang.Number getIdleClientTimeout();
 
 The number of seconds that a connection to the proxy can be inactive before the proxy disconnects it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#idle_client_timeout RdsDbProxy#idle_client_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#idle_client_timeout | RdsDbProxy#idle_client_timeout}
 
 ---
 
@@ -1722,7 +1724,7 @@ public java.lang.Boolean|IResolvable getRequireTls();
 
 A Boolean parameter that specifies whether Transport Layer Security (TLS) encryption is required for connections to the proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#require_tls RdsDbProxy#require_tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#require_tls | RdsDbProxy#require_tls}
 
 ---
 
@@ -1736,7 +1738,7 @@ public IResolvable|java.util.List<RdsDbProxyTags> getTags();
 
 An optional set of key-value pairs to associate arbitrary data of your choosing with the proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#tags RdsDbProxy#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#tags | RdsDbProxy#tags}
 
 ---
 
@@ -1752,7 +1754,7 @@ The network type that the proxy uses to connect to the target database.
 
 The network type determines the IP version that the proxy uses for connections to the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#target_connection_network_type RdsDbProxy#target_connection_network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#target_connection_network_type | RdsDbProxy#target_connection_network_type}
 
 ---
 
@@ -1766,7 +1768,7 @@ public java.util.List<java.lang.String> getVpcSecurityGroupIds();
 
 VPC security group IDs to associate with the new proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_security_group_ids RdsDbProxy#vpc_security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#vpc_security_group_ids | RdsDbProxy#vpc_security_group_ids}
 
 ---
 
@@ -1787,8 +1789,8 @@ RdsDbProxyTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#key RdsDbProxy#key}. |
-| <code><a href="#@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#value RdsDbProxy#value}. |
+| <code><a href="#@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#key \| RdsDbProxy#key}. |
+| <code><a href="#@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#value \| RdsDbProxy#value}. |
 
 ---
 
@@ -1800,7 +1802,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#key RdsDbProxy#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#key | RdsDbProxy#key}.
 
 ---
 
@@ -1812,13 +1814,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#value RdsDbProxy#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_db_proxy#value | RdsDbProxy#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RdsDbProxyAuthList <a name="RdsDbProxyAuthList" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyAuthList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyAuthList.Initializer"></a>
 
@@ -1979,6 +1983,8 @@ public IResolvable|java.util.List<RdsDbProxyAuth> getInternalValue();
 
 
 ### RdsDbProxyAuthOutputReference <a name="RdsDbProxyAuthOutputReference" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyAuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyAuthOutputReference.Initializer"></a>
 
@@ -2392,6 +2398,8 @@ public IResolvable|RdsDbProxyAuth getInternalValue();
 
 ### RdsDbProxyTagsList <a name="RdsDbProxyTagsList" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTagsList.Initializer"></a>
 
 ```java
@@ -2551,6 +2559,8 @@ public IResolvable|java.util.List<RdsDbProxyTags> getInternalValue();
 
 
 ### RdsDbProxyTagsOutputReference <a name="RdsDbProxyTagsOutputReference" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsDbProxy.RdsDbProxyTagsOutputReference.Initializer"></a>
 

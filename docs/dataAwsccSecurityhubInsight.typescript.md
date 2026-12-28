@@ -4,7 +4,9 @@
 
 ### DataAwsccSecurityhubInsight <a name="DataAwsccSecurityhubInsight" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsight"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight awscc_securityhub_insight}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight | awscc_securityhub_insight}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsight.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSecurityhubInsigh
 
 The id of the existing DataAwsccSecurityhubInsight that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -766,7 +768,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id DataAwsccSecurityhubInsight#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/securityhub_insight#id | DataAwsccSecurityhubInsight#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2053,6 +2055,8 @@ const dataAwsccSecurityhubInsightFiltersWorkflowStatus: dataAwsccSecurityhubInsi
 
 ### DataAwsccSecurityhubInsightFiltersConfidenceList <a name="DataAwsccSecurityhubInsightFiltersConfidenceList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceList.Initializer"></a>
 
 ```typescript
@@ -2201,6 +2205,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSecurityhubInsightFiltersConfidenceOutputReference <a name="DataAwsccSecurityhubInsightFiltersConfidenceOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersConfidenceOutputReference.Initializer"></a>
 
@@ -2502,6 +2508,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFiltersConfidence;
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference <a name="DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtDateRangeOutputReference.Initializer"></a>
 
 ```typescript
@@ -2773,6 +2781,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFiltersCreatedAtDateRa
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtList <a name="DataAwsccSecurityhubInsightFiltersCreatedAtList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtList.Initializer"></a>
 
 ```typescript
@@ -2921,6 +2931,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference <a name="DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersCreatedAtOutputReference.Initializer"></a>
 
@@ -3222,6 +3234,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFiltersCreatedAt;
 
 ### DataAwsccSecurityhubInsightFiltersIdList <a name="DataAwsccSecurityhubInsightFiltersIdList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdList.Initializer"></a>
 
 ```typescript
@@ -3370,6 +3384,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSecurityhubInsightFiltersIdOutputReference <a name="DataAwsccSecurityhubInsightFiltersIdOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersIdOutputReference.Initializer"></a>
 
@@ -3660,6 +3676,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFiltersId;
 
 ### DataAwsccSecurityhubInsightFiltersKeywordList <a name="DataAwsccSecurityhubInsightFiltersKeywordList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordList.Initializer"></a>
 
 ```typescript
@@ -3808,6 +3826,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSecurityhubInsightFiltersKeywordOutputReference <a name="DataAwsccSecurityhubInsightFiltersKeywordOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersKeywordOutputReference.Initializer"></a>
 
@@ -4087,6 +4107,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFiltersKeyword;
 
 ### DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List <a name="DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4List.Initializer"></a>
 
 ```typescript
@@ -4235,6 +4257,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference <a name="DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersNetworkSourceIpV4OutputReference.Initializer"></a>
 
@@ -4513,6 +4537,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFiltersNetworkSourceIp
 
 
 ### DataAwsccSecurityhubInsightFiltersOutputReference <a name="DataAwsccSecurityhubInsightFiltersOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersOutputReference.Initializer"></a>
 
@@ -5907,6 +5933,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFilters;
 
 ### DataAwsccSecurityhubInsightFiltersResourceTagsList <a name="DataAwsccSecurityhubInsightFiltersResourceTagsList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsList.Initializer"></a>
 
 ```typescript
@@ -6055,6 +6083,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference <a name="DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersResourceTagsOutputReference.Initializer"></a>
 
@@ -6356,6 +6386,8 @@ public readonly internalValue: DataAwsccSecurityhubInsightFiltersResourceTags;
 
 ### DataAwsccSecurityhubInsightFiltersSampleList <a name="DataAwsccSecurityhubInsightFiltersSampleList" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleList.Initializer"></a>
 
 ```typescript
@@ -6504,6 +6536,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSecurityhubInsightFiltersSampleOutputReference <a name="DataAwsccSecurityhubInsightFiltersSampleOutputReference" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSecurityhubInsight.DataAwsccSecurityhubInsightFiltersSampleOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### Eventsv2EventSource <a name="Eventsv2EventSource" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source awscc_eventsv2_event_source}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source | awscc_eventsv2_event_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSource.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the Eventsv2EventSource to imp
 
 The id of the existing Eventsv2EventSource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1087,7 +1089,7 @@ public readonly configuration: Eventsv2EventSourceConfiguration;
 
 The event source configuration. Specify exactly one of AwsServiceEventsConfiguration, PartnerEventsConfiguration or WebhookEventsConfiguration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#configuration Eventsv2EventSource#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#configuration | Eventsv2EventSource#configuration}
 
 ---
 
@@ -1101,7 +1103,7 @@ public readonly eventBusArn: string;
 
 The ARN of the custom event bus the event source forwards onto.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#event_bus_arn Eventsv2EventSource#event_bus_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#event_bus_arn | Eventsv2EventSource#event_bus_arn}
 
 ---
 
@@ -1117,7 +1119,7 @@ The name of the event source.
 
 The first character must be alphanumeric; the remaining characters may also include '.', '-', and '_'. Names cannot begin with the reserved aws. prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#name Eventsv2EventSource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#name | Eventsv2EventSource#name}
 
 ---
 
@@ -1131,7 +1133,7 @@ public readonly description: string;
 
 A description of the event source. Control characters and Unicode line separators are not allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#description Eventsv2EventSource#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#description | Eventsv2EventSource#description}
 
 ---
 
@@ -1147,7 +1149,7 @@ Values EventBridge generated for the event source, such as a webhook's URL and t
 
 Absent for event source types that have no generated values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#details Eventsv2EventSource#details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#details | Eventsv2EventSource#details}
 
 ---
 
@@ -1161,7 +1163,7 @@ public readonly tags: IResolvable | Eventsv2EventSourceTags[];
 
 The tags assigned to the event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#tags Eventsv2EventSource#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#tags | Eventsv2EventSource#tags}
 
 ---
 
@@ -1195,7 +1197,7 @@ public readonly awsServiceEventsConfiguration: Eventsv2EventSourceConfigurationA
 
 Configuration for forwarding a single AWS service's events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#aws_service_events_configuration Eventsv2EventSource#aws_service_events_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#aws_service_events_configuration | Eventsv2EventSource#aws_service_events_configuration}
 
 ---
 
@@ -1209,7 +1211,7 @@ public readonly partnerEventsConfiguration: Eventsv2EventSourceConfigurationPart
 
 Configuration for forwarding a partner event source's events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#partner_events_configuration Eventsv2EventSource#partner_events_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#partner_events_configuration | Eventsv2EventSource#partner_events_configuration}
 
 ---
 
@@ -1223,7 +1225,7 @@ public readonly webhookEventsConfiguration: Eventsv2EventSourceConfigurationWebh
 
 Configuration for receiving events that an external provider sends to a webhook URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#webhook_events_configuration Eventsv2EventSource#webhook_events_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#webhook_events_configuration | Eventsv2EventSource#webhook_events_configuration}
 
 ---
 
@@ -1257,7 +1259,7 @@ public readonly awsService: string;
 
 A single AWS service source identifier, for example aws.s3. Wildcards and lists are not allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#aws_service Eventsv2EventSource#aws_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#aws_service | Eventsv2EventSource#aws_service}
 
 ---
 
@@ -1271,7 +1273,7 @@ public readonly onFailureConfiguration: Eventsv2EventSourceConfigurationAwsServi
 
 The destination for events that could not be forwarded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#on_failure_configuration Eventsv2EventSource#on_failure_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#on_failure_configuration | Eventsv2EventSource#on_failure_configuration}
 
 ---
 
@@ -1287,7 +1289,7 @@ A filter pattern, as a JSON string, that defines which events from the specified
 
 Do not include source, account, or region as top-level fields. If you do not specify a pattern, all events from the service are forwarded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#pattern Eventsv2EventSource#pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#pattern | Eventsv2EventSource#pattern}
 
 ---
 
@@ -1321,7 +1323,7 @@ The ARN of the Amazon SQS standard queue that receives events that could not be 
 
 FIFO queues are not supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#arn Eventsv2EventSource#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#arn | Eventsv2EventSource#arn}
 
 ---
 
@@ -1356,7 +1358,7 @@ public readonly onFailureConfiguration: Eventsv2EventSourceConfigurationPartnerE
 
 The destination for events that could not be forwarded, covering both the forwarding target and the managed partner event bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#on_failure_configuration Eventsv2EventSource#on_failure_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#on_failure_configuration | Eventsv2EventSource#on_failure_configuration}
 
 ---
 
@@ -1372,7 +1374,7 @@ The identifier of the AWS KMS customer managed key for EventBridge to use, if yo
 
 The identifier can be the key Amazon Resource Name (ARN), KeyId, key alias, or key alias ARN. If you do not specify a customer managed key identifier, EventBridge uses an AWS owned key to encrypt events on the event bus.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#partner_bus_kms_key_identifier Eventsv2EventSource#partner_bus_kms_key_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#partner_bus_kms_key_identifier | Eventsv2EventSource#partner_bus_kms_key_identifier}
 
 ---
 
@@ -1388,7 +1390,7 @@ The ARN of the partner event source to forward.
 
 The partner owns the event source, so the ARN's account segment is empty. Changing this property replaces the event source. Because Name and EventBusArn together identify an event source, and the replacement is created before the old resource is deleted, change Name in the same update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#partner_event_source_arn Eventsv2EventSource#partner_event_source_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#partner_event_source_arn | Eventsv2EventSource#partner_event_source_arn}
 
 ---
 
@@ -1404,7 +1406,7 @@ A filter pattern, as a JSON string, that defines which events from the specified
 
 If you do not specify a pattern, all events from the partner event source are forwarded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#pattern Eventsv2EventSource#pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#pattern | Eventsv2EventSource#pattern}
 
 ---
 
@@ -1438,7 +1440,7 @@ The ARN of the Amazon SQS standard queue that receives events that could not be 
 
 FIFO queues are not supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#arn Eventsv2EventSource#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#arn | Eventsv2EventSource#arn}
 
 ---
 
@@ -1477,7 +1479,7 @@ How the provider authenticates its requests.
 
 Set exactly one authentication type. You can't change the type after you create the event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#auth_configuration Eventsv2EventSource#auth_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#auth_configuration | Eventsv2EventSource#auth_configuration}
 
 ---
 
@@ -1493,7 +1495,7 @@ Deduplicates the event source's events on the event bus.
 
 If you do not specify a configuration, EventBridge does not deduplicate events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#deduplication_configuration Eventsv2EventSource#deduplication_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#deduplication_configuration | Eventsv2EventSource#deduplication_configuration}
 
 ---
 
@@ -1509,7 +1511,7 @@ The AWS KMS key that encrypts the event source's secret in AWS Secrets Manager.
 
 If you do not specify a key, the secret is encrypted with the AWS managed key aws/secretsmanager. A key you specify must be an enabled customer managed key in your account and Region. Changing the key re-encrypts the secret under the new key. The previous key can still decrypt the stored versions until the credential is next rotated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#kms_key_identifier Eventsv2EventSource#kms_key_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#kms_key_identifier | Eventsv2EventSource#kms_key_identifier}
 
 ---
 
@@ -1525,7 +1527,7 @@ The log records Amazon EventBridge delivers for the webhook requests this event 
 
 If you do not specify a configuration, EventBridge delivers no logs. Logs are delivered to the destinations you configure with Amazon CloudWatch Logs vended log delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#log_configuration Eventsv2EventSource#log_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#log_configuration | Eventsv2EventSource#log_configuration}
 
 ---
 
@@ -1541,7 +1543,7 @@ The HTTP request headers to add to each event's metadata, up to 20.
 
 Header names are case-insensitive and cannot repeat. Amazon EventBridge adds each header under its lowercase name. If you do not specify headers, EventBridge adds none. You cannot list headers that carry credentials or describe the network path, or the header that carries the static token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#metadata_http_headers Eventsv2EventSource#metadata_http_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#metadata_http_headers | Eventsv2EventSource#metadata_http_headers}
 
 ---
 
@@ -1557,7 +1559,7 @@ The ARN of the IAM role that Amazon EventBridge assumes to put the webhook's eve
 
 The role must belong to the calling account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#role_arn Eventsv2EventSource#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#role_arn | Eventsv2EventSource#role_arn}
 
 ---
 
@@ -1591,7 +1593,7 @@ public readonly basicHttpAuthConfiguration: Eventsv2EventSourceConfigurationWebh
 
 The provider sends HTTP Basic authentication credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#basic_http_auth_configuration Eventsv2EventSource#basic_http_auth_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#basic_http_auth_configuration | Eventsv2EventSource#basic_http_auth_configuration}
 
 ---
 
@@ -1605,7 +1607,7 @@ public readonly hmacAuthConfiguration: Eventsv2EventSourceConfigurationWebhookEv
 
 The provider signs each request with a hash-based message authentication code (HMAC) of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#hmac_auth_configuration Eventsv2EventSource#hmac_auth_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#hmac_auth_configuration | Eventsv2EventSource#hmac_auth_configuration}
 
 ---
 
@@ -1619,7 +1621,7 @@ public readonly staticTokenAuthConfiguration: Eventsv2EventSourceConfigurationWe
 
 The provider sends the secret as the value of an HTTP header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#static_token_auth_configuration Eventsv2EventSource#static_token_auth_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#static_token_auth_configuration | Eventsv2EventSource#static_token_auth_configuration}
 
 ---
 
@@ -1654,7 +1656,7 @@ The password.
 
 Set on create only: changing this value in a template has no effect. To change the password, call RotateWebhookCredentials. The username and the webhook URL do not change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#password Eventsv2EventSource#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#password | Eventsv2EventSource#password}
 
 ---
 
@@ -1670,7 +1672,7 @@ The username.
 
 Cannot contain a colon or whitespace. Changing the username requires replacing the event source, which also requires a new Name and gives the event source a new webhook URL. RotateWebhookCredentials cannot change the username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#username Eventsv2EventSource#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#username | Eventsv2EventSource#username}
 
 ---
 
@@ -1717,7 +1719,7 @@ Valid values:
 - SHA256 - SHA-256.
 - SHA1 - SHA-1. Not recommended. Use SHA1 only for interoperability with a provider that cannot sign with SHA-256.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#algorithm Eventsv2EventSource#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#algorithm | Eventsv2EventSource#algorithm}
 
 ---
 
@@ -1733,7 +1735,7 @@ The separator between parts of the signature header value, for example a comma f
 
 Required when TimestampHttpHeader is the same header as SignatureHttpHeader.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#delimiter Eventsv2EventSource#delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#delimiter | Eventsv2EventSource#delimiter}
 
 ---
 
@@ -1751,7 +1753,7 @@ Valid values:
 - HEX - Hexadecimal.
 - BASE64 - Base64.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#encoding Eventsv2EventSource#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#encoding | Eventsv2EventSource#encoding}
 
 ---
 
@@ -1765,7 +1767,7 @@ public readonly messageIdHttpHeader: string;
 
 The name of the header that carries the message ID. Required when SignedMessageComposition is MESSAGE_ID_DOT_TIMESTAMP_DOT_BODY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#message_id_http_header Eventsv2EventSource#message_id_http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#message_id_http_header | Eventsv2EventSource#message_id_http_header}
 
 ---
 
@@ -1781,7 +1783,7 @@ How the secret is encoded.
 
 RAW uses the secret's characters as the signing key. BASE64 decodes the secret first, as required by providers that issue Base64-encoded signing keys, such as those following the Standard Webhooks specification. If you do not specify an encoding, EventBridge uses RAW. Changing the encoding replaces the event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#secret_encoding Eventsv2EventSource#secret_encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#secret_encoding | Eventsv2EventSource#secret_encoding}
 
 ---
 
@@ -1797,7 +1799,7 @@ The signing key shared with the provider.
 
 If you do not specify a key, EventBridge generates one. EventBridge stores the key only in AWS Secrets Manager and never returns it. Set on create only: changing this value in a template has no effect. To change the key, call RotateWebhookCredentials. The webhook URL does not change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#secret_value Eventsv2EventSource#secret_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#secret_value | Eventsv2EventSource#secret_value}
 
 ---
 
@@ -1813,7 +1815,7 @@ The name of the header that carries the signature, for example X-Hub-Signature-2
 
 When TimestampHttpHeader names the same header, Delimiter, SignaturePrefix and TimestampPrefix are all required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#signature_http_header Eventsv2EventSource#signature_http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#signature_http_header | Eventsv2EventSource#signature_http_header}
 
 ---
 
@@ -1829,7 +1831,7 @@ The text that precedes the signature in the header value, for example sha256=.
 
 Required when TimestampHttpHeader is the same header as SignatureHttpHeader.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#signature_prefix Eventsv2EventSource#signature_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#signature_prefix | Eventsv2EventSource#signature_prefix}
 
 ---
 
@@ -1848,7 +1850,7 @@ Valid values:
 - TIMESTAMP_DOT_BODY - <timestamp>.<body>. Requires TimestampHttpHeader.
 - MESSAGE_ID_DOT_TIMESTAMP_DOT_BODY - <messageId>.<timestamp>.<body>, as in the Standard Webhooks specification. Requires TimestampHttpHeader and MessageIdHttpHeader.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#signed_message_composition Eventsv2EventSource#signed_message_composition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#signed_message_composition | Eventsv2EventSource#signed_message_composition}
 
 ---
 
@@ -1864,7 +1866,7 @@ The name of the header that carries the request timestamp.
 
 Required when SignedMessageComposition is TIMESTAMP_DOT_BODY or MESSAGE_ID_DOT_TIMESTAMP_DOT_BODY, or when TimestampToleranceInSeconds is set. When it names the same header as SignatureHttpHeader, Delimiter, SignaturePrefix and TimestampPrefix are all required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#timestamp_http_header Eventsv2EventSource#timestamp_http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#timestamp_http_header | Eventsv2EventSource#timestamp_http_header}
 
 ---
 
@@ -1880,7 +1882,7 @@ The text that precedes the timestamp in the header value, for example t=.
 
 Required when TimestampHttpHeader is the same header as SignatureHttpHeader.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#timestamp_prefix Eventsv2EventSource#timestamp_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#timestamp_prefix | Eventsv2EventSource#timestamp_prefix}
 
 ---
 
@@ -1896,7 +1898,7 @@ The maximum difference, in seconds, allowed between the request timestamp and th
 
 Requests outside this window are rejected. If you do not specify a tolerance, EventBridge uses 300 seconds. Requires TimestampHttpHeader.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#timestamp_tolerance_in_seconds Eventsv2EventSource#timestamp_tolerance_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#timestamp_tolerance_in_seconds | Eventsv2EventSource#timestamp_tolerance_in_seconds}
 
 ---
 
@@ -1931,7 +1933,7 @@ The token the provider sends in the header.
 
 If you do not specify a token, Amazon EventBridge generates one. EventBridge stores the token only in AWS Secrets Manager and never returns it. Set on create only: changing this value in a template has no effect. To change the token, call RotateWebhookCredentials. The webhook URL does not change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#secret_value Eventsv2EventSource#secret_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#secret_value | Eventsv2EventSource#secret_value}
 
 ---
 
@@ -1947,7 +1949,7 @@ The name of the header that carries the secret, for example X-Webhook-Secret.
 
 Must be a valid header name as defined in RFC 7230.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#token_http_header Eventsv2EventSource#token_http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#token_http_header | Eventsv2EventSource#token_http_header}
 
 ---
 
@@ -1982,7 +1984,7 @@ How EventBridge detects duplicate events.
 Valid values:
 - CONTENT_BASED - Detects duplicates by a hash of the event content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#deduplication_type Eventsv2EventSource#deduplication_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#deduplication_type | Eventsv2EventSource#deduplication_type}
 
 ---
 
@@ -2017,7 +2019,7 @@ Whether the event payload is included in emitted log records: FULL includes it i
 
 The default is ON_ERROR_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#include_payload Eventsv2EventSource#include_payload}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#include_payload | Eventsv2EventSource#include_payload}
 
 ---
 
@@ -2033,7 +2035,7 @@ The minimum log level: OFF (no logging), ERROR, or INFO.
 
 Records below this level are not emitted. The default is OFF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#level Eventsv2EventSource#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#level | Eventsv2EventSource#level}
 
 ---
 
@@ -2065,7 +2067,7 @@ public readonly webhookDetails: Eventsv2EventSourceDetailsWebhookDetails;
 
 Values generated for a webhook event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#webhook_details Eventsv2EventSource#webhook_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#webhook_details | Eventsv2EventSource#webhook_details}
 
 ---
 
@@ -2109,7 +2111,7 @@ public readonly key: string;
 
 The tag key. Unique per resource; keys are case sensitive. No leading or trailing whitespace (interior whitespace is allowed).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#key Eventsv2EventSource#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#key | Eventsv2EventSource#key}
 
 ---
 
@@ -2123,13 +2125,15 @@ public readonly value: string;
 
 The tag value. May be empty. No leading or trailing whitespace (interior whitespace is allowed).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#value Eventsv2EventSource#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eventsv2_event_source#value | Eventsv2EventSource#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationAwsServiceEventsConfigurationOutputReference.Initializer"></a>
 
@@ -2479,6 +2483,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationAws
 
 
 ### Eventsv2EventSourceConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationOutputReference.Initializer"></a>
 
@@ -2855,6 +2861,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfiguration;
 
 ### Eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationPartnerEventsConfigurationOnFailureConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -3132,6 +3140,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationPar
 
 
 ### Eventsv2EventSourceConfigurationPartnerEventsConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationPartnerEventsConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationPartnerEventsConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationPartnerEventsConfigurationOutputReference.Initializer"></a>
 
@@ -3511,6 +3521,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationPar
 
 ### Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationBasicHttpAuthConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationBasicHttpAuthConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationBasicHttpAuthConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationBasicHttpAuthConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -3817,6 +3829,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationWeb
 
 
 ### Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationHmacAuthConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationHmacAuthConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationHmacAuthConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationHmacAuthConfigurationOutputReference.Initializer"></a>
 
@@ -4415,6 +4429,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationWeb
 
 ### Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4790,6 +4806,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationWeb
 
 ### Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationStaticTokenAuthConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationStaticTokenAuthConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationStaticTokenAuthConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationAuthConfigurationStaticTokenAuthConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -5097,6 +5115,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationWeb
 
 ### Eventsv2EventSourceConfigurationWebhookEventsConfigurationDeduplicationConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationWebhookEventsConfigurationDeduplicationConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationDeduplicationConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationDeduplicationConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -5374,6 +5394,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationWeb
 
 
 ### Eventsv2EventSourceConfigurationWebhookEventsConfigurationLogConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationWebhookEventsConfigurationLogConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationLogConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationLogConfigurationOutputReference.Initializer"></a>
 
@@ -5681,6 +5703,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationWeb
 
 
 ### Eventsv2EventSourceConfigurationWebhookEventsConfigurationOutputReference <a name="Eventsv2EventSourceConfigurationWebhookEventsConfigurationOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceConfigurationWebhookEventsConfigurationOutputReference.Initializer"></a>
 
@@ -6144,6 +6168,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceConfigurationWeb
 
 ### Eventsv2EventSourceDetailsOutputReference <a name="Eventsv2EventSourceDetailsOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceDetailsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceDetailsOutputReference.Initializer"></a>
 
 ```typescript
@@ -6435,6 +6461,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceDetails;
 
 ### Eventsv2EventSourceDetailsWebhookDetailsOutputReference <a name="Eventsv2EventSourceDetailsWebhookDetailsOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceDetailsWebhookDetailsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceDetailsWebhookDetailsOutputReference.Initializer"></a>
 
 ```typescript
@@ -6706,6 +6734,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceDetailsWebhookDe
 
 ### Eventsv2EventSourceTagsList <a name="Eventsv2EventSourceTagsList" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceTagsList.Initializer"></a>
 
 ```typescript
@@ -6865,6 +6895,8 @@ public readonly internalValue: IResolvable | Eventsv2EventSourceTags[];
 
 
 ### Eventsv2EventSourceTagsOutputReference <a name="Eventsv2EventSourceTagsOutputReference" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eventsv2EventSource.Eventsv2EventSourceTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccCasesLayout <a name="DataAwsccCasesLayout" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayout"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_layout awscc_cases_layout}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_layout | awscc_cases_layout}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayout.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCasesLayout to im
 
 The id of the existing DataAwsccCasesLayout that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_layout#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_layout#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -819,7 +821,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_layout#id DataAwsccCasesLayout#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cases_layout#id | DataAwsccCasesLayout#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -972,6 +974,8 @@ new DataAwsccCasesLayoutTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccCasesLayoutContentBasicMoreInfoOutputReference <a name="DataAwsccCasesLayoutContentBasicMoreInfoOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoOutputReference.Initializer"></a>
 
@@ -1233,6 +1237,8 @@ public DataAwsccCasesLayoutContentBasicMoreInfo InternalValue { get; }
 
 ### DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsList <a name="DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsList" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsList.Initializer"></a>
 
 ```csharp
@@ -1381,6 +1387,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsOutputReference <a name="DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsOutputReference.Initializer"></a>
 
@@ -1660,6 +1668,8 @@ public DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupFields Internal
 
 ### DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupOutputReference <a name="DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroupOutputReference.Initializer"></a>
 
 ```csharp
@@ -1931,6 +1941,8 @@ public DataAwsccCasesLayoutContentBasicMoreInfoSectionsFieldGroup InternalValue 
 
 ### DataAwsccCasesLayoutContentBasicMoreInfoSectionsList <a name="DataAwsccCasesLayoutContentBasicMoreInfoSectionsList" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsList.Initializer"></a>
 
 ```csharp
@@ -2079,6 +2091,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccCasesLayoutContentBasicMoreInfoSectionsOutputReference <a name="DataAwsccCasesLayoutContentBasicMoreInfoSectionsOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicMoreInfoSectionsOutputReference.Initializer"></a>
 
@@ -2358,6 +2372,8 @@ public DataAwsccCasesLayoutContentBasicMoreInfoSections InternalValue { get; }
 
 ### DataAwsccCasesLayoutContentBasicOutputReference <a name="DataAwsccCasesLayoutContentBasicOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentBasicOutputReference.Initializer"></a>
 
 ```csharp
@@ -2629,6 +2645,8 @@ public DataAwsccCasesLayoutContentBasic InternalValue { get; }
 
 ### DataAwsccCasesLayoutContentOutputReference <a name="DataAwsccCasesLayoutContentOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutContentOutputReference.Initializer"></a>
 
 ```csharp
@@ -2889,6 +2907,8 @@ public DataAwsccCasesLayoutContent InternalValue { get; }
 
 ### DataAwsccCasesLayoutTagsList <a name="DataAwsccCasesLayoutTagsList" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutTagsList.Initializer"></a>
 
 ```csharp
@@ -3037,6 +3057,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccCasesLayoutTagsOutputReference <a name="DataAwsccCasesLayoutTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCasesLayout.DataAwsccCasesLayoutTagsOutputReference.Initializer"></a>
 

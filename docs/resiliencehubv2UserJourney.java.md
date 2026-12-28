@@ -4,7 +4,9 @@
 
 ### Resiliencehubv2UserJourney <a name="Resiliencehubv2UserJourney" id="@cdktn/provider-awscc.resiliencehubv2UserJourney.Resiliencehubv2UserJourney"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey awscc_resiliencehubv2_user_journey}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey | awscc_resiliencehubv2_user_journey}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubv2UserJourney.Resiliencehubv2UserJourney.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#name Resiliencehubv2UserJourney#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#name | Resiliencehubv2UserJourney#name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The system ARN or system ID that owns this user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#system_identifier Resiliencehubv2UserJourney#system_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#system_identifier | Resiliencehubv2UserJourney#system_identifier}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#description Resiliencehubv2UserJourney#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#description | Resiliencehubv2UserJourney#description}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the resilience policy to associate with this user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#policy_arn Resiliencehubv2UserJourney#policy_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#policy_arn | Resiliencehubv2UserJourney#policy_arn}
 
 ---
 
@@ -638,7 +640,7 @@ The construct id used in the generated config for the Resiliencehubv2UserJourney
 
 The id of the existing Resiliencehubv2UserJourney that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1085,7 +1087,7 @@ public java.lang.String getName();
 
 The name of the user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#name Resiliencehubv2UserJourney#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#name | Resiliencehubv2UserJourney#name}
 
 ---
 
@@ -1099,7 +1101,7 @@ public java.lang.String getSystemIdentifier();
 
 The system ARN or system ID that owns this user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#system_identifier Resiliencehubv2UserJourney#system_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#system_identifier | Resiliencehubv2UserJourney#system_identifier}
 
 ---
 
@@ -1113,7 +1115,7 @@ public java.lang.String getDescription();
 
 The description of the user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#description Resiliencehubv2UserJourney#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#description | Resiliencehubv2UserJourney#description}
 
 ---
 
@@ -1127,7 +1129,7 @@ public java.lang.String getPolicyArn();
 
 The ARN of the resilience policy to associate with this user journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#policy_arn Resiliencehubv2UserJourney#policy_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_user_journey#policy_arn | Resiliencehubv2UserJourney#policy_arn}
 
 ---
 

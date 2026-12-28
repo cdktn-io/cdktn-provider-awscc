@@ -4,7 +4,9 @@
 
 ### DataAwsccSagemakerContext <a name="DataAwsccSagemakerContext" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContext"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context awscc_sagemaker_context}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context | awscc_sagemaker_context}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContext.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSagemakerContext 
 
 The id of the existing DataAwsccSagemakerContext that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -830,7 +832,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#id DataAwsccSagemakerContext#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_context#id | DataAwsccSagemakerContext#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -866,6 +868,8 @@ new DataAwsccSagemakerContextTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSagemakerContextSourceOutputReference <a name="DataAwsccSagemakerContextSourceOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextSourceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextSourceOutputReference.Initializer"></a>
 
@@ -1149,6 +1153,8 @@ public DataAwsccSagemakerContextSource InternalValue { get; }
 
 ### DataAwsccSagemakerContextTagsList <a name="DataAwsccSagemakerContextTagsList" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsList.Initializer"></a>
 
 ```csharp
@@ -1297,6 +1303,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccSagemakerContextTagsOutputReference <a name="DataAwsccSagemakerContextTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerContext.DataAwsccSagemakerContextTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### GlueSession <a name="GlueSession" id="@cdktn/provider-awscc.glueSession.GlueSession"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session awscc_glue_session}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session | awscc_glue_session}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSession.Initializer"></a>
 
@@ -647,7 +649,7 @@ The construct id used in the generated config for the GlueSession to import.
 
 The id of the existing GlueSession that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1259,7 +1261,7 @@ Name *string
 
 Specifies the name of the SessionCommand. Can be 'glueetl' or 'gluestreaming'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#name GlueSession#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#name | GlueSession#name}
 
 ---
 
@@ -1273,7 +1275,7 @@ PythonVersion *string
 
 Specifies the Python version. The Python version indicates the version supported for jobs of type Spark.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#python_version GlueSession#python_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#python_version | GlueSession#python_version}
 
 ---
 
@@ -1419,7 +1421,7 @@ Command GlueSessionCommand
 
 The SessionCommand that runs the job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#command GlueSession#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#command | GlueSession#command}
 
 ---
 
@@ -1433,7 +1435,7 @@ Role *string
 
 The IAM Role ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#role GlueSession#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#role | GlueSession#role}
 
 ---
 
@@ -1447,7 +1449,7 @@ SessionId *string
 
 The ID of the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#session_id GlueSession#session_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#session_id | GlueSession#session_id}
 
 ---
 
@@ -1461,7 +1463,7 @@ Connections GlueSessionConnections
 
 Specifies the connections used by the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#connections GlueSession#connections}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#connections | GlueSession#connections}
 
 ---
 
@@ -1475,7 +1477,7 @@ DefaultArguments *map[string]*string
 
 A map array of key-value pairs. Max is 75 pairs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#default_arguments GlueSession#default_arguments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#default_arguments | GlueSession#default_arguments}
 
 ---
 
@@ -1489,7 +1491,7 @@ Description *string
 
 The description of the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#description GlueSession#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#description | GlueSession#description}
 
 ---
 
@@ -1505,7 +1507,7 @@ The Glue version determines the versions of Apache Spark and Python that Glue su
 
 The GlueVersion must be greater than 2.0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#glue_version GlueSession#glue_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#glue_version | GlueSession#glue_version}
 
 ---
 
@@ -1519,7 +1521,7 @@ IdleTimeout *f64
 
 The number of minutes when idle before session times out. Default is the value of Timeout.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#idle_timeout GlueSession#idle_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#idle_timeout | GlueSession#idle_timeout}
 
 ---
 
@@ -1533,7 +1535,7 @@ MaxCapacity *f64
 
 The number of Glue data processing units (DPUs) that can be allocated when the job runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#max_capacity GlueSession#max_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#max_capacity | GlueSession#max_capacity}
 
 ---
 
@@ -1547,7 +1549,7 @@ NumberOfWorkers *f64
 
 The number of workers of a defined WorkerType to use for the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#number_of_workers GlueSession#number_of_workers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#number_of_workers | GlueSession#number_of_workers}
 
 ---
 
@@ -1561,7 +1563,7 @@ RequestOrigin *string
 
 The origin of the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#request_origin GlueSession#request_origin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#request_origin | GlueSession#request_origin}
 
 ---
 
@@ -1575,7 +1577,7 @@ SecurityConfiguration *string
 
 The name of the SecurityConfiguration structure to be used with the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#security_configuration GlueSession#security_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#security_configuration | GlueSession#security_configuration}
 
 ---
 
@@ -1589,7 +1591,7 @@ Tags interface{}
 
 The tags belonging to the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#tags GlueSession#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#tags | GlueSession#tags}
 
 ---
 
@@ -1603,7 +1605,7 @@ Timeout *f64
 
 The number of minutes before session times out.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#timeout GlueSession#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#timeout | GlueSession#timeout}
 
 ---
 
@@ -1617,7 +1619,7 @@ WorkerType *string
 
 The type of predefined worker that is allocated when a session runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#worker_type GlueSession#worker_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#worker_type | GlueSession#worker_type}
 
 ---
 
@@ -1651,7 +1653,7 @@ Connections *[]*string
 
 A list of connection names used by the session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#connections GlueSession#connections}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#connections | GlueSession#connections}
 
 ---
 
@@ -1687,7 +1689,7 @@ Key *string
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#key GlueSession#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#key | GlueSession#key}
 
 ---
 
@@ -1701,13 +1703,15 @@ Value *string
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#value GlueSession#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_session#value | GlueSession#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueSessionCommandOutputReference <a name="GlueSessionCommandOutputReference" id="@cdktn/provider-awscc.glueSession.GlueSessionCommandOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionCommandOutputReference.Initializer"></a>
 
@@ -2016,6 +2020,8 @@ func InternalValue() interface{}
 
 ### GlueSessionConnectionsOutputReference <a name="GlueSessionConnectionsOutputReference" id="@cdktn/provider-awscc.glueSession.GlueSessionConnectionsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionConnectionsOutputReference.Initializer"></a>
 
 ```go
@@ -2294,6 +2300,8 @@ func InternalValue() interface{}
 
 ### GlueSessionTagsList <a name="GlueSessionTagsList" id="@cdktn/provider-awscc.glueSession.GlueSessionTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionTagsList.Initializer"></a>
 
 ```go
@@ -2453,6 +2461,8 @@ func InternalValue() interface{}
 
 
 ### GlueSessionTagsOutputReference <a name="GlueSessionTagsOutputReference" id="@cdktn/provider-awscc.glueSession.GlueSessionTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSession.GlueSessionTagsOutputReference.Initializer"></a>
 

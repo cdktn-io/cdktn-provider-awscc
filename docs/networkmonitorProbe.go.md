@@ -4,7 +4,9 @@
 
 ### NetworkmonitorProbe <a name="NetworkmonitorProbe" id="@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbe"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe awscc_networkmonitor_probe}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe | awscc_networkmonitor_probe}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbe.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the NetworkmonitorProbe to imp
 
 The id of the existing NetworkmonitorProbe that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1123,7 +1125,7 @@ The literal IPv4 or IPv6 address the probe sends traffic to.
 
 The service rejects a domain name and a CIDR block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#destination NetworkmonitorProbe#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#destination | NetworkmonitorProbe#destination}
 
 ---
 
@@ -1137,7 +1139,7 @@ MonitorName *string
 
 The name of the monitor the probe belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#monitor_name NetworkmonitorProbe#monitor_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#monitor_name | NetworkmonitorProbe#monitor_name}
 
 ---
 
@@ -1151,7 +1153,7 @@ Protocol *string
 
 The protocol the probe uses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#protocol NetworkmonitorProbe#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#protocol | NetworkmonitorProbe#protocol}
 
 ---
 
@@ -1165,7 +1167,7 @@ SourceArn *string
 
 The ARN of the subnet the probe sends traffic from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#source_arn NetworkmonitorProbe#source_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#source_arn | NetworkmonitorProbe#source_arn}
 
 ---
 
@@ -1179,7 +1181,7 @@ DestinationPort *f64
 
 The port the probe sends traffic to. Applies to the TCP protocol only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#destination_port NetworkmonitorProbe#destination_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#destination_port | NetworkmonitorProbe#destination_port}
 
 ---
 
@@ -1193,7 +1195,7 @@ PacketSize *f64
 
 The size, in bytes, of the packets the probe sends.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#packet_size NetworkmonitorProbe#packet_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#packet_size | NetworkmonitorProbe#packet_size}
 
 ---
 
@@ -1207,7 +1209,7 @@ Tags interface{}
 
 The tags for the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#tags NetworkmonitorProbe#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#tags | NetworkmonitorProbe#tags}
 
 ---
 
@@ -1228,8 +1230,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/networkmonitor/v3/networkmon
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#key NetworkmonitorProbe#key}. |
-| <code><a href="#@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#value NetworkmonitorProbe#value}. |
+| <code><a href="#@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#key \| NetworkmonitorProbe#key}. |
+| <code><a href="#@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#value \| NetworkmonitorProbe#value}. |
 
 ---
 
@@ -1241,7 +1243,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#key NetworkmonitorProbe#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#key | NetworkmonitorProbe#key}.
 
 ---
 
@@ -1253,13 +1255,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#value NetworkmonitorProbe#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmonitor_probe#value | NetworkmonitorProbe#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkmonitorProbeTagsList <a name="NetworkmonitorProbeTagsList" id="@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTagsList.Initializer"></a>
 
@@ -1420,6 +1424,8 @@ func InternalValue() interface{}
 
 
 ### NetworkmonitorProbeTagsOutputReference <a name="NetworkmonitorProbeTagsOutputReference" id="@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmonitorProbe.NetworkmonitorProbeTagsOutputReference.Initializer"></a>
 

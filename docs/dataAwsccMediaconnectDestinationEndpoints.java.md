@@ -4,7 +4,9 @@
 
 ### DataAwsccMediaconnectDestinationEndpoints <a name="DataAwsccMediaconnectDestinationEndpoints" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpoints"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_destination_endpoints awscc_mediaconnect_destination_endpoints}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_destination_endpoints | awscc_mediaconnect_destination_endpoints}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMediaconnectDestinationEndpoints.DataAwsccMediaconnectDestinationEndpoints.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccMediaconnectDesti
 
 The id of the existing DataAwsccMediaconnectDestinationEndpoints that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_destination_endpoints#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mediaconnect_destination_endpoints#import | import section} in the documentation of this resource for the id to use
 
 ---
 

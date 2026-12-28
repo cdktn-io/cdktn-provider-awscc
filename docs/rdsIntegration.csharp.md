@@ -4,7 +4,9 @@
 
 ### RdsIntegration <a name="RdsIntegration" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration awscc_rds_integration}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration | awscc_rds_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegration.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the RdsIntegration to import.
 
 The id of the existing RdsIntegration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1111,7 +1113,7 @@ public string SourceArn { get; set; }
 
 The Amazon Resource Name (ARN) of the database to use as the source for replication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#source_arn RdsIntegration#source_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#source_arn | RdsIntegration#source_arn}
 
 ---
 
@@ -1125,7 +1127,7 @@ public string TargetArn { get; set; }
 
 The ARN of the Redshift data warehouse to use as the target for replication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#target_arn RdsIntegration#target_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#target_arn | RdsIntegration#target_arn}
 
 ---
 
@@ -1139,7 +1141,7 @@ public System.Collections.Generic.IDictionary<string, string> AdditionalEncrypti
 
 An optional set of non-secret key?value pairs that contains additional contextual information about the data. For more information, see [Encryption context](https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#encrypt_context) in the *Key Management Service Developer Guide*.  You can only include this parameter if you specify the ``KMSKeyId`` parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#additional_encryption_context RdsIntegration#additional_encryption_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#additional_encryption_context | RdsIntegration#additional_encryption_context}
 
 ---
 
@@ -1155,7 +1157,7 @@ Data filters for the integration.
 
 These filters determine which tables from the source database are sent to the target Amazon Redshift data warehouse.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#data_filter RdsIntegration#data_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#data_filter | RdsIntegration#data_filter}
 
 ---
 
@@ -1169,7 +1171,7 @@ public string Description { get; set; }
 
 A description of the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#description RdsIntegration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#description | RdsIntegration#description}
 
 ---
 
@@ -1183,7 +1185,7 @@ public string IntegrationName { get; set; }
 
 The name of the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#integration_name RdsIntegration#integration_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#integration_name | RdsIntegration#integration_name}
 
 ---
 
@@ -1199,7 +1201,7 @@ The AWS Key Management System (AWS KMS) key identifier for the key to use to enc
 
 If you don't specify an encryption key, RDS uses a default AWS owned key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#kms_key_id RdsIntegration#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#kms_key_id | RdsIntegration#kms_key_id}
 
 ---
 
@@ -1213,7 +1215,7 @@ public IResolvable|RdsIntegrationTags[] Tags { get; set; }
 
 A list of tags. For more information, see [Tagging Amazon RDS Resources](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_Tagging.html) in the *Amazon RDS User Guide.*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#tags RdsIntegration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#tags | RdsIntegration#tags}
 
 ---
 
@@ -1251,7 +1253,7 @@ A key is the required name of the tag.
 
 The string value can be from 1 to 128 Unicode characters in length and can't be prefixed with `aws:` or `rds:`. The string can only contain only the set of Unicode letters, digits, white-space, '*', '.', ':', '/', '=', '+', '-', '@' (Java regex: "^([\p{L}\p{Z}\p{N}*.:/=+\-@]*)$").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#key RdsIntegration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#key | RdsIntegration#key}
 
 ---
 
@@ -1267,13 +1269,15 @@ A value is the optional value of the tag.
 
 The string value can be from 1 to 256 Unicode characters in length and can't be prefixed with `aws:` or `rds:`. The string can only contain only the set of Unicode letters, digits, white-space, '*', '.', ':', '/', '=', '+', '-', '@' (Java regex: "^([\p{L}\p{Z}\p{N}*.:/=+\-@]*)$").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#value RdsIntegration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rds_integration#value | RdsIntegration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RdsIntegrationTagsList <a name="RdsIntegrationTagsList" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationTagsList.Initializer"></a>
 
@@ -1434,6 +1438,8 @@ public IResolvable|RdsIntegrationTags[] InternalValue { get; }
 
 
 ### RdsIntegrationTagsOutputReference <a name="RdsIntegrationTagsOutputReference" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rdsIntegration.RdsIntegrationTagsOutputReference.Initializer"></a>
 

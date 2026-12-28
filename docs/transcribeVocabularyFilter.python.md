@@ -4,7 +4,9 @@
 
 ### TranscribeVocabularyFilter <a name="TranscribeVocabularyFilter" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter awscc_transcribe_vocabulary_filter}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter | awscc_transcribe_vocabulary_filter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilter.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The language code that represents the language of the entries in your vocabulary filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#language_code TranscribeVocabularyFilter#language_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#language_code | TranscribeVocabularyFilter#language_code}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A unique name, chosen by you, for your custom vocabulary filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_name TranscribeVocabularyFilter#vocabulary_filter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_name | TranscribeVocabularyFilter#vocabulary_filter_name}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of an IAM role that has permissions to access the Amazon S3 bucket that contains your input files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#data_access_role_arn TranscribeVocabularyFilter#data_access_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#data_access_role_arn | TranscribeVocabularyFilter#data_access_role_arn}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags associated with the vocabulary filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#tags TranscribeVocabularyFilter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#tags | TranscribeVocabularyFilter#tags}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon S3 location of the text file that contains your custom vocabulary filter terms.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_file_uri TranscribeVocabularyFilter#vocabulary_filter_file_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_file_uri | TranscribeVocabularyFilter#vocabulary_filter_file_uri}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Use this parameter if you want to create your custom vocabulary filter by including all desired terms, as comma-separated values, within your request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#words TranscribeVocabularyFilter#words}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#words | TranscribeVocabularyFilter#words}
 
 ---
 
@@ -745,7 +747,7 @@ The construct id used in the generated config for the TranscribeVocabularyFilter
 
 The id of the existing TranscribeVocabularyFilter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1218,7 +1220,7 @@ language_code: str
 
 The language code that represents the language of the entries in your vocabulary filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#language_code TranscribeVocabularyFilter#language_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#language_code | TranscribeVocabularyFilter#language_code}
 
 ---
 
@@ -1232,7 +1234,7 @@ vocabulary_filter_name: str
 
 A unique name, chosen by you, for your custom vocabulary filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_name TranscribeVocabularyFilter#vocabulary_filter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_name | TranscribeVocabularyFilter#vocabulary_filter_name}
 
 ---
 
@@ -1246,7 +1248,7 @@ data_access_role_arn: str
 
 The Amazon Resource Name (ARN) of an IAM role that has permissions to access the Amazon S3 bucket that contains your input files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#data_access_role_arn TranscribeVocabularyFilter#data_access_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#data_access_role_arn | TranscribeVocabularyFilter#data_access_role_arn}
 
 ---
 
@@ -1260,7 +1262,7 @@ tags: IResolvable | typing.List[TranscribeVocabularyFilterTags]
 
 Tags associated with the vocabulary filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#tags TranscribeVocabularyFilter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#tags | TranscribeVocabularyFilter#tags}
 
 ---
 
@@ -1274,7 +1276,7 @@ vocabulary_filter_file_uri: str
 
 The Amazon S3 location of the text file that contains your custom vocabulary filter terms.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_file_uri TranscribeVocabularyFilter#vocabulary_filter_file_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#vocabulary_filter_file_uri | TranscribeVocabularyFilter#vocabulary_filter_file_uri}
 
 ---
 
@@ -1288,7 +1290,7 @@ words: typing.List[str]
 
 Use this parameter if you want to create your custom vocabulary filter by including all desired terms, as comma-separated values, within your request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#words TranscribeVocabularyFilter#words}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#words | TranscribeVocabularyFilter#words}
 
 ---
 
@@ -1324,7 +1326,7 @@ key: str
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#key TranscribeVocabularyFilter#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#key | TranscribeVocabularyFilter#key}
 
 ---
 
@@ -1338,13 +1340,15 @@ value: str
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#value TranscribeVocabularyFilter#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transcribe_vocabulary_filter#value | TranscribeVocabularyFilter#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TranscribeVocabularyFilterTagsList <a name="TranscribeVocabularyFilterTagsList" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterTagsList.Initializer"></a>
 
@@ -1515,6 +1519,8 @@ internal_value: IResolvable | typing.List[TranscribeVocabularyFilterTags]
 
 
 ### TranscribeVocabularyFilterTagsOutputReference <a name="TranscribeVocabularyFilterTagsOutputReference" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transcribeVocabularyFilter.TranscribeVocabularyFilterTagsOutputReference.Initializer"></a>
 

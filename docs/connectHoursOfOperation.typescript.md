@@ -4,7 +4,9 @@
 
 ### ConnectHoursOfOperation <a name="ConnectHoursOfOperation" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation awscc_connect_hours_of_operation}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation | awscc_connect_hours_of_operation}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperation.Initializer"></a>
 
@@ -624,7 +626,7 @@ The construct id used in the generated config for the ConnectHoursOfOperation to
 
 The id of the existing ConnectHoursOfOperation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1068,7 +1070,7 @@ public readonly id: string;
 
 The identifier for the hours of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#id ConnectHoursOfOperation#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#id | ConnectHoursOfOperation#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1085,7 +1087,7 @@ public readonly name: string;
 
 The name of the hours of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#name ConnectHoursOfOperation#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#name | ConnectHoursOfOperation#name}
 
 ---
 
@@ -1202,7 +1204,7 @@ public readonly config: IResolvable | ConnectHoursOfOperationConfigA[];
 
 Configuration information for the hours of operation: day, start time, and end time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#config ConnectHoursOfOperation#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#config | ConnectHoursOfOperation#config}
 
 ---
 
@@ -1216,7 +1218,7 @@ public readonly instanceArn: string;
 
 The identifier of the Amazon Connect instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#instance_arn ConnectHoursOfOperation#instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#instance_arn | ConnectHoursOfOperation#instance_arn}
 
 ---
 
@@ -1230,7 +1232,7 @@ public readonly name: string;
 
 The name of the hours of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#name ConnectHoursOfOperation#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#name | ConnectHoursOfOperation#name}
 
 ---
 
@@ -1244,7 +1246,7 @@ public readonly timeZone: string;
 
 The time zone of the hours of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#time_zone ConnectHoursOfOperation#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#time_zone | ConnectHoursOfOperation#time_zone}
 
 ---
 
@@ -1258,7 +1260,7 @@ public readonly childHoursOfOperations: IResolvable | ConnectHoursOfOperationChi
 
 List of child hours of operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#child_hours_of_operations ConnectHoursOfOperation#child_hours_of_operations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#child_hours_of_operations | ConnectHoursOfOperation#child_hours_of_operations}
 
 ---
 
@@ -1272,7 +1274,7 @@ public readonly description: string;
 
 The description of the hours of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#description ConnectHoursOfOperation#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#description | ConnectHoursOfOperation#description}
 
 ---
 
@@ -1286,7 +1288,7 @@ public readonly hoursOfOperationOverrides: IResolvable | ConnectHoursOfOperation
 
 One or more hours of operation overrides assigned to an hour of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours_of_operation_overrides ConnectHoursOfOperation#hours_of_operation_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours_of_operation_overrides | ConnectHoursOfOperation#hours_of_operation_overrides}
 
 ---
 
@@ -1300,7 +1302,7 @@ public readonly parentHoursOfOperations: IResolvable | ConnectHoursOfOperationPa
 
 List of parent hours of operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#parent_hours_of_operations ConnectHoursOfOperation#parent_hours_of_operations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#parent_hours_of_operations | ConnectHoursOfOperation#parent_hours_of_operations}
 
 ---
 
@@ -1314,7 +1316,7 @@ public readonly tags: IResolvable | ConnectHoursOfOperationTags[];
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#tags ConnectHoursOfOperation#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#tags | ConnectHoursOfOperation#tags}
 
 ---
 
@@ -1348,7 +1350,7 @@ public readonly day: string;
 
 The day that the hours of operation applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#day ConnectHoursOfOperation#day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#day | ConnectHoursOfOperation#day}
 
 ---
 
@@ -1362,7 +1364,7 @@ public readonly endTime: ConnectHoursOfOperationConfigEndTime;
 
 The end time that your contact center closes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#end_time ConnectHoursOfOperation#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#end_time | ConnectHoursOfOperation#end_time}
 
 ---
 
@@ -1376,7 +1378,7 @@ public readonly startTime: ConnectHoursOfOperationConfigStartTime;
 
 The start time that your contact center opens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#start_time ConnectHoursOfOperation#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#start_time | ConnectHoursOfOperation#start_time}
 
 ---
 
@@ -1409,7 +1411,7 @@ public readonly hours: number;
 
 The hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours ConnectHoursOfOperation#hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours | ConnectHoursOfOperation#hours}
 
 ---
 
@@ -1423,7 +1425,7 @@ public readonly minutes: number;
 
 The minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes ConnectHoursOfOperation#minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes | ConnectHoursOfOperation#minutes}
 
 ---
 
@@ -1456,7 +1458,7 @@ public readonly hours: number;
 
 The hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours ConnectHoursOfOperation#hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours | ConnectHoursOfOperation#hours}
 
 ---
 
@@ -1470,7 +1472,7 @@ public readonly minutes: number;
 
 The minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes ConnectHoursOfOperation#minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes | ConnectHoursOfOperation#minutes}
 
 ---
 
@@ -1509,7 +1511,7 @@ public readonly effectiveFrom: string;
 
 The date from which the hours of operation override would be effective.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#effective_from ConnectHoursOfOperation#effective_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#effective_from | ConnectHoursOfOperation#effective_from}
 
 ---
 
@@ -1523,7 +1525,7 @@ public readonly effectiveTill: string;
 
 The date till which the hours of operation override would be effective.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#effective_till ConnectHoursOfOperation#effective_till}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#effective_till | ConnectHoursOfOperation#effective_till}
 
 ---
 
@@ -1537,7 +1539,7 @@ public readonly hoursOfOperationOverrideId: string;
 
 The Resource Identifier for the hours of operation override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours_of_operation_override_id ConnectHoursOfOperation#hours_of_operation_override_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours_of_operation_override_id | ConnectHoursOfOperation#hours_of_operation_override_id}
 
 ---
 
@@ -1551,7 +1553,7 @@ public readonly overrideConfig: IResolvable | ConnectHoursOfOperationHoursOfOper
 
 Configuration information for the hours of operation override: day, start time, and end time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_config ConnectHoursOfOperation#override_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_config | ConnectHoursOfOperation#override_config}
 
 ---
 
@@ -1565,7 +1567,7 @@ public readonly overrideDescription: string;
 
 The description of the hours of operation override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_description ConnectHoursOfOperation#override_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_description | ConnectHoursOfOperation#override_description}
 
 ---
 
@@ -1579,7 +1581,7 @@ public readonly overrideName: string;
 
 The name of the hours of operation override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_name ConnectHoursOfOperation#override_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_name | ConnectHoursOfOperation#override_name}
 
 ---
 
@@ -1593,7 +1595,7 @@ public readonly overrideType: string;
 
 The type of hours of operation override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_type ConnectHoursOfOperation#override_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#override_type | ConnectHoursOfOperation#override_type}
 
 ---
 
@@ -1607,7 +1609,7 @@ public readonly recurrenceConfig: ConnectHoursOfOperationHoursOfOperationOverrid
 
 Configuration for recurring hours of operation overrides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#recurrence_config ConnectHoursOfOperation#recurrence_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#recurrence_config | ConnectHoursOfOperation#recurrence_config}
 
 ---
 
@@ -1641,7 +1643,7 @@ public readonly day: string;
 
 The day that the hours of operation override applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#day ConnectHoursOfOperation#day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#day | ConnectHoursOfOperation#day}
 
 ---
 
@@ -1655,7 +1657,7 @@ public readonly endTime: ConnectHoursOfOperationHoursOfOperationOverridesOverrid
 
 The new end time that your contact center closes for the overriden days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#end_time ConnectHoursOfOperation#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#end_time | ConnectHoursOfOperation#end_time}
 
 ---
 
@@ -1669,7 +1671,7 @@ public readonly startTime: ConnectHoursOfOperationHoursOfOperationOverridesOverr
 
 The new start time that your contact center opens for the overriden days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#start_time ConnectHoursOfOperation#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#start_time | ConnectHoursOfOperation#start_time}
 
 ---
 
@@ -1702,7 +1704,7 @@ public readonly hours: number;
 
 The hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours ConnectHoursOfOperation#hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours | ConnectHoursOfOperation#hours}
 
 ---
 
@@ -1716,7 +1718,7 @@ public readonly minutes: number;
 
 The minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes ConnectHoursOfOperation#minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes | ConnectHoursOfOperation#minutes}
 
 ---
 
@@ -1749,7 +1751,7 @@ public readonly hours: number;
 
 The hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours ConnectHoursOfOperation#hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#hours | ConnectHoursOfOperation#hours}
 
 ---
 
@@ -1763,7 +1765,7 @@ public readonly minutes: number;
 
 The minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes ConnectHoursOfOperation#minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#minutes | ConnectHoursOfOperation#minutes}
 
 ---
 
@@ -1795,7 +1797,7 @@ public readonly recurrencePattern: ConnectHoursOfOperationHoursOfOperationOverri
 
 Pattern for recurring hours of operation overrides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#recurrence_pattern ConnectHoursOfOperation#recurrence_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#recurrence_pattern | ConnectHoursOfOperation#recurrence_pattern}
 
 ---
 
@@ -1815,9 +1817,9 @@ const connectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrence
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern.property.byMonth">byMonth</a></code> | <code>number[]</code> | List of months (1-12) for recurrence pattern. |
 | <code><a href="#@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern.property.byMonthDay">byMonthDay</a></code> | <code>number[]</code> | List of month days (-1 to 31) for recurrence pattern. |
-| <code><a href="#@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern.property.byWeekdayOccurrence">byWeekdayOccurrence</a></code> | <code>number[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_weekday_occurrence ConnectHoursOfOperation#by_weekday_occurrence}. |
+| <code><a href="#@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern.property.byWeekdayOccurrence">byWeekdayOccurrence</a></code> | <code>number[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_weekday_occurrence \| ConnectHoursOfOperation#by_weekday_occurrence}. |
 | <code><a href="#@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern.property.frequency">frequency</a></code> | <code>string</code> | The frequency of recurrence for hours of operation overrides. |
-| <code><a href="#@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern.property.interval">interval</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#interval ConnectHoursOfOperation#interval}. |
+| <code><a href="#@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePattern.property.interval">interval</a></code> | <code>number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#interval \| ConnectHoursOfOperation#interval}. |
 
 ---
 
@@ -1831,7 +1833,7 @@ public readonly byMonth: number[];
 
 List of months (1-12) for recurrence pattern.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_month ConnectHoursOfOperation#by_month}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_month | ConnectHoursOfOperation#by_month}
 
 ---
 
@@ -1845,7 +1847,7 @@ public readonly byMonthDay: number[];
 
 List of month days (-1 to 31) for recurrence pattern.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_month_day ConnectHoursOfOperation#by_month_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_month_day | ConnectHoursOfOperation#by_month_day}
 
 ---
 
@@ -1857,7 +1859,7 @@ public readonly byWeekdayOccurrence: number[];
 
 - *Type:* number[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_weekday_occurrence ConnectHoursOfOperation#by_weekday_occurrence}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#by_weekday_occurrence | ConnectHoursOfOperation#by_weekday_occurrence}.
 
 ---
 
@@ -1871,7 +1873,7 @@ public readonly frequency: string;
 
 The frequency of recurrence for hours of operation overrides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#frequency ConnectHoursOfOperation#frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#frequency | ConnectHoursOfOperation#frequency}
 
 ---
 
@@ -1883,7 +1885,7 @@ public readonly interval: number;
 
 - *Type:* number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#interval ConnectHoursOfOperation#interval}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#interval | ConnectHoursOfOperation#interval}.
 
 ---
 
@@ -1916,7 +1918,7 @@ public readonly id: string;
 
 The identifier for the hours of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#id ConnectHoursOfOperation#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#id | ConnectHoursOfOperation#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1933,7 +1935,7 @@ public readonly name: string;
 
 The name of the hours of operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#name ConnectHoursOfOperation#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#name | ConnectHoursOfOperation#name}
 
 ---
 
@@ -1968,7 +1970,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#key ConnectHoursOfOperation#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#key | ConnectHoursOfOperation#key}
 
 ---
 
@@ -1984,13 +1986,15 @@ The value for the tag.
 
 You can specify a value that is maximum of 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#value ConnectHoursOfOperation#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_hours_of_operation#value | ConnectHoursOfOperation#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConnectHoursOfOperationChildHoursOfOperationsList <a name="ConnectHoursOfOperationChildHoursOfOperationsList" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationChildHoursOfOperationsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationChildHoursOfOperationsList.Initializer"></a>
 
@@ -2151,6 +2155,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationChildHoursOf
 
 
 ### ConnectHoursOfOperationChildHoursOfOperationsOutputReference <a name="ConnectHoursOfOperationChildHoursOfOperationsOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationChildHoursOfOperationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationChildHoursOfOperationsOutputReference.Initializer"></a>
 
@@ -2477,6 +2483,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationChildHoursOf
 
 ### ConnectHoursOfOperationConfigAList <a name="ConnectHoursOfOperationConfigAList" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationConfigAList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationConfigAList.Initializer"></a>
 
 ```typescript
@@ -2636,6 +2644,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationConfigA[];
 
 
 ### ConnectHoursOfOperationConfigAOutputReference <a name="ConnectHoursOfOperationConfigAOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationConfigAOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationConfigAOutputReference.Initializer"></a>
 
@@ -2996,6 +3006,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationConfigA;
 
 ### ConnectHoursOfOperationConfigEndTimeOutputReference <a name="ConnectHoursOfOperationConfigEndTimeOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationConfigEndTimeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationConfigEndTimeOutputReference.Initializer"></a>
 
 ```typescript
@@ -3289,6 +3301,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationConfigEndTim
 
 ### ConnectHoursOfOperationHoursOfOperationOverridesList <a name="ConnectHoursOfOperationHoursOfOperationOverridesList" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesList.Initializer"></a>
 
 ```typescript
@@ -3448,6 +3462,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationHoursOfOpera
 
 
 ### ConnectHoursOfOperationHoursOfOperationOverridesOutputReference <a name="ConnectHoursOfOperationHoursOfOperationOverridesOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOutputReference.Initializer"></a>
 
@@ -3974,6 +3990,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationHoursOfOpera
 
 ### ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeOutputReference <a name="ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeOutputReference.Initializer"></a>
 
 ```typescript
@@ -4281,6 +4299,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationHoursOfOpera
 
 ### ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigList <a name="ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigList" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigList.Initializer"></a>
 
 ```typescript
@@ -4440,6 +4460,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationHoursOfOpera
 
 
 ### ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutputReference <a name="ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutputReference.Initializer"></a>
 
@@ -4821,6 +4843,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationHoursOfOpera
 
 ### ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigOutputReference <a name="ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -5111,6 +5135,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationHoursOfOpera
 
 
 ### ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePatternOutputReference <a name="ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePatternOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePatternOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationHoursOfOperationOverridesRecurrenceConfigRecurrencePatternOutputReference.Initializer"></a>
 
@@ -5506,6 +5532,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationHoursOfOpera
 
 ### ConnectHoursOfOperationTagsList <a name="ConnectHoursOfOperationTagsList" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationTagsList.Initializer"></a>
 
 ```typescript
@@ -5665,6 +5693,8 @@ public readonly internalValue: IResolvable | ConnectHoursOfOperationTags[];
 
 
 ### ConnectHoursOfOperationTagsOutputReference <a name="ConnectHoursOfOperationTagsOutputReference" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectHoursOfOperation.ConnectHoursOfOperationTagsOutputReference.Initializer"></a>
 

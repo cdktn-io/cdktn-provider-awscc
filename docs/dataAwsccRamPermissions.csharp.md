@@ -4,7 +4,9 @@
 
 ### DataAwsccRamPermissions <a name="DataAwsccRamPermissions" id="@cdktn/provider-awscc.dataAwsccRamPermissions.DataAwsccRamPermissions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_permissions awscc_ram_permissions}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_permissions | awscc_ram_permissions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRamPermissions.DataAwsccRamPermissions.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRamPermissions to
 
 The id of the existing DataAwsccRamPermissions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_permissions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ram_permissions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### EcsService <a name="EcsService" id="@cdktn/provider-awscc.ecsService.EcsService"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service awscc_ecs_service}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service | awscc_ecs_service}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsService.Initializer"></a>
 
@@ -70,7 +72,7 @@ EcsService.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.enableEcsManagedTags">enableEcsManagedTags</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies whether to turn on Amazon ECS managed tags for the tasks within the service. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.enableExecuteCommand">enableExecuteCommand</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Determines whether the execute command functionality is turned on for the service. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.forceNewDeployment">forceNewDeployment</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceForceNewDeployment">EcsServiceForceNewDeployment</a></code> | Determines whether to force a new deployment of the service. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.gatewayConnectors">gatewayConnectors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors">EcsServiceGatewayConnectors</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors EcsService#gateway_connectors}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.gatewayConnectors">gatewayConnectors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors">EcsServiceGatewayConnectors</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors \| EcsService#gateway_connectors}. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.healthCheckGracePeriodSeconds">healthCheckGracePeriodSeconds</a></code> | <code>java.lang.Number</code> | The period of time, in seconds, that the Amazon ECS service scheduler ignores unhealthy Elastic Load Balancing, VPC Lattice, and container health checks after a task has first started. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.launchType">launchType</a></code> | <code>java.lang.String</code> | The launch type on which to run your service. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsService.Initializer.parameter.loadBalancers">loadBalancers</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancers">EcsServiceLoadBalancers</a>></code> | A list of load balancer objects to associate with the service. |
@@ -164,7 +166,7 @@ The default behavior of `AvailabilityZoneRebalancing` differs between create and
 * For create service requests, when no value is specified for `AvailabilityZoneRebalancing`, Amazon ECS defaults the value to `ENABLED`.
 * For update service requests, when no value is specified for `AvailabilityZoneRebalancing`, Amazon ECS defaults to the existing service’s `AvailabilityZoneRebalancing` value. If the service never had an `AvailabilityZoneRebalancing` value set, Amazon ECS treats this as `DISABLED`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#availability_zone_rebalancing EcsService#availability_zone_rebalancing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#availability_zone_rebalancing | EcsService#availability_zone_rebalancing}
 
 ---
 
@@ -178,7 +180,7 @@ If a `capacityProviderStrategy` is specified, the `launchType` parameter must be
 A capacity provider strategy can contain a maximum of 20 capacity providers.
 To remove this property from your service resource, specify an empty `CapacityProviderStrategyItem` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#capacity_provider_strategy EcsService#capacity_provider_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#capacity_provider_strategy | EcsService#capacity_provider_strategy}
 
 ---
 
@@ -190,7 +192,7 @@ The short name or full Amazon Resource Name (ARN) of the cluster that you run yo
 
 If you do not specify a cluster, the default cluster is assumed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#cluster EcsService#cluster}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#cluster | EcsService#cluster}
 
 ---
 
@@ -200,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Optional deployment parameters that control how many tasks run during the deployment and the ordering of stopping and starting tasks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_configuration EcsService#deployment_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_configuration | EcsService#deployment_configuration}
 
 ---
 
@@ -210,7 +212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The deployment controller to use for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_controller EcsService#deployment_controller}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_controller | EcsService#deployment_controller}
 
 ---
 
@@ -223,7 +225,7 @@ The number of instantiations of the specified task definition to place and keep 
 For new services, if a desired count is not specified, a default value of `1` is used. When using the `DAEMON` scheduling strategy, the desired count is not required.
 For existing services, if a desired count is not specified, it is omitted from the operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#desired_count EcsService#desired_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#desired_count | EcsService#desired_count}
 
 ---
 
@@ -236,7 +238,7 @@ Specifies whether to turn on Amazon ECS managed tags for the tasks within the se
 For more information, see [Tagging your Amazon ECS resources](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-using-tags.html) in the *Amazon Elastic Container Service Developer Guide*.
 When you use Amazon ECS managed tags, you must set the `propagateTags` request parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_ecs_managed_tags EcsService#enable_ecs_managed_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_ecs_managed_tags | EcsService#enable_ecs_managed_tags}
 
 ---
 
@@ -248,7 +250,7 @@ Determines whether the execute command functionality is turned on for the servic
 
 If `true`, the execute command functionality is turned on for all containers in tasks as part of the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_execute_command EcsService#enable_execute_command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_execute_command | EcsService#enable_execute_command}
 
 ---
 
@@ -260,7 +262,7 @@ Determines whether to force a new deployment of the service.
 
 By default, deployments aren't forced. You can use this option to start a new deployment with no service definition changes. For example, you can update a service's tasks to use a newer Docker image with the same image/tag combination (`my_image:latest`) or to roll Fargate tasks onto a newer platform version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#force_new_deployment EcsService#force_new_deployment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#force_new_deployment | EcsService#force_new_deployment}
 
 ---
 
@@ -268,7 +270,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors">EcsServiceGatewayConnectors</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors EcsService#gateway_connectors}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors | EcsService#gateway_connectors}.
 
 ---
 
@@ -281,7 +283,7 @@ The period of time, in seconds, that the Amazon ECS service scheduler ignores un
 If you do not specify a health check grace period value, the default value of 0 is used. If you do not use any of the health checks, then `healthCheckGracePeriodSeconds` is unused.
 If your service has more running tasks than desired, unhealthy tasks in the grace period might be stopped to reach the desired count.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_grace_period_seconds EcsService#health_check_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_grace_period_seconds | EcsService#health_check_grace_period_seconds}
 
 ---
 
@@ -294,7 +296,7 @@ The launch type on which to run your service.
 For more information, see [Amazon ECS Launch Types](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_types.html) in the *Amazon Elastic Container Service Developer Guide*.
 If you want to use Managed Instances, you must use the `capacityProviderStrategy` request parameter
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#launch_type EcsService#launch_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#launch_type | EcsService#launch_type}
 
 ---
 
@@ -307,7 +309,7 @@ A list of load balancer objects to associate with the service.
 If you specify the `Role` property, `LoadBalancers` must be specified as well. For information about the number of load balancers that you can specify per service, see [Service Load Balancing](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-load-balancing.html) in the *Amazon Elastic Container Service Developer Guide*.
 To remove this property from your service resource, specify an empty `LoadBalancer` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#load_balancers EcsService#load_balancers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#load_balancers | EcsService#load_balancers}
 
 ---
 
@@ -319,7 +321,7 @@ The optional monitoring configuration for the service, which defines the resolut
 
 When not specified, Amazon ECS uses the default resolution of `60` seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#monitoring EcsService#monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#monitoring | EcsService#monitoring}
 
 ---
 
@@ -331,7 +333,7 @@ The network configuration for the service.
 
 This parameter is required for task definitions that use the `awsvpc` network mode to receive their own elastic network interface, and it is not supported for other network modes. For more information, see [Task Networking](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-networking.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#network_configuration EcsService#network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#network_configuration | EcsService#network_configuration}
 
 ---
 
@@ -344,7 +346,7 @@ An array of placement constraint objects to use for tasks in your service.
 You can specify a maximum of 10 constraints for each task. This limit includes constraints in the task definition and those specified at runtime.
 To remove this property from your service resource, specify an empty `PlacementConstraint` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_constraints EcsService#placement_constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_constraints | EcsService#placement_constraints}
 
 ---
 
@@ -357,7 +359,7 @@ The placement strategy objects to use for tasks in your service.
 You can specify a maximum of 5 strategy rules for each service.
 To remove this property from your service resource, specify an empty `PlacementStrategy` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_strategies EcsService#placement_strategies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_strategies | EcsService#placement_strategies}
 
 ---
 
@@ -369,7 +371,7 @@ The platform version that your tasks in the service are running on.
 
 A platform version is specified only for tasks using the Fargate launch type. If one isn't specified, the `LATEST` platform version is used. For more information, see [platform versions](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/platform_versions.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#platform_version EcsService#platform_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#platform_version | EcsService#platform_version}
 
 ---
 
@@ -383,7 +385,7 @@ If no value is specified, the tags aren't propagated. Tags can only be propagate
 You must set this to a value other than `NONE` when you use Cost Explorer. For more information, see [Amazon ECS usage reports](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/usage-reports.html) in the *Amazon Elastic Container Service Developer Guide*.
 The default is `NONE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#propagate_tags EcsService#propagate_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#propagate_tags | EcsService#propagate_tags}
 
 ---
 
@@ -397,7 +399,7 @@ This parameter is only permitted if you are using a load balancer with your serv
 If your account has already created the Amazon ECS service-linked role, that role is used for your service unless you specify a role here. The service-linked role is required if your task definition uses the `awsvpc` network mode or if the service is configured to use service discovery, an external deployment controller, multiple target groups, or Elastic Inference accelerators in which case you don't specify a role here. For more information, see [Using service-linked roles for Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using-service-linked-roles.html) in the *Amazon Elastic Container Service Developer Guide*.
 If your specified role has a path other than `/`, then you must either specify the full role ARN (this is recommended) or prefix the role name with the path. For example, if a role with the name `bar` has a path of `/foo/` then you would specify `/foo/bar` as the role name. For more information, see [Friendly names and paths](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_identifiers.html#identifiers-friendly-names) in the *IAM User Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role EcsService#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role | EcsService#role}
 
 ---
 
@@ -414,7 +416,7 @@ There are two service scheduler strategies available:
 * `DAEMON`-The daemon scheduling strategy deploys exactly one task on each active container instance that meets all of the task placement constraints that you specify in your cluster. The service scheduler also evaluates the task placement constraints for running tasks and will stop tasks that don't meet the placement constraints. When you're using this strategy, you don't need to specify a desired number of tasks, a task placement strategy, or use Service Auto Scaling policies.
   Tasks using the Fargate launch type or the `CODE_DEPLOY` or `EXTERNAL` deployment controller types don't support the `DAEMON` scheduling strategy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#scheduling_strategy EcsService#scheduling_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#scheduling_strategy | EcsService#scheduling_strategy}
 
 ---
 
@@ -426,7 +428,7 @@ The configuration for this service to discover and connect to services, and be d
 
 Tasks that run in a namespace can use short names to connect to services in the namespace. Tasks can connect to services across all of the clusters in the namespace. Tasks connect through a managed proxy container that collects logs and metrics for increased visibility. Only the tasks that Amazon ECS services create are supported with Service Connect. For more information, see [Service Connect](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-connect.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_connect_configuration EcsService#service_connect_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_connect_configuration | EcsService#service_connect_configuration}
 
 ---
 
@@ -439,7 +441,7 @@ The name of your service.
 Up to 255 letters (uppercase and lowercase), numbers, underscores, and hyphens are allowed. Service names must be unique within a cluster, but you can have similarly named services in multiple clusters within a Region or across multiple Regions.
 The stack update fails if you change any properties that require replacement and the `ServiceName` is configured. This is because AWS CloudFormation creates the replacement service first, but each `ServiceName` must be unique in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_name EcsService#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_name | EcsService#service_name}
 
 ---
 
@@ -453,7 +455,7 @@ For more information, see [Service discovery](https://docs.aws.amazon.com/Amazon
 Each service may be associated with one service registry. Multiple service registries for each service isn't supported.
 To remove this property from your service resource, specify an empty `ServiceRegistry` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_registries EcsService#service_registries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_registries | EcsService#service_registries}
 
 ---
 
@@ -470,7 +472,11 @@ The following basic restrictions apply to tags:
 * For each resource, each tag key must be unique, and each tag key can have only one value.
 * Maximum key length - 128 Unicode characters in UTF-8
 * Maximum value length - 256 Unicode characters in UTF-8
-* If your tagging schema is used across multiple services and resources, remember that other services may have restrictions on allowed characters. Generally allowed characters are: letters, numbers, and spaces representable in UTF-8, and the following characters: + - = . _ : /
+* If your tagging schema is used across multiple services and resources, remember that other services may have restrictions on allowed characters. Generally allowed characters are: letters, numbers, and spaces representable in UTF-8, and the following characters: + - = . _ : / @.
+* Tag keys and values are case-sensitive.
+* Do not use `aws:`, `AWS:`, or any upper or lowercase combination of such as a prefix for either keys or values as it is reserved for AWS use. You cannot edit or delete tag keys or values with this prefix. Tags with this prefix do not count against your tags per resource limit.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tags | EcsService#tags}
 
 ---
 
@@ -484,7 +490,7 @@ If a `revision` isn't specified, the latest `ACTIVE` revision is used.
 A task definition must be specified if the service uses either the `ECS` or `CODE_DEPLOY` deployment controllers.
 For more information about deployment types, see [Amazon ECS deployment types](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-types.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#task_definition EcsService#task_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#task_definition | EcsService#task_definition}
 
 ---
 
@@ -497,7 +503,7 @@ The configuration for a volume specified in the task definition as a volume that
 Currently, the only supported volume type is an Amazon EBS volume.
 To remove this property from your service resource, specify an empty `ServiceVolumeConfiguration` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_configurations EcsService#volume_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_configurations | EcsService#volume_configurations}
 
 ---
 
@@ -507,7 +513,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The VPC Lattice configuration for the service being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#vpc_lattice_configurations EcsService#vpc_lattice_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#vpc_lattice_configurations | EcsService#vpc_lattice_configurations}
 
 ---
 
@@ -1382,7 +1388,7 @@ The construct id used in the generated config for the EcsService to import.
 
 The id of the existing EcsService that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2268,7 +2274,7 @@ Base value characteristics:
 * The valid range is 0 to 100,000
 * Base requirements are satisfied first before weight distribution
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#base EcsService#base}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#base | EcsService#base}
 
 ---
 
@@ -2284,7 +2290,7 @@ The short name of the capacity provider.
 
 This can be either an AWS managed capacity provider (`FARGATE` or `FARGATE_SPOT`) or the name of a custom capacity provider that you created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#capacity_provider EcsService#capacity_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#capacity_provider | EcsService#capacity_provider}
 
 ---
 
@@ -2317,7 +2323,7 @@ Examples:
 Equal Distribution: Two capacity providers both with weight `1` will split tasks evenly after base requirements are met.
 Weighted Distribution: If capacityProviderA has weight `1` and capacityProviderB has weight `4`, then for every 1 task on A, 4 tasks will run on B.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#weight EcsService#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#weight | EcsService#weight}
 
 ---
 
@@ -2387,7 +2393,7 @@ EcsServiceConfig.builder()
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.enableEcsManagedTags">enableEcsManagedTags</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies whether to turn on Amazon ECS managed tags for the tasks within the service. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.enableExecuteCommand">enableExecuteCommand</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Determines whether the execute command functionality is turned on for the service. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.forceNewDeployment">forceNewDeployment</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceForceNewDeployment">EcsServiceForceNewDeployment</a></code> | Determines whether to force a new deployment of the service. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.gatewayConnectors">gatewayConnectors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors">EcsServiceGatewayConnectors</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors EcsService#gateway_connectors}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.gatewayConnectors">gatewayConnectors</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors">EcsServiceGatewayConnectors</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors \| EcsService#gateway_connectors}. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.healthCheckGracePeriodSeconds">healthCheckGracePeriodSeconds</a></code> | <code>java.lang.Number</code> | The period of time, in seconds, that the Amazon ECS service scheduler ignores unhealthy Elastic Load Balancing, VPC Lattice, and container health checks after a task has first started. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.launchType">launchType</a></code> | <code>java.lang.String</code> | The launch type on which to run your service. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceConfig.property.loadBalancers">loadBalancers</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancers">EcsServiceLoadBalancers</a>></code> | A list of load balancer objects to associate with the service. |
@@ -2495,7 +2501,7 @@ The default behavior of `AvailabilityZoneRebalancing` differs between create and
 * For create service requests, when no value is specified for `AvailabilityZoneRebalancing`, Amazon ECS defaults the value to `ENABLED`.
 * For update service requests, when no value is specified for `AvailabilityZoneRebalancing`, Amazon ECS defaults to the existing service’s `AvailabilityZoneRebalancing` value. If the service never had an `AvailabilityZoneRebalancing` value set, Amazon ECS treats this as `DISABLED`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#availability_zone_rebalancing EcsService#availability_zone_rebalancing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#availability_zone_rebalancing | EcsService#availability_zone_rebalancing}
 
 ---
 
@@ -2513,7 +2519,7 @@ If a `capacityProviderStrategy` is specified, the `launchType` parameter must be
 A capacity provider strategy can contain a maximum of 20 capacity providers.
 To remove this property from your service resource, specify an empty `CapacityProviderStrategyItem` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#capacity_provider_strategy EcsService#capacity_provider_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#capacity_provider_strategy | EcsService#capacity_provider_strategy}
 
 ---
 
@@ -2529,7 +2535,7 @@ The short name or full Amazon Resource Name (ARN) of the cluster that you run yo
 
 If you do not specify a cluster, the default cluster is assumed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#cluster EcsService#cluster}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#cluster | EcsService#cluster}
 
 ---
 
@@ -2543,7 +2549,7 @@ public EcsServiceDeploymentConfiguration getDeploymentConfiguration();
 
 Optional deployment parameters that control how many tasks run during the deployment and the ordering of stopping and starting tasks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_configuration EcsService#deployment_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_configuration | EcsService#deployment_configuration}
 
 ---
 
@@ -2557,7 +2563,7 @@ public EcsServiceDeploymentController getDeploymentController();
 
 The deployment controller to use for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_controller EcsService#deployment_controller}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_controller | EcsService#deployment_controller}
 
 ---
 
@@ -2574,7 +2580,7 @@ The number of instantiations of the specified task definition to place and keep 
 For new services, if a desired count is not specified, a default value of `1` is used. When using the `DAEMON` scheduling strategy, the desired count is not required.
 For existing services, if a desired count is not specified, it is omitted from the operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#desired_count EcsService#desired_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#desired_count | EcsService#desired_count}
 
 ---
 
@@ -2591,7 +2597,7 @@ Specifies whether to turn on Amazon ECS managed tags for the tasks within the se
 For more information, see [Tagging your Amazon ECS resources](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-using-tags.html) in the *Amazon Elastic Container Service Developer Guide*.
 When you use Amazon ECS managed tags, you must set the `propagateTags` request parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_ecs_managed_tags EcsService#enable_ecs_managed_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_ecs_managed_tags | EcsService#enable_ecs_managed_tags}
 
 ---
 
@@ -2607,7 +2613,7 @@ Determines whether the execute command functionality is turned on for the servic
 
 If `true`, the execute command functionality is turned on for all containers in tasks as part of the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_execute_command EcsService#enable_execute_command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_execute_command | EcsService#enable_execute_command}
 
 ---
 
@@ -2623,7 +2629,7 @@ Determines whether to force a new deployment of the service.
 
 By default, deployments aren't forced. You can use this option to start a new deployment with no service definition changes. For example, you can update a service's tasks to use a newer Docker image with the same image/tag combination (`my_image:latest`) or to roll Fargate tasks onto a newer platform version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#force_new_deployment EcsService#force_new_deployment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#force_new_deployment | EcsService#force_new_deployment}
 
 ---
 
@@ -2635,7 +2641,7 @@ public IResolvable|java.util.List<EcsServiceGatewayConnectors> getGatewayConnect
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors">EcsServiceGatewayConnectors</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors EcsService#gateway_connectors}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#gateway_connectors | EcsService#gateway_connectors}.
 
 ---
 
@@ -2652,7 +2658,7 @@ The period of time, in seconds, that the Amazon ECS service scheduler ignores un
 If you do not specify a health check grace period value, the default value of 0 is used. If you do not use any of the health checks, then `healthCheckGracePeriodSeconds` is unused.
 If your service has more running tasks than desired, unhealthy tasks in the grace period might be stopped to reach the desired count.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_grace_period_seconds EcsService#health_check_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_grace_period_seconds | EcsService#health_check_grace_period_seconds}
 
 ---
 
@@ -2669,7 +2675,7 @@ The launch type on which to run your service.
 For more information, see [Amazon ECS Launch Types](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/launch_types.html) in the *Amazon Elastic Container Service Developer Guide*.
 If you want to use Managed Instances, you must use the `capacityProviderStrategy` request parameter
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#launch_type EcsService#launch_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#launch_type | EcsService#launch_type}
 
 ---
 
@@ -2686,7 +2692,7 @@ A list of load balancer objects to associate with the service.
 If you specify the `Role` property, `LoadBalancers` must be specified as well. For information about the number of load balancers that you can specify per service, see [Service Load Balancing](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-load-balancing.html) in the *Amazon Elastic Container Service Developer Guide*.
 To remove this property from your service resource, specify an empty `LoadBalancer` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#load_balancers EcsService#load_balancers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#load_balancers | EcsService#load_balancers}
 
 ---
 
@@ -2702,7 +2708,7 @@ The optional monitoring configuration for the service, which defines the resolut
 
 When not specified, Amazon ECS uses the default resolution of `60` seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#monitoring EcsService#monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#monitoring | EcsService#monitoring}
 
 ---
 
@@ -2718,7 +2724,7 @@ The network configuration for the service.
 
 This parameter is required for task definitions that use the `awsvpc` network mode to receive their own elastic network interface, and it is not supported for other network modes. For more information, see [Task Networking](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-networking.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#network_configuration EcsService#network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#network_configuration | EcsService#network_configuration}
 
 ---
 
@@ -2735,7 +2741,7 @@ An array of placement constraint objects to use for tasks in your service.
 You can specify a maximum of 10 constraints for each task. This limit includes constraints in the task definition and those specified at runtime.
 To remove this property from your service resource, specify an empty `PlacementConstraint` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_constraints EcsService#placement_constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_constraints | EcsService#placement_constraints}
 
 ---
 
@@ -2752,7 +2758,7 @@ The placement strategy objects to use for tasks in your service.
 You can specify a maximum of 5 strategy rules for each service.
 To remove this property from your service resource, specify an empty `PlacementStrategy` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_strategies EcsService#placement_strategies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#placement_strategies | EcsService#placement_strategies}
 
 ---
 
@@ -2768,7 +2774,7 @@ The platform version that your tasks in the service are running on.
 
 A platform version is specified only for tasks using the Fargate launch type. If one isn't specified, the `LATEST` platform version is used. For more information, see [platform versions](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/platform_versions.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#platform_version EcsService#platform_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#platform_version | EcsService#platform_version}
 
 ---
 
@@ -2786,7 +2792,7 @@ If no value is specified, the tags aren't propagated. Tags can only be propagate
 You must set this to a value other than `NONE` when you use Cost Explorer. For more information, see [Amazon ECS usage reports](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/usage-reports.html) in the *Amazon Elastic Container Service Developer Guide*.
 The default is `NONE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#propagate_tags EcsService#propagate_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#propagate_tags | EcsService#propagate_tags}
 
 ---
 
@@ -2804,7 +2810,7 @@ This parameter is only permitted if you are using a load balancer with your serv
 If your account has already created the Amazon ECS service-linked role, that role is used for your service unless you specify a role here. The service-linked role is required if your task definition uses the `awsvpc` network mode or if the service is configured to use service discovery, an external deployment controller, multiple target groups, or Elastic Inference accelerators in which case you don't specify a role here. For more information, see [Using service-linked roles for Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using-service-linked-roles.html) in the *Amazon Elastic Container Service Developer Guide*.
 If your specified role has a path other than `/`, then you must either specify the full role ARN (this is recommended) or prefix the role name with the path. For example, if a role with the name `bar` has a path of `/foo/` then you would specify `/foo/bar` as the role name. For more information, see [Friendly names and paths](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_identifiers.html#identifiers-friendly-names) in the *IAM User Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role EcsService#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role | EcsService#role}
 
 ---
 
@@ -2825,7 +2831,7 @@ There are two service scheduler strategies available:
 * `DAEMON`-The daemon scheduling strategy deploys exactly one task on each active container instance that meets all of the task placement constraints that you specify in your cluster. The service scheduler also evaluates the task placement constraints for running tasks and will stop tasks that don't meet the placement constraints. When you're using this strategy, you don't need to specify a desired number of tasks, a task placement strategy, or use Service Auto Scaling policies.
   Tasks using the Fargate launch type or the `CODE_DEPLOY` or `EXTERNAL` deployment controller types don't support the `DAEMON` scheduling strategy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#scheduling_strategy EcsService#scheduling_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#scheduling_strategy | EcsService#scheduling_strategy}
 
 ---
 
@@ -2841,7 +2847,7 @@ The configuration for this service to discover and connect to services, and be d
 
 Tasks that run in a namespace can use short names to connect to services in the namespace. Tasks can connect to services across all of the clusters in the namespace. Tasks connect through a managed proxy container that collects logs and metrics for increased visibility. Only the tasks that Amazon ECS services create are supported with Service Connect. For more information, see [Service Connect](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-connect.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_connect_configuration EcsService#service_connect_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_connect_configuration | EcsService#service_connect_configuration}
 
 ---
 
@@ -2858,7 +2864,7 @@ The name of your service.
 Up to 255 letters (uppercase and lowercase), numbers, underscores, and hyphens are allowed. Service names must be unique within a cluster, but you can have similarly named services in multiple clusters within a Region or across multiple Regions.
 The stack update fails if you change any properties that require replacement and the `ServiceName` is configured. This is because AWS CloudFormation creates the replacement service first, but each `ServiceName` must be unique in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_name EcsService#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_name | EcsService#service_name}
 
 ---
 
@@ -2876,7 +2882,7 @@ For more information, see [Service discovery](https://docs.aws.amazon.com/Amazon
 Each service may be associated with one service registry. Multiple service registries for each service isn't supported.
 To remove this property from your service resource, specify an empty `ServiceRegistry` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_registries EcsService#service_registries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#service_registries | EcsService#service_registries}
 
 ---
 
@@ -2897,7 +2903,11 @@ The following basic restrictions apply to tags:
 * For each resource, each tag key must be unique, and each tag key can have only one value.
 * Maximum key length - 128 Unicode characters in UTF-8
 * Maximum value length - 256 Unicode characters in UTF-8
-* If your tagging schema is used across multiple services and resources, remember that other services may have restrictions on allowed characters. Generally allowed characters are: letters, numbers, and spaces representable in UTF-8, and the following characters: + - = . _ : /
+* If your tagging schema is used across multiple services and resources, remember that other services may have restrictions on allowed characters. Generally allowed characters are: letters, numbers, and spaces representable in UTF-8, and the following characters: + - = . _ : / @.
+* Tag keys and values are case-sensitive.
+* Do not use `aws:`, `AWS:`, or any upper or lowercase combination of such as a prefix for either keys or values as it is reserved for AWS use. You cannot edit or delete tag keys or values with this prefix. Tags with this prefix do not count against your tags per resource limit.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tags | EcsService#tags}
 
 ---
 
@@ -2915,7 +2925,7 @@ If a `revision` isn't specified, the latest `ACTIVE` revision is used.
 A task definition must be specified if the service uses either the `ECS` or `CODE_DEPLOY` deployment controllers.
 For more information about deployment types, see [Amazon ECS deployment types](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-types.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#task_definition EcsService#task_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#task_definition | EcsService#task_definition}
 
 ---
 
@@ -2932,7 +2942,7 @@ The configuration for a volume specified in the task definition as a volume that
 Currently, the only supported volume type is an Amazon EBS volume.
 To remove this property from your service resource, specify an empty `ServiceVolumeConfiguration` array.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_configurations EcsService#volume_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_configurations | EcsService#volume_configurations}
 
 ---
 
@@ -2946,7 +2956,7 @@ public IResolvable|java.util.List<EcsServiceVpcLatticeConfigurations> getVpcLatt
 
 The VPC Lattice configuration for the service being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#vpc_lattice_configurations EcsService#vpc_lattice_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#vpc_lattice_configurations | EcsService#vpc_lattice_configurations}
 
 ---
 
@@ -2998,7 +3008,7 @@ public EcsServiceDeploymentConfigurationAlarms getAlarms();
 
 Information about the CloudWatch alarms.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alarms EcsService#alarms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alarms | EcsService#alarms}
 
 ---
 
@@ -3020,7 +3030,7 @@ The following rules apply when you don't specify a value:
 
 If you provide a bake time for a rolling deployment, the CloudFormation handler timeout is increased to the maximum of 36 hours, matching the timeout for blue/green, linear, and canary deployments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#bake_time_in_minutes EcsService#bake_time_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#bake_time_in_minutes | EcsService#bake_time_in_minutes}
 
 ---
 
@@ -3036,7 +3046,7 @@ Configuration for canary deployment strategy.
 
 Only valid when the deployment strategy is `CANARY`. This configuration enables shifting a fixed percentage of traffic for testing, followed by shifting the remaining traffic after a bake period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#canary_configuration EcsService#canary_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#canary_configuration | EcsService#canary_configuration}
 
 ---
 
@@ -3052,7 +3062,7 @@ The deployment circuit breaker can only be used for services using the rolling u
 
 The *deployment circuit breaker* determines whether a service deployment will fail if the service can't reach a steady state. If you use the deployment circuit breaker, a service deployment will transition to a failed state and stop launching new tasks. If you use the rollback option, when a service deployment fails, the service is rolled back to the last deployment that completed successfully. For more information, see [Rolling update](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-type-ecs.html) in the *Amazon Elastic Container Service Developer Guide*
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_circuit_breaker EcsService#deployment_circuit_breaker}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deployment_circuit_breaker | EcsService#deployment_circuit_breaker}
 
 ---
 
@@ -3068,7 +3078,7 @@ The early success criteria configuration for a rolling deployment.
 
 With early success criteria, you can configure an Amazon ECS deployment to complete faster. Amazon ECS declares a deployment successful once a target percentage of tasks are healthy, instead of waiting for the service to fully stabilize.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#early_success_criteria EcsService#early_success_criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#early_success_criteria | EcsService#early_success_criteria}
 
 ---
 
@@ -3082,7 +3092,7 @@ public IResolvable|java.util.List<EcsServiceDeploymentConfigurationLifecycleHook
 
 An array of deployment lifecycle hook objects to run custom logic or pause the deployment at specific stages of the deployment lifecycle.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#lifecycle_hooks EcsService#lifecycle_hooks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#lifecycle_hooks | EcsService#lifecycle_hooks}
 
 ---
 
@@ -3098,7 +3108,7 @@ Configuration for linear deployment strategy.
 
 Only valid when the deployment strategy is `LINEAR`. This configuration enables progressive traffic shifting in equal percentage increments with configurable bake times between each step.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#linear_configuration EcsService#linear_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#linear_configuration | EcsService#linear_configuration}
 
 ---
 
@@ -3118,7 +3128,7 @@ If a service is using either the blue/green (`CODE_DEPLOY`) or `EXTERNAL` deploy
 You can't specify a custom `maximumPercent` value for a service that uses either the blue/green (`CODE_DEPLOY`) or `EXTERNAL` deployment types and has tasks that use the EC2 launch type.
 If the service uses either the blue/green (`CODE_DEPLOY`) or `EXTERNAL` deployment types, and the tasks in the service use the Fargate launch type, the maximum percent value is not used. The value is still returned when describing your service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#maximum_percent EcsService#maximum_percent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#maximum_percent | EcsService#maximum_percent}
 
 ---
 
@@ -3151,7 +3161,7 @@ If a service is using either the blue/green (`CODE_DEPLOY`) or `EXTERNAL` deploy
 You can't specify a custom `minimumHealthyPercent` value for a service that uses either the blue/green (`CODE_DEPLOY`) or `EXTERNAL` deployment types and has tasks that use the EC2 launch type.
 If a service is using either the blue/green (`CODE_DEPLOY`) or `EXTERNAL` deployment types and is running tasks that use the Fargate launch type, the minimum healthy percent value is not used, although it is returned when describing your service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#minimum_healthy_percent EcsService#minimum_healthy_percent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#minimum_healthy_percent | EcsService#minimum_healthy_percent}
 
 ---
 
@@ -3172,7 +3182,7 @@ Choose from these valid values:
 * `LINEAR` - A *linear* deployment strategy (`LINEAR`) gradually shifts traffic from the current production environment to a new environment in equal percentages over time. With Amazon ECS linear deployments, you can control the pace of traffic shifting and validate new service revisions with increasing amounts of production traffic.
 * `CANARY` - A *canary* deployment strategy (`CANARY`) shifts a small percentage of traffic to the new service revision first, then shifts the remaining traffic all at once after a specified time period. This allows you to test the new version with a subset of users before full deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#strategy EcsService#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#strategy | EcsService#strategy}
 
 ---
 
@@ -3210,7 +3220,7 @@ public java.util.List<java.lang.String> getAlarmNames();
 
 One or more CloudWatch alarm names. Use a "," to separate the alarms.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alarm_names EcsService#alarm_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alarm_names | EcsService#alarm_names}
 
 ---
 
@@ -3224,7 +3234,7 @@ public java.lang.Boolean|IResolvable getEnable();
 
 Determines whether to use the CloudWatch alarm option in the service deployment process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable EcsService#enable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable | EcsService#enable}
 
 ---
 
@@ -3240,7 +3250,7 @@ Determines whether to configure Amazon ECS to roll back the service if a service
 
 If rollback is used, when a service deployment fails, the service is rolled back to the last deployment that completed successfully.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#rollback EcsService#rollback}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#rollback | EcsService#rollback}
 
 ---
 
@@ -3278,7 +3288,7 @@ The amount of time in minutes to wait during the canary phase before shifting th
 
 Valid values are 0 to 1440 minutes (24 hours). The default value is 10.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#canary_bake_time_in_minutes EcsService#canary_bake_time_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#canary_bake_time_in_minutes | EcsService#canary_bake_time_in_minutes}
 
 ---
 
@@ -3294,7 +3304,7 @@ The percentage of production traffic to shift to the new service revision during
 
 Valid values are multiples of 0.1 from 0.1 to 100.0. The default value is 5.0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#canary_percent EcsService#canary_percent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#canary_percent | EcsService#canary_percent}
 
 ---
 
@@ -3334,7 +3344,7 @@ public java.lang.Boolean|IResolvable getEnable();
 
 Determines whether to use the deployment circuit breaker logic for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable EcsService#enable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable | EcsService#enable}
 
 ---
 
@@ -3350,7 +3360,7 @@ Specifies whether the deployment circuit breaker resets its failure count when a
 
 When set to `true`, a task that reaches a healthy state resets the failure count to `0`. When set to `false`, Amazon ECS does not reset the failure count. The default is `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#reset_on_healthy_task EcsService#reset_on_healthy_task}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#reset_on_healthy_task | EcsService#reset_on_healthy_task}
 
 ---
 
@@ -3366,7 +3376,7 @@ Determines whether to configure Amazon ECS to roll back the service if a service
 
 If rollback is on, when a service deployment fails, the service is rolled back to the last deployment that completed successfully.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#rollback EcsService#rollback}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#rollback | EcsService#rollback}
 
 ---
 
@@ -3382,7 +3392,7 @@ The threshold configuration that controls when the deployment circuit breaker tr
 
 The `type` and `value` together determine how many task failures are tolerated before the circuit breaker activates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#threshold_configuration EcsService#threshold_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#threshold_configuration | EcsService#threshold_configuration}
 
 ---
 
@@ -3420,7 +3430,7 @@ Determines how Amazon ECS uses ``value`` to calculate the failure threshold.
 
 For the percentage types (`BOUNDED_PERCENT` and `UNBOUNDED_PERCENT`), Amazon ECS multiplies `value` by the latest service desired count. For `COUNT`, Amazon ECS uses `value` directly as the threshold. The default is `BOUNDED_PERCENT`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type EcsService#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type | EcsService#type}
 
 ---
 
@@ -3436,7 +3446,7 @@ Specifies the integer that Amazon ECS uses to calculate the failure threshold.
 
 When `type` is `COUNT`, this value is the failure threshold itself. When `type` is a percentage type, Amazon ECS multiplies this value by the latest service desired count to produce the failure threshold. The default is `50`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value EcsService#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value | EcsService#value}
 
 ---
 
@@ -3477,7 +3487,7 @@ Specifies whether to use the early success criteria for the service deployment.
 When set to `false`, the deployment uses the default behavior, where Amazon ECS considers the deployment successful when the target service revision fully stabilizes and the previous tasks are removed. The default value is `false`.
 When set to `true`, Amazon ECS monitors the deployment to meet early success criteria. You must also specify `healthyPercent` and `sourceServiceRevisionCleanup`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable EcsService#enable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable | EcsService#enable}
 
 ---
 
@@ -3494,7 +3504,7 @@ The percentage of healthy tasks that the target service revision must reach befo
 This percentage is relative to the service's `desiredCount` and must be an integer between `0` and `100`. This value must be greater than or equal to the `minimumHealthyPercent` value.
 After this percentage of tasks is healthy and the bake time elapses, Amazon ECS completes the deployment. Amazon ECS continues to scale the target service revision to 100 percent in the background.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#healthy_percent EcsService#healthy_percent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#healthy_percent | EcsService#healthy_percent}
 
 ---
 
@@ -3513,7 +3523,7 @@ The valid values are:
 * `BLOCKING`—Amazon ECS removes the previous tasks before it marks the deployment as successful.
 * `DEFERRED`—Amazon ECS marks the deployment successful, and then removes the previous tasks in the background.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#source_service_revision_cleanup EcsService#source_service_revision_cleanup}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#source_service_revision_cleanup | EcsService#source_service_revision_cleanup}
 
 ---
 
@@ -3559,7 +3569,7 @@ Use this field to specify custom parameters that ECS passes to your hook target 
 
 This field must be a JSON object as a string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#hook_details EcsService#hook_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#hook_details | EcsService#hook_details}
 
 ---
 
@@ -3576,7 +3586,7 @@ The Amazon Resource Name (ARN) of the hook target.
 For `AWS_LAMBDA` hooks, this is the Lambda function ARN. This field is not applicable for `PAUSE` hooks.
 You must provide this parameter when configuring an `AWS_LAMBDA` lifecycle hook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#hook_target_arn EcsService#hook_target_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#hook_target_arn | EcsService#hook_target_arn}
 
 ---
 
@@ -3620,7 +3630,7 @@ Choose from these valid values:
 `PAUSE` hooks cannot be configured at `TEST_TRAFFIC_SHIFT` or `PRODUCTION_TRAFFIC_SHIFT` stages. These stages are only valid for `AWS_LAMBDA` hooks.
 You must provide this parameter when configuring a deployment lifecycle hook.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#lifecycle_stages EcsService#lifecycle_stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#lifecycle_stages | EcsService#lifecycle_stages}
 
 ---
 
@@ -3636,7 +3646,7 @@ The Amazon Resource Name (ARN) of the IAM role that grants Amazon ECS permission
 
 For more information, see [Permissions required for Lambda functions in Amazon ECS blue/green deployments](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/blue-green-permissions.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn EcsService#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn | EcsService#role_arn}
 
 ---
 
@@ -3657,7 +3667,7 @@ Valid values are:
 
 This field is optional. If not specified, the default value is `AWS_LAMBDA`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#target_type EcsService#target_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#target_type | EcsService#target_type}
 
 ---
 
@@ -3673,7 +3683,7 @@ The timeout configuration for the lifecycle hook.
 
 This specifies how long Amazon ECS waits before taking the timeout action if the hook is not resolved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_configuration EcsService#timeout_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_configuration | EcsService#timeout_configuration}
 
 ---
 
@@ -3694,8 +3704,8 @@ EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration.property.action">action</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#action EcsService#action}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration.property.timeoutInMinutes">timeoutInMinutes</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_in_minutes EcsService#timeout_in_minutes}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration.property.action">action</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#action \| EcsService#action}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfiguration.property.timeoutInMinutes">timeoutInMinutes</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_in_minutes \| EcsService#timeout_in_minutes}. |
 
 ---
 
@@ -3707,7 +3717,7 @@ public java.lang.String getAction();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#action EcsService#action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#action | EcsService#action}.
 
 ---
 
@@ -3719,7 +3729,7 @@ public java.lang.Number getTimeoutInMinutes();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_in_minutes EcsService#timeout_in_minutes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_in_minutes | EcsService#timeout_in_minutes}.
 
 ---
 
@@ -3757,7 +3767,7 @@ The amount of time in minutes to wait between each traffic shifting step during 
 
 Valid values are 0 to 1440 minutes (24 hours). The default value is 6. This bake time is not applied after reaching 100 percent traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#step_bake_time_in_minutes EcsService#step_bake_time_in_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#step_bake_time_in_minutes | EcsService#step_bake_time_in_minutes}
 
 ---
 
@@ -3773,7 +3783,7 @@ The percentage of production traffic to shift in each step during a linear deplo
 
 Valid values are multiples of 0.1 from 3.0 to 100.0. The default value is 10.0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#step_percent EcsService#step_percent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#step_percent | EcsService#step_percent}
 
 ---
 
@@ -3842,7 +3852,7 @@ When updating the deployment controller for a service, consider the following de
   Resource handler returned message: "Invalid request provided: Unable to update task definition on services with a CODE_DEPLOY deployment controller.
 * After a successful migration from `ECS` to `EXTERNAL` deployment controller, you need to manually remove the `ACTIVE` task set, because ECS no longer manages the deployment. For information about how to delete a task set, see [DeleteTaskSet](https://docs.aws.amazon.com/AmazonECS/latest/APIReference/API_DeleteTaskSet.html) in the ECSlong API Reference.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type EcsService#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type | EcsService#type}
 
 ---
 
@@ -3880,7 +3890,7 @@ Determines whether to force a new deployment of the service.
 
 By default, deployments aren't forced. You can use this option to start a new deployment with no service definition changes. For example, you can update a service's tasks to use a newer Docker image with the same image/tag combination (`my_image:latest`) or to roll Fargate tasks onto a newer platform version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_force_new_deployment EcsService#enable_force_new_deployment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enable_force_new_deployment | EcsService#enable_force_new_deployment}
 
 ---
 
@@ -3896,7 +3906,7 @@ When you change the``ForceNewDeploymentNonce`` value in your template, it signal
 
 The value must be a unique, time- varying value like a timestamp, random string, or sequence number. Use this property when you want to ensure your tasks pick up the latest version of a Docker image that uses the same tag but has been updated in the registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#force_new_deployment_nonce EcsService#force_new_deployment_nonce}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#force_new_deployment_nonce | EcsService#force_new_deployment_nonce}
 
 ---
 
@@ -3919,10 +3929,10 @@ EcsServiceGatewayConnectors.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.deregistrationDelay">deregistrationDelay</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay">EcsServiceGatewayConnectorsDeregistrationDelay</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deregistration_delay EcsService#deregistration_delay}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.filters">filters</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFilters">EcsServiceGatewayConnectorsFilters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#filters EcsService#filters}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.healthCheck">healthCheck</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck">EcsServiceGatewayConnectorsHealthCheck</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check EcsService#health_check}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.portName">portName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name EcsService#port_name}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.deregistrationDelay">deregistrationDelay</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay">EcsServiceGatewayConnectorsDeregistrationDelay</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deregistration_delay \| EcsService#deregistration_delay}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.filters">filters</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFilters">EcsServiceGatewayConnectorsFilters</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#filters \| EcsService#filters}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.healthCheck">healthCheck</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck">EcsServiceGatewayConnectorsHealthCheck</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check \| EcsService#health_check}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectors.property.portName">portName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name \| EcsService#port_name}. |
 
 ---
 
@@ -3934,7 +3944,7 @@ public EcsServiceGatewayConnectorsDeregistrationDelay getDeregistrationDelay();
 
 - *Type:* <a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay">EcsServiceGatewayConnectorsDeregistrationDelay</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deregistration_delay EcsService#deregistration_delay}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#deregistration_delay | EcsService#deregistration_delay}.
 
 ---
 
@@ -3946,7 +3956,7 @@ public EcsServiceGatewayConnectorsFilters getFilters();
 
 - *Type:* <a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFilters">EcsServiceGatewayConnectorsFilters</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#filters EcsService#filters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#filters | EcsService#filters}.
 
 ---
 
@@ -3958,7 +3968,7 @@ public EcsServiceGatewayConnectorsHealthCheck getHealthCheck();
 
 - *Type:* <a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck">EcsServiceGatewayConnectorsHealthCheck</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check EcsService#health_check}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check | EcsService#health_check}.
 
 ---
 
@@ -3970,7 +3980,7 @@ public java.lang.String getPortName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name EcsService#port_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name | EcsService#port_name}.
 
 ---
 
@@ -3990,7 +4000,7 @@ EcsServiceGatewayConnectorsDeregistrationDelay.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay.property.timeoutSeconds">timeoutSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_seconds EcsService#timeout_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelay.property.timeoutSeconds">timeoutSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_seconds \| EcsService#timeout_seconds}. |
 
 ---
 
@@ -4002,7 +4012,7 @@ public java.lang.Number getTimeoutSeconds();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_seconds EcsService#timeout_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout_seconds | EcsService#timeout_seconds}.
 
 ---
 
@@ -4022,7 +4032,7 @@ EcsServiceGatewayConnectorsFilters.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFilters.property.accessTypes">accessTypes</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#access_types EcsService#access_types}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFilters.property.accessTypes">accessTypes</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#access_types \| EcsService#access_types}. |
 
 ---
 
@@ -4034,7 +4044,7 @@ public java.util.List<java.lang.String> getAccessTypes();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#access_types EcsService#access_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#access_types | EcsService#access_types}.
 
 ---
 
@@ -4061,14 +4071,14 @@ EcsServiceGatewayConnectorsHealthCheck.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckIntervalSeconds">healthCheckIntervalSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_interval_seconds EcsService#health_check_interval_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckPath">healthCheckPath</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_path EcsService#health_check_path}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckPort">healthCheckPort</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_port EcsService#health_check_port}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckProtocol">healthCheckProtocol</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_protocol EcsService#health_check_protocol}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckTimeoutSeconds">healthCheckTimeoutSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_timeout_seconds EcsService#health_check_timeout_seconds}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthyThresholdCount">healthyThresholdCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#healthy_threshold_count EcsService#healthy_threshold_count}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.matcher">matcher</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher">EcsServiceGatewayConnectorsHealthCheckMatcher</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#matcher EcsService#matcher}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.unhealthyThresholdCount">unhealthyThresholdCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#unhealthy_threshold_count EcsService#unhealthy_threshold_count}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckIntervalSeconds">healthCheckIntervalSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_interval_seconds \| EcsService#health_check_interval_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckPath">healthCheckPath</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_path \| EcsService#health_check_path}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckPort">healthCheckPort</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_port \| EcsService#health_check_port}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckProtocol">healthCheckProtocol</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_protocol \| EcsService#health_check_protocol}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthCheckTimeoutSeconds">healthCheckTimeoutSeconds</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_timeout_seconds \| EcsService#health_check_timeout_seconds}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.healthyThresholdCount">healthyThresholdCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#healthy_threshold_count \| EcsService#healthy_threshold_count}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.matcher">matcher</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher">EcsServiceGatewayConnectorsHealthCheckMatcher</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#matcher \| EcsService#matcher}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheck.property.unhealthyThresholdCount">unhealthyThresholdCount</a></code> | <code>java.lang.Number</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#unhealthy_threshold_count \| EcsService#unhealthy_threshold_count}. |
 
 ---
 
@@ -4080,7 +4090,7 @@ public java.lang.Number getHealthCheckIntervalSeconds();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_interval_seconds EcsService#health_check_interval_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_interval_seconds | EcsService#health_check_interval_seconds}.
 
 ---
 
@@ -4092,7 +4102,7 @@ public java.lang.String getHealthCheckPath();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_path EcsService#health_check_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_path | EcsService#health_check_path}.
 
 ---
 
@@ -4104,7 +4114,7 @@ public java.lang.Number getHealthCheckPort();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_port EcsService#health_check_port}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_port | EcsService#health_check_port}.
 
 ---
 
@@ -4116,7 +4126,7 @@ public java.lang.String getHealthCheckProtocol();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_protocol EcsService#health_check_protocol}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_protocol | EcsService#health_check_protocol}.
 
 ---
 
@@ -4128,7 +4138,7 @@ public java.lang.Number getHealthCheckTimeoutSeconds();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_timeout_seconds EcsService#health_check_timeout_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#health_check_timeout_seconds | EcsService#health_check_timeout_seconds}.
 
 ---
 
@@ -4140,7 +4150,7 @@ public java.lang.Number getHealthyThresholdCount();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#healthy_threshold_count EcsService#healthy_threshold_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#healthy_threshold_count | EcsService#healthy_threshold_count}.
 
 ---
 
@@ -4152,7 +4162,7 @@ public EcsServiceGatewayConnectorsHealthCheckMatcher getMatcher();
 
 - *Type:* <a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher">EcsServiceGatewayConnectorsHealthCheckMatcher</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#matcher EcsService#matcher}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#matcher | EcsService#matcher}.
 
 ---
 
@@ -4164,7 +4174,7 @@ public java.lang.Number getUnhealthyThresholdCount();
 
 - *Type:* java.lang.Number
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#unhealthy_threshold_count EcsService#unhealthy_threshold_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#unhealthy_threshold_count | EcsService#unhealthy_threshold_count}.
 
 ---
 
@@ -4185,8 +4195,8 @@ EcsServiceGatewayConnectorsHealthCheckMatcher.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher.property.grpcCode">grpcCode</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#grpc_code EcsService#grpc_code}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher.property.httpCode">httpCode</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#http_code EcsService#http_code}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher.property.grpcCode">grpcCode</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#grpc_code \| EcsService#grpc_code}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcher.property.httpCode">httpCode</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#http_code \| EcsService#http_code}. |
 
 ---
 
@@ -4198,7 +4208,7 @@ public java.lang.String getGrpcCode();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#grpc_code EcsService#grpc_code}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#grpc_code | EcsService#grpc_code}.
 
 ---
 
@@ -4210,7 +4220,7 @@ public java.lang.String getHttpCode();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#http_code EcsService#http_code}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#http_code | EcsService#http_code}.
 
 ---
 
@@ -4254,7 +4264,7 @@ The advanced settings for the load balancer used in blue/green deployments.
 
 Specify the alternate target group, listener rules, and IAM role required for traffic shifting during blue/green deployments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#advanced_configuration EcsService#advanced_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#advanced_configuration | EcsService#advanced_configuration}
 
 ---
 
@@ -4270,7 +4280,7 @@ The name of the container (as it appears in a container definition) to associate
 
 You need to specify the container name when configuring the target group for an Amazon ECS load balancer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_name EcsService#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_name | EcsService#container_name}
 
 ---
 
@@ -4286,7 +4296,7 @@ The port on the container to associate with the load balancer.
 
 This port must correspond to a `containerPort` in the task definition the tasks in the service are using. For tasks that use the EC2 launch type, the container instance they're launched on must allow ingress traffic on the `hostPort` of the port mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_port EcsService#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_port | EcsService#container_port}
 
 ---
 
@@ -4302,7 +4312,7 @@ The name of the load balancer to associate with the Amazon ECS service or task s
 
 If you are using an Application Load Balancer or a Network Load Balancer the load balancer name parameter should be omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#load_balancer_name EcsService#load_balancer_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#load_balancer_name | EcsService#load_balancer_name}
 
 ---
 
@@ -4321,7 +4331,7 @@ For services using the `ECS` deployment controller, you can specify one or multi
 For services using the `CODE_DEPLOY` deployment controller, you're required to define two target groups for the load balancer. For more information, see [Blue/green deployment with CodeDeploy](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-type-bluegreen.html) in the *Amazon Elastic Container Service Developer Guide*.
 If your service's task definition uses the `awsvpc` network mode, you must choose `ip` as the target type, not `instance`. Do this when creating your target groups because tasks that use the `awsvpc` network mode are associated with an elastic network interface, not an Amazon EC2 instance. This network mode is required for the Fargate launch type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#target_group_arn EcsService#target_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#target_group_arn | EcsService#target_group_arn}
 
 ---
 
@@ -4361,7 +4371,7 @@ public java.lang.String getAlternateTargetGroupArn();
 
 The Amazon Resource Name (ARN) of the alternate target group for Amazon ECS blue/green deployments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alternate_target_group_arn EcsService#alternate_target_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alternate_target_group_arn | EcsService#alternate_target_group_arn}
 
 ---
 
@@ -4375,7 +4385,7 @@ public java.lang.String getProductionListenerRule();
 
 The Amazon Resource Name (ARN) that that identifies the production listener rule (in the case of an Application Load Balancer) or listener (in the case for an Network Load Balancer) for routing production traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#production_listener_rule EcsService#production_listener_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#production_listener_rule | EcsService#production_listener_rule}
 
 ---
 
@@ -4389,7 +4399,7 @@ public java.lang.String getRoleArn();
 
 The Amazon Resource Name (ARN) of the IAM role that grants Amazon ECS permission to call the Elastic Load Balancing APIs for you.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn EcsService#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn | EcsService#role_arn}
 
 ---
 
@@ -4403,7 +4413,7 @@ public java.lang.String getTestListenerRule();
 
 The Amazon Resource Name (ARN) that identifies ) that identifies the test listener rule (in the case of an Application Load Balancer) or listener (in the case for an Network Load Balancer) for routing test traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#test_listener_rule EcsService#test_listener_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#test_listener_rule | EcsService#test_listener_rule}
 
 ---
 
@@ -4437,7 +4447,7 @@ public IResolvable|java.util.List<EcsServiceMonitoringMetricConfigurations> getM
 
 The list of metric configurations for the service monitoring.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#metric_configurations EcsService#metric_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#metric_configurations | EcsService#metric_configurations}
 
 ---
 
@@ -4473,7 +4483,7 @@ public java.util.List<java.lang.String> getMetricNames();
 
 The list of metric names to configure. The supported metric names are ``CPUUtilization`` and ``MemoryUtilization``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#metric_names EcsService#metric_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#metric_names | EcsService#metric_names}
 
 ---
 
@@ -4487,7 +4497,7 @@ public java.lang.Number getResolutionSeconds();
 
 The resolution, in seconds, at which to collect the metrics. The valid values are ``20`` and ``60``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#resolution_seconds EcsService#resolution_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#resolution_seconds | EcsService#resolution_seconds}
 
 ---
 
@@ -4523,7 +4533,7 @@ The VPC subnets and security groups that are associated with a task.
 
 All specified subnets and security groups must be from the same VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#awsvpc_configuration EcsService#awsvpc_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#awsvpc_configuration | EcsService#awsvpc_configuration}
 
 ---
 
@@ -4566,7 +4576,7 @@ Consider the following when you set this value:
 * When you use `create-service` or `update-service`, the default is `DISABLED`.
 * When the service `deploymentController` is `ECS`, the value must be `DISABLED`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#assign_public_ip EcsService#assign_public_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#assign_public_ip | EcsService#assign_public_ip}
 
 ---
 
@@ -4583,7 +4593,7 @@ The IDs of the security groups associated with the task or service.
 If you don't specify a security group, the default security group for the VPC is used. There's a limit of 5 security groups that can be specified.
 All specified security groups must be from the same VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#security_groups EcsService#security_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#security_groups | EcsService#security_groups}
 
 ---
 
@@ -4600,7 +4610,7 @@ The IDs of the subnets associated with the task or service.
 There's a limit of 16 subnets that can be specified.
 All specified subnets must be from the same VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#subnets EcsService#subnets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#subnets | EcsService#subnets}
 
 ---
 
@@ -4638,7 +4648,7 @@ A cluster query language expression to apply to the constraint.
 
 The expression can have a maximum length of 2000 characters. You can't specify an expression if the constraint type is `distinctInstance`. For more information, see [Cluster query language](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/cluster-query-language.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#expression EcsService#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#expression | EcsService#expression}
 
 ---
 
@@ -4654,7 +4664,7 @@ The type of constraint.
 
 Use `distinctInstance` to ensure that each task in a particular group is running on a different container instance. Use `memberOf` to restrict the selection to a group of valid candidates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type EcsService#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type | EcsService#type}
 
 ---
 
@@ -4692,7 +4702,7 @@ The field to apply the placement strategy against.
 
 For the `spread` placement strategy, valid values are `instanceId` (or `host`, which has the same effect), or any platform or custom attribute that's applied to a container instance, such as `attribute:ecs.availability-zone`. For the `binpack` placement strategy, valid values are `cpu` and `memory`. For the `random` placement strategy, this field is not used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#field EcsService#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#field | EcsService#field}
 
 ---
 
@@ -4708,7 +4718,7 @@ The type of placement strategy.
 
 The `random` placement strategy randomly places tasks on available candidates. The `spread` placement strategy spreads placement across available candidates evenly based on the `field` parameter. The `binpack` strategy places tasks on available candidates that have the least available amount of the resource that's specified with the `field` parameter. For example, if you binpack on memory, a task is placed on the instance with the least amount of remaining memory but still enough to run the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type EcsService#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#type | EcsService#type}
 
 ---
 
@@ -4734,7 +4744,7 @@ EcsServiceServiceConnectConfiguration.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfiguration.property.accessLogConfiguration">accessLogConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationAccessLogConfiguration">EcsServiceServiceConnectConfigurationAccessLogConfiguration</a></code> | The configuration for Service Connect access logging. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfiguration.property.containerConfigurations">containerConfigurations</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurations">EcsServiceServiceConnectConfigurationContainerConfigurations</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_configurations EcsService#container_configurations}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfiguration.property.containerConfigurations">containerConfigurations</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurations">EcsServiceServiceConnectConfigurationContainerConfigurations</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_configurations \| EcsService#container_configurations}. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfiguration.property.enabled">enabled</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies whether to use Service Connect with this service. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfiguration.property.logConfiguration">logConfiguration</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfiguration">EcsServiceServiceConnectConfigurationLogConfiguration</a></code> | The log configuration for the container. |
 | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfiguration.property.namespace">namespace</a></code> | <code>java.lang.String</code> | The namespace name or full Amazon Resource Name (ARN) of the CMAPlong namespace for use with Service Connect. |
@@ -4755,7 +4765,7 @@ The configuration for Service Connect access logging.
 Access logs capture detailed information about requests made to your service, including request patterns, response codes, and timing data. They can be useful for debugging connectivity issues, monitoring service performance, and auditing service-to-service communication for security and compliance purposes.
 To enable access logs, you must also specify a `logConfiguration` in the `serviceConnectConfiguration`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#access_log_configuration EcsService#access_log_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#access_log_configuration | EcsService#access_log_configuration}
 
 ---
 
@@ -4767,7 +4777,7 @@ public IResolvable|java.util.List<EcsServiceServiceConnectConfigurationContainer
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurations">EcsServiceServiceConnectConfigurationContainerConfigurations</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_configurations EcsService#container_configurations}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_configurations | EcsService#container_configurations}.
 
 ---
 
@@ -4781,7 +4791,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Specifies whether to use Service Connect with this service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enabled EcsService#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#enabled | EcsService#enabled}
 
 ---
 
@@ -4806,7 +4816,7 @@ Understand the following when specifying a log configuration for your containers
 * For tasks that are hosted on Amazon EC2 instances, the Amazon ECS container agent must register the available logging drivers with the `ECS_AVAILABLE_LOGGING_DRIVERS` environment variable before containers placed on that instance can use these log configuration options. For more information, see [Amazon ECS container agent configuration](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-agent-config.html) in the *Amazon Elastic Container Service Developer Guide*.
 * For tasks that are on FARGATElong, because you don't have access to the underlying infrastructure your tasks are hosted on, any additional software needed must be installed outside of the task. For example, the Fluentd output aggregators or a remote host running Logstash to send Gelf logs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_configuration EcsService#log_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_configuration | EcsService#log_configuration}
 
 ---
 
@@ -4822,7 +4832,7 @@ The namespace name or full Amazon Resource Name (ARN) of the CMAPlong namespace 
 
 The namespace must be in the same AWS Region as the Amazon ECS service and cluster. The type of namespace doesn't affect Service Connect. For more information about CMAPlong, see [Working with Services](https://docs.aws.amazon.com/cloud-map/latest/dg/working-with-services.html) in the *Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#namespace EcsService#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#namespace | EcsService#namespace}
 
 ---
 
@@ -4840,7 +4850,7 @@ These are names and aliases (also known as endpoints) that are used by other Ama
 This field is not required for a "client" Amazon ECS service that's a member of a namespace only to connect to other services within the namespace. An example of this would be a frontend application that accepts incoming requests from either a load balancer that's attached to the service or by other means.
 An object selects a port from the task definition, assigns a name for the CMAPlong service, and a list of aliases (endpoints) and ports for client applications to refer to this service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#services EcsService#services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#services | EcsService#services}
 
 ---
 
@@ -4878,7 +4888,7 @@ The format for Service Connect access log output.
 
 Choose TEXT for human-readable logs or JSON for structured data that integrates well with log analysis tools.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#format EcsService#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#format | EcsService#format}
 
 ---
 
@@ -4894,7 +4904,7 @@ Specifies whether to include query parameters in Service Connect access logs.
 
 When enabled, query parameters from HTTP requests are included in the access logs. Consider security and privacy implications when enabling this feature, as query parameters may contain sensitive information such as request IDs and tokens. By default, this parameter is `DISABLED`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#include_query_parameters EcsService#include_query_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#include_query_parameters | EcsService#include_query_parameters}
 
 ---
 
@@ -4914,7 +4924,7 @@ EcsServiceServiceConnectConfigurationContainerConfigurations.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurations.property.logLevel">logLevel</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_level EcsService#log_level}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurations.property.logLevel">logLevel</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_level \| EcsService#log_level}. |
 
 ---
 
@@ -4926,7 +4936,7 @@ public java.lang.String getLogLevel();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_level EcsService#log_level}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_level | EcsService#log_level}.
 
 ---
 
@@ -4970,7 +4980,7 @@ For more information about using the `awslogs` log driver, see [Send Amazon ECS 
 For more information about using the `awsfirelens` log driver, see [Send Amazon ECS logs to an service or Partner](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/using_firelens.html).
 If you have a custom driver that isn't listed, you can fork the Amazon ECS container agent project that's [available on GitHub](https://docs.aws.amazon.com/https://github.com/aws/amazon-ecs-agent) and customize it to work with that driver. We encourage you to submit pull requests for changes that you would like to have included. However, we don't currently provide support for running modified copies of this software.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_driver EcsService#log_driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#log_driver | EcsService#log_driver}
 
 ---
 
@@ -4997,7 +5007,7 @@ The options you can specify depend on the log driver. Some of the options you ca
   When you export logs to Amazon S3, you can specify the bucket using the `bucket` option. You can also specify `region`, `total_file_size`, `upload_timeout`, and `use_put_object` as options.
   This parameter requires version 1.19 of the Docker Remote API or greater on your container instance. To check the Docker Remote API version on your container instance, log in to your container instance and run the following command: `sudo docker version --format '{{.Server.APIVersion}}'`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#options EcsService#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#options | EcsService#options}
 
 ---
 
@@ -5013,7 +5023,7 @@ The secrets to pass to the log configuration.
 
 For more information, see [Specifying sensitive data](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#secret_options EcsService#secret_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#secret_options | EcsService#secret_options}
 
 ---
 
@@ -5049,7 +5059,7 @@ public java.lang.String getName();
 
 The name of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name EcsService#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name | EcsService#name}
 
 ---
 
@@ -5067,7 +5077,7 @@ The supported values are either the full ARN of the ASMlong secret or the full A
 For information about the require IAMlong permissions, see [Required IAM permissions for Amazon ECS secrets](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data-secrets.html#secrets-iam) (for Secrets Manager) or [Required IAM permissions for Amazon ECS secrets](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data-parameters.html) (for Systems Manager Parameter store) in the *Amazon Elastic Container Service Developer Guide*.
 If the SSM Parameter Store parameter exists in the same Region as the task you're launching, then you can use either the full ARN or name of the parameter. If the parameter exists in a different Region, then the full ARN must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value_from EcsService#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value_from | EcsService#value_from}
 
 ---
 
@@ -5116,7 +5126,7 @@ Each alias ("endpoint") is a fully-qualified name and port number that other Ama
 Each name and port mapping must be unique within the namespace.
 For each `ServiceConnectService`, you must provide at least one `clientAlias` with one `port`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#client_aliases EcsService#client_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#client_aliases | EcsService#client_aliases}
 
 ---
 
@@ -5133,7 +5143,7 @@ The ``discoveryName`` is the name of the new CMAP service that Amazon ECS create
 This must be unique within the CMAP namespace. The name can contain up to 64 characters. The name can include lowercase letters, numbers, underscores (_), and hyphens (-). The name can't start with a hyphen.
 If the `discoveryName` isn't specified, the port mapping name from the task definition is used in `portName.namespace`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#discovery_name EcsService#discovery_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#discovery_name | EcsService#discovery_name}
 
 ---
 
@@ -5150,7 +5160,7 @@ The port number for the Service Connect proxy to listen on.
 Use the value of this field to bypass the proxy for traffic on the port number specified in the named `portMapping` in the task definition of this application, and then use it in your VPC security groups to allow traffic into the proxy for this Amazon ECS service.
 In `awsvpc` mode and Fargate, the default value is the container port number. The container port number is in the `portMapping` in the task definition. In bridge mode, the default value is the ephemeral port of the Service Connect proxy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#ingress_port_override EcsService#ingress_port_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#ingress_port_override | EcsService#ingress_port_override}
 
 ---
 
@@ -5164,7 +5174,7 @@ public java.lang.String getPortName();
 
 The ``portName`` must match the name of one of the ``portMappings`` from all the containers in the task definition of this Amazon ECS service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name EcsService#port_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name | EcsService#port_name}
 
 ---
 
@@ -5178,7 +5188,7 @@ public EcsServiceServiceConnectConfigurationServicesTimeout getTimeout();
 
 A reference to an object that represents the configured timeouts for Service Connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout EcsService#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#timeout | EcsService#timeout}
 
 ---
 
@@ -5192,7 +5202,7 @@ public EcsServiceServiceConnectConfigurationServicesTls getTls();
 
 A reference to an object that represents a Transport Layer Security (TLS) configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tls EcsService#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tls | EcsService#tls}
 
 ---
 
@@ -5234,7 +5244,7 @@ The name must be a valid DNS name but doesn't need to be fully-qualified. The na
 If this parameter isn't specified, the default value of `discoveryName.namespace` is used. If the `discoveryName` isn't specified, the port mapping name from the task definition is used in `portName.namespace`.
 To avoid changing your applications in client Amazon ECS services, set this to the same name that the client application uses by default. For example, a few common names are `database`, `db`, or the lowercase name of a database, such as `mysql` or `redis`. For more information, see [Service Connect](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-connect.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#dns_name EcsService#dns_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#dns_name | EcsService#dns_name}
 
 ---
 
@@ -5251,7 +5261,7 @@ The listening port number for the Service Connect proxy.
 This port is available inside of all of the tasks within the same namespace.
 To avoid changing your applications in client Amazon ECS services, set this to the same port that the client application uses by default. For more information, see [Service Connect](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/service-connect.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port EcsService#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port | EcsService#port}
 
 ---
 
@@ -5267,7 +5277,7 @@ The configuration for test traffic routing rules used during blue/green deployme
 
 This allows you to route a portion of traffic to the new service revision of your service for testing before shifting all production traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#test_traffic_rules EcsService#test_traffic_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#test_traffic_rules | EcsService#test_traffic_rules}
 
 ---
 
@@ -5303,7 +5313,7 @@ The HTTP header-based routing rules that determine which requests should be rout
 
 These rules provide fine-grained control over test traffic routing based on request headers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#header EcsService#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#header | EcsService#header}
 
 ---
 
@@ -5324,8 +5334,8 @@ EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name EcsService#name}. |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader.property.value">value</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue">EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value EcsService#value}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name \| EcsService#name}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader.property.value">value</a></code> | <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue">EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value \| EcsService#value}. |
 
 ---
 
@@ -5337,7 +5347,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name EcsService#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name | EcsService#name}.
 
 ---
 
@@ -5349,7 +5359,7 @@ public EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRule
 
 - *Type:* <a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue">EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value EcsService#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value | EcsService#value}.
 
 ---
 
@@ -5369,7 +5379,7 @@ EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeader
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue.property.exact">exact</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#exact EcsService#exact}. |
+| <code><a href="#@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValue.property.exact">exact</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#exact \| EcsService#exact}. |
 
 ---
 
@@ -5381,7 +5391,7 @@ public java.lang.String getExact();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#exact EcsService#exact}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#exact | EcsService#exact}.
 
 ---
 
@@ -5421,7 +5431,7 @@ A value of `0` can be set to disable `idleTimeout`.
 The `idleTimeout` default for `HTTP`/`HTTP2`/`GRPC` is 5 minutes.
 The `idleTimeout` default for `TCP` is 1 hour.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#idle_timeout_seconds EcsService#idle_timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#idle_timeout_seconds | EcsService#idle_timeout_seconds}
 
 ---
 
@@ -5437,7 +5447,7 @@ The amount of time waiting for the upstream to respond with a complete response 
 
 A value of `0` can be set to disable `perRequestTimeout`. `perRequestTimeout` can only be set if Service Connect `appProtocol` isn't `TCP`. Only `idleTimeout` is allowed for `TCP````appProtocol`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#per_request_timeout_seconds EcsService#per_request_timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#per_request_timeout_seconds | EcsService#per_request_timeout_seconds}
 
 ---
 
@@ -5475,7 +5485,7 @@ public EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorit
 
 The signer certificate authority.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#issuer_certificate_authority EcsService#issuer_certificate_authority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#issuer_certificate_authority | EcsService#issuer_certificate_authority}
 
 ---
 
@@ -5489,7 +5499,7 @@ public java.lang.String getKmsKey();
 
 The AWS Key Management Service key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#kms_key EcsService#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#kms_key | EcsService#kms_key}
 
 ---
 
@@ -5503,7 +5513,7 @@ public java.lang.String getRoleArn();
 
 The Amazon Resource Name (ARN) of the IAM role that's associated with the Service Connect TLS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn EcsService#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn | EcsService#role_arn}
 
 ---
 
@@ -5537,7 +5547,7 @@ public java.lang.String getAwsPcaAuthorityArn();
 
 The ARN of the AWS Private Certificate Authority certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#aws_pca_authority_arn EcsService#aws_pca_authority_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#aws_pca_authority_arn | EcsService#aws_pca_authority_arn}
 
 ---
 
@@ -5579,7 +5589,7 @@ The container name value to be used for your service discovery service.
 
 It's already specified in the task definition. If the task definition that your service task specifies uses the `bridge` or `host` network mode, you must specify a `containerName` and `containerPort` combination from the task definition. If the task definition that your service task specifies uses the `awsvpc` network mode and a type SRV DNS record is used, you must specify either a `containerName` and `containerPort` combination or a `port` value. However, you can't specify both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_name EcsService#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_name | EcsService#container_name}
 
 ---
 
@@ -5595,7 +5605,7 @@ The port value to be used for your service discovery service.
 
 It's already specified in the task definition. If the task definition your service task specifies uses the `bridge` or `host` network mode, you must specify a `containerName` and `containerPort` combination from the task definition. If the task definition your service task specifies uses the `awsvpc` network mode and a type SRV DNS record is used, you must specify either a `containerName` and `containerPort` combination or a `port` value. However, you can't specify both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_port EcsService#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#container_port | EcsService#container_port}
 
 ---
 
@@ -5611,7 +5621,7 @@ The port value used if your service discovery service specified an SRV record.
 
 This field might be used if both the `awsvpc` network mode and SRV records are used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port EcsService#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port | EcsService#port}
 
 ---
 
@@ -5627,7 +5637,7 @@ The Amazon Resource Name (ARN) of the service registry.
 
 The currently supported service registry is CMAP. For more information, see [CreateService](https://docs.aws.amazon.com/cloud-map/latest/api/API_CreateService.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#registry_arn EcsService#registry_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#registry_arn | EcsService#registry_arn}
 
 ---
 
@@ -5665,7 +5675,7 @@ One part of a key-value pair that make up a tag.
 
 A `key` is a general label that acts like a category for more specific tag values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#key EcsService#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#key | EcsService#key}
 
 ---
 
@@ -5681,7 +5691,7 @@ The optional part of a key-value pair that make up a tag.
 
 A `value` acts as a descriptor within a tag category (key).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value EcsService#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value | EcsService#value}
 
 ---
 
@@ -5719,7 +5729,7 @@ The configuration for the Amazon EBS volume that Amazon ECS creates and manages 
 
 These settings are used to create each Amazon EBS volume, with one volume created for each task in the service. The Amazon EBS volumes are visible in your account in the Amazon EC2 console once they are created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#managed_ebs_volume EcsService#managed_ebs_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#managed_ebs_volume | EcsService#managed_ebs_volume}
 
 ---
 
@@ -5735,7 +5745,7 @@ The name of the volume.
 
 This value must match the volume name from the `Volume` object in the task definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name EcsService#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#name | EcsService#name}
 
 ---
 
@@ -5791,7 +5801,7 @@ Indicates whether the volume should be encrypted.
 
 If you turn on Region-level Amazon EBS encryption by default but set this value as `false`, the setting is overridden and the volume is encrypted with the KMS key specified for Amazon EBS encryption by default. This parameter maps 1:1 with the `Encrypted` parameter of the [CreateVolume API](https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_CreateVolume.html) in the *Amazon EC2 API Reference*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#encrypted EcsService#encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#encrypted | EcsService#encrypted}
 
 ---
 
@@ -5809,7 +5819,7 @@ For volumes created from a snapshot, you must specify the same filesystem type t
 The available Linux filesystem types are `ext3`, `ext4`, and `xfs`. If no value is specified, the `xfs` filesystem type is used by default.
 The available Windows filesystem types are `NTFS`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#filesystem_type EcsService#filesystem_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#filesystem_type | EcsService#filesystem_type}
 
 ---
 
@@ -5833,7 +5843,7 @@ The following are the supported values for each volume type.
 This parameter is required for `io1` and `io2` volume types. The default for `gp3` volumes is `3,000 IOPS`. This parameter is not supported for `st1`, `sc1`, or `standard` volume types.
 This parameter maps 1:1 with the `Iops` parameter of the [CreateVolume API](https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_CreateVolume.html) in the *Amazon EC2 API Reference*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#iops EcsService#iops}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#iops | EcsService#iops}
 
 ---
 
@@ -5850,7 +5860,7 @@ The Amazon Resource Name (ARN) identifier of the AWS Key Management Service key 
 When a key is specified using this parameter, it overrides Amazon EBS default encryption or any KMS key that you specified for cluster-level managed storage encryption. This parameter maps 1:1 with the `KmsKeyId` parameter of the [CreateVolume API](https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_CreateVolume.html) in the *Amazon EC2 API Reference*. For more information about encrypting Amazon EBS volumes attached to tasks, see [Encrypt data stored in Amazon EBS volumes attached to Amazon ECS tasks](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ebs-kms-encryption.html).
 AWS authenticates the AWS Key Management Service key asynchronously. Therefore, if you specify an ID, alias, or ARN that is invalid, the action can appear to complete, but eventually fails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#kms_key_id EcsService#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#kms_key_id | EcsService#kms_key_id}
 
 ---
 
@@ -5866,7 +5876,7 @@ The ARN of the IAM role to associate with this volume.
 
 This is the Amazon ECS infrastructure IAM role that is used to manage your AWS infrastructure. We recommend using the Amazon ECS-managed `AmazonECSInfrastructureRolePolicyForVolumes` IAM policy with this role. For more information, see [Amazon ECS infrastructure IAM role](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/infrastructure_IAM_role.html) in the *Amazon ECS Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn EcsService#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn | EcsService#role_arn}
 
 ---
 
@@ -5888,7 +5898,7 @@ The following are the supported volume size values for each volume type.
 * `st1` and `sc1`: 125-16,384
 * `standard`: 1-1,024
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#size_in_gi_b EcsService#size_in_gi_b}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#size_in_gi_b | EcsService#size_in_gi_b}
 
 ---
 
@@ -5904,7 +5914,7 @@ The snapshot that Amazon ECS uses to create volumes for attachment to tasks main
 
 You must specify either `snapshotId` or `sizeInGiB` in your volume configuration. This parameter maps 1:1 with the `SnapshotId` parameter of the [CreateVolume API](https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_CreateVolume.html) in the *Amazon EC2 API Reference*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#snapshot_id EcsService#snapshot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#snapshot_id | EcsService#snapshot_id}
 
 ---
 
@@ -5920,7 +5930,7 @@ The tags to apply to the volume.
 
 Amazon ECS applies service-managed tags by default. This parameter maps 1:1 with the `TagSpecifications.N` parameter of the [CreateVolume API](https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_CreateVolume.html) in the *Amazon EC2 API Reference*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tag_specifications EcsService#tag_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tag_specifications | EcsService#tag_specifications}
 
 ---
 
@@ -5937,7 +5947,7 @@ The throughput to provision for a volume, in MiB/s, with a maximum of 1,000 MiB/
 This parameter maps 1:1 with the `Throughput` parameter of the [CreateVolume API](https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_CreateVolume.html) in the *Amazon EC2 API Reference*.
 This parameter is only supported for the `gp3` volume type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#throughput EcsService#throughput}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#throughput | EcsService#throughput}
 
 ---
 
@@ -5953,7 +5963,7 @@ The rate, in MiB/s, at which data is fetched from a snapshot of an existing EBS 
 
 This property can be specified only if you specify a `snapshotId`. For more information, see [Initialize Amazon EBS volumes](https://docs.aws.amazon.com/ebs/latest/userguide/initalize-volume.html) in the *Amazon EBS User Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_initialization_rate EcsService#volume_initialization_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_initialization_rate | EcsService#volume_initialization_rate}
 
 ---
 
@@ -5977,7 +5987,7 @@ The following are the supported volume types.
 * Magnetic: `standard`
   The magnetic volume type is not supported on Fargate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_type EcsService#volume_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#volume_type | EcsService#volume_type}
 
 ---
 
@@ -6017,7 +6027,7 @@ Determines whether to propagate the tags from the task definition to the Amazon 
 
 Tags can only propagate to a `SERVICE` specified in `ServiceVolumeConfiguration`. If no value is specified, the tags aren't propagated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#propagate_tags EcsService#propagate_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#propagate_tags | EcsService#propagate_tags}
 
 ---
 
@@ -6031,7 +6041,7 @@ public java.lang.String getResourceType();
 
 The type of volume resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#resource_type EcsService#resource_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#resource_type | EcsService#resource_type}
 
 ---
 
@@ -6045,7 +6055,7 @@ public IResolvable|java.util.List<EcsServiceVolumeConfigurationsManagedEbsVolume
 
 The tags applied to this Amazon EBS volume. ``AmazonECSCreated`` and ``AmazonECSManaged`` are reserved tags that can't be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tags EcsService#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#tags | EcsService#tags}
 
 ---
 
@@ -6083,7 +6093,7 @@ One part of a key-value pair that make up a tag.
 
 A `key` is a general label that acts like a category for more specific tag values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#key EcsService#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#key | EcsService#key}
 
 ---
 
@@ -6099,7 +6109,7 @@ The optional part of a key-value pair that make up a tag.
 
 A `value` acts as a descriptor within a tag category (key).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value EcsService#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#value | EcsService#value}
 
 ---
 
@@ -6141,7 +6151,7 @@ The advanced settings for VPC Lattice used in blue/green deployments.
 
 Specify the alternate target group and listener rules required for traffic shifting during blue/green deployments. For more information, see [Required resources for Amazon ECS blue/green deployments](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/blue-green-deployment-implementation.html) in the *Amazon Elastic Container Service Developer Guide*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#advanced_configuration EcsService#advanced_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#advanced_configuration | EcsService#advanced_configuration}
 
 ---
 
@@ -6157,7 +6167,7 @@ The name of the port mapping to register in the VPC Lattice target group.
 
 This is the name of the `portMapping` you defined in your task definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name EcsService#port_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#port_name | EcsService#port_name}
 
 ---
 
@@ -6173,7 +6183,7 @@ The ARN of the IAM role to associate with this VPC Lattice configuration.
 
 This is the Amazon ECS infrastructure IAM role that is used to manage your VPC Lattice infrastructure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn EcsService#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#role_arn | EcsService#role_arn}
 
 ---
 
@@ -6187,7 +6197,7 @@ public java.lang.String getTargetGroupArn();
 
 The full Amazon Resource Name (ARN) of the target group or groups associated with the VPC Lattice configuration that the Amazon ECS tasks will be registered to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#target_group_arn EcsService#target_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#target_group_arn | EcsService#target_group_arn}
 
 ---
 
@@ -6225,7 +6235,7 @@ public java.lang.String getAlternateTargetGroupArn();
 
 The Amazon Resource Name (ARN) of the alternate target group associated with the VPC Lattice Configuration for Amazon ECS blue/green deployments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alternate_target_group_arn EcsService#alternate_target_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#alternate_target_group_arn | EcsService#alternate_target_group_arn}
 
 ---
 
@@ -6239,7 +6249,7 @@ public java.lang.String getProductionListenerRule();
 
 The Amazon Resource Name (ARN) that identifies the production listener rule or listener for routing production traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#production_listener_rule EcsService#production_listener_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#production_listener_rule | EcsService#production_listener_rule}
 
 ---
 
@@ -6253,13 +6263,15 @@ public java.lang.String getTestListenerRule();
 
 The Amazon Resource Name (ARN) that identifies the test listener rule or listener for routing test traffic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#test_listener_rule EcsService#test_listener_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_service#test_listener_rule | EcsService#test_listener_rule}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EcsServiceCapacityProviderStrategyList <a name="EcsServiceCapacityProviderStrategyList" id="@cdktn/provider-awscc.ecsService.EcsServiceCapacityProviderStrategyList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceCapacityProviderStrategyList.Initializer"></a>
 
@@ -6420,6 +6432,8 @@ public IResolvable|java.util.List<EcsServiceCapacityProviderStrategy> getInterna
 
 
 ### EcsServiceCapacityProviderStrategyOutputReference <a name="EcsServiceCapacityProviderStrategyOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceCapacityProviderStrategyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceCapacityProviderStrategyOutputReference.Initializer"></a>
 
@@ -6775,6 +6789,8 @@ public IResolvable|EcsServiceCapacityProviderStrategy getInternalValue();
 
 ### EcsServiceDeploymentConfigurationAlarmsOutputReference <a name="EcsServiceDeploymentConfigurationAlarmsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationAlarmsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationAlarmsOutputReference.Initializer"></a>
 
 ```java
@@ -7111,6 +7127,8 @@ public IResolvable|EcsServiceDeploymentConfigurationAlarms getInternalValue();
 
 ### EcsServiceDeploymentConfigurationCanaryConfigurationOutputReference <a name="EcsServiceDeploymentConfigurationCanaryConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationCanaryConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationCanaryConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -7417,6 +7435,8 @@ public IResolvable|EcsServiceDeploymentConfigurationCanaryConfiguration getInter
 
 
 ### EcsServiceDeploymentConfigurationDeploymentCircuitBreakerOutputReference <a name="EcsServiceDeploymentConfigurationDeploymentCircuitBreakerOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerOutputReference.Initializer"></a>
 
@@ -7796,6 +7816,8 @@ public IResolvable|EcsServiceDeploymentConfigurationDeploymentCircuitBreaker get
 
 ### EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfigurationOutputReference <a name="EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThresholdConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -8102,6 +8124,8 @@ public IResolvable|EcsServiceDeploymentConfigurationDeploymentCircuitBreakerThre
 
 
 ### EcsServiceDeploymentConfigurationEarlySuccessCriteriaOutputReference <a name="EcsServiceDeploymentConfigurationEarlySuccessCriteriaOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationEarlySuccessCriteriaOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationEarlySuccessCriteriaOutputReference.Initializer"></a>
 
@@ -8439,6 +8463,8 @@ public IResolvable|EcsServiceDeploymentConfigurationEarlySuccessCriteria getInte
 
 ### EcsServiceDeploymentConfigurationLifecycleHooksList <a name="EcsServiceDeploymentConfigurationLifecycleHooksList" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksList.Initializer"></a>
 
 ```java
@@ -8598,6 +8624,8 @@ public IResolvable|java.util.List<EcsServiceDeploymentConfigurationLifecycleHook
 
 
 ### EcsServiceDeploymentConfigurationLifecycleHooksOutputReference <a name="EcsServiceDeploymentConfigurationLifecycleHooksOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksOutputReference.Initializer"></a>
 
@@ -9053,6 +9081,8 @@ public IResolvable|EcsServiceDeploymentConfigurationLifecycleHooks getInternalVa
 
 ### EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigurationOutputReference <a name="EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -9360,6 +9390,8 @@ public IResolvable|EcsServiceDeploymentConfigurationLifecycleHooksTimeoutConfigu
 
 ### EcsServiceDeploymentConfigurationLinearConfigurationOutputReference <a name="EcsServiceDeploymentConfigurationLinearConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLinearConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationLinearConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -9666,6 +9698,8 @@ public IResolvable|EcsServiceDeploymentConfigurationLinearConfiguration getInter
 
 
 ### EcsServiceDeploymentConfigurationOutputReference <a name="EcsServiceDeploymentConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentConfigurationOutputReference.Initializer"></a>
 
@@ -10284,6 +10318,8 @@ public IResolvable|EcsServiceDeploymentConfiguration getInternalValue();
 
 ### EcsServiceDeploymentControllerOutputReference <a name="EcsServiceDeploymentControllerOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentControllerOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceDeploymentControllerOutputReference.Initializer"></a>
 
 ```java
@@ -10561,6 +10597,8 @@ public IResolvable|EcsServiceDeploymentController getInternalValue();
 
 
 ### EcsServiceForceNewDeploymentOutputReference <a name="EcsServiceForceNewDeploymentOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceForceNewDeploymentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceForceNewDeploymentOutputReference.Initializer"></a>
 
@@ -10869,6 +10907,8 @@ public IResolvable|EcsServiceForceNewDeployment getInternalValue();
 
 ### EcsServiceGatewayConnectorsDeregistrationDelayOutputReference <a name="EcsServiceGatewayConnectorsDeregistrationDelayOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelayOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsDeregistrationDelayOutputReference.Initializer"></a>
 
 ```java
@@ -11147,6 +11187,8 @@ public IResolvable|EcsServiceGatewayConnectorsDeregistrationDelay getInternalVal
 
 ### EcsServiceGatewayConnectorsFiltersOutputReference <a name="EcsServiceGatewayConnectorsFiltersOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFiltersOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsFiltersOutputReference.Initializer"></a>
 
 ```java
@@ -11424,6 +11466,8 @@ public IResolvable|EcsServiceGatewayConnectorsFilters getInternalValue();
 
 
 ### EcsServiceGatewayConnectorsHealthCheckMatcherOutputReference <a name="EcsServiceGatewayConnectorsHealthCheckMatcherOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcherOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckMatcherOutputReference.Initializer"></a>
 
@@ -11731,6 +11775,8 @@ public IResolvable|EcsServiceGatewayConnectorsHealthCheckMatcher getInternalValu
 
 
 ### EcsServiceGatewayConnectorsHealthCheckOutputReference <a name="EcsServiceGatewayConnectorsHealthCheckOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsHealthCheckOutputReference.Initializer"></a>
 
@@ -12226,6 +12272,8 @@ public IResolvable|EcsServiceGatewayConnectorsHealthCheck getInternalValue();
 
 ### EcsServiceGatewayConnectorsList <a name="EcsServiceGatewayConnectorsList" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsList.Initializer"></a>
 
 ```java
@@ -12385,6 +12433,8 @@ public IResolvable|java.util.List<EcsServiceGatewayConnectors> getInternalValue(
 
 
 ### EcsServiceGatewayConnectorsOutputReference <a name="EcsServiceGatewayConnectorsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceGatewayConnectorsOutputReference.Initializer"></a>
 
@@ -12808,6 +12858,8 @@ public IResolvable|EcsServiceGatewayConnectors getInternalValue();
 
 ### EcsServiceLoadBalancersAdvancedConfigurationOutputReference <a name="EcsServiceLoadBalancersAdvancedConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersAdvancedConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersAdvancedConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -13173,6 +13225,8 @@ public IResolvable|EcsServiceLoadBalancersAdvancedConfiguration getInternalValue
 
 ### EcsServiceLoadBalancersList <a name="EcsServiceLoadBalancersList" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersList.Initializer"></a>
 
 ```java
@@ -13332,6 +13386,8 @@ public IResolvable|java.util.List<EcsServiceLoadBalancers> getInternalValue();
 
 
 ### EcsServiceLoadBalancersOutputReference <a name="EcsServiceLoadBalancersOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceLoadBalancersOutputReference.Initializer"></a>
 
@@ -13758,6 +13814,8 @@ public IResolvable|EcsServiceLoadBalancers getInternalValue();
 
 ### EcsServiceMonitoringMetricConfigurationsList <a name="EcsServiceMonitoringMetricConfigurationsList" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringMetricConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringMetricConfigurationsList.Initializer"></a>
 
 ```java
@@ -13917,6 +13975,8 @@ public IResolvable|java.util.List<EcsServiceMonitoringMetricConfigurations> getI
 
 
 ### EcsServiceMonitoringMetricConfigurationsOutputReference <a name="EcsServiceMonitoringMetricConfigurationsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringMetricConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringMetricConfigurationsOutputReference.Initializer"></a>
 
@@ -14243,6 +14303,8 @@ public IResolvable|EcsServiceMonitoringMetricConfigurations getInternalValue();
 
 ### EcsServiceMonitoringOutputReference <a name="EcsServiceMonitoringOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceMonitoringOutputReference.Initializer"></a>
 
 ```java
@@ -14533,6 +14595,8 @@ public IResolvable|EcsServiceMonitoring getInternalValue();
 
 
 ### EcsServiceNetworkConfigurationAwsvpcConfigurationOutputReference <a name="EcsServiceNetworkConfigurationAwsvpcConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfigurationAwsvpcConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfigurationAwsvpcConfigurationOutputReference.Initializer"></a>
 
@@ -14870,6 +14934,8 @@ public IResolvable|EcsServiceNetworkConfigurationAwsvpcConfiguration getInternal
 
 ### EcsServiceNetworkConfigurationOutputReference <a name="EcsServiceNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceNetworkConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -15161,6 +15227,8 @@ public IResolvable|EcsServiceNetworkConfiguration getInternalValue();
 
 ### EcsServicePlacementConstraintsList <a name="EcsServicePlacementConstraintsList" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementConstraintsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementConstraintsList.Initializer"></a>
 
 ```java
@@ -15320,6 +15388,8 @@ public IResolvable|java.util.List<EcsServicePlacementConstraints> getInternalVal
 
 
 ### EcsServicePlacementConstraintsOutputReference <a name="EcsServicePlacementConstraintsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementConstraintsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementConstraintsOutputReference.Initializer"></a>
 
@@ -15646,6 +15716,8 @@ public IResolvable|EcsServicePlacementConstraints getInternalValue();
 
 ### EcsServicePlacementStrategiesList <a name="EcsServicePlacementStrategiesList" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementStrategiesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementStrategiesList.Initializer"></a>
 
 ```java
@@ -15805,6 +15877,8 @@ public IResolvable|java.util.List<EcsServicePlacementStrategies> getInternalValu
 
 
 ### EcsServicePlacementStrategiesOutputReference <a name="EcsServicePlacementStrategiesOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementStrategiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServicePlacementStrategiesOutputReference.Initializer"></a>
 
@@ -16131,6 +16205,8 @@ public IResolvable|EcsServicePlacementStrategies getInternalValue();
 
 ### EcsServiceServiceConnectConfigurationAccessLogConfigurationOutputReference <a name="EcsServiceServiceConnectConfigurationAccessLogConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationAccessLogConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationAccessLogConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -16438,6 +16514,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationAccessLogConfiguration g
 
 ### EcsServiceServiceConnectConfigurationContainerConfigurationsList <a name="EcsServiceServiceConnectConfigurationContainerConfigurationsList" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurationsList.Initializer"></a>
 
 ```java
@@ -16597,6 +16675,8 @@ public IResolvable|java.util.List<EcsServiceServiceConnectConfigurationContainer
 
 
 ### EcsServiceServiceConnectConfigurationContainerConfigurationsOutputReference <a name="EcsServiceServiceConnectConfigurationContainerConfigurationsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationContainerConfigurationsOutputReference.Initializer"></a>
 
@@ -16893,6 +16973,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationContainerConfigurations 
 
 
 ### EcsServiceServiceConnectConfigurationLogConfigurationOutputReference <a name="EcsServiceServiceConnectConfigurationLogConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationOutputReference.Initializer"></a>
 
@@ -17243,6 +17325,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationLogConfiguration getInte
 
 ### EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsList <a name="EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsList" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsList.Initializer"></a>
 
 ```java
@@ -17402,6 +17486,8 @@ public IResolvable|java.util.List<EcsServiceServiceConnectConfigurationLogConfig
 
 
 ### EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsOutputReference <a name="EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationLogConfigurationSecretOptionsOutputReference.Initializer"></a>
 
@@ -17727,6 +17813,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationLogConfigurationSecretOp
 
 
 ### EcsServiceServiceConnectConfigurationOutputReference <a name="EcsServiceServiceConnectConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationOutputReference.Initializer"></a>
 
@@ -18203,6 +18291,8 @@ public IResolvable|EcsServiceServiceConnectConfiguration getInternalValue();
 
 ### EcsServiceServiceConnectConfigurationServicesClientAliasesList <a name="EcsServiceServiceConnectConfigurationServicesClientAliasesList" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesList.Initializer"></a>
 
 ```java
@@ -18362,6 +18452,8 @@ public IResolvable|java.util.List<EcsServiceServiceConnectConfigurationServicesC
 
 
 ### EcsServiceServiceConnectConfigurationServicesClientAliasesOutputReference <a name="EcsServiceServiceConnectConfigurationServicesClientAliasesOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesOutputReference.Initializer"></a>
 
@@ -18730,6 +18822,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServicesClientAliases ge
 
 ### EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderOutputReference <a name="EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderOutputReference.Initializer"></a>
 
 ```java
@@ -19050,6 +19144,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServicesClientAliasesTes
 
 ### EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValueOutputReference <a name="EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValueOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValueOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesHeaderValueOutputReference.Initializer"></a>
 
 ```java
@@ -19327,6 +19423,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServicesClientAliasesTes
 
 
 ### EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesOutputReference <a name="EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesClientAliasesTestTrafficRulesOutputReference.Initializer"></a>
 
@@ -19619,6 +19717,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServicesClientAliasesTes
 
 ### EcsServiceServiceConnectConfigurationServicesList <a name="EcsServiceServiceConnectConfigurationServicesList" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesList.Initializer"></a>
 
 ```java
@@ -19778,6 +19878,8 @@ public IResolvable|java.util.List<EcsServiceServiceConnectConfigurationServices>
 
 
 ### EcsServiceServiceConnectConfigurationServicesOutputReference <a name="EcsServiceServiceConnectConfigurationServicesOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesOutputReference.Initializer"></a>
 
@@ -20259,6 +20361,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServices getInternalValu
 
 ### EcsServiceServiceConnectConfigurationServicesTimeoutOutputReference <a name="EcsServiceServiceConnectConfigurationServicesTimeoutOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTimeoutOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTimeoutOutputReference.Initializer"></a>
 
 ```java
@@ -20566,6 +20670,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServicesTimeout getInter
 
 ### EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorityOutputReference <a name="EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorityOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorityOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTlsIssuerCertificateAuthorityOutputReference.Initializer"></a>
 
 ```java
@@ -20843,6 +20949,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServicesTlsIssuerCertifi
 
 
 ### EcsServiceServiceConnectConfigurationServicesTlsOutputReference <a name="EcsServiceServiceConnectConfigurationServicesTlsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceConnectConfigurationServicesTlsOutputReference.Initializer"></a>
 
@@ -21193,6 +21301,8 @@ public IResolvable|EcsServiceServiceConnectConfigurationServicesTls getInternalV
 
 ### EcsServiceServiceRegistriesList <a name="EcsServiceServiceRegistriesList" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceRegistriesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceRegistriesList.Initializer"></a>
 
 ```java
@@ -21352,6 +21462,8 @@ public IResolvable|java.util.List<EcsServiceServiceRegistries> getInternalValue(
 
 
 ### EcsServiceServiceRegistriesOutputReference <a name="EcsServiceServiceRegistriesOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceRegistriesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceServiceRegistriesOutputReference.Initializer"></a>
 
@@ -21736,6 +21848,8 @@ public IResolvable|EcsServiceServiceRegistries getInternalValue();
 
 ### EcsServiceTagsList <a name="EcsServiceTagsList" id="@cdktn/provider-awscc.ecsService.EcsServiceTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceTagsList.Initializer"></a>
 
 ```java
@@ -21895,6 +22009,8 @@ public IResolvable|java.util.List<EcsServiceTags> getInternalValue();
 
 
 ### EcsServiceTagsOutputReference <a name="EcsServiceTagsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceTagsOutputReference.Initializer"></a>
 
@@ -22221,6 +22337,8 @@ public IResolvable|EcsServiceTags getInternalValue();
 
 ### EcsServiceVolumeConfigurationsList <a name="EcsServiceVolumeConfigurationsList" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsList.Initializer"></a>
 
 ```java
@@ -22380,6 +22498,8 @@ public IResolvable|java.util.List<EcsServiceVolumeConfigurations> getInternalVal
 
 
 ### EcsServiceVolumeConfigurationsManagedEbsVolumeOutputReference <a name="EcsServiceVolumeConfigurationsManagedEbsVolumeOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeOutputReference.Initializer"></a>
 
@@ -22962,6 +23082,8 @@ public IResolvable|EcsServiceVolumeConfigurationsManagedEbsVolume getInternalVal
 
 ### EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsList <a name="EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsList" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsList.Initializer"></a>
 
 ```java
@@ -23121,6 +23243,8 @@ public IResolvable|java.util.List<EcsServiceVolumeConfigurationsManagedEbsVolume
 
 
 ### EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference <a name="EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificationsOutputReference.Initializer"></a>
 
@@ -23489,6 +23613,8 @@ public IResolvable|EcsServiceVolumeConfigurationsManagedEbsVolumeTagSpecificatio
 
 ### EcsServiceVolumeConfigurationsOutputReference <a name="EcsServiceVolumeConfigurationsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVolumeConfigurationsOutputReference.Initializer"></a>
 
 ```java
@@ -23827,6 +23953,8 @@ public IResolvable|EcsServiceVolumeConfigurations getInternalValue();
 
 ### EcsServiceVpcLatticeConfigurationsAdvancedConfigurationOutputReference <a name="EcsServiceVpcLatticeConfigurationsAdvancedConfigurationOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsAdvancedConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsAdvancedConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -24163,6 +24291,8 @@ public IResolvable|EcsServiceVpcLatticeConfigurationsAdvancedConfiguration getIn
 
 ### EcsServiceVpcLatticeConfigurationsList <a name="EcsServiceVpcLatticeConfigurationsList" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsList.Initializer"></a>
 
 ```java
@@ -24322,6 +24452,8 @@ public IResolvable|java.util.List<EcsServiceVpcLatticeConfigurations> getInterna
 
 
 ### EcsServiceVpcLatticeConfigurationsOutputReference <a name="EcsServiceVpcLatticeConfigurationsOutputReference" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsService.EcsServiceVpcLatticeConfigurationsOutputReference.Initializer"></a>
 

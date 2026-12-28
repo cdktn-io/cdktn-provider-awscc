@@ -4,7 +4,9 @@
 
 ### GlueCrawler <a name="GlueCrawler" id="@cdktn/provider-awscc.glueCrawler.GlueCrawler"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler awscc_glue_crawler}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler | awscc_glue_crawler}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawler.Initializer"></a>
 
@@ -132,7 +134,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Name (ARN) of an IAM role that's used to access customer resources, such as Amazon Simple Storage Service (Amazon S3) data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#role GlueCrawler#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#role | GlueCrawler#role}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies data stores to crawl.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#targets GlueCrawler#targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#targets | GlueCrawler#targets}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of UTF-8 strings that specify the names of custom classifiers that are associated with the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#classifiers GlueCrawler#classifiers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#classifiers | GlueCrawler#classifiers}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Crawler configuration information. This versioned JSON string allows users to specify aspects of a crawler's behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#configuration GlueCrawler#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#configuration | GlueCrawler#configuration}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the SecurityConfiguration structure to be used by this crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#crawler_security_configuration GlueCrawler#crawler_security_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#crawler_security_configuration | GlueCrawler#crawler_security_configuration}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the database in which the crawler's output is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#database_name GlueCrawler#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#database_name | GlueCrawler#database_name}
 
 ---
 
@@ -192,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#description GlueCrawler#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#description | GlueCrawler#description}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies AWS Lake Formation configuration settings for the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#lake_formation_configuration GlueCrawler#lake_formation_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#lake_formation_configuration | GlueCrawler#lake_formation_configuration}
 
 ---
 
@@ -212,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#name GlueCrawler#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#name | GlueCrawler#name}
 
 ---
 
@@ -224,7 +226,7 @@ When crawling an Amazon S3 data source after the first crawl is complete, specif
 
 For more information, see Incremental Crawls in AWS Glue in the developer guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_policy GlueCrawler#recrawl_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_policy | GlueCrawler#recrawl_policy}
 
 ---
 
@@ -234,7 +236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A scheduling object using a cron statement to schedule an event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule GlueCrawler#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule | GlueCrawler#schedule}
 
 ---
 
@@ -246,7 +248,7 @@ The policy that specifies update and delete behaviors for the crawler.
 
 The policy tells the crawler what to do in the event that it detects a change in a table that already exists in the customer's database at the time of the crawl. The SchemaChangePolicy does not affect whether or how new tables and partitions are added. New tables and partitions are always created regardless of the SchemaChangePolicy on a crawler. The SchemaChangePolicy consists of two components, UpdateBehavior and DeleteBehavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schema_change_policy GlueCrawler#schema_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schema_change_policy | GlueCrawler#schema_change_policy}
 
 ---
 
@@ -256,7 +258,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The prefix added to the names of tables that are created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#table_prefix GlueCrawler#table_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#table_prefix | GlueCrawler#table_prefix}
 
 ---
 
@@ -266,7 +268,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags to use with this crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#tags GlueCrawler#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#tags | GlueCrawler#tags}
 
 ---
 
@@ -720,7 +722,7 @@ def put_lake_formation_configuration(
 
 Required for cross account crawls. For same account crawls as the target data, this can be left as null.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#account_id GlueCrawler#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#account_id | GlueCrawler#account_id}
 
 ---
 
@@ -730,7 +732,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether to use AWS Lake Formation credentials for the crawler instead of the IAM role credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#use_lake_formation_credentials GlueCrawler#use_lake_formation_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#use_lake_formation_credentials | GlueCrawler#use_lake_formation_credentials}
 
 ---
 
@@ -750,7 +752,7 @@ Specifies whether to crawl the entire dataset again or to crawl only folders tha
 
 A value of CRAWL_EVERYTHING specifies crawling the entire dataset again. A value of CRAWL_NEW_FOLDERS_ONLY specifies crawling only folders that were added since the last crawler run. A value of CRAWL_EVENT_MODE specifies crawling only the changes identified by Amazon S3 events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_behavior GlueCrawler#recrawl_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_behavior | GlueCrawler#recrawl_behavior}
 
 ---
 
@@ -770,7 +772,7 @@ A cron expression used to specify the schedule.
 
 For more information, see Time-Based Schedules for Jobs and Crawlers. For example, to run something every day at 12:15 UTC, specify cron(15 12 * * ? *).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule_expression GlueCrawler#schedule_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule_expression | GlueCrawler#schedule_expression}
 
 ---
 
@@ -791,7 +793,7 @@ The deletion behavior when the crawler finds a deleted object.
 
 A value of LOG specifies that if a table or partition is found to no longer exist, do not delete it, only log that it was found to no longer exist. A value of DELETE_FROM_DATABASE specifies that if a table or partition is found to have been removed, delete it from the database. A value of DEPRECATE_IN_DATABASE specifies that if a table has been found to no longer exist, to add a property to the table that says 'DEPRECATED' and includes a timestamp with the time of deprecation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delete_behavior GlueCrawler#delete_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delete_behavior | GlueCrawler#delete_behavior}
 
 ---
 
@@ -803,7 +805,7 @@ The update behavior when the crawler finds a changed schema.
 
 A value of LOG specifies that if a table or a partition already exists, and a change is detected, do not update it, only log that a change was detected. Add new tables and new partitions (including on existing tables). A value of UPDATE_IN_DATABASE specifies that if a table or partition already exists, and a change is detected, update it. Add new tables and partitions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#update_behavior GlueCrawler#update_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#update_behavior | GlueCrawler#update_behavior}
 
 ---
 
@@ -828,7 +830,7 @@ def put_targets(
 
 Specifies AWS Glue Data Catalog targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#catalog_targets GlueCrawler#catalog_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#catalog_targets | GlueCrawler#catalog_targets}
 
 ---
 
@@ -838,7 +840,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies an array of Delta data store targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_targets GlueCrawler#delta_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_targets | GlueCrawler#delta_targets}
 
 ---
 
@@ -848,7 +850,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies Amazon DynamoDB targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dynamo_db_targets GlueCrawler#dynamo_db_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dynamo_db_targets | GlueCrawler#dynamo_db_targets}
 
 ---
 
@@ -858,7 +860,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies Apache Hudi data store targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#hudi_targets GlueCrawler#hudi_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#hudi_targets | GlueCrawler#hudi_targets}
 
 ---
 
@@ -868,7 +870,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies Apache Iceberg data store targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#iceberg_targets GlueCrawler#iceberg_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#iceberg_targets | GlueCrawler#iceberg_targets}
 
 ---
 
@@ -878,7 +880,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies JDBC targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#jdbc_targets GlueCrawler#jdbc_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#jdbc_targets | GlueCrawler#jdbc_targets}
 
 ---
 
@@ -888,7 +890,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of Mongo DB targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#mongo_db_targets GlueCrawler#mongo_db_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#mongo_db_targets | GlueCrawler#mongo_db_targets}
 
 ---
 
@@ -898,7 +900,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies Amazon Simple Storage Service (Amazon S3) targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#s3_targets GlueCrawler#s3_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#s3_targets | GlueCrawler#s3_targets}
 
 ---
 
@@ -1088,7 +1090,7 @@ The construct id used in the generated config for the GlueCrawler to import.
 
 The id of the existing GlueCrawler that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1742,7 +1744,7 @@ role: str
 
 The Amazon Resource Name (ARN) of an IAM role that's used to access customer resources, such as Amazon Simple Storage Service (Amazon S3) data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#role GlueCrawler#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#role | GlueCrawler#role}
 
 ---
 
@@ -1756,7 +1758,7 @@ targets: GlueCrawlerTargets
 
 Specifies data stores to crawl.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#targets GlueCrawler#targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#targets | GlueCrawler#targets}
 
 ---
 
@@ -1770,7 +1772,7 @@ classifiers: typing.List[str]
 
 A list of UTF-8 strings that specify the names of custom classifiers that are associated with the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#classifiers GlueCrawler#classifiers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#classifiers | GlueCrawler#classifiers}
 
 ---
 
@@ -1784,7 +1786,7 @@ configuration: str
 
 Crawler configuration information. This versioned JSON string allows users to specify aspects of a crawler's behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#configuration GlueCrawler#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#configuration | GlueCrawler#configuration}
 
 ---
 
@@ -1798,7 +1800,7 @@ crawler_security_configuration: str
 
 The name of the SecurityConfiguration structure to be used by this crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#crawler_security_configuration GlueCrawler#crawler_security_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#crawler_security_configuration | GlueCrawler#crawler_security_configuration}
 
 ---
 
@@ -1812,7 +1814,7 @@ database_name: str
 
 The name of the database in which the crawler's output is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#database_name GlueCrawler#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#database_name | GlueCrawler#database_name}
 
 ---
 
@@ -1826,7 +1828,7 @@ description: str
 
 A description of the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#description GlueCrawler#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#description | GlueCrawler#description}
 
 ---
 
@@ -1840,7 +1842,7 @@ lake_formation_configuration: GlueCrawlerLakeFormationConfiguration
 
 Specifies AWS Lake Formation configuration settings for the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#lake_formation_configuration GlueCrawler#lake_formation_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#lake_formation_configuration | GlueCrawler#lake_formation_configuration}
 
 ---
 
@@ -1854,7 +1856,7 @@ name: str
 
 The name of the crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#name GlueCrawler#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#name | GlueCrawler#name}
 
 ---
 
@@ -1870,7 +1872,7 @@ When crawling an Amazon S3 data source after the first crawl is complete, specif
 
 For more information, see Incremental Crawls in AWS Glue in the developer guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_policy GlueCrawler#recrawl_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_policy | GlueCrawler#recrawl_policy}
 
 ---
 
@@ -1884,7 +1886,7 @@ schedule: GlueCrawlerSchedule
 
 A scheduling object using a cron statement to schedule an event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule GlueCrawler#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule | GlueCrawler#schedule}
 
 ---
 
@@ -1900,7 +1902,7 @@ The policy that specifies update and delete behaviors for the crawler.
 
 The policy tells the crawler what to do in the event that it detects a change in a table that already exists in the customer's database at the time of the crawl. The SchemaChangePolicy does not affect whether or how new tables and partitions are added. New tables and partitions are always created regardless of the SchemaChangePolicy on a crawler. The SchemaChangePolicy consists of two components, UpdateBehavior and DeleteBehavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schema_change_policy GlueCrawler#schema_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schema_change_policy | GlueCrawler#schema_change_policy}
 
 ---
 
@@ -1914,7 +1916,7 @@ table_prefix: str
 
 The prefix added to the names of tables that are created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#table_prefix GlueCrawler#table_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#table_prefix | GlueCrawler#table_prefix}
 
 ---
 
@@ -1928,7 +1930,7 @@ tags: str
 
 The tags to use with this crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#tags GlueCrawler#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#tags | GlueCrawler#tags}
 
 ---
 
@@ -1964,7 +1966,7 @@ account_id: str
 
 Required for cross account crawls. For same account crawls as the target data, this can be left as null.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#account_id GlueCrawler#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#account_id | GlueCrawler#account_id}
 
 ---
 
@@ -1978,7 +1980,7 @@ use_lake_formation_credentials: bool | IResolvable
 
 Specifies whether to use AWS Lake Formation credentials for the crawler instead of the IAM role credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#use_lake_formation_credentials GlueCrawler#use_lake_formation_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#use_lake_formation_credentials | GlueCrawler#use_lake_formation_credentials}
 
 ---
 
@@ -2014,7 +2016,7 @@ Specifies whether to crawl the entire dataset again or to crawl only folders tha
 
 A value of CRAWL_EVERYTHING specifies crawling the entire dataset again. A value of CRAWL_NEW_FOLDERS_ONLY specifies crawling only folders that were added since the last crawler run. A value of CRAWL_EVENT_MODE specifies crawling only the changes identified by Amazon S3 events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_behavior GlueCrawler#recrawl_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#recrawl_behavior | GlueCrawler#recrawl_behavior}
 
 ---
 
@@ -2050,7 +2052,7 @@ A cron expression used to specify the schedule.
 
 For more information, see Time-Based Schedules for Jobs and Crawlers. For example, to run something every day at 12:15 UTC, specify cron(15 12 * * ? *).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule_expression GlueCrawler#schedule_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#schedule_expression | GlueCrawler#schedule_expression}
 
 ---
 
@@ -2088,7 +2090,7 @@ The deletion behavior when the crawler finds a deleted object.
 
 A value of LOG specifies that if a table or partition is found to no longer exist, do not delete it, only log that it was found to no longer exist. A value of DELETE_FROM_DATABASE specifies that if a table or partition is found to have been removed, delete it from the database. A value of DEPRECATE_IN_DATABASE specifies that if a table has been found to no longer exist, to add a property to the table that says 'DEPRECATED' and includes a timestamp with the time of deprecation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delete_behavior GlueCrawler#delete_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delete_behavior | GlueCrawler#delete_behavior}
 
 ---
 
@@ -2104,7 +2106,7 @@ The update behavior when the crawler finds a changed schema.
 
 A value of LOG specifies that if a table or a partition already exists, and a change is detected, do not update it, only log that a change was detected. Add new tables and new partitions (including on existing tables). A value of UPDATE_IN_DATABASE specifies that if a table or partition already exists, and a change is detected, update it. Add new tables and partitions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#update_behavior GlueCrawler#update_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#update_behavior | GlueCrawler#update_behavior}
 
 ---
 
@@ -2152,7 +2154,7 @@ catalog_targets: IResolvable | typing.List[GlueCrawlerTargetsCatalogTargets]
 
 Specifies AWS Glue Data Catalog targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#catalog_targets GlueCrawler#catalog_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#catalog_targets | GlueCrawler#catalog_targets}
 
 ---
 
@@ -2166,7 +2168,7 @@ delta_targets: IResolvable | typing.List[GlueCrawlerTargetsDeltaTargets]
 
 Specifies an array of Delta data store targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_targets GlueCrawler#delta_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_targets | GlueCrawler#delta_targets}
 
 ---
 
@@ -2180,7 +2182,7 @@ dynamo_db_targets: IResolvable | typing.List[GlueCrawlerTargetsDynamoDbTargets]
 
 Specifies Amazon DynamoDB targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dynamo_db_targets GlueCrawler#dynamo_db_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dynamo_db_targets | GlueCrawler#dynamo_db_targets}
 
 ---
 
@@ -2194,7 +2196,7 @@ hudi_targets: IResolvable | typing.List[GlueCrawlerTargetsHudiTargets]
 
 Specifies Apache Hudi data store targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#hudi_targets GlueCrawler#hudi_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#hudi_targets | GlueCrawler#hudi_targets}
 
 ---
 
@@ -2208,7 +2210,7 @@ iceberg_targets: IResolvable | typing.List[GlueCrawlerTargetsIcebergTargets]
 
 Specifies Apache Iceberg data store targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#iceberg_targets GlueCrawler#iceberg_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#iceberg_targets | GlueCrawler#iceberg_targets}
 
 ---
 
@@ -2222,7 +2224,7 @@ jdbc_targets: IResolvable | typing.List[GlueCrawlerTargetsJdbcTargets]
 
 Specifies JDBC targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#jdbc_targets GlueCrawler#jdbc_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#jdbc_targets | GlueCrawler#jdbc_targets}
 
 ---
 
@@ -2236,7 +2238,7 @@ mongo_db_targets: IResolvable | typing.List[GlueCrawlerTargetsMongoDbTargets]
 
 A list of Mongo DB targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#mongo_db_targets GlueCrawler#mongo_db_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#mongo_db_targets | GlueCrawler#mongo_db_targets}
 
 ---
 
@@ -2250,7 +2252,7 @@ s3_targets: IResolvable | typing.List[GlueCrawlerTargetsS3Targets]
 
 Specifies Amazon Simple Storage Service (Amazon S3) targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#s3_targets GlueCrawler#s3_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#s3_targets | GlueCrawler#s3_targets}
 
 ---
 
@@ -2292,7 +2294,7 @@ connection_name: str
 
 The name of the connection for an Amazon S3-backed Data Catalog table to be a target of the crawl when using a Catalog connection type paired with a NETWORK Connection type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name GlueCrawler#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name | GlueCrawler#connection_name}
 
 ---
 
@@ -2306,7 +2308,7 @@ database_name: str
 
 The name of the database to be synchronized.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#database_name GlueCrawler#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#database_name | GlueCrawler#database_name}
 
 ---
 
@@ -2320,7 +2322,7 @@ dlq_event_queue_arn: str
 
 A valid Amazon dead-letter SQS ARN. For example, arn:aws:sqs:region:account:deadLetterQueue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dlq_event_queue_arn GlueCrawler#dlq_event_queue_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dlq_event_queue_arn | GlueCrawler#dlq_event_queue_arn}
 
 ---
 
@@ -2334,7 +2336,7 @@ event_queue_arn: str
 
 A valid Amazon SQS ARN. For example, arn:aws:sqs:region:account:sqs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#event_queue_arn GlueCrawler#event_queue_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#event_queue_arn | GlueCrawler#event_queue_arn}
 
 ---
 
@@ -2348,7 +2350,7 @@ tables: typing.List[str]
 
 A list of the tables to be synchronized.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#tables GlueCrawler#tables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#tables | GlueCrawler#tables}
 
 ---
 
@@ -2373,7 +2375,7 @@ glueCrawler.GlueCrawlerTargetsDeltaTargets(
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargets.property.connectionName">connection_name</a></code> | <code>str</code> | The name of the connection to use to connect to the Delta table target. |
 | <code><a href="#@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargets.property.createNativeDeltaTable">create_native_delta_table</a></code> | <code>bool \| cdktn.IResolvable</code> | Specifies whether the crawler will create native tables, to allow integration with query engines that support querying of the Delta transaction log directly. |
-| <code><a href="#@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargets.property.deltaTables">delta_tables</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_tables GlueCrawler#delta_tables}. |
+| <code><a href="#@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargets.property.deltaTables">delta_tables</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_tables \| GlueCrawler#delta_tables}. |
 | <code><a href="#@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargets.property.writeManifest">write_manifest</a></code> | <code>bool \| cdktn.IResolvable</code> | Specifies whether to write the manifest files to the Delta table path. |
 
 ---
@@ -2388,7 +2390,7 @@ connection_name: str
 
 The name of the connection to use to connect to the Delta table target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name GlueCrawler#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name | GlueCrawler#connection_name}
 
 ---
 
@@ -2402,7 +2404,7 @@ create_native_delta_table: bool | IResolvable
 
 Specifies whether the crawler will create native tables, to allow integration with query engines that support querying of the Delta transaction log directly.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#create_native_delta_table GlueCrawler#create_native_delta_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#create_native_delta_table | GlueCrawler#create_native_delta_table}
 
 ---
 
@@ -2414,7 +2416,7 @@ delta_tables: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_tables GlueCrawler#delta_tables}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#delta_tables | GlueCrawler#delta_tables}.
 
 ---
 
@@ -2428,7 +2430,7 @@ write_manifest: bool | IResolvable
 
 Specifies whether to write the manifest files to the Delta table path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#write_manifest GlueCrawler#write_manifest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#write_manifest | GlueCrawler#write_manifest}
 
 ---
 
@@ -2466,7 +2468,7 @@ path: str
 
 The name of the DynamoDB table to crawl.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path GlueCrawler#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path | GlueCrawler#path}
 
 ---
 
@@ -2482,7 +2484,7 @@ Indicates whether to scan all the records, or to sample rows from the table.
 
 Scanning all the records can take a long time when the table is not a high throughput table. A value of true means to scan all records, while a value of false means to sample the records. If no value is specified, the value defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#scan_all GlueCrawler#scan_all}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#scan_all | GlueCrawler#scan_all}
 
 ---
 
@@ -2500,7 +2502,7 @@ Read capacity units is a term defined by DynamoDB, and is a numeric value that a
 
 The valid values are null or a value between 0.1 to 1.5. A null value is used when user does not provide a value, and defaults to 0.5 of the configured Read Capacity Unit (for provisioned tables), or 0.25 of the max configured Read Capacity Unit (for tables using on-demand mode).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#scan_rate GlueCrawler#scan_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#scan_rate | GlueCrawler#scan_rate}
 
 ---
 
@@ -2540,7 +2542,7 @@ connection_name: str
 
 The name of the connection to use to connect to the Hudi target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name GlueCrawler#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name | GlueCrawler#connection_name}
 
 ---
 
@@ -2554,7 +2556,7 @@ exclusions: typing.List[str]
 
 A list of global patterns used to exclude from the crawl.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions GlueCrawler#exclusions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions | GlueCrawler#exclusions}
 
 ---
 
@@ -2570,7 +2572,7 @@ The maximum depth of Amazon S3 paths that the crawler can traverse to discover t
 
 Used to limit the crawler run time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#maximum_traversal_depth GlueCrawler#maximum_traversal_depth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#maximum_traversal_depth | GlueCrawler#maximum_traversal_depth}
 
 ---
 
@@ -2584,7 +2586,7 @@ paths: typing.List[str]
 
 One or more Amazon S3 paths that contains Hudi metadata folders as s3://bucket/prefix .
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#paths GlueCrawler#paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#paths | GlueCrawler#paths}
 
 ---
 
@@ -2624,7 +2626,7 @@ connection_name: str
 
 The name of the connection to use to connect to the Iceberg target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name GlueCrawler#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name | GlueCrawler#connection_name}
 
 ---
 
@@ -2638,7 +2640,7 @@ exclusions: typing.List[str]
 
 A list of global patterns used to exclude from the crawl.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions GlueCrawler#exclusions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions | GlueCrawler#exclusions}
 
 ---
 
@@ -2654,7 +2656,7 @@ The maximum depth of Amazon S3 paths that the crawler can traverse to discover t
 
 Used to limit the crawler run time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#maximum_traversal_depth GlueCrawler#maximum_traversal_depth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#maximum_traversal_depth | GlueCrawler#maximum_traversal_depth}
 
 ---
 
@@ -2668,7 +2670,7 @@ paths: typing.List[str]
 
 One or more Amazon S3 paths that contains Iceberg metadata folders as s3://bucket/prefix .
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#paths GlueCrawler#paths}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#paths | GlueCrawler#paths}
 
 ---
 
@@ -2708,7 +2710,7 @@ connection_name: str
 
 The name of the connection to use to connect to the JDBC target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name GlueCrawler#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name | GlueCrawler#connection_name}
 
 ---
 
@@ -2726,7 +2728,7 @@ RAWTYPES provides the native-level datatype. COMMENTS provides comments associat
 
 If you do not need additional metadata, keep the field empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#enable_additional_metadata GlueCrawler#enable_additional_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#enable_additional_metadata | GlueCrawler#enable_additional_metadata}
 
 ---
 
@@ -2742,7 +2744,7 @@ A list of glob patterns used to exclude from the crawl.
 
 For more information, see Catalog Tables with a Crawler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions GlueCrawler#exclusions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions | GlueCrawler#exclusions}
 
 ---
 
@@ -2756,7 +2758,7 @@ path: str
 
 The path of the JDBC target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path GlueCrawler#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path | GlueCrawler#path}
 
 ---
 
@@ -2792,7 +2794,7 @@ connection_name: str
 
 The name of the connection to use to connect to the Amazon DocumentDB or MongoDB target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name GlueCrawler#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name | GlueCrawler#connection_name}
 
 ---
 
@@ -2806,7 +2808,7 @@ path: str
 
 The path of the Amazon DocumentDB or MongoDB target (database/collection).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path GlueCrawler#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path | GlueCrawler#path}
 
 ---
 
@@ -2850,7 +2852,7 @@ connection_name: str
 
 The name of a connection which allows a job or crawler to access data in Amazon S3 within an Amazon Virtual Private Cloud environment (Amazon VPC).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name GlueCrawler#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#connection_name | GlueCrawler#connection_name}
 
 ---
 
@@ -2864,7 +2866,7 @@ dlq_event_queue_arn: str
 
 A valid Amazon dead-letter SQS ARN. For example, arn:aws:sqs:region:account:deadLetterQueue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dlq_event_queue_arn GlueCrawler#dlq_event_queue_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#dlq_event_queue_arn | GlueCrawler#dlq_event_queue_arn}
 
 ---
 
@@ -2878,7 +2880,7 @@ event_queue_arn: str
 
 A valid Amazon SQS ARN. For example, arn:aws:sqs:region:account:sqs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#event_queue_arn GlueCrawler#event_queue_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#event_queue_arn | GlueCrawler#event_queue_arn}
 
 ---
 
@@ -2892,7 +2894,7 @@ exclusions: typing.List[str]
 
 A list of glob patterns used to exclude from the crawl.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions GlueCrawler#exclusions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#exclusions | GlueCrawler#exclusions}
 
 ---
 
@@ -2906,7 +2908,7 @@ path: str
 
 The path to the Amazon S3 target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path GlueCrawler#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#path | GlueCrawler#path}
 
 ---
 
@@ -2922,13 +2924,15 @@ Sets the number of files in each leaf folder to be crawled when crawling sample 
 
 If not set, all the files are crawled. A valid value is an integer between 1 and 249.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#sample_size GlueCrawler#sample_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_crawler#sample_size | GlueCrawler#sample_size}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueCrawlerLakeFormationConfigurationOutputReference <a name="GlueCrawlerLakeFormationConfigurationOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerLakeFormationConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerLakeFormationConfigurationOutputReference.Initializer"></a>
 
@@ -3262,6 +3266,8 @@ internal_value: IResolvable | GlueCrawlerLakeFormationConfiguration
 
 ### GlueCrawlerRecrawlPolicyOutputReference <a name="GlueCrawlerRecrawlPolicyOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerRecrawlPolicyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerRecrawlPolicyOutputReference.Initializer"></a>
 
 ```python
@@ -3565,6 +3571,8 @@ internal_value: IResolvable | GlueCrawlerRecrawlPolicy
 
 ### GlueCrawlerScheduleOutputReference <a name="GlueCrawlerScheduleOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerScheduleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerScheduleOutputReference.Initializer"></a>
 
 ```python
@@ -3867,6 +3875,8 @@ internal_value: IResolvable | GlueCrawlerSchedule
 
 
 ### GlueCrawlerSchemaChangePolicyOutputReference <a name="GlueCrawlerSchemaChangePolicyOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerSchemaChangePolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerSchemaChangePolicyOutputReference.Initializer"></a>
 
@@ -4200,6 +4210,8 @@ internal_value: IResolvable | GlueCrawlerSchemaChangePolicy
 
 ### GlueCrawlerTargetsCatalogTargetsList <a name="GlueCrawlerTargetsCatalogTargetsList" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsCatalogTargetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsCatalogTargetsList.Initializer"></a>
 
 ```python
@@ -4369,6 +4381,8 @@ internal_value: IResolvable | typing.List[GlueCrawlerTargetsCatalogTargets]
 
 
 ### GlueCrawlerTargetsCatalogTargetsOutputReference <a name="GlueCrawlerTargetsCatalogTargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsCatalogTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsCatalogTargetsOutputReference.Initializer"></a>
 
@@ -4809,6 +4823,8 @@ internal_value: IResolvable | GlueCrawlerTargetsCatalogTargets
 
 ### GlueCrawlerTargetsDeltaTargetsList <a name="GlueCrawlerTargetsDeltaTargetsList" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargetsList.Initializer"></a>
 
 ```python
@@ -4978,6 +4994,8 @@ internal_value: IResolvable | typing.List[GlueCrawlerTargetsDeltaTargets]
 
 
 ### GlueCrawlerTargetsDeltaTargetsOutputReference <a name="GlueCrawlerTargetsDeltaTargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDeltaTargetsOutputReference.Initializer"></a>
 
@@ -5389,6 +5407,8 @@ internal_value: IResolvable | GlueCrawlerTargetsDeltaTargets
 
 ### GlueCrawlerTargetsDynamoDbTargetsList <a name="GlueCrawlerTargetsDynamoDbTargetsList" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDynamoDbTargetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDynamoDbTargetsList.Initializer"></a>
 
 ```python
@@ -5558,6 +5578,8 @@ internal_value: IResolvable | typing.List[GlueCrawlerTargetsDynamoDbTargets]
 
 
 ### GlueCrawlerTargetsDynamoDbTargetsOutputReference <a name="GlueCrawlerTargetsDynamoDbTargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDynamoDbTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsDynamoDbTargetsOutputReference.Initializer"></a>
 
@@ -5940,6 +5962,8 @@ internal_value: IResolvable | GlueCrawlerTargetsDynamoDbTargets
 
 ### GlueCrawlerTargetsHudiTargetsList <a name="GlueCrawlerTargetsHudiTargetsList" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsHudiTargetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsHudiTargetsList.Initializer"></a>
 
 ```python
@@ -6109,6 +6133,8 @@ internal_value: IResolvable | typing.List[GlueCrawlerTargetsHudiTargets]
 
 
 ### GlueCrawlerTargetsHudiTargetsOutputReference <a name="GlueCrawlerTargetsHudiTargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsHudiTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsHudiTargetsOutputReference.Initializer"></a>
 
@@ -6520,6 +6546,8 @@ internal_value: IResolvable | GlueCrawlerTargetsHudiTargets
 
 ### GlueCrawlerTargetsJdbcTargetsList <a name="GlueCrawlerTargetsJdbcTargetsList" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsJdbcTargetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsJdbcTargetsList.Initializer"></a>
 
 ```python
@@ -6689,6 +6717,8 @@ internal_value: IResolvable | typing.List[GlueCrawlerTargetsJdbcTargets]
 
 
 ### GlueCrawlerTargetsJdbcTargetsOutputReference <a name="GlueCrawlerTargetsJdbcTargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsJdbcTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsJdbcTargetsOutputReference.Initializer"></a>
 
@@ -7100,6 +7130,8 @@ internal_value: IResolvable | GlueCrawlerTargetsJdbcTargets
 
 ### GlueCrawlerTargetsMongoDbTargetsList <a name="GlueCrawlerTargetsMongoDbTargetsList" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsMongoDbTargetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsMongoDbTargetsList.Initializer"></a>
 
 ```python
@@ -7269,6 +7301,8 @@ internal_value: IResolvable | typing.List[GlueCrawlerTargetsMongoDbTargets]
 
 
 ### GlueCrawlerTargetsMongoDbTargetsOutputReference <a name="GlueCrawlerTargetsMongoDbTargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsMongoDbTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsMongoDbTargetsOutputReference.Initializer"></a>
 
@@ -7621,6 +7655,8 @@ internal_value: IResolvable | GlueCrawlerTargetsMongoDbTargets
 
 
 ### GlueCrawlerTargetsOutputReference <a name="GlueCrawlerTargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsOutputReference.Initializer"></a>
 
@@ -8248,6 +8284,8 @@ internal_value: IResolvable | GlueCrawlerTargets
 
 ### GlueCrawlerTargetsS3TargetsList <a name="GlueCrawlerTargetsS3TargetsList" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsS3TargetsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsS3TargetsList.Initializer"></a>
 
 ```python
@@ -8417,6 +8455,8 @@ internal_value: IResolvable | typing.List[GlueCrawlerTargetsS3Targets]
 
 
 ### GlueCrawlerTargetsS3TargetsOutputReference <a name="GlueCrawlerTargetsS3TargetsOutputReference" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsS3TargetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueCrawler.GlueCrawlerTargetsS3TargetsOutputReference.Initializer"></a>
 

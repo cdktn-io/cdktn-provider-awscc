@@ -4,7 +4,9 @@
 
 ### DataAwsccIotsitewiseGateways <a name="DataAwsccIotsitewiseGateways" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateways.DataAwsccIotsitewiseGateways"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotsitewise_gateways awscc_iotsitewise_gateways}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotsitewise_gateways | awscc_iotsitewise_gateways}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotsitewiseGateways.DataAwsccIotsitewiseGateways.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccIotsitewiseGatewa
 
 The id of the existing DataAwsccIotsitewiseGateways that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotsitewise_gateways#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotsitewise_gateways#import | import section} in the documentation of this resource for the id to use
 
 ---
 

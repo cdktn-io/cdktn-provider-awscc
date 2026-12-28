@@ -4,7 +4,9 @@
 
 ### SesReceiptFilter <a name="SesReceiptFilter" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter awscc_ses_receipt_filter}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter | awscc_ses_receipt_filter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilter.Initializer"></a>
 
@@ -537,7 +539,7 @@ The construct id used in the generated config for the SesReceiptFilter to import
 
 The id of the existing SesReceiptFilter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -881,7 +883,7 @@ public readonly filter: SesReceiptFilterFilter;
 
 A structure that describes the IP address filter to create, which consists of a name, an IP address range, and whether to allow or block mail from it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#filter SesReceiptFilter#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#filter | SesReceiptFilter#filter}
 
 ---
 
@@ -914,7 +916,7 @@ public readonly ipFilter: SesReceiptFilterFilterIpFilter;
 
 A structure that provides the IP addresses to block or allow, and whether to block or allow incoming mail from them.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#ip_filter SesReceiptFilter#ip_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#ip_filter | SesReceiptFilter#ip_filter}
 
 ---
 
@@ -928,7 +930,7 @@ public readonly name: string;
 
 The name of the IP address filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#name SesReceiptFilter#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#name | SesReceiptFilter#name}
 
 ---
 
@@ -961,7 +963,7 @@ public readonly cidr: string;
 
 A single IP address or a range of IP addresses to block or allow, specified in CIDR notation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#cidr SesReceiptFilter#cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#cidr | SesReceiptFilter#cidr}
 
 ---
 
@@ -975,13 +977,15 @@ public readonly policy: string;
 
 Indicates whether to block or allow incoming mail from the specified IP addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#policy SesReceiptFilter#policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_receipt_filter#policy | SesReceiptFilter#policy}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SesReceiptFilterFilterIpFilterOutputReference <a name="SesReceiptFilterFilterIpFilterOutputReference" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilterIpFilterOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilterIpFilterOutputReference.Initializer"></a>
 
@@ -1275,6 +1279,8 @@ public readonly internalValue: IResolvable | SesReceiptFilterFilterIpFilter;
 
 
 ### SesReceiptFilterFilterOutputReference <a name="SesReceiptFilterFilterOutputReference" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilterOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesReceiptFilter.SesReceiptFilterFilterOutputReference.Initializer"></a>
 

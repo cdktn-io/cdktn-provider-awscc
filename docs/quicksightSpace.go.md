@@ -4,7 +4,9 @@
 
 ### QuicksightSpace <a name="QuicksightSpace" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space awscc_quicksight_space}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space | awscc_quicksight_space}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpace.Initializer"></a>
 
@@ -591,7 +593,7 @@ The construct id used in the generated config for the QuicksightSpace to import.
 
 The id of the existing QuicksightSpace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1121,7 +1123,7 @@ AwsAccountId *string
 
 The ID of the Amazon Web Services account where the space is being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#aws_account_id QuicksightSpace#aws_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#aws_account_id | QuicksightSpace#aws_account_id}
 
 ---
 
@@ -1135,7 +1137,7 @@ Name *string
 
 The display name of the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#name QuicksightSpace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#name | QuicksightSpace#name}
 
 ---
 
@@ -1149,7 +1151,7 @@ SpaceId *string
 
 The unique identifier for the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#space_id QuicksightSpace#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#space_id | QuicksightSpace#space_id}
 
 ---
 
@@ -1163,7 +1165,7 @@ Description *string
 
 A description of the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#description QuicksightSpace#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#description | QuicksightSpace#description}
 
 ---
 
@@ -1177,7 +1179,7 @@ Permissions interface{}
 
 A list of permissions granted on the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#permissions QuicksightSpace#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#permissions | QuicksightSpace#permissions}
 
 ---
 
@@ -1191,7 +1193,7 @@ Resources interface{}
 
 A list of QuickSight resources attached to the space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#resources QuicksightSpace#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#resources | QuicksightSpace#resources}
 
 ---
 
@@ -1205,7 +1207,7 @@ Tags interface{}
 
 A list of key-value pairs to associate with the space resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#tags QuicksightSpace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#tags | QuicksightSpace#tags}
 
 ---
 
@@ -1241,7 +1243,7 @@ Actions *[]*string
 
 The list of actions granted to the principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#actions QuicksightSpace#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#actions | QuicksightSpace#actions}
 
 ---
 
@@ -1255,7 +1257,7 @@ Principal *string
 
 The ARN of the principal (user or group) receiving the permission.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#principal QuicksightSpace#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#principal | QuicksightSpace#principal}
 
 ---
 
@@ -1291,7 +1293,7 @@ ResourceArn *string
 
 The ARN of the QuickSight resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#resource_arn QuicksightSpace#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#resource_arn | QuicksightSpace#resource_arn}
 
 ---
 
@@ -1305,7 +1307,7 @@ ResourceType *string
 
 The type of QuickSight resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#resource_type QuicksightSpace#resource_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#resource_type | QuicksightSpace#resource_type}
 
 ---
 
@@ -1341,7 +1343,7 @@ Key *string
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#key QuicksightSpace#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#key | QuicksightSpace#key}
 
 ---
 
@@ -1355,13 +1357,15 @@ Value *string
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#value QuicksightSpace#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_space#value | QuicksightSpace#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### QuicksightSpacePermissionsList <a name="QuicksightSpacePermissionsList" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpacePermissionsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpacePermissionsList.Initializer"></a>
 
@@ -1522,6 +1526,8 @@ func InternalValue() interface{}
 
 
 ### QuicksightSpacePermissionsOutputReference <a name="QuicksightSpacePermissionsOutputReference" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpacePermissionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpacePermissionsOutputReference.Initializer"></a>
 
@@ -1848,6 +1854,8 @@ func InternalValue() interface{}
 
 ### QuicksightSpaceResourcesList <a name="QuicksightSpaceResourcesList" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceResourcesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceResourcesList.Initializer"></a>
 
 ```go
@@ -2007,6 +2015,8 @@ func InternalValue() interface{}
 
 
 ### QuicksightSpaceResourcesOutputReference <a name="QuicksightSpaceResourcesOutputReference" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceResourcesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceResourcesOutputReference.Initializer"></a>
 
@@ -2333,6 +2343,8 @@ func InternalValue() interface{}
 
 ### QuicksightSpaceTagsList <a name="QuicksightSpaceTagsList" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceTagsList.Initializer"></a>
 
 ```go
@@ -2492,6 +2504,8 @@ func InternalValue() interface{}
 
 
 ### QuicksightSpaceTagsOutputReference <a name="QuicksightSpaceTagsOutputReference" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightSpace.QuicksightSpaceTagsOutputReference.Initializer"></a>
 

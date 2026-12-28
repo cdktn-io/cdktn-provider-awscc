@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2VpcEndpoints <a name="DataAwsccEc2VpcEndpoints" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpoints.DataAwsccEc2VpcEndpoints"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_vpc_endpoints awscc_ec2_vpc_endpoints}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_vpc_endpoints | awscc_ec2_vpc_endpoints}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2VpcEndpoints.DataAwsccEc2VpcEndpoints.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2VpcEndpoints t
 
 The id of the existing DataAwsccEc2VpcEndpoints that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_vpc_endpoints#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_vpc_endpoints#import | import section} in the documentation of this resource for the id to use
 
 ---
 

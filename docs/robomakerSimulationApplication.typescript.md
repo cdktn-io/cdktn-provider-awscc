@@ -4,7 +4,9 @@
 
 ### RobomakerSimulationApplication <a name="RobomakerSimulationApplication" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application awscc_robomaker_simulation_application}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application | awscc_robomaker_simulation_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplication.Initializer"></a>
 
@@ -618,7 +620,7 @@ The construct id used in the generated config for the RobomakerSimulationApplica
 
 The id of the existing RobomakerSimulationApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1123,7 +1125,7 @@ public readonly robotSoftwareSuite: RobomakerSimulationApplicationRobotSoftwareS
 
 The robot software suite used by the simulation application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#robot_software_suite RobomakerSimulationApplication#robot_software_suite}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#robot_software_suite | RobomakerSimulationApplication#robot_software_suite}
 
 ---
 
@@ -1137,7 +1139,7 @@ public readonly simulationSoftwareSuite: RobomakerSimulationApplicationSimulatio
 
 The simulation software suite used by the simulation application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#simulation_software_suite RobomakerSimulationApplication#simulation_software_suite}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#simulation_software_suite | RobomakerSimulationApplication#simulation_software_suite}
 
 ---
 
@@ -1151,7 +1153,7 @@ public readonly currentRevisionId: string;
 
 The current revision id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#current_revision_id RobomakerSimulationApplication#current_revision_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#current_revision_id | RobomakerSimulationApplication#current_revision_id}
 
 ---
 
@@ -1165,7 +1167,7 @@ public readonly environment: string;
 
 The URI of the Docker image for the robot application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#environment RobomakerSimulationApplication#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#environment | RobomakerSimulationApplication#environment}
 
 ---
 
@@ -1179,7 +1181,7 @@ public readonly name: string;
 
 The name of the simulation application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name RobomakerSimulationApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name | RobomakerSimulationApplication#name}
 
 ---
 
@@ -1193,7 +1195,7 @@ public readonly renderingEngine: RobomakerSimulationApplicationRenderingEngine;
 
 The rendering engine for the simulation application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#rendering_engine RobomakerSimulationApplication#rendering_engine}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#rendering_engine | RobomakerSimulationApplication#rendering_engine}
 
 ---
 
@@ -1207,7 +1209,7 @@ public readonly sources: IResolvable | RobomakerSimulationApplicationSources[];
 
 The sources of the simulation application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#sources RobomakerSimulationApplication#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#sources | RobomakerSimulationApplication#sources}
 
 ---
 
@@ -1221,7 +1223,7 @@ public readonly tags: {[ key: string ]: string};
 
 A key-value pair to associate with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#tags RobomakerSimulationApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#tags | RobomakerSimulationApplication#tags}
 
 ---
 
@@ -1254,7 +1256,7 @@ public readonly name: string;
 
 The name of the rendering engine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name RobomakerSimulationApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name | RobomakerSimulationApplication#name}
 
 ---
 
@@ -1268,7 +1270,7 @@ public readonly version: string;
 
 The version of the rendering engine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#version RobomakerSimulationApplication#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#version | RobomakerSimulationApplication#version}
 
 ---
 
@@ -1301,7 +1303,7 @@ public readonly name: string;
 
 The name of the robot software suite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name RobomakerSimulationApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name | RobomakerSimulationApplication#name}
 
 ---
 
@@ -1315,7 +1317,7 @@ public readonly version: string;
 
 The version of the robot software suite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#version RobomakerSimulationApplication#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#version | RobomakerSimulationApplication#version}
 
 ---
 
@@ -1348,7 +1350,7 @@ public readonly name: string;
 
 The name of the simulation software suite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name RobomakerSimulationApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#name | RobomakerSimulationApplication#name}
 
 ---
 
@@ -1362,7 +1364,7 @@ public readonly version: string;
 
 The version of the simulation software suite.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#version RobomakerSimulationApplication#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#version | RobomakerSimulationApplication#version}
 
 ---
 
@@ -1396,7 +1398,7 @@ public readonly architecture: string;
 
 The target processor architecture for the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#architecture RobomakerSimulationApplication#architecture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#architecture | RobomakerSimulationApplication#architecture}
 
 ---
 
@@ -1410,7 +1412,7 @@ public readonly s3Bucket: string;
 
 The Amazon S3 bucket name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#s3_bucket RobomakerSimulationApplication#s3_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#s3_bucket | RobomakerSimulationApplication#s3_bucket}
 
 ---
 
@@ -1424,13 +1426,15 @@ public readonly s3Key: string;
 
 The s3 object key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#s3_key RobomakerSimulationApplication#s3_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/robomaker_simulation_application#s3_key | RobomakerSimulationApplication#s3_key}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RobomakerSimulationApplicationRenderingEngineOutputReference <a name="RobomakerSimulationApplicationRenderingEngineOutputReference" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationRenderingEngineOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationRenderingEngineOutputReference.Initializer"></a>
 
@@ -1739,6 +1743,8 @@ public readonly internalValue: IResolvable | RobomakerSimulationApplicationRende
 
 ### RobomakerSimulationApplicationRobotSoftwareSuiteOutputReference <a name="RobomakerSimulationApplicationRobotSoftwareSuiteOutputReference" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationRobotSoftwareSuiteOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationRobotSoftwareSuiteOutputReference.Initializer"></a>
 
 ```typescript
@@ -2039,6 +2045,8 @@ public readonly internalValue: IResolvable | RobomakerSimulationApplicationRobot
 
 ### RobomakerSimulationApplicationSourcesList <a name="RobomakerSimulationApplicationSourcesList" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationSourcesList.Initializer"></a>
 
 ```typescript
@@ -2198,6 +2206,8 @@ public readonly internalValue: IResolvable | RobomakerSimulationApplicationSourc
 
 
 ### RobomakerSimulationApplicationSourcesOutputReference <a name="RobomakerSimulationApplicationSourcesOutputReference" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.robomakerSimulationApplication.RobomakerSimulationApplicationSourcesOutputReference.Initializer"></a>
 

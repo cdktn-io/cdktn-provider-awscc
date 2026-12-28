@@ -4,7 +4,9 @@
 
 ### Wafv2LoggingConfiguration <a name="Wafv2LoggingConfiguration" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration awscc_wafv2_logging_configuration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration | awscc_wafv2_logging_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfiguration.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Names (ARNs) of the logging destinations that you want to associate with the web ACL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#log_destination_configs Wafv2LoggingConfiguration#log_destination_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#log_destination_configs | Wafv2LoggingConfiguration#log_destination_configs}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of the web ACL that you want to associate with LogDestinationConfigs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#resource_arn Wafv2LoggingConfiguration#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#resource_arn | Wafv2LoggingConfiguration#resource_arn}
 
 ---
 
@@ -134,7 +136,7 @@ Filtering that specifies which web requests are kept in the logs and which are d
 
 You can filter on the rule action and on the web request labels that were applied by matching rules during web ACL evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#logging_filter Wafv2LoggingConfiguration#logging_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#logging_filter | Wafv2LoggingConfiguration#logging_filter}
 
 ---
 
@@ -146,7 +148,7 @@ The parts of the request that you want to keep out of the logs.
 
 For example, if you redact the HEADER field, the HEADER field in the firehose will be xxx.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#redacted_fields Wafv2LoggingConfiguration#redacted_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#redacted_fields | Wafv2LoggingConfiguration#redacted_fields}
 
 ---
 
@@ -587,7 +589,7 @@ def put_logging_filter(
 
 Default handling for logs that don't match any of the specified filtering conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#default_behavior Wafv2LoggingConfiguration#default_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#default_behavior | Wafv2LoggingConfiguration#default_behavior}
 
 ---
 
@@ -597,7 +599,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The filters that you want to apply to the logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#filters Wafv2LoggingConfiguration#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#filters | Wafv2LoggingConfiguration#filters}
 
 ---
 
@@ -741,7 +743,7 @@ The construct id used in the generated config for the Wafv2LoggingConfiguration 
 
 The id of the existing Wafv2LoggingConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1166,7 +1168,7 @@ log_destination_configs: typing.List[str]
 
 The Amazon Resource Names (ARNs) of the logging destinations that you want to associate with the web ACL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#log_destination_configs Wafv2LoggingConfiguration#log_destination_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#log_destination_configs | Wafv2LoggingConfiguration#log_destination_configs}
 
 ---
 
@@ -1180,7 +1182,7 @@ resource_arn: str
 
 The Amazon Resource Name (ARN) of the web ACL that you want to associate with LogDestinationConfigs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#resource_arn Wafv2LoggingConfiguration#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#resource_arn | Wafv2LoggingConfiguration#resource_arn}
 
 ---
 
@@ -1196,7 +1198,7 @@ Filtering that specifies which web requests are kept in the logs and which are d
 
 You can filter on the rule action and on the web request labels that were applied by matching rules during web ACL evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#logging_filter Wafv2LoggingConfiguration#logging_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#logging_filter | Wafv2LoggingConfiguration#logging_filter}
 
 ---
 
@@ -1212,7 +1214,7 @@ The parts of the request that you want to keep out of the logs.
 
 For example, if you redact the HEADER field, the HEADER field in the firehose will be xxx.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#redacted_fields Wafv2LoggingConfiguration#redacted_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#redacted_fields | Wafv2LoggingConfiguration#redacted_fields}
 
 ---
 
@@ -1248,7 +1250,7 @@ default_behavior: str
 
 Default handling for logs that don't match any of the specified filtering conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#default_behavior Wafv2LoggingConfiguration#default_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#default_behavior | Wafv2LoggingConfiguration#default_behavior}
 
 ---
 
@@ -1262,7 +1264,7 @@ filters: IResolvable | typing.List[Wafv2LoggingConfigurationLoggingFilterFilters
 
 The filters that you want to apply to the logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#filters Wafv2LoggingConfiguration#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#filters | Wafv2LoggingConfiguration#filters}
 
 ---
 
@@ -1300,7 +1302,7 @@ behavior: str
 
 How to handle logs that satisfy the filter's conditions and requirement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#behavior Wafv2LoggingConfiguration#behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#behavior | Wafv2LoggingConfiguration#behavior}
 
 ---
 
@@ -1314,7 +1316,7 @@ conditions: IResolvable | typing.List[Wafv2LoggingConfigurationLoggingFilterFilt
 
 Match conditions for the filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#conditions Wafv2LoggingConfiguration#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#conditions | Wafv2LoggingConfiguration#conditions}
 
 ---
 
@@ -1330,7 +1332,7 @@ Logic to apply to the filtering conditions.
 
 You can specify that, in order to satisfy the filter, a log must match all conditions or must match at least one condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#requirement Wafv2LoggingConfiguration#requirement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#requirement | Wafv2LoggingConfiguration#requirement}
 
 ---
 
@@ -1366,7 +1368,7 @@ action_condition: Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionC
 
 A single action condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#action_condition Wafv2LoggingConfiguration#action_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#action_condition | Wafv2LoggingConfiguration#action_condition}
 
 ---
 
@@ -1380,7 +1382,7 @@ label_name_condition: Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLab
 
 A single label name condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#label_name_condition Wafv2LoggingConfiguration#label_name_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#label_name_condition | Wafv2LoggingConfiguration#label_name_condition}
 
 ---
 
@@ -1416,7 +1418,7 @@ Logic to apply to the filtering conditions.
 
 You can specify that, in order to satisfy the filter, a log must match all conditions or must match at least one condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#action Wafv2LoggingConfiguration#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#action | Wafv2LoggingConfiguration#action}
 
 ---
 
@@ -1452,7 +1454,7 @@ The label name that a log record must contain in order to meet the condition.
 
 This must be a fully qualified label name. Fully qualified labels have a prefix, optional namespaces, and label name. The prefix identifies the rule group or web ACL context of the rule that added the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#label_name Wafv2LoggingConfiguration#label_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#label_name | Wafv2LoggingConfiguration#label_name}
 
 ---
 
@@ -1494,7 +1496,7 @@ Inspect the HTTP method.
 
 The method indicates the type of operation that the request is asking the origin to perform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#method Wafv2LoggingConfiguration#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#method | Wafv2LoggingConfiguration#method}
 
 ---
 
@@ -1510,7 +1512,7 @@ Inspect the query string.
 
 This is the part of a URL that appears after a ? character, if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#query_string Wafv2LoggingConfiguration#query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#query_string | Wafv2LoggingConfiguration#query_string}
 
 ---
 
@@ -1526,7 +1528,7 @@ Inspect a single header.
 
 Provide the name of the header to inspect, for example, User-Agent or Referer. This setting isn't case sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#single_header Wafv2LoggingConfiguration#single_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#single_header | Wafv2LoggingConfiguration#single_header}
 
 ---
 
@@ -1542,7 +1544,7 @@ Inspect the request URI path.
 
 This is the part of a web request that identifies a resource, for example, /images/daily-ad.jpg.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#uri_path Wafv2LoggingConfiguration#uri_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#uri_path | Wafv2LoggingConfiguration#uri_path}
 
 ---
 
@@ -1576,13 +1578,15 @@ name: str
 
 The name of the query header to inspect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#name Wafv2LoggingConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#name | Wafv2LoggingConfiguration#name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionConditionOutputReference <a name="Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionConditionOutputReference" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsActionConditionOutputReference.Initializer"></a>
 
@@ -1887,6 +1891,8 @@ internal_value: IResolvable | Wafv2LoggingConfigurationLoggingFilterFiltersCondi
 
 ### Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameConditionOutputReference <a name="Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameConditionOutputReference" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameConditionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsLabelNameConditionOutputReference.Initializer"></a>
 
 ```python
@@ -2190,6 +2196,8 @@ internal_value: IResolvable | Wafv2LoggingConfigurationLoggingFilterFiltersCondi
 
 ### Wafv2LoggingConfigurationLoggingFilterFiltersConditionsList <a name="Wafv2LoggingConfigurationLoggingFilterFiltersConditionsList" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsList.Initializer"></a>
 
 ```python
@@ -2359,6 +2367,8 @@ internal_value: IResolvable | typing.List[Wafv2LoggingConfigurationLoggingFilter
 
 
 ### Wafv2LoggingConfigurationLoggingFilterFiltersConditionsOutputReference <a name="Wafv2LoggingConfigurationLoggingFilterFiltersConditionsOutputReference" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersConditionsOutputReference.Initializer"></a>
 
@@ -2626,7 +2636,7 @@ Logic to apply to the filtering conditions.
 
 You can specify that, in order to satisfy the filter, a log must match all conditions or must match at least one condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#action Wafv2LoggingConfiguration#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#action | Wafv2LoggingConfiguration#action}
 
 ---
 
@@ -2646,7 +2656,7 @@ The label name that a log record must contain in order to meet the condition.
 
 This must be a fully qualified label name. Fully qualified labels have a prefix, optional namespaces, and label name. The prefix identifies the rule group or web ACL context of the rule that added the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#label_name Wafv2LoggingConfiguration#label_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#label_name | Wafv2LoggingConfiguration#label_name}
 
 ---
 
@@ -2753,6 +2763,8 @@ internal_value: IResolvable | Wafv2LoggingConfigurationLoggingFilterFiltersCondi
 
 
 ### Wafv2LoggingConfigurationLoggingFilterFiltersList <a name="Wafv2LoggingConfigurationLoggingFilterFiltersList" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersList.Initializer"></a>
 
@@ -2923,6 +2935,8 @@ internal_value: IResolvable | typing.List[Wafv2LoggingConfigurationLoggingFilter
 
 
 ### Wafv2LoggingConfigurationLoggingFilterFiltersOutputReference <a name="Wafv2LoggingConfigurationLoggingFilterFiltersOutputReference" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterFiltersOutputReference.Initializer"></a>
 
@@ -3320,6 +3334,8 @@ internal_value: IResolvable | Wafv2LoggingConfigurationLoggingFilterFilters
 
 ### Wafv2LoggingConfigurationLoggingFilterOutputReference <a name="Wafv2LoggingConfigurationLoggingFilterOutputReference" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationLoggingFilterOutputReference.Initializer"></a>
 
 ```python
@@ -3667,6 +3683,8 @@ internal_value: IResolvable | Wafv2LoggingConfigurationLoggingFilter
 
 ### Wafv2LoggingConfigurationRedactedFieldsList <a name="Wafv2LoggingConfigurationRedactedFieldsList" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsList.Initializer"></a>
 
 ```python
@@ -3836,6 +3854,8 @@ internal_value: IResolvable | typing.List[Wafv2LoggingConfigurationRedactedField
 
 
 ### Wafv2LoggingConfigurationRedactedFieldsOutputReference <a name="Wafv2LoggingConfigurationRedactedFieldsOutputReference" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsOutputReference.Initializer"></a>
 
@@ -4102,7 +4122,7 @@ def put_single_header(
 
 The name of the query header to inspect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#name Wafv2LoggingConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wafv2_logging_configuration#name | Wafv2LoggingConfiguration#name}
 
 ---
 
@@ -4265,6 +4285,8 @@ internal_value: IResolvable | Wafv2LoggingConfigurationRedactedFields
 
 
 ### Wafv2LoggingConfigurationRedactedFieldsSingleHeaderOutputReference <a name="Wafv2LoggingConfigurationRedactedFieldsSingleHeaderOutputReference" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsSingleHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wafv2LoggingConfiguration.Wafv2LoggingConfigurationRedactedFieldsSingleHeaderOutputReference.Initializer"></a>
 

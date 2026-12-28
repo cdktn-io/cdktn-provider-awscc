@@ -4,7 +4,9 @@
 
 ### DataAwsccProtonEnvironmentAccountConnection <a name="DataAwsccProtonEnvironmentAccountConnection" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentAccountConnection.DataAwsccProtonEnvironmentAccountConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection awscc_proton_environment_account_connection}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection | awscc_proton_environment_account_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentAccountConnection.DataAwsccProtonEnvironmentAccountConnection.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection#id DataAwsccProtonEnvironmentAccountConnection#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection#id | DataAwsccProtonEnvironmentAccountConnection#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccProtonEnvironment
 
 The id of the existing DataAwsccProtonEnvironmentAccountConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -906,7 +908,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection#id DataAwsccProtonEnvironmentAccountConnection#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/proton_environment_account_connection#id | DataAwsccProtonEnvironmentAccountConnection#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -928,6 +930,8 @@ DataAwsccProtonEnvironmentAccountConnectionTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccProtonEnvironmentAccountConnectionTagsList <a name="DataAwsccProtonEnvironmentAccountConnectionTagsList" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentAccountConnection.DataAwsccProtonEnvironmentAccountConnectionTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentAccountConnection.DataAwsccProtonEnvironmentAccountConnectionTagsList.Initializer"></a>
 
@@ -1077,6 +1081,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccProtonEnvironmentAccountConnectionTagsOutputReference <a name="DataAwsccProtonEnvironmentAccountConnectionTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentAccountConnection.DataAwsccProtonEnvironmentAccountConnectionTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccProtonEnvironmentAccountConnection.DataAwsccProtonEnvironmentAccountConnectionTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### GrafanaWorkspace <a name="GrafanaWorkspace" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace awscc_grafana_workspace}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace | awscc_grafana_workspace}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspace.Initializer"></a>
 
@@ -681,7 +683,7 @@ The construct id used in the generated config for the GrafanaWorkspace to import
 
 The id of the existing GrafanaWorkspace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1484,7 +1486,7 @@ These enums represent valid account access types.
 
 Specifically these enums determine whether the workspace can access AWS resources in the AWS account only, or whether it can also access resources in other accounts in the same organization. If the value CURRENT_ACCOUNT is used, a workspace role ARN must be provided. If the value is ORGANIZATION, a list of organizational units must be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#account_access_type GrafanaWorkspace#account_access_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#account_access_type | GrafanaWorkspace#account_access_type}
 
 ---
 
@@ -1498,7 +1500,7 @@ public readonly authenticationProviders: string[];
 
 List of authentication providers to enable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#authentication_providers GrafanaWorkspace#authentication_providers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#authentication_providers | GrafanaWorkspace#authentication_providers}
 
 ---
 
@@ -1514,7 +1516,7 @@ These enums represent valid permission types to use when creating or configuring
 
 The SERVICE_MANAGED permission type means the Managed Grafana service will create a workspace IAM role on your behalf. The CUSTOMER_MANAGED permission type means that the customer is expected to provide an IAM role that the Grafana workspace can use to query data sources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#permission_type GrafanaWorkspace#permission_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#permission_type | GrafanaWorkspace#permission_type}
 
 ---
 
@@ -1528,7 +1530,7 @@ public readonly clientToken: string;
 
 A unique, case-sensitive, user-provided identifier to ensure the idempotency of the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#client_token GrafanaWorkspace#client_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#client_token | GrafanaWorkspace#client_token}
 
 ---
 
@@ -1542,7 +1544,7 @@ public readonly dataSources: string[];
 
 List of data sources on the service managed IAM role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#data_sources GrafanaWorkspace#data_sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#data_sources | GrafanaWorkspace#data_sources}
 
 ---
 
@@ -1556,7 +1558,7 @@ public readonly description: string;
 
 Description of a workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#description GrafanaWorkspace#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#description | GrafanaWorkspace#description}
 
 ---
 
@@ -1570,7 +1572,7 @@ public readonly grafanaVersion: string;
 
 The version of Grafana to support in your workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#grafana_version GrafanaWorkspace#grafana_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#grafana_version | GrafanaWorkspace#grafana_version}
 
 ---
 
@@ -1584,7 +1586,7 @@ public readonly name: string;
 
 The user friendly name of a workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#name GrafanaWorkspace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#name | GrafanaWorkspace#name}
 
 ---
 
@@ -1598,7 +1600,7 @@ public readonly networkAccessControl: GrafanaWorkspaceNetworkAccessControl;
 
 The configuration settings for Network Access Control.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#network_access_control GrafanaWorkspace#network_access_control}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#network_access_control | GrafanaWorkspace#network_access_control}
 
 ---
 
@@ -1612,7 +1614,7 @@ public readonly notificationDestinations: string[];
 
 List of notification destinations on the customers service managed IAM role that the Grafana workspace can query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#notification_destinations GrafanaWorkspace#notification_destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#notification_destinations | GrafanaWorkspace#notification_destinations}
 
 ---
 
@@ -1626,7 +1628,7 @@ public readonly organizationalUnits: string[];
 
 List of Organizational Units containing AWS accounts the Grafana workspace can pull data from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#organizational_units GrafanaWorkspace#organizational_units}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#organizational_units | GrafanaWorkspace#organizational_units}
 
 ---
 
@@ -1640,7 +1642,7 @@ public readonly organizationRoleName: string;
 
 The name of an IAM role that already exists to use with AWS Organizations to access AWS data sources and notification channels in other accounts in an organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#organization_role_name GrafanaWorkspace#organization_role_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#organization_role_name | GrafanaWorkspace#organization_role_name}
 
 ---
 
@@ -1654,7 +1656,7 @@ public readonly pluginAdminEnabled: boolean | IResolvable;
 
 Allow workspace admins to install plugins.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#plugin_admin_enabled GrafanaWorkspace#plugin_admin_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#plugin_admin_enabled | GrafanaWorkspace#plugin_admin_enabled}
 
 ---
 
@@ -1668,7 +1670,7 @@ public readonly roleArn: string;
 
 IAM Role that will be used to grant the Grafana workspace access to a customers AWS resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#role_arn GrafanaWorkspace#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#role_arn | GrafanaWorkspace#role_arn}
 
 ---
 
@@ -1682,7 +1684,7 @@ public readonly samlConfiguration: GrafanaWorkspaceSamlConfiguration;
 
 SAML configuration data associated with an AMG workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#saml_configuration GrafanaWorkspace#saml_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#saml_configuration | GrafanaWorkspace#saml_configuration}
 
 ---
 
@@ -1696,7 +1698,7 @@ public readonly stackSetName: string;
 
 The name of the AWS CloudFormation stack set to use to generate IAM roles to be used for this workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#stack_set_name GrafanaWorkspace#stack_set_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#stack_set_name | GrafanaWorkspace#stack_set_name}
 
 ---
 
@@ -1710,7 +1712,7 @@ public readonly tags: IResolvable | GrafanaWorkspaceTags[];
 
 The list of tags associated with the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#tags GrafanaWorkspace#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#tags | GrafanaWorkspace#tags}
 
 ---
 
@@ -1724,7 +1726,7 @@ public readonly vpcConfiguration: GrafanaWorkspaceVpcConfiguration;
 
 The configuration settings for an Amazon VPC that contains data sources for your Grafana workspace to connect to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#vpc_configuration GrafanaWorkspace#vpc_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#vpc_configuration | GrafanaWorkspace#vpc_configuration}
 
 ---
 
@@ -1759,7 +1761,7 @@ The list of prefix list IDs.
 
 A prefix list is a list of CIDR ranges of IP addresses. The IP addresses specified are allowed to access your workspace. If the list is not included in the configuration then no IP addresses will be allowed to access the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#prefix_list_ids GrafanaWorkspace#prefix_list_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#prefix_list_ids | GrafanaWorkspace#prefix_list_ids}
 
 ---
 
@@ -1775,7 +1777,7 @@ The list of Amazon VPC endpoint IDs for the workspace.
 
 If a NetworkAccessConfiguration is specified then only VPC endpoints specified here will be allowed to access the workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#vpce_ids GrafanaWorkspace#vpce_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#vpce_ids | GrafanaWorkspace#vpce_ids}
 
 ---
 
@@ -1811,7 +1813,7 @@ public readonly allowedOrganizations: string[];
 
 List of SAML organizations allowed to access Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#allowed_organizations GrafanaWorkspace#allowed_organizations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#allowed_organizations | GrafanaWorkspace#allowed_organizations}
 
 ---
 
@@ -1825,7 +1827,7 @@ public readonly assertionAttributes: GrafanaWorkspaceSamlConfigurationAssertionA
 
 Maps Grafana friendly names to the IdPs SAML attributes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#assertion_attributes GrafanaWorkspace#assertion_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#assertion_attributes | GrafanaWorkspace#assertion_attributes}
 
 ---
 
@@ -1839,7 +1841,7 @@ public readonly idpMetadata: GrafanaWorkspaceSamlConfigurationIdpMetadata;
 
 IdP Metadata used to configure SAML authentication in Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#idp_metadata GrafanaWorkspace#idp_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#idp_metadata | GrafanaWorkspace#idp_metadata}
 
 ---
 
@@ -1853,7 +1855,7 @@ public readonly loginValidityDuration: number;
 
 The maximum lifetime an authenticated user can be logged in (in minutes) before being required to re-authenticate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#login_validity_duration GrafanaWorkspace#login_validity_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#login_validity_duration | GrafanaWorkspace#login_validity_duration}
 
 ---
 
@@ -1867,7 +1869,7 @@ public readonly roleValues: GrafanaWorkspaceSamlConfigurationRoleValues;
 
 Maps SAML roles to the Grafana Editor and Admin roles.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#role_values GrafanaWorkspace#role_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#role_values | GrafanaWorkspace#role_values}
 
 ---
 
@@ -1904,7 +1906,7 @@ public readonly email: string;
 
 Name of the attribute within the SAML assert to use as the users email in Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#email GrafanaWorkspace#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#email | GrafanaWorkspace#email}
 
 ---
 
@@ -1918,7 +1920,7 @@ public readonly groups: string;
 
 Name of the attribute within the SAML assert to use as the users groups in Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#groups GrafanaWorkspace#groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#groups | GrafanaWorkspace#groups}
 
 ---
 
@@ -1932,7 +1934,7 @@ public readonly login: string;
 
 Name of the attribute within the SAML assert to use as the users login handle in Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#login GrafanaWorkspace#login}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#login | GrafanaWorkspace#login}
 
 ---
 
@@ -1946,7 +1948,7 @@ public readonly name: string;
 
 Name of the attribute within the SAML assert to use as the users name in Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#name GrafanaWorkspace#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#name | GrafanaWorkspace#name}
 
 ---
 
@@ -1960,7 +1962,7 @@ public readonly org: string;
 
 Name of the attribute within the SAML assert to use as the users organizations in Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#org GrafanaWorkspace#org}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#org | GrafanaWorkspace#org}
 
 ---
 
@@ -1974,7 +1976,7 @@ public readonly role: string;
 
 Name of the attribute within the SAML assert to use as the users roles in Grafana.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#role GrafanaWorkspace#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#role | GrafanaWorkspace#role}
 
 ---
 
@@ -2007,7 +2009,7 @@ public readonly url: string;
 
 URL that vends the IdPs metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#url GrafanaWorkspace#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#url | GrafanaWorkspace#url}
 
 ---
 
@@ -2021,7 +2023,7 @@ public readonly xml: string;
 
 XML blob of the IdPs metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#xml GrafanaWorkspace#xml}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#xml | GrafanaWorkspace#xml}
 
 ---
 
@@ -2054,7 +2056,7 @@ public readonly admin: string[];
 
 List of SAML roles which will be mapped into the Grafana Admin role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#admin GrafanaWorkspace#admin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#admin | GrafanaWorkspace#admin}
 
 ---
 
@@ -2068,7 +2070,7 @@ public readonly editor: string[];
 
 List of SAML roles which will be mapped into the Grafana Editor role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#editor GrafanaWorkspace#editor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#editor | GrafanaWorkspace#editor}
 
 ---
 
@@ -2086,8 +2088,8 @@ const grafanaWorkspaceTags: grafanaWorkspace.GrafanaWorkspaceTags = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#key GrafanaWorkspace#key}. |
-| <code><a href="#@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#value GrafanaWorkspace#value}. |
+| <code><a href="#@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#key \| GrafanaWorkspace#key}. |
+| <code><a href="#@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#value \| GrafanaWorkspace#value}. |
 
 ---
 
@@ -2099,7 +2101,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#key GrafanaWorkspace#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#key | GrafanaWorkspace#key}.
 
 ---
 
@@ -2111,7 +2113,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#value GrafanaWorkspace#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#value | GrafanaWorkspace#value}.
 
 ---
 
@@ -2144,7 +2146,7 @@ public readonly securityGroupIds: string[];
 
 The list of Amazon EC2 security group IDs attached to the Amazon VPC for your Grafana workspace to connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#security_group_ids GrafanaWorkspace#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#security_group_ids | GrafanaWorkspace#security_group_ids}
 
 ---
 
@@ -2158,13 +2160,15 @@ public readonly subnetIds: string[];
 
 The list of Amazon EC2 subnet IDs created in the Amazon VPC for your Grafana workspace to connect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#subnet_ids GrafanaWorkspace#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/grafana_workspace#subnet_ids | GrafanaWorkspace#subnet_ids}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GrafanaWorkspaceNetworkAccessControlOutputReference <a name="GrafanaWorkspaceNetworkAccessControlOutputReference" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceNetworkAccessControlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceNetworkAccessControlOutputReference.Initializer"></a>
 
@@ -2472,6 +2476,8 @@ public readonly internalValue: IResolvable | GrafanaWorkspaceNetworkAccessContro
 
 
 ### GrafanaWorkspaceSamlConfigurationAssertionAttributesOutputReference <a name="GrafanaWorkspaceSamlConfigurationAssertionAttributesOutputReference" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationAssertionAttributesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationAssertionAttributesOutputReference.Initializer"></a>
 
@@ -2896,6 +2902,8 @@ public readonly internalValue: IResolvable | GrafanaWorkspaceSamlConfigurationAs
 
 ### GrafanaWorkspaceSamlConfigurationIdpMetadataOutputReference <a name="GrafanaWorkspaceSamlConfigurationIdpMetadataOutputReference" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationIdpMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationIdpMetadataOutputReference.Initializer"></a>
 
 ```typescript
@@ -3202,6 +3210,8 @@ public readonly internalValue: IResolvable | GrafanaWorkspaceSamlConfigurationId
 
 
 ### GrafanaWorkspaceSamlConfigurationOutputReference <a name="GrafanaWorkspaceSamlConfigurationOutputReference" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationOutputReference.Initializer"></a>
 
@@ -3636,6 +3646,8 @@ public readonly internalValue: IResolvable | GrafanaWorkspaceSamlConfiguration;
 
 ### GrafanaWorkspaceSamlConfigurationRoleValuesOutputReference <a name="GrafanaWorkspaceSamlConfigurationRoleValuesOutputReference" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationRoleValuesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceSamlConfigurationRoleValuesOutputReference.Initializer"></a>
 
 ```typescript
@@ -3943,6 +3955,8 @@ public readonly internalValue: IResolvable | GrafanaWorkspaceSamlConfigurationRo
 
 ### GrafanaWorkspaceTagsList <a name="GrafanaWorkspaceTagsList" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTagsList.Initializer"></a>
 
 ```typescript
@@ -4102,6 +4116,8 @@ public readonly internalValue: IResolvable | GrafanaWorkspaceTags[];
 
 
 ### GrafanaWorkspaceTagsOutputReference <a name="GrafanaWorkspaceTagsOutputReference" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceTagsOutputReference.Initializer"></a>
 
@@ -4427,6 +4443,8 @@ public readonly internalValue: IResolvable | GrafanaWorkspaceTags;
 
 
 ### GrafanaWorkspaceVpcConfigurationOutputReference <a name="GrafanaWorkspaceVpcConfigurationOutputReference" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceVpcConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.grafanaWorkspace.GrafanaWorkspaceVpcConfigurationOutputReference.Initializer"></a>
 

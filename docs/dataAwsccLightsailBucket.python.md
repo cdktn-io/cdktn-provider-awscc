@@ -4,7 +4,9 @@
 
 ### DataAwsccLightsailBucket <a name="DataAwsccLightsailBucket" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucket"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket awscc_lightsail_bucket}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket | awscc_lightsail_bucket}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucket.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket#id DataAwsccLightsailBucket#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket#id | DataAwsccLightsailBucket#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccLightsailBucket t
 
 The id of the existing DataAwsccLightsailBucket that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +963,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket#id DataAwsccLightsailBucket#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_bucket#id | DataAwsccLightsailBucket#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -982,6 +984,8 @@ dataAwsccLightsailBucket.DataAwsccLightsailBucketTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccLightsailBucketAccessRulesOutputReference <a name="DataAwsccLightsailBucketAccessRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucketAccessRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucketAccessRulesOutputReference.Initializer"></a>
 
@@ -1279,6 +1283,8 @@ internal_value: DataAwsccLightsailBucketAccessRules
 
 ### DataAwsccLightsailBucketTagsList <a name="DataAwsccLightsailBucketTagsList" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucketTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucketTagsList.Initializer"></a>
 
 ```python
@@ -1437,6 +1443,8 @@ fqn: str
 
 
 ### DataAwsccLightsailBucketTagsOutputReference <a name="DataAwsccLightsailBucketTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucketTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailBucket.DataAwsccLightsailBucketTagsOutputReference.Initializer"></a>
 

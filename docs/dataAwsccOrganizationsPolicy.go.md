@@ -4,7 +4,9 @@
 
 ### DataAwsccOrganizationsPolicy <a name="DataAwsccOrganizationsPolicy" id="@cdktn/provider-awscc.dataAwsccOrganizationsPolicy.DataAwsccOrganizationsPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/organizations_policy awscc_organizations_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/organizations_policy | awscc_organizations_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOrganizationsPolicy.DataAwsccOrganizationsPolicy.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccOrganizationsPoli
 
 The id of the existing DataAwsccOrganizationsPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/organizations_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/organizations_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -830,7 +832,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/organizations_policy#id DataAwsccOrganizationsPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/organizations_policy#id | DataAwsccOrganizationsPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -853,6 +855,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/organizations/v3/dataawsccor
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccOrganizationsPolicyTagsList <a name="DataAwsccOrganizationsPolicyTagsList" id="@cdktn/provider-awscc.dataAwsccOrganizationsPolicy.DataAwsccOrganizationsPolicyTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOrganizationsPolicy.DataAwsccOrganizationsPolicyTagsList.Initializer"></a>
 
@@ -1002,6 +1006,8 @@ func Fqn() *string
 
 
 ### DataAwsccOrganizationsPolicyTagsOutputReference <a name="DataAwsccOrganizationsPolicyTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccOrganizationsPolicy.DataAwsccOrganizationsPolicyTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccOrganizationsPolicy.DataAwsccOrganizationsPolicyTagsOutputReference.Initializer"></a>
 

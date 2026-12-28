@@ -4,7 +4,9 @@
 
 ### DataAwsccAgentregistryPublishers <a name="DataAwsccAgentregistryPublishers" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/agentregistry_publishers awscc_agentregistry_publishers}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/agentregistry_publishers | awscc_agentregistry_publishers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAgentregistryPublishers.DataAwsccAgentregistryPublishers.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccAgentregistryPubl
 
 The id of the existing DataAwsccAgentregistryPublishers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/agentregistry_publishers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/agentregistry_publishers#import | import section} in the documentation of this resource for the id to use
 
 ---
 

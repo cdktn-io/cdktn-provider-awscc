@@ -4,7 +4,9 @@
 
 ### CloudwatchDomainAccessGrantForOrganization <a name="CloudwatchDomainAccessGrantForOrganization" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganization"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization awscc_cloudwatch_domain_access_grant_for_organization}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization | awscc_cloudwatch_domain_access_grant_for_organization}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganization.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the CloudwatchDomainAccessGran
 
 The id of the existing CloudwatchDomainAccessGrantForOrganization that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1061,7 +1063,7 @@ public string DomainId { get; set; }
 
 The ID of the organization domain the grant belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#domain_id CloudwatchDomainAccessGrantForOrganization#domain_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#domain_id | CloudwatchDomainAccessGrantForOrganization#domain_id}
 
 ---
 
@@ -1075,7 +1077,7 @@ public string Name { get; set; }
 
 A name that identifies the access grant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#name CloudwatchDomainAccessGrantForOrganization#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#name | CloudwatchDomainAccessGrantForOrganization#name}
 
 ---
 
@@ -1089,7 +1091,7 @@ public string Permission { get; set; }
 
 The permission granted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#permission CloudwatchDomainAccessGrantForOrganization#permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#permission | CloudwatchDomainAccessGrantForOrganization#permission}
 
 ---
 
@@ -1103,7 +1105,7 @@ public CloudwatchDomainAccessGrantForOrganizationPrincipal Principal { get; set;
 
 The principal receiving the grant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal CloudwatchDomainAccessGrantForOrganization#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal | CloudwatchDomainAccessGrantForOrganization#principal}
 
 ---
 
@@ -1117,7 +1119,7 @@ public IResolvable|CloudwatchDomainAccessGrantForOrganizationTags[] Tags { get; 
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#tags CloudwatchDomainAccessGrantForOrganization#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#tags | CloudwatchDomainAccessGrantForOrganization#tags}
 
 ---
 
@@ -1155,7 +1157,7 @@ public string PrincipalType { get; set; }
 
 The type of principal the grant is issued to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal_type CloudwatchDomainAccessGrantForOrganization#principal_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal_type | CloudwatchDomainAccessGrantForOrganization#principal_type}
 
 ---
 
@@ -1169,7 +1171,7 @@ public IResolvable|CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalA
 
 Attribute key-value pairs that select the principals the grant applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal_attributes CloudwatchDomainAccessGrantForOrganization#principal_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal_attributes | CloudwatchDomainAccessGrantForOrganization#principal_attributes}
 
 ---
 
@@ -1183,7 +1185,7 @@ public string PrincipalId { get; set; }
 
 The identifier of the principal, such as an IAM role ARN or an Identity Center user ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal_id CloudwatchDomainAccessGrantForOrganization#principal_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#principal_id | CloudwatchDomainAccessGrantForOrganization#principal_id}
 
 ---
 
@@ -1219,7 +1221,7 @@ public string Key { get; set; }
 
 The attribute name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#key CloudwatchDomainAccessGrantForOrganization#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#key | CloudwatchDomainAccessGrantForOrganization#key}
 
 ---
 
@@ -1233,7 +1235,7 @@ public string Value { get; set; }
 
 The attribute value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#value CloudwatchDomainAccessGrantForOrganization#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#value | CloudwatchDomainAccessGrantForOrganization#value}
 
 ---
 
@@ -1269,7 +1271,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#key CloudwatchDomainAccessGrantForOrganization#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#key | CloudwatchDomainAccessGrantForOrganization#key}
 
 ---
 
@@ -1283,13 +1285,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#value CloudwatchDomainAccessGrantForOrganization#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_domain_access_grant_for_organization#value | CloudwatchDomainAccessGrantForOrganization#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference <a name="CloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference.Initializer"></a>
 
@@ -1633,6 +1637,8 @@ public IResolvable|CloudwatchDomainAccessGrantForOrganizationPrincipal InternalV
 
 ### CloudwatchDomainAccessGrantForOrganizationTagsList <a name="CloudwatchDomainAccessGrantForOrganizationTagsList" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganizationTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganizationTagsList.Initializer"></a>
 
 ```csharp
@@ -1792,6 +1798,8 @@ public IResolvable|CloudwatchDomainAccessGrantForOrganizationTags[] InternalValu
 
 
 ### CloudwatchDomainAccessGrantForOrganizationTagsOutputReference <a name="CloudwatchDomainAccessGrantForOrganizationTagsOutputReference" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganizationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchDomainAccessGrantForOrganization.CloudwatchDomainAccessGrantForOrganizationTagsOutputReference.Initializer"></a>
 

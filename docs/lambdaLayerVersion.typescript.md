@@ -4,7 +4,9 @@
 
 ### LambdaLayerVersion <a name="LambdaLayerVersion" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version awscc_lambda_layer_version}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version | awscc_lambda_layer_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersion.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the LambdaLayerVersion to impo
 
 The id of the existing LambdaLayerVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1031,7 +1033,7 @@ public readonly content: LambdaLayerVersionContent;
 
 The function layer archive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#content LambdaLayerVersion#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#content | LambdaLayerVersion#content}
 
 ---
 
@@ -1045,7 +1047,7 @@ public readonly compatibleArchitectures: string[];
 
 A list of compatible instruction set architectures.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#compatible_architectures LambdaLayerVersion#compatible_architectures}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#compatible_architectures | LambdaLayerVersion#compatible_architectures}
 
 ---
 
@@ -1059,7 +1061,7 @@ public readonly compatibleRuntimes: string[];
 
 A list of compatible function runtimes. Used for filtering with ListLayers and ListLayerVersions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#compatible_runtimes LambdaLayerVersion#compatible_runtimes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#compatible_runtimes | LambdaLayerVersion#compatible_runtimes}
 
 ---
 
@@ -1073,7 +1075,7 @@ public readonly description: string;
 
 The description of the version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#description LambdaLayerVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#description | LambdaLayerVersion#description}
 
 ---
 
@@ -1087,7 +1089,7 @@ public readonly layerName: string;
 
 The name or Amazon Resource Name (ARN) of the layer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#layer_name LambdaLayerVersion#layer_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#layer_name | LambdaLayerVersion#layer_name}
 
 ---
 
@@ -1101,7 +1103,7 @@ public readonly licenseInfo: string;
 
 The layer's software license.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#license_info LambdaLayerVersion#license_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#license_info | LambdaLayerVersion#license_info}
 
 ---
 
@@ -1136,7 +1138,7 @@ public readonly s3Bucket: string;
 
 The Amazon S3 bucket of the layer archive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_bucket LambdaLayerVersion#s3_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_bucket | LambdaLayerVersion#s3_bucket}
 
 ---
 
@@ -1150,7 +1152,7 @@ public readonly s3Key: string;
 
 The Amazon S3 key of the layer archive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_key LambdaLayerVersion#s3_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_key | LambdaLayerVersion#s3_key}
 
 ---
 
@@ -1164,7 +1166,7 @@ public readonly s3ObjectStorageMode: string;
 
 Specifies whether Lambda should copy the deployment package to its internal storage (COPY) or reference it directly from your S3 bucket (REFERENCE).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_object_storage_mode LambdaLayerVersion#s3_object_storage_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_object_storage_mode | LambdaLayerVersion#s3_object_storage_mode}
 
 ---
 
@@ -1178,13 +1180,15 @@ public readonly s3ObjectVersion: string;
 
 For versioned objects, the version of the layer archive object to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_object_version LambdaLayerVersion#s3_object_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_layer_version#s3_object_version | LambdaLayerVersion#s3_object_version}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LambdaLayerVersionContentOutputReference <a name="LambdaLayerVersionContentOutputReference" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersionContentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaLayerVersion.LambdaLayerVersionContentOutputReference.Initializer"></a>
 

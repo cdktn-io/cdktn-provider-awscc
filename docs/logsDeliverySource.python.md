@@ -4,7 +4,9 @@
 
 ### LogsDeliverySource <a name="LogsDeliverySource" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source awscc_logs_delivery_source}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source | awscc_logs_delivery_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The unique name of the Log source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#name LogsDeliverySource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#name | LogsDeliverySource#name}
 
 ---
 
@@ -126,7 +128,7 @@ A map of key-value pairs to configure the delivery source.
 
 Both keys and values must be between 1 and 255 characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#delivery_source_configuration LogsDeliverySource#delivery_source_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#delivery_source_configuration | LogsDeliverySource#delivery_source_configuration}
 
 ---
 
@@ -138,7 +140,7 @@ The type of logs being delivered.
 
 Only mandatory when the resourceArn could match more than one. In such a case, the error message will contain all the possible options.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#log_type LogsDeliverySource#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#log_type | LogsDeliverySource#log_type}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the resource that will be sending the logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#resource_arn LogsDeliverySource#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#resource_arn | LogsDeliverySource#resource_arn}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags that have been assigned to this delivery source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#tags LogsDeliverySource#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#tags | LogsDeliverySource#tags}
 
 ---
 
@@ -737,7 +739,7 @@ The construct id used in the generated config for the LogsDeliverySource to impo
 
 The id of the existing LogsDeliverySource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1230,7 +1232,7 @@ name: str
 
 The unique name of the Log source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#name LogsDeliverySource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#name | LogsDeliverySource#name}
 
 ---
 
@@ -1246,7 +1248,7 @@ A map of key-value pairs to configure the delivery source.
 
 Both keys and values must be between 1 and 255 characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#delivery_source_configuration LogsDeliverySource#delivery_source_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#delivery_source_configuration | LogsDeliverySource#delivery_source_configuration}
 
 ---
 
@@ -1262,7 +1264,7 @@ The type of logs being delivered.
 
 Only mandatory when the resourceArn could match more than one. In such a case, the error message will contain all the possible options.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#log_type LogsDeliverySource#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#log_type | LogsDeliverySource#log_type}
 
 ---
 
@@ -1276,7 +1278,7 @@ resource_arn: str
 
 The ARN of the resource that will be sending the logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#resource_arn LogsDeliverySource#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#resource_arn | LogsDeliverySource#resource_arn}
 
 ---
 
@@ -1290,7 +1292,7 @@ tags: IResolvable | typing.List[LogsDeliverySourceTags]
 
 The tags that have been assigned to this delivery source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#tags LogsDeliverySource#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#tags | LogsDeliverySource#tags}
 
 ---
 
@@ -1326,7 +1328,7 @@ key: str
 
 The key name of the tag. You can specify a value that is 1 to 128 Unicode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#key LogsDeliverySource#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#key | LogsDeliverySource#key}
 
 ---
 
@@ -1340,13 +1342,15 @@ value: str
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#value LogsDeliverySource#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#value | LogsDeliverySource#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LogsDeliverySourceTagsList <a name="LogsDeliverySourceTagsList" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySourceTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySourceTagsList.Initializer"></a>
 
@@ -1517,6 +1521,8 @@ internal_value: IResolvable | typing.List[LogsDeliverySourceTags]
 
 
 ### LogsDeliverySourceTagsOutputReference <a name="LogsDeliverySourceTagsOutputReference" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySourceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySourceTagsOutputReference.Initializer"></a>
 

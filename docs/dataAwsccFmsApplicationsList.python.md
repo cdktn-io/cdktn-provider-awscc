@@ -4,7 +4,9 @@
 
 ### DataAwsccFmsApplicationsList <a name="DataAwsccFmsApplicationsList" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list awscc_fms_applications_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list | awscc_fms_applications_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsList.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list#id DataAwsccFmsApplicationsList#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list#id | DataAwsccFmsApplicationsList#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccFmsApplicationsLi
 
 The id of the existing DataAwsccFmsApplicationsList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -928,7 +930,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list#id DataAwsccFmsApplicationsList#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fms_applications_list#id | DataAwsccFmsApplicationsList#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -949,6 +951,8 @@ dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccFmsApplicationsListAppsListStructList <a name="DataAwsccFmsApplicationsListAppsListStructList" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListAppsListStructList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListAppsListStructList.Initializer"></a>
 
@@ -1108,6 +1112,8 @@ fqn: str
 
 
 ### DataAwsccFmsApplicationsListAppsListStructOutputReference <a name="DataAwsccFmsApplicationsListAppsListStructOutputReference" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListAppsListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListAppsListStructOutputReference.Initializer"></a>
 
@@ -1436,6 +1442,8 @@ internal_value: DataAwsccFmsApplicationsListAppsListStruct
 
 ### DataAwsccFmsApplicationsListTagsList <a name="DataAwsccFmsApplicationsListTagsList" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListTagsList.Initializer"></a>
 
 ```python
@@ -1594,6 +1602,8 @@ fqn: str
 
 
 ### DataAwsccFmsApplicationsListTagsOutputReference <a name="DataAwsccFmsApplicationsListTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFmsApplicationsList.DataAwsccFmsApplicationsListTagsOutputReference.Initializer"></a>
 

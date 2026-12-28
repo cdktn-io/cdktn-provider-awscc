@@ -4,7 +4,9 @@
 
 ### EksAccessEntry <a name="EksAccessEntry" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntry"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry awscc_eks_access_entry}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry | awscc_eks_access_entry}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntry.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the EksAccessEntry to import.
 
 The id of the existing EksAccessEntry that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -985,7 +987,7 @@ public readonly accessScope: EksAccessEntryAccessPoliciesAccessScope;
 
 The access scope of the access policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#access_scope EksAccessEntry#access_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#access_scope | EksAccessEntry#access_scope}
 
 ---
 
@@ -999,7 +1001,7 @@ public readonly policyArn: string;
 
 The ARN of the access policy to add to the access entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#policy_arn EksAccessEntry#policy_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#policy_arn | EksAccessEntry#policy_arn}
 
 ---
 
@@ -1032,7 +1034,7 @@ public readonly namespaces: string[];
 
 The namespaces to associate with the access scope. Only specify if Type is set to 'namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#namespaces EksAccessEntry#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#namespaces | EksAccessEntry#namespaces}
 
 ---
 
@@ -1046,7 +1048,7 @@ public readonly type: string;
 
 The type of the access scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#type EksAccessEntry#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#type | EksAccessEntry#type}
 
 ---
 
@@ -1161,7 +1163,7 @@ public readonly clusterName: string;
 
 The cluster that the access entry is created for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#cluster_name EksAccessEntry#cluster_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#cluster_name | EksAccessEntry#cluster_name}
 
 ---
 
@@ -1175,7 +1177,7 @@ public readonly principalArn: string;
 
 The principal ARN that the access entry is created for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#principal_arn EksAccessEntry#principal_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#principal_arn | EksAccessEntry#principal_arn}
 
 ---
 
@@ -1189,7 +1191,7 @@ public readonly accessPolicies: IResolvable | EksAccessEntryAccessPolicies[];
 
 An array of access policies that are associated with the access entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#access_policies EksAccessEntry#access_policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#access_policies | EksAccessEntry#access_policies}
 
 ---
 
@@ -1203,7 +1205,7 @@ public readonly kubernetesGroups: string[];
 
 The Kubernetes groups that the access entry is associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#kubernetes_groups EksAccessEntry#kubernetes_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#kubernetes_groups | EksAccessEntry#kubernetes_groups}
 
 ---
 
@@ -1217,7 +1219,7 @@ public readonly tags: IResolvable | EksAccessEntryTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#tags EksAccessEntry#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#tags | EksAccessEntry#tags}
 
 ---
 
@@ -1231,7 +1233,7 @@ public readonly type: string;
 
 The node type to associate with the access entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#type EksAccessEntry#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#type | EksAccessEntry#type}
 
 ---
 
@@ -1245,7 +1247,7 @@ public readonly username: string;
 
 The Kubernetes user that the access entry is associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#username EksAccessEntry#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#username | EksAccessEntry#username}
 
 ---
 
@@ -1280,7 +1282,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#key EksAccessEntry#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#key | EksAccessEntry#key}
 
 ---
 
@@ -1296,13 +1298,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#value EksAccessEntry#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/eks_access_entry#value | EksAccessEntry#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EksAccessEntryAccessPoliciesAccessScopeOutputReference <a name="EksAccessEntryAccessPoliciesAccessScopeOutputReference" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesAccessScopeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesAccessScopeOutputReference.Initializer"></a>
 
@@ -1611,6 +1615,8 @@ public readonly internalValue: IResolvable | EksAccessEntryAccessPoliciesAccessS
 
 ### EksAccessEntryAccessPoliciesList <a name="EksAccessEntryAccessPoliciesList" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesList.Initializer"></a>
 
 ```typescript
@@ -1770,6 +1776,8 @@ public readonly internalValue: IResolvable | EksAccessEntryAccessPolicies[];
 
 
 ### EksAccessEntryAccessPoliciesOutputReference <a name="EksAccessEntryAccessPoliciesOutputReference" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryAccessPoliciesOutputReference.Initializer"></a>
 
@@ -2109,6 +2117,8 @@ public readonly internalValue: IResolvable | EksAccessEntryAccessPolicies;
 
 ### EksAccessEntryTagsList <a name="EksAccessEntryTagsList" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryTagsList.Initializer"></a>
 
 ```typescript
@@ -2268,6 +2278,8 @@ public readonly internalValue: IResolvable | EksAccessEntryTags[];
 
 
 ### EksAccessEntryTagsOutputReference <a name="EksAccessEntryTagsOutputReference" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.eksAccessEntry.EksAccessEntryTagsOutputReference.Initializer"></a>
 

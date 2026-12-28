@@ -4,7 +4,9 @@
 
 ### Ec2IpamInternetRegistryAssociation <a name="Ec2IpamInternetRegistryAssociation" id="@cdktn/provider-awscc.ec2IpamInternetRegistryAssociation.Ec2IpamInternetRegistryAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association awscc_ec2_ipam_internet_registry_association}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association | awscc_ec2_ipam_internet_registry_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamInternetRegistryAssociation.Ec2IpamInternetRegistryAssociation.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the Ec2IpamInternetRegistryAss
 
 The id of the existing Ec2IpamInternetRegistryAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1042,7 +1044,7 @@ public readonly ipamId: string;
 
 The ID of the IPAM to associate with the internet registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#ipam_id Ec2IpamInternetRegistryAssociation#ipam_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#ipam_id | Ec2IpamInternetRegistryAssociation#ipam_id}
 
 ---
 
@@ -1056,7 +1058,7 @@ public readonly organizationHandle: string;
 
 The organization handle at the internet registry (for example, a RIPE NCC organization ID or ARIN Org ID).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#organization_handle Ec2IpamInternetRegistryAssociation#organization_handle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#organization_handle | Ec2IpamInternetRegistryAssociation#organization_handle}
 
 ---
 
@@ -1072,7 +1074,7 @@ The Regional Internet Registry to associate with.
 
 The service returns these values in upper case, so the enum uses the round-tripping form.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#rir Ec2IpamInternetRegistryAssociation#rir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#rir | Ec2IpamInternetRegistryAssociation#rir}
 
 ---
 
@@ -1086,7 +1088,7 @@ public readonly description: string;
 
 A description for the internet registry association.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#description Ec2IpamInternetRegistryAssociation#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#description | Ec2IpamInternetRegistryAssociation#description}
 
 ---
 
@@ -1100,7 +1102,7 @@ public readonly tags: IResolvable | Ec2IpamInternetRegistryAssociationTags[];
 
 The tags assigned to the internet registry association.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#tags Ec2IpamInternetRegistryAssociation#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#tags | Ec2IpamInternetRegistryAssociation#tags}
 
 ---
 
@@ -1133,7 +1135,7 @@ public readonly key: string;
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#key Ec2IpamInternetRegistryAssociation#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#key | Ec2IpamInternetRegistryAssociation#key}
 
 ---
 
@@ -1147,13 +1149,15 @@ public readonly value: string;
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#value Ec2IpamInternetRegistryAssociation#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_ipam_internet_registry_association#value | Ec2IpamInternetRegistryAssociation#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2IpamInternetRegistryAssociationTagsList <a name="Ec2IpamInternetRegistryAssociationTagsList" id="@cdktn/provider-awscc.ec2IpamInternetRegistryAssociation.Ec2IpamInternetRegistryAssociationTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamInternetRegistryAssociation.Ec2IpamInternetRegistryAssociationTagsList.Initializer"></a>
 
@@ -1314,6 +1318,8 @@ public readonly internalValue: IResolvable | Ec2IpamInternetRegistryAssociationT
 
 
 ### Ec2IpamInternetRegistryAssociationTagsOutputReference <a name="Ec2IpamInternetRegistryAssociationTagsOutputReference" id="@cdktn/provider-awscc.ec2IpamInternetRegistryAssociation.Ec2IpamInternetRegistryAssociationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2IpamInternetRegistryAssociation.Ec2IpamInternetRegistryAssociationTagsOutputReference.Initializer"></a>
 

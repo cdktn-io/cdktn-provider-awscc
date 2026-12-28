@@ -4,7 +4,9 @@
 
 ### DataAwsccCredentialbrokerCredentialProvider <a name="DataAwsccCredentialbrokerCredentialProvider" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/credentialbroker_credential_provider awscc_credentialbroker_credential_provider}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/credentialbroker_credential_provider | awscc_credentialbroker_credential_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProvider.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCredentialbrokerC
 
 The id of the existing DataAwsccCredentialbrokerCredentialProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/credentialbroker_credential_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/credentialbroker_credential_provider#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1030,7 +1032,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/credentialbroker_credential_provider#id DataAwsccCredentialbrokerCredentialProvider#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/credentialbroker_credential_provider#id | DataAwsccCredentialbrokerCredentialProvider#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2592,6 +2594,8 @@ const dataAwsccCredentialbrokerCredentialProviderTags: dataAwsccCredentialbroker
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationApiKeySecretOutputOutputReference.Initializer"></a>
 
 ```typescript
@@ -2874,6 +2878,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationApiKeyConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -3133,6 +3139,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputApiKeySecretReferenceOutputReference.Initializer"></a>
 
@@ -3405,6 +3413,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationApiKeySecretInputOutputReference.Initializer"></a>
 
 ```typescript
@@ -3676,6 +3686,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputApiKeyConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -3935,6 +3947,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationOutputReference.Initializer"></a>
 
@@ -4229,6 +4243,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationProviderEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -4499,6 +4515,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCognitoConfigurationOutputReference.Initializer"></a>
 
@@ -4793,6 +4811,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputCustomConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -5074,6 +5094,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputMicrosoftConfigurationOutputReference.Initializer"></a>
 
@@ -5357,6 +5379,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationClientSecretOutputReference.Initializer"></a>
 
 ```typescript
@@ -5627,6 +5651,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationClientAuthenticationConfigurationOutputReference.Initializer"></a>
 
@@ -5910,6 +5936,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -6192,6 +6220,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -6462,6 +6492,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOktaConfigurationOutputReference.Initializer"></a>
 
@@ -6744,6 +6776,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputOutputReference.Initializer"></a>
 
@@ -7104,6 +7138,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSalesforceConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -7386,6 +7422,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOauthConfigurationVendorConfigurationInputSlackConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -7645,6 +7683,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationInputOutputReference.Initializer"></a>
 
@@ -7917,6 +7957,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationCustomerManagedOutputReference.Initializer"></a>
 
 ```typescript
@@ -8176,6 +8218,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -8447,6 +8491,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationOutputReference.Initializer"></a>
 
@@ -8785,6 +8831,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationClientAuthenticationConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -9089,6 +9137,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryAuthorizationServerMetadataOutputReference.Initializer"></a>
 
 ```typescript
@@ -9371,6 +9421,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOauthDiscoveryOutputReference.Initializer"></a>
 
 ```typescript
@@ -9641,6 +9693,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationOutputReference.Initializer"></a>
 
@@ -9924,6 +9978,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationSubjectTokenSourceOutputReference.Initializer"></a>
 
 ```typescript
@@ -10206,6 +10262,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeActorConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -10477,6 +10535,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOnBehalfOfTokenExchangeConfigurationTokenExchangeRequesterConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -10747,6 +10807,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOktaConfigurationOutputReference.Initializer"></a>
 
@@ -11029,6 +11091,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputOutputReference.Initializer"></a>
 
@@ -11389,6 +11453,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOauthConfigurationVendorConfigurationOutputSlackConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -11659,6 +11725,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 
 ### DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderProviderConfigurationOutputReference.Initializer"></a>
 
@@ -11931,6 +11999,8 @@ public readonly internalValue: DataAwsccCredentialbrokerCredentialProviderProvid
 
 ### DataAwsccCredentialbrokerCredentialProviderTagsList <a name="DataAwsccCredentialbrokerCredentialProviderTagsList" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderTagsList.Initializer"></a>
 
 ```typescript
@@ -12079,6 +12149,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccCredentialbrokerCredentialProviderTagsOutputReference <a name="DataAwsccCredentialbrokerCredentialProviderTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCredentialbrokerCredentialProvider.DataAwsccCredentialbrokerCredentialProviderTagsOutputReference.Initializer"></a>
 

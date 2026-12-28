@@ -4,7 +4,9 @@
 
 ### OmicsRunCache <a name="OmicsRunCache" id="@cdktn/provider-awscc.omicsRunCache.OmicsRunCache"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache awscc_omics_run_cache}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache | awscc_omics_run_cache}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsRunCache.OmicsRunCache.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The default cache behavior for runs using this cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_behavior OmicsRunCache#cache_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_behavior | OmicsRunCache#cache_behavior}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The AWS account ID of the expected owner of the S3 bucket for the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_bucket_owner_id OmicsRunCache#cache_bucket_owner_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_bucket_owner_id | OmicsRunCache#cache_bucket_owner_id}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The S3 location for storing the cached task outputs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_s3_location OmicsRunCache#cache_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_s3_location | OmicsRunCache#cache_s3_location}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#description OmicsRunCache#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#description | OmicsRunCache#description}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A name for the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#name OmicsRunCache#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#name | OmicsRunCache#name}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags for the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#tags OmicsRunCache#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#tags | OmicsRunCache#tags}
 
 ---
 
@@ -759,7 +761,7 @@ The construct id used in the generated config for the OmicsRunCache to import.
 
 The id of the existing OmicsRunCache that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1265,7 +1267,7 @@ cache_behavior: str
 
 The default cache behavior for runs using this cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_behavior OmicsRunCache#cache_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_behavior | OmicsRunCache#cache_behavior}
 
 ---
 
@@ -1279,7 +1281,7 @@ cache_bucket_owner_id: str
 
 The AWS account ID of the expected owner of the S3 bucket for the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_bucket_owner_id OmicsRunCache#cache_bucket_owner_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_bucket_owner_id | OmicsRunCache#cache_bucket_owner_id}
 
 ---
 
@@ -1293,7 +1295,7 @@ cache_s3_location: str
 
 The S3 location for storing the cached task outputs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_s3_location OmicsRunCache#cache_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#cache_s3_location | OmicsRunCache#cache_s3_location}
 
 ---
 
@@ -1307,7 +1309,7 @@ description: str
 
 A description of the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#description OmicsRunCache#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#description | OmicsRunCache#description}
 
 ---
 
@@ -1321,7 +1323,7 @@ name: str
 
 A name for the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#name OmicsRunCache#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#name | OmicsRunCache#name}
 
 ---
 
@@ -1335,7 +1337,7 @@ tags: IResolvable | typing.List[OmicsRunCacheTags]
 
 Tags for the run cache.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#tags OmicsRunCache#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#tags | OmicsRunCache#tags}
 
 ---
 
@@ -1371,7 +1373,7 @@ key: str
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#key OmicsRunCache#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#key | OmicsRunCache#key}
 
 ---
 
@@ -1385,13 +1387,15 @@ value: str
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#value OmicsRunCache#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/omics_run_cache#value | OmicsRunCache#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OmicsRunCacheTagsList <a name="OmicsRunCacheTagsList" id="@cdktn/provider-awscc.omicsRunCache.OmicsRunCacheTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsRunCache.OmicsRunCacheTagsList.Initializer"></a>
 
@@ -1562,6 +1566,8 @@ internal_value: IResolvable | typing.List[OmicsRunCacheTags]
 
 
 ### OmicsRunCacheTagsOutputReference <a name="OmicsRunCacheTagsOutputReference" id="@cdktn/provider-awscc.omicsRunCache.OmicsRunCacheTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.omicsRunCache.OmicsRunCacheTagsOutputReference.Initializer"></a>
 

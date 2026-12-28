@@ -4,7 +4,9 @@
 
 ### Ec2VpcdhcpOptionsAssociation <a name="Ec2VpcdhcpOptionsAssociation" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association awscc_ec2_vpcdhcp_options_association}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association | awscc_ec2_vpcdhcp_options_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpcdhcpOptionsAssociation.Ec2VpcdhcpOptionsAssociation.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the DHCP options set, or default to associate no DHCP options with the VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#dhcp_options_id Ec2VpcdhcpOptionsAssociation#dhcp_options_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#dhcp_options_id | Ec2VpcdhcpOptionsAssociation#dhcp_options_id}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#vpc_id Ec2VpcdhcpOptionsAssociation#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#vpc_id | Ec2VpcdhcpOptionsAssociation#vpc_id}
 
 ---
 
@@ -600,7 +602,7 @@ The construct id used in the generated config for the Ec2VpcdhcpOptionsAssociati
 
 The id of the existing Ec2VpcdhcpOptionsAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -966,7 +968,7 @@ public java.lang.String getDhcpOptionsId();
 
 The ID of the DHCP options set, or default to associate no DHCP options with the VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#dhcp_options_id Ec2VpcdhcpOptionsAssociation#dhcp_options_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#dhcp_options_id | Ec2VpcdhcpOptionsAssociation#dhcp_options_id}
 
 ---
 
@@ -980,7 +982,7 @@ public java.lang.String getVpcId();
 
 The ID of the VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#vpc_id Ec2VpcdhcpOptionsAssociation#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpcdhcp_options_association#vpc_id | Ec2VpcdhcpOptionsAssociation#vpc_id}
 
 ---
 

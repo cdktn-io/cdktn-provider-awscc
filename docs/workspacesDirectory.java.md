@@ -4,7 +4,9 @@
 
 ### WorkspacesDirectory <a name="WorkspacesDirectory" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory awscc_workspaces_directory}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory | awscc_workspaces_directory}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectory.Initializer"></a>
 
@@ -140,7 +142,7 @@ Must be unique amongst siblings in the same scope
 
 Information about the Active Directory config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#active_directory_config WorkspacesDirectory#active_directory_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#active_directory_config | WorkspacesDirectory#active_directory_config}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Describes the properties of the certificate-based authentication you want to use with your WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_based_auth_properties WorkspacesDirectory#certificate_based_auth_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_based_auth_properties | WorkspacesDirectory#certificate_based_auth_properties}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether self-service capabilities are enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_self_service WorkspacesDirectory#enable_self_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_self_service | WorkspacesDirectory#enable_self_service}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Endpoint encryption mode that allows you to configure the specified directory between Standard TLS and FIPS 140-2 validated mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#endpoint_encryption_mode WorkspacesDirectory#endpoint_encryption_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#endpoint_encryption_mode | WorkspacesDirectory#endpoint_encryption_mode}
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Amazon Resource Name (ARN) of the identity center instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#idc_instance_arn WorkspacesDirectory#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#idc_instance_arn | WorkspacesDirectory#idc_instance_arn}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifiers of the IP access control groups associated with the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#ip_group_ids WorkspacesDirectory#ip_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#ip_group_ids | WorkspacesDirectory#ip_group_ids}
 
 ---
 
@@ -200,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the configurations of the Microsoft Entra.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#microsoft_entra_config WorkspacesDirectory#microsoft_entra_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#microsoft_entra_config | WorkspacesDirectory#microsoft_entra_config}
 
 ---
 
@@ -210,7 +212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Describes the enablement status, user access URL, and relay state parameter name that are used for configuring federation with an SAML 2.0 identity provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#saml_properties WorkspacesDirectory#saml_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#saml_properties | WorkspacesDirectory#saml_properties}
 
 ---
 
@@ -220,7 +222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Describes the self-service permissions for a directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#selfservice_permissions WorkspacesDirectory#selfservice_permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#selfservice_permissions | WorkspacesDirectory#selfservice_permissions}
 
 ---
 
@@ -230,7 +232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Describes the streaming properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_properties WorkspacesDirectory#streaming_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_properties | WorkspacesDirectory#streaming_properties}
 
 ---
 
@@ -240,7 +242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifiers of the subnets for your virtual private cloud (VPC).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#subnet_ids WorkspacesDirectory#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#subnet_ids | WorkspacesDirectory#subnet_ids}
 
 ---
 
@@ -250,7 +252,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags associated with the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tags WorkspacesDirectory#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tags | WorkspacesDirectory#tags}
 
 ---
 
@@ -260,7 +262,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether your WorkSpace directory is dedicated or shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenancy WorkspacesDirectory#tenancy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenancy | WorkspacesDirectory#tenancy}
 
 ---
 
@@ -270,7 +272,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of identity management the user is using.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_identity_type WorkspacesDirectory#user_identity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_identity_type | WorkspacesDirectory#user_identity_type}
 
 ---
 
@@ -280,7 +282,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The device types and operating systems that can be used to access a WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_access_properties WorkspacesDirectory#workspace_access_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_access_properties | WorkspacesDirectory#workspace_access_properties}
 
 ---
 
@@ -290,7 +292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The default values that are used to create WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_creation_properties WorkspacesDirectory#workspace_creation_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_creation_properties | WorkspacesDirectory#workspace_creation_properties}
 
 ---
 
@@ -300,7 +302,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Description of the directory to register.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_description WorkspacesDirectory#workspace_directory_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_description | WorkspacesDirectory#workspace_directory_description}
 
 ---
 
@@ -310,7 +312,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the directory to register.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_name WorkspacesDirectory#workspace_directory_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_name | WorkspacesDirectory#workspace_directory_name}
 
 ---
 
@@ -320,7 +322,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether the directory's WorkSpace type is personal or pools.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_type WorkspacesDirectory#workspace_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_type | WorkspacesDirectory#workspace_type}
 
 ---
 
@@ -1054,7 +1056,7 @@ The construct id used in the generated config for the WorkspacesDirectory to imp
 
 The id of the existing WorkspacesDirectory that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1853,7 +1855,7 @@ public java.lang.String getDomainName();
 
 The name of the domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#domain_name WorkspacesDirectory#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#domain_name | WorkspacesDirectory#domain_name}
 
 ---
 
@@ -1867,7 +1869,7 @@ public java.lang.String getServiceAccountSecretArn();
 
 Indicates the secret ARN on the service account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#service_account_secret_arn WorkspacesDirectory#service_account_secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#service_account_secret_arn | WorkspacesDirectory#service_account_secret_arn}
 
 ---
 
@@ -1903,7 +1905,7 @@ public java.lang.String getCertificateAuthorityArn();
 
 The Amazon Resource Name (ARN) of the Amazon Web Services Certificate Manager Private CA resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_authority_arn WorkspacesDirectory#certificate_authority_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_authority_arn | WorkspacesDirectory#certificate_authority_arn}
 
 ---
 
@@ -1917,7 +1919,7 @@ public java.lang.String getStatus();
 
 The status of the certificate-based authentication properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status WorkspacesDirectory#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status | WorkspacesDirectory#status}
 
 ---
 
@@ -2071,7 +2073,7 @@ public WorkspacesDirectoryActiveDirectoryConfig getActiveDirectoryConfig();
 
 Information about the Active Directory config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#active_directory_config WorkspacesDirectory#active_directory_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#active_directory_config | WorkspacesDirectory#active_directory_config}
 
 ---
 
@@ -2085,7 +2087,7 @@ public WorkspacesDirectoryCertificateBasedAuthProperties getCertificateBasedAuth
 
 Describes the properties of the certificate-based authentication you want to use with your WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_based_auth_properties WorkspacesDirectory#certificate_based_auth_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#certificate_based_auth_properties | WorkspacesDirectory#certificate_based_auth_properties}
 
 ---
 
@@ -2099,7 +2101,7 @@ public java.lang.Boolean|IResolvable getEnableSelfService();
 
 Indicates whether self-service capabilities are enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_self_service WorkspacesDirectory#enable_self_service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_self_service | WorkspacesDirectory#enable_self_service}
 
 ---
 
@@ -2113,7 +2115,7 @@ public java.lang.String getEndpointEncryptionMode();
 
 Endpoint encryption mode that allows you to configure the specified directory between Standard TLS and FIPS 140-2 validated mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#endpoint_encryption_mode WorkspacesDirectory#endpoint_encryption_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#endpoint_encryption_mode | WorkspacesDirectory#endpoint_encryption_mode}
 
 ---
 
@@ -2127,7 +2129,7 @@ public java.lang.String getIdcInstanceArn();
 
 The Amazon Resource Name (ARN) of the identity center instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#idc_instance_arn WorkspacesDirectory#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#idc_instance_arn | WorkspacesDirectory#idc_instance_arn}
 
 ---
 
@@ -2141,7 +2143,7 @@ public java.util.List<java.lang.String> getIpGroupIds();
 
 The identifiers of the IP access control groups associated with the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#ip_group_ids WorkspacesDirectory#ip_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#ip_group_ids | WorkspacesDirectory#ip_group_ids}
 
 ---
 
@@ -2155,7 +2157,7 @@ public WorkspacesDirectoryMicrosoftEntraConfig getMicrosoftEntraConfig();
 
 Specifies the configurations of the Microsoft Entra.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#microsoft_entra_config WorkspacesDirectory#microsoft_entra_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#microsoft_entra_config | WorkspacesDirectory#microsoft_entra_config}
 
 ---
 
@@ -2169,7 +2171,7 @@ public WorkspacesDirectorySamlProperties getSamlProperties();
 
 Describes the enablement status, user access URL, and relay state parameter name that are used for configuring federation with an SAML 2.0 identity provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#saml_properties WorkspacesDirectory#saml_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#saml_properties | WorkspacesDirectory#saml_properties}
 
 ---
 
@@ -2183,7 +2185,7 @@ public WorkspacesDirectorySelfservicePermissions getSelfservicePermissions();
 
 Describes the self-service permissions for a directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#selfservice_permissions WorkspacesDirectory#selfservice_permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#selfservice_permissions | WorkspacesDirectory#selfservice_permissions}
 
 ---
 
@@ -2197,7 +2199,7 @@ public WorkspacesDirectoryStreamingProperties getStreamingProperties();
 
 Describes the streaming properties.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_properties WorkspacesDirectory#streaming_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_properties | WorkspacesDirectory#streaming_properties}
 
 ---
 
@@ -2211,7 +2213,7 @@ public java.util.List<java.lang.String> getSubnetIds();
 
 The identifiers of the subnets for your virtual private cloud (VPC).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#subnet_ids WorkspacesDirectory#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#subnet_ids | WorkspacesDirectory#subnet_ids}
 
 ---
 
@@ -2225,7 +2227,7 @@ public IResolvable|java.util.List<WorkspacesDirectoryTags> getTags();
 
 The tags associated with the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tags WorkspacesDirectory#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tags | WorkspacesDirectory#tags}
 
 ---
 
@@ -2239,7 +2241,7 @@ public java.lang.String getTenancy();
 
 Indicates whether your WorkSpace directory is dedicated or shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenancy WorkspacesDirectory#tenancy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenancy | WorkspacesDirectory#tenancy}
 
 ---
 
@@ -2253,7 +2255,7 @@ public java.lang.String getUserIdentityType();
 
 The type of identity management the user is using.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_identity_type WorkspacesDirectory#user_identity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_identity_type | WorkspacesDirectory#user_identity_type}
 
 ---
 
@@ -2267,7 +2269,7 @@ public WorkspacesDirectoryWorkspaceAccessProperties getWorkspaceAccessProperties
 
 The device types and operating systems that can be used to access a WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_access_properties WorkspacesDirectory#workspace_access_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_access_properties | WorkspacesDirectory#workspace_access_properties}
 
 ---
 
@@ -2281,7 +2283,7 @@ public WorkspacesDirectoryWorkspaceCreationProperties getWorkspaceCreationProper
 
 The default values that are used to create WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_creation_properties WorkspacesDirectory#workspace_creation_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_creation_properties | WorkspacesDirectory#workspace_creation_properties}
 
 ---
 
@@ -2295,7 +2297,7 @@ public java.lang.String getWorkspaceDirectoryDescription();
 
 Description of the directory to register.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_description WorkspacesDirectory#workspace_directory_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_description | WorkspacesDirectory#workspace_directory_description}
 
 ---
 
@@ -2309,7 +2311,7 @@ public java.lang.String getWorkspaceDirectoryName();
 
 The name of the directory to register.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_name WorkspacesDirectory#workspace_directory_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_directory_name | WorkspacesDirectory#workspace_directory_name}
 
 ---
 
@@ -2323,7 +2325,7 @@ public java.lang.String getWorkspaceType();
 
 Indicates whether the directory's WorkSpace type is personal or pools.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_type WorkspacesDirectory#workspace_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#workspace_type | WorkspacesDirectory#workspace_type}
 
 ---
 
@@ -2371,7 +2373,7 @@ public java.lang.String getApplicationConfigSecretArn();
 
 The Amazon Resource Name (ARN) of the application config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#application_config_secret_arn WorkspacesDirectory#application_config_secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#application_config_secret_arn | WorkspacesDirectory#application_config_secret_arn}
 
 ---
 
@@ -2385,7 +2387,7 @@ public java.lang.String getTenantId();
 
 The identifier of the tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenant_id WorkspacesDirectory#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#tenant_id | WorkspacesDirectory#tenant_id}
 
 ---
 
@@ -2423,7 +2425,7 @@ public java.lang.String getRelayStateParameterName();
 
 The relay state parameter name supported by the SAML 2.0 identity provider (IdP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#relay_state_parameter_name WorkspacesDirectory#relay_state_parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#relay_state_parameter_name | WorkspacesDirectory#relay_state_parameter_name}
 
 ---
 
@@ -2437,7 +2439,7 @@ public java.lang.String getStatus();
 
 Indicates the status of SAML 2.0 authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status WorkspacesDirectory#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status | WorkspacesDirectory#status}
 
 ---
 
@@ -2451,7 +2453,7 @@ public java.lang.String getUserAccessUrl();
 
 The SAML 2.0 identity provider (IdP) user access URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_access_url WorkspacesDirectory#user_access_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_access_url | WorkspacesDirectory#user_access_url}
 
 ---
 
@@ -2493,7 +2495,7 @@ public java.lang.String getChangeComputeType();
 
 Specifies whether users can change the compute type (bundle) for their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#change_compute_type WorkspacesDirectory#change_compute_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#change_compute_type | WorkspacesDirectory#change_compute_type}
 
 ---
 
@@ -2507,7 +2509,7 @@ public java.lang.String getIncreaseVolumeSize();
 
 Specifies whether users can increase the volume size of the drives on their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#increase_volume_size WorkspacesDirectory#increase_volume_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#increase_volume_size | WorkspacesDirectory#increase_volume_size}
 
 ---
 
@@ -2521,7 +2523,7 @@ public java.lang.String getRebuildWorkspace();
 
 Specifies whether users can rebuild the operating system of a WorkSpace to its original state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#rebuild_workspace WorkspacesDirectory#rebuild_workspace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#rebuild_workspace | WorkspacesDirectory#rebuild_workspace}
 
 ---
 
@@ -2535,7 +2537,7 @@ public java.lang.String getRestartWorkspace();
 
 Specifies whether users can restart their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#restart_workspace WorkspacesDirectory#restart_workspace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#restart_workspace | WorkspacesDirectory#restart_workspace}
 
 ---
 
@@ -2549,7 +2551,7 @@ public java.lang.String getSwitchRunningMode();
 
 Specifies whether users can switch the running mode of their WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#switch_running_mode WorkspacesDirectory#switch_running_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#switch_running_mode | WorkspacesDirectory#switch_running_mode}
 
 ---
 
@@ -2589,7 +2591,7 @@ public WorkspacesDirectoryStreamingPropertiesGlobalAccelerator getGlobalAccelera
 
 Describes the Global Accelerator for directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#global_accelerator WorkspacesDirectory#global_accelerator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#global_accelerator | WorkspacesDirectory#global_accelerator}
 
 ---
 
@@ -2603,7 +2605,7 @@ public IResolvable|java.util.List<WorkspacesDirectoryStreamingPropertiesStorageC
 
 Indicates the storage connector used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#storage_connectors WorkspacesDirectory#storage_connectors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#storage_connectors | WorkspacesDirectory#storage_connectors}
 
 ---
 
@@ -2617,7 +2619,7 @@ public java.lang.String getStreamingExperiencePreferredProtocol();
 
 Indicates the type of preferred protocol for the streaming experience.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_experience_preferred_protocol WorkspacesDirectory#streaming_experience_preferred_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#streaming_experience_preferred_protocol | WorkspacesDirectory#streaming_experience_preferred_protocol}
 
 ---
 
@@ -2631,7 +2633,7 @@ public IResolvable|java.util.List<WorkspacesDirectoryStreamingPropertiesUserSett
 
 Indicates the permission settings associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_settings WorkspacesDirectory#user_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_settings | WorkspacesDirectory#user_settings}
 
 ---
 
@@ -2667,7 +2669,7 @@ public java.lang.String getMode();
 
 Indicates if Global Accelerator for directory is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#mode WorkspacesDirectory#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#mode | WorkspacesDirectory#mode}
 
 ---
 
@@ -2681,7 +2683,7 @@ public java.lang.String getPreferredProtocol();
 
 Indicates the preferred protocol for Global Accelerator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#preferred_protocol WorkspacesDirectory#preferred_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#preferred_protocol | WorkspacesDirectory#preferred_protocol}
 
 ---
 
@@ -2717,7 +2719,7 @@ public java.lang.String getConnectorType();
 
 The type of connector used to save user files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#connector_type WorkspacesDirectory#connector_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#connector_type | WorkspacesDirectory#connector_type}
 
 ---
 
@@ -2731,7 +2733,7 @@ public java.lang.String getStatus();
 
 Indicates if the storage connector is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status WorkspacesDirectory#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#status | WorkspacesDirectory#status}
 
 ---
 
@@ -2769,7 +2771,7 @@ public java.lang.String getAction();
 
 Indicates the type of action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#action WorkspacesDirectory#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#action | WorkspacesDirectory#action}
 
 ---
 
@@ -2783,7 +2785,7 @@ public java.lang.Number getMaximumLength();
 
 Indicates the maximum character length for the specified user setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#maximum_length WorkspacesDirectory#maximum_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#maximum_length | WorkspacesDirectory#maximum_length}
 
 ---
 
@@ -2797,7 +2799,7 @@ public java.lang.String getPermission();
 
 Indicates if the setting is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#permission WorkspacesDirectory#permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#permission | WorkspacesDirectory#permission}
 
 ---
 
@@ -2833,7 +2835,7 @@ public java.lang.String getKey();
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#key WorkspacesDirectory#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#key | WorkspacesDirectory#key}
 
 ---
 
@@ -2847,7 +2849,7 @@ public java.lang.String getValue();
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#value WorkspacesDirectory#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#value | WorkspacesDirectory#value}
 
 ---
 
@@ -2899,7 +2901,7 @@ public WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfig getAcces
 
 Describes the access endpoint configuration for a WorkSpace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_config WorkspacesDirectory#access_endpoint_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_config | WorkspacesDirectory#access_endpoint_config}
 
 ---
 
@@ -2913,7 +2915,7 @@ public java.lang.String getDeviceTypeAndroid();
 
 Indicates whether users can use Android and Android-compatible Chrome OS devices to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_android WorkspacesDirectory#device_type_android}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_android | WorkspacesDirectory#device_type_android}
 
 ---
 
@@ -2927,7 +2929,7 @@ public java.lang.String getDeviceTypeChromeOs();
 
 Indicates whether users can use Chromebooks to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_chrome_os WorkspacesDirectory#device_type_chrome_os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_chrome_os | WorkspacesDirectory#device_type_chrome_os}
 
 ---
 
@@ -2941,7 +2943,7 @@ public java.lang.String getDeviceTypeIos();
 
 Indicates whether users can use iOS devices to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_ios WorkspacesDirectory#device_type_ios}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_ios | WorkspacesDirectory#device_type_ios}
 
 ---
 
@@ -2955,7 +2957,7 @@ public java.lang.String getDeviceTypeLinux();
 
 Indicates whether users can use Linux clients to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_linux WorkspacesDirectory#device_type_linux}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_linux | WorkspacesDirectory#device_type_linux}
 
 ---
 
@@ -2969,7 +2971,7 @@ public java.lang.String getDeviceTypeOsx();
 
 Indicates whether users can use macOS clients to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_osx WorkspacesDirectory#device_type_osx}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_osx | WorkspacesDirectory#device_type_osx}
 
 ---
 
@@ -2983,7 +2985,7 @@ public java.lang.String getDeviceTypeWeb();
 
 Indicates whether users can access their WorkSpaces through a web browser.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_web WorkspacesDirectory#device_type_web}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_web | WorkspacesDirectory#device_type_web}
 
 ---
 
@@ -2997,7 +2999,7 @@ public java.lang.String getDeviceTypeWindows();
 
 Indicates whether users can use Windows clients to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_windows WorkspacesDirectory#device_type_windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_windows | WorkspacesDirectory#device_type_windows}
 
 ---
 
@@ -3011,7 +3013,7 @@ public java.lang.String getDeviceTypeWorkSpacesThinClient();
 
 Indicates whether users can access their WorkSpaces through a WorkSpaces Thin Client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_work_spaces_thin_client WorkspacesDirectory#device_type_work_spaces_thin_client}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_work_spaces_thin_client | WorkspacesDirectory#device_type_work_spaces_thin_client}
 
 ---
 
@@ -3025,7 +3027,7 @@ public java.lang.String getDeviceTypeZeroClient();
 
 Indicates whether users can use zero client devices to access their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_zero_client WorkspacesDirectory#device_type_zero_client}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#device_type_zero_client | WorkspacesDirectory#device_type_zero_client}
 
 ---
 
@@ -3061,7 +3063,7 @@ public IResolvable|java.util.List<WorkspacesDirectoryWorkspaceAccessPropertiesAc
 
 Indicates a list of access endpoints associated with this directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoints WorkspacesDirectory#access_endpoints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoints | WorkspacesDirectory#access_endpoints}
 
 ---
 
@@ -3075,7 +3077,7 @@ public java.util.List<java.lang.String> getInternetFallbackProtocols();
 
 Indicates a list of protocols that fallback to using the public Internet when streaming over a VPC endpoint is not available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#internet_fallback_protocols WorkspacesDirectory#internet_fallback_protocols}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#internet_fallback_protocols | WorkspacesDirectory#internet_fallback_protocols}
 
 ---
 
@@ -3111,7 +3113,7 @@ public java.lang.String getAccessEndpointType();
 
 Indicates the type of access endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_type WorkspacesDirectory#access_endpoint_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#access_endpoint_type | WorkspacesDirectory#access_endpoint_type}
 
 ---
 
@@ -3125,7 +3127,7 @@ public java.lang.String getVpcEndpointId();
 
 Indicates the VPC endpoint to use for access.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#vpc_endpoint_id WorkspacesDirectory#vpc_endpoint_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#vpc_endpoint_id | WorkspacesDirectory#vpc_endpoint_id}
 
 ---
 
@@ -3169,7 +3171,7 @@ public java.lang.String getCustomSecurityGroupId();
 
 The identifier of the default security group to apply to WorkSpaces when they are created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#custom_security_group_id WorkspacesDirectory#custom_security_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#custom_security_group_id | WorkspacesDirectory#custom_security_group_id}
 
 ---
 
@@ -3183,7 +3185,7 @@ public java.lang.String getDefaultOu();
 
 The organizational unit (OU) in the directory for the WorkSpace machine accounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#default_ou WorkspacesDirectory#default_ou}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#default_ou | WorkspacesDirectory#default_ou}
 
 ---
 
@@ -3197,7 +3199,7 @@ public java.lang.Boolean|IResolvable getEnableInternetAccess();
 
 Specifies whether to automatically assign an Elastic public IP address to WorkSpaces in this directory by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_internet_access WorkspacesDirectory#enable_internet_access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_internet_access | WorkspacesDirectory#enable_internet_access}
 
 ---
 
@@ -3211,7 +3213,7 @@ public java.lang.Boolean|IResolvable getEnableMaintenanceMode();
 
 Specifies whether maintenance mode is enabled for WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_maintenance_mode WorkspacesDirectory#enable_maintenance_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#enable_maintenance_mode | WorkspacesDirectory#enable_maintenance_mode}
 
 ---
 
@@ -3225,7 +3227,7 @@ public java.lang.String getInstanceIamRoleArn();
 
 Indicates the IAM role ARN of the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#instance_iam_role_arn WorkspacesDirectory#instance_iam_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#instance_iam_role_arn | WorkspacesDirectory#instance_iam_role_arn}
 
 ---
 
@@ -3239,13 +3241,15 @@ public java.lang.Boolean|IResolvable getUserEnabledAsLocalAdministrator();
 
 Specifies whether WorkSpace users are local administrators on their WorkSpaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_enabled_as_local_administrator WorkspacesDirectory#user_enabled_as_local_administrator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/workspaces_directory#user_enabled_as_local_administrator | WorkspacesDirectory#user_enabled_as_local_administrator}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WorkspacesDirectoryActiveDirectoryConfigOutputReference <a name="WorkspacesDirectoryActiveDirectoryConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryActiveDirectoryConfigOutputReference.Initializer"></a>
 
@@ -3554,6 +3558,8 @@ public IResolvable|WorkspacesDirectoryActiveDirectoryConfig getInternalValue();
 
 ### WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference <a name="WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryCertificateBasedAuthPropertiesOutputReference.Initializer"></a>
 
 ```java
@@ -3861,6 +3867,8 @@ public IResolvable|WorkspacesDirectoryCertificateBasedAuthProperties getInternal
 
 ### WorkspacesDirectoryIdcConfigOutputReference <a name="WorkspacesDirectoryIdcConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryIdcConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryIdcConfigOutputReference.Initializer"></a>
 
 ```java
@@ -4131,6 +4139,8 @@ public WorkspacesDirectoryIdcConfig getInternalValue();
 
 
 ### WorkspacesDirectoryMicrosoftEntraConfigOutputReference <a name="WorkspacesDirectoryMicrosoftEntraConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryMicrosoftEntraConfigOutputReference.Initializer"></a>
 
@@ -4438,6 +4448,8 @@ public IResolvable|WorkspacesDirectoryMicrosoftEntraConfig getInternalValue();
 
 
 ### WorkspacesDirectorySamlPropertiesOutputReference <a name="WorkspacesDirectorySamlPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySamlPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySamlPropertiesOutputReference.Initializer"></a>
 
@@ -4774,6 +4786,8 @@ public IResolvable|WorkspacesDirectorySamlProperties getInternalValue();
 
 
 ### WorkspacesDirectorySelfservicePermissionsOutputReference <a name="WorkspacesDirectorySelfservicePermissionsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySelfservicePermissionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectorySelfservicePermissionsOutputReference.Initializer"></a>
 
@@ -5169,6 +5183,8 @@ public IResolvable|WorkspacesDirectorySelfservicePermissions getInternalValue();
 
 ### WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference <a name="WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesGlobalAcceleratorOutputReference.Initializer"></a>
 
 ```java
@@ -5475,6 +5491,8 @@ public IResolvable|WorkspacesDirectoryStreamingPropertiesGlobalAccelerator getIn
 
 
 ### WorkspacesDirectoryStreamingPropertiesOutputReference <a name="WorkspacesDirectoryStreamingPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesOutputReference.Initializer"></a>
 
@@ -5880,6 +5898,8 @@ public IResolvable|WorkspacesDirectoryStreamingProperties getInternalValue();
 
 ### WorkspacesDirectoryStreamingPropertiesStorageConnectorsList <a name="WorkspacesDirectoryStreamingPropertiesStorageConnectorsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsList.Initializer"></a>
 
 ```java
@@ -6039,6 +6059,8 @@ public IResolvable|java.util.List<WorkspacesDirectoryStreamingPropertiesStorageC
 
 
 ### WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference <a name="WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesStorageConnectorsOutputReference.Initializer"></a>
 
@@ -6365,6 +6387,8 @@ public IResolvable|WorkspacesDirectoryStreamingPropertiesStorageConnectors getIn
 
 ### WorkspacesDirectoryStreamingPropertiesUserSettingsList <a name="WorkspacesDirectoryStreamingPropertiesUserSettingsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsList.Initializer"></a>
 
 ```java
@@ -6524,6 +6548,8 @@ public IResolvable|java.util.List<WorkspacesDirectoryStreamingPropertiesUserSett
 
 
 ### WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference <a name="WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryStreamingPropertiesUserSettingsOutputReference.Initializer"></a>
 
@@ -6879,6 +6905,8 @@ public IResolvable|WorkspacesDirectoryStreamingPropertiesUserSettings getInterna
 
 ### WorkspacesDirectoryTagsList <a name="WorkspacesDirectoryTagsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsList.Initializer"></a>
 
 ```java
@@ -7038,6 +7066,8 @@ public IResolvable|java.util.List<WorkspacesDirectoryTags> getInternalValue();
 
 
 ### WorkspacesDirectoryTagsOutputReference <a name="WorkspacesDirectoryTagsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryTagsOutputReference.Initializer"></a>
 
@@ -7364,6 +7394,8 @@ public IResolvable|WorkspacesDirectoryTags getInternalValue();
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList <a name="WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsList.Initializer"></a>
 
 ```java
@@ -7523,6 +7555,8 @@ public IResolvable|java.util.List<WorkspacesDirectoryWorkspaceAccessPropertiesAc
 
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference <a name="WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigAccessEndpointsOutputReference.Initializer"></a>
 
@@ -7849,6 +7883,8 @@ public IResolvable|WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointCon
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference <a name="WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointConfigOutputReference.Initializer"></a>
 
 ```java
@@ -8168,6 +8204,8 @@ public IResolvable|WorkspacesDirectoryWorkspaceAccessPropertiesAccessEndpointCon
 
 
 ### WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference <a name="WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceAccessPropertiesOutputReference.Initializer"></a>
 
@@ -8720,6 +8758,8 @@ public IResolvable|WorkspacesDirectoryWorkspaceAccessProperties getInternalValue
 
 
 ### WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference <a name="WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.workspacesDirectory.WorkspacesDirectoryWorkspaceCreationPropertiesOutputReference.Initializer"></a>
 

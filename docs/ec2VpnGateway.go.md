@@ -4,7 +4,9 @@
 
 ### Ec2VpnGateway <a name="Ec2VpnGateway" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway awscc_ec2_vpn_gateway}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway | awscc_ec2_vpn_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGateway.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the Ec2VpnGateway to import.
 
 The id of the existing Ec2VpnGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -952,7 +954,7 @@ Type *string
 
 The type of VPN connection the virtual private gateway supports.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#type Ec2VpnGateway#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#type | Ec2VpnGateway#type}
 
 ---
 
@@ -966,7 +968,7 @@ AmazonSideAsn *f64
 
 The private Autonomous System Number (ASN) for the Amazon side of a BGP session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#amazon_side_asn Ec2VpnGateway#amazon_side_asn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#amazon_side_asn | Ec2VpnGateway#amazon_side_asn}
 
 ---
 
@@ -980,7 +982,7 @@ Tags interface{}
 
 Any tags assigned to the virtual private gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#tags Ec2VpnGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#tags | Ec2VpnGateway#tags}
 
 ---
 
@@ -1016,7 +1018,7 @@ Key *string
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#key Ec2VpnGateway#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#key | Ec2VpnGateway#key}
 
 ---
 
@@ -1030,13 +1032,15 @@ Value *string
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#value Ec2VpnGateway#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_vpn_gateway#value | Ec2VpnGateway#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2VpnGatewayTagsList <a name="Ec2VpnGatewayTagsList" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayTagsList.Initializer"></a>
 
@@ -1197,6 +1201,8 @@ func InternalValue() interface{}
 
 
 ### Ec2VpnGatewayTagsOutputReference <a name="Ec2VpnGatewayTagsOutputReference" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2VpnGateway.Ec2VpnGatewayTagsOutputReference.Initializer"></a>
 

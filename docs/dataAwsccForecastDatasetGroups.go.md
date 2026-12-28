@@ -4,7 +4,9 @@
 
 ### DataAwsccForecastDatasetGroups <a name="DataAwsccForecastDatasetGroups" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/forecast_dataset_groups awscc_forecast_dataset_groups}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/forecast_dataset_groups | awscc_forecast_dataset_groups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccForecastDatasetGroups.DataAwsccForecastDatasetGroups.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccForecastDatasetGr
 
 The id of the existing DataAwsccForecastDatasetGroups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/forecast_dataset_groups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/forecast_dataset_groups#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccNetworkfirewallContainerAssociation <a name="DataAwsccNetworkfirewallContainerAssociation" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_container_association awscc_networkfirewall_container_association}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_container_association | awscc_networkfirewall_container_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociation.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccNetworkfirewallCo
 
 The id of the existing DataAwsccNetworkfirewallContainerAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_container_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_container_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -819,7 +821,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_container_association#id DataAwsccNetworkfirewallContainerAssociation#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_container_association#id | DataAwsccNetworkfirewallContainerAssociation#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -868,6 +870,8 @@ new DataAwsccNetworkfirewallContainerAssociationTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsList <a name="DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsList" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsList.Initializer"></a>
 
@@ -1017,6 +1021,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsOutputReference <a name="DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurationsOutputReference.Initializer"></a>
 
@@ -1307,6 +1313,8 @@ public DataAwsccNetworkfirewallContainerAssociationContainerMonitoringConfigurat
 
 ### DataAwsccNetworkfirewallContainerAssociationTagsList <a name="DataAwsccNetworkfirewallContainerAssociationTagsList" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationTagsList.Initializer"></a>
 
 ```csharp
@@ -1455,6 +1463,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccNetworkfirewallContainerAssociationTagsOutputReference <a name="DataAwsccNetworkfirewallContainerAssociationTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkfirewallContainerAssociation.DataAwsccNetworkfirewallContainerAssociationTagsOutputReference.Initializer"></a>
 

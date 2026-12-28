@@ -4,7 +4,9 @@
 
 ### CassandraType <a name="CassandraType" id="@cdktn/provider-awscc.cassandraType.CassandraType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type awscc_cassandra_type}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type | awscc_cassandra_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraType.CassandraType.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Field definitions of the User-Defined Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#fields CassandraType#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#fields | CassandraType#fields}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Name of the Keyspace which contains the User-Defined Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#keyspace_name CassandraType#keyspace_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#keyspace_name | CassandraType#keyspace_name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Name of the User-Defined Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#type_name CassandraType#type_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#type_name | CassandraType#type_name}
 
 ---
 
@@ -681,7 +683,7 @@ The construct id used in the generated config for the CassandraType to import.
 
 The id of the existing CassandraType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1126,7 +1128,7 @@ fields: IResolvable | typing.List[CassandraTypeFields]
 
 Field definitions of the User-Defined Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#fields CassandraType#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#fields | CassandraType#fields}
 
 ---
 
@@ -1140,7 +1142,7 @@ keyspace_name: str
 
 Name of the Keyspace which contains the User-Defined Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#keyspace_name CassandraType#keyspace_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#keyspace_name | CassandraType#keyspace_name}
 
 ---
 
@@ -1154,7 +1156,7 @@ type_name: str
 
 Name of the User-Defined Type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#type_name CassandraType#type_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#type_name | CassandraType#type_name}
 
 ---
 
@@ -1175,8 +1177,8 @@ cassandraType.CassandraTypeFields(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.cassandraType.CassandraTypeFields.property.fieldName">field_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_name CassandraType#field_name}. |
-| <code><a href="#@cdktn/provider-awscc.cassandraType.CassandraTypeFields.property.fieldType">field_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_type CassandraType#field_type}. |
+| <code><a href="#@cdktn/provider-awscc.cassandraType.CassandraTypeFields.property.fieldName">field_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_name \| CassandraType#field_name}. |
+| <code><a href="#@cdktn/provider-awscc.cassandraType.CassandraTypeFields.property.fieldType">field_type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_type \| CassandraType#field_type}. |
 
 ---
 
@@ -1188,7 +1190,7 @@ field_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_name CassandraType#field_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_name | CassandraType#field_name}.
 
 ---
 
@@ -1200,13 +1202,15 @@ field_type: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_type CassandraType#field_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cassandra_type#field_type | CassandraType#field_type}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CassandraTypeFieldsList <a name="CassandraTypeFieldsList" id="@cdktn/provider-awscc.cassandraType.CassandraTypeFieldsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraType.CassandraTypeFieldsList.Initializer"></a>
 
@@ -1377,6 +1381,8 @@ internal_value: IResolvable | typing.List[CassandraTypeFields]
 
 
 ### CassandraTypeFieldsOutputReference <a name="CassandraTypeFieldsOutputReference" id="@cdktn/provider-awscc.cassandraType.CassandraTypeFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cassandraType.CassandraTypeFieldsOutputReference.Initializer"></a>
 

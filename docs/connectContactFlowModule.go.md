@@ -4,7 +4,9 @@
 
 ### ConnectContactFlowModule <a name="ConnectContactFlowModule" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module awscc_connect_contact_flow_module}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module | awscc_connect_contact_flow_module}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModule.Initializer"></a>
 
@@ -585,7 +587,7 @@ The construct id used in the generated config for the ConnectContactFlowModule t
 
 The id of the existing ConnectContactFlowModule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1117,7 +1119,7 @@ Content *string
 
 The content of the contact flow module in JSON format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#content ConnectContactFlowModule#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#content | ConnectContactFlowModule#content}
 
 ---
 
@@ -1131,7 +1133,7 @@ InstanceArn *string
 
 The identifier of the Amazon Connect instance (ARN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#instance_arn ConnectContactFlowModule#instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#instance_arn | ConnectContactFlowModule#instance_arn}
 
 ---
 
@@ -1145,7 +1147,7 @@ Name *string
 
 The name of the contact flow module.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#name ConnectContactFlowModule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#name | ConnectContactFlowModule#name}
 
 ---
 
@@ -1159,7 +1161,7 @@ Description *string
 
 The description of the contact flow module.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#description ConnectContactFlowModule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#description | ConnectContactFlowModule#description}
 
 ---
 
@@ -1173,7 +1175,7 @@ ExternalInvocationConfiguration ConnectContactFlowModuleExternalInvocationConfig
 
 Defines the external invocation configuration of the flow module resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#external_invocation_configuration ConnectContactFlowModule#external_invocation_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#external_invocation_configuration | ConnectContactFlowModule#external_invocation_configuration}
 
 ---
 
@@ -1187,7 +1189,7 @@ Settings *string
 
 The schema of the settings for contact flow module in JSON Schema V4 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#settings ConnectContactFlowModule#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#settings | ConnectContactFlowModule#settings}
 
 ---
 
@@ -1201,7 +1203,7 @@ State *string
 
 The state of the contact flow module.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#state ConnectContactFlowModule#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#state | ConnectContactFlowModule#state}
 
 ---
 
@@ -1215,7 +1217,7 @@ Tags interface{}
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#tags ConnectContactFlowModule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#tags | ConnectContactFlowModule#tags}
 
 ---
 
@@ -1249,7 +1251,7 @@ Enabled interface{}
 
 Specifies whether the flow module resource is enabled for external invocation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#enabled ConnectContactFlowModule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#enabled | ConnectContactFlowModule#enabled}
 
 ---
 
@@ -1287,7 +1289,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#key ConnectContactFlowModule#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#key | ConnectContactFlowModule#key}
 
 ---
 
@@ -1303,13 +1305,15 @@ The value for the tag.
 
 You can specify a value that is maximum of 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#value ConnectContactFlowModule#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_contact_flow_module#value | ConnectContactFlowModule#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConnectContactFlowModuleExternalInvocationConfigurationOutputReference <a name="ConnectContactFlowModuleExternalInvocationConfigurationOutputReference" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleExternalInvocationConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleExternalInvocationConfigurationOutputReference.Initializer"></a>
 
@@ -1589,6 +1593,8 @@ func InternalValue() interface{}
 
 ### ConnectContactFlowModuleTagsList <a name="ConnectContactFlowModuleTagsList" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleTagsList.Initializer"></a>
 
 ```go
@@ -1748,6 +1754,8 @@ func InternalValue() interface{}
 
 
 ### ConnectContactFlowModuleTagsOutputReference <a name="ConnectContactFlowModuleTagsOutputReference" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectContactFlowModule.ConnectContactFlowModuleTagsOutputReference.Initializer"></a>
 

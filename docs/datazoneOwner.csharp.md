@@ -4,7 +4,9 @@
 
 ### DatazoneOwner <a name="DatazoneOwner" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwner"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner awscc_datazone_owner}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner | awscc_datazone_owner}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwner.Initializer"></a>
 
@@ -537,7 +539,7 @@ The construct id used in the generated config for the DatazoneOwner to import.
 
 The id of the existing DatazoneOwner that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -973,7 +975,7 @@ public string DomainIdentifier { get; set; }
 
 The ID of the domain in which you want to add the entity owner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#domain_identifier DatazoneOwner#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#domain_identifier | DatazoneOwner#domain_identifier}
 
 ---
 
@@ -987,7 +989,7 @@ public string EntityIdentifier { get; set; }
 
 The ID of the entity to which you want to add an owner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#entity_identifier DatazoneOwner#entity_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#entity_identifier | DatazoneOwner#entity_identifier}
 
 ---
 
@@ -1001,7 +1003,7 @@ public string EntityType { get; set; }
 
 The type of an entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#entity_type DatazoneOwner#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#entity_type | DatazoneOwner#entity_type}
 
 ---
 
@@ -1015,7 +1017,7 @@ public DatazoneOwnerOwner Owner { get; set; }
 
 The owner that you want to add to the entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#owner DatazoneOwner#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#owner | DatazoneOwner#owner}
 
 ---
 
@@ -1051,7 +1053,7 @@ public DatazoneOwnerOwnerGroup Group { get; set; }
 
 The properties of the domain unit owners group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#group DatazoneOwner#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#group | DatazoneOwner#group}
 
 ---
 
@@ -1065,7 +1067,7 @@ public DatazoneOwnerOwnerUser User { get; set; }
 
 The properties of the owner user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#user DatazoneOwner#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#user | DatazoneOwner#user}
 
 ---
 
@@ -1099,7 +1101,7 @@ public string GroupIdentifier { get; set; }
 
 The ID of the domain unit owners group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#group_identifier DatazoneOwner#group_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#group_identifier | DatazoneOwner#group_identifier}
 
 ---
 
@@ -1133,13 +1135,15 @@ public string UserIdentifier { get; set; }
 
 The ID of the owner user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#user_identifier DatazoneOwner#user_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_owner#user_identifier | DatazoneOwner#user_identifier}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatazoneOwnerOwnerGroupOutputReference <a name="DatazoneOwnerOwnerGroupOutputReference" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerGroupOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerGroupOutputReference.Initializer"></a>
 
@@ -1418,6 +1422,8 @@ public IResolvable|DatazoneOwnerOwnerGroup InternalValue { get; }
 
 
 ### DatazoneOwnerOwnerOutputReference <a name="DatazoneOwnerOwnerOutputReference" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerOutputReference.Initializer"></a>
 
@@ -1751,6 +1757,8 @@ public IResolvable|DatazoneOwnerOwner InternalValue { get; }
 
 
 ### DatazoneOwnerOwnerUserOutputReference <a name="DatazoneOwnerOwnerUserOutputReference" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerUserOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneOwner.DatazoneOwnerOwnerUserOutputReference.Initializer"></a>
 

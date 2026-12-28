@@ -4,7 +4,9 @@
 
 ### ForecastDataset <a name="ForecastDataset" id="@cdktn/provider-awscc.forecastDataset.ForecastDataset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset awscc_forecast_dataset}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset | awscc_forecast_dataset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.forecastDataset.ForecastDataset.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the ForecastDataset to import.
 
 The id of the existing ForecastDataset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -979,10 +981,10 @@ const forecastDatasetConfig: forecastDataset.ForecastDatasetConfig = { ... }
 | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.datasetName">datasetName</a></code> | <code>string</code> | A name for the dataset. |
 | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.datasetType">datasetType</a></code> | <code>string</code> | The dataset type. |
 | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.domain">domain</a></code> | <code>string</code> | The domain associated with the dataset. |
-| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.schema">schema</a></code> | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchema">ForecastDatasetSchema</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#schema ForecastDataset#schema}. |
+| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.schema">schema</a></code> | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchema">ForecastDatasetSchema</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#schema \| ForecastDataset#schema}. |
 | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.dataFrequency">dataFrequency</a></code> | <code>string</code> | Frequency of data collection. This parameter is required for RELATED_TIME_SERIES. |
-| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.encryptionConfig">encryptionConfig</a></code> | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetEncryptionConfig">ForecastDatasetEncryptionConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#encryption_config ForecastDataset#encryption_config}. |
-| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetTags">ForecastDatasetTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#tags ForecastDataset#tags}. |
+| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.encryptionConfig">encryptionConfig</a></code> | <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetEncryptionConfig">ForecastDatasetEncryptionConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#encryption_config \| ForecastDataset#encryption_config}. |
+| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetTags">ForecastDatasetTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#tags \| ForecastDataset#tags}. |
 
 ---
 
@@ -1066,7 +1068,7 @@ public readonly datasetName: string;
 
 A name for the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#dataset_name ForecastDataset#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#dataset_name | ForecastDataset#dataset_name}
 
 ---
 
@@ -1080,7 +1082,7 @@ public readonly datasetType: string;
 
 The dataset type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#dataset_type ForecastDataset#dataset_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#dataset_type | ForecastDataset#dataset_type}
 
 ---
 
@@ -1094,7 +1096,7 @@ public readonly domain: string;
 
 The domain associated with the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#domain ForecastDataset#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#domain | ForecastDataset#domain}
 
 ---
 
@@ -1106,7 +1108,7 @@ public readonly schema: ForecastDatasetSchema;
 
 - *Type:* <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchema">ForecastDatasetSchema</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#schema ForecastDataset#schema}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#schema | ForecastDataset#schema}.
 
 ---
 
@@ -1120,7 +1122,7 @@ public readonly dataFrequency: string;
 
 Frequency of data collection. This parameter is required for RELATED_TIME_SERIES.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#data_frequency ForecastDataset#data_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#data_frequency | ForecastDataset#data_frequency}
 
 ---
 
@@ -1132,7 +1134,7 @@ public readonly encryptionConfig: ForecastDatasetEncryptionConfig;
 
 - *Type:* <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetEncryptionConfig">ForecastDatasetEncryptionConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#encryption_config ForecastDataset#encryption_config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#encryption_config | ForecastDataset#encryption_config}.
 
 ---
 
@@ -1144,7 +1146,7 @@ public readonly tags: IResolvable | ForecastDatasetTags[];
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetTags">ForecastDatasetTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#tags ForecastDataset#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#tags | ForecastDataset#tags}.
 
 ---
 
@@ -1177,7 +1179,7 @@ public readonly kmsKeyArn: string;
 
 KMS key used to encrypt the Dataset data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#kms_key_arn ForecastDataset#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#kms_key_arn | ForecastDataset#kms_key_arn}
 
 ---
 
@@ -1191,7 +1193,7 @@ public readonly roleArn: string;
 
 The ARN of the IAM role that Amazon Forecast can assume to access the AWS KMS key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#role_arn ForecastDataset#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#role_arn | ForecastDataset#role_arn}
 
 ---
 
@@ -1209,7 +1211,7 @@ const forecastDatasetSchema: forecastDataset.ForecastDatasetSchema = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchema.property.attributes">attributes</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaAttributes">ForecastDatasetSchemaAttributes</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attributes ForecastDataset#attributes}. |
+| <code><a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchema.property.attributes">attributes</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaAttributes">ForecastDatasetSchemaAttributes</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attributes \| ForecastDataset#attributes}. |
 
 ---
 
@@ -1221,7 +1223,7 @@ public readonly attributes: IResolvable | ForecastDatasetSchemaAttributes[];
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaAttributes">ForecastDatasetSchemaAttributes</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attributes ForecastDataset#attributes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attributes | ForecastDataset#attributes}.
 
 ---
 
@@ -1254,7 +1256,7 @@ public readonly attributeName: string;
 
 Name of the dataset field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attribute_name ForecastDataset#attribute_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attribute_name | ForecastDataset#attribute_name}
 
 ---
 
@@ -1268,7 +1270,7 @@ public readonly attributeType: string;
 
 Data type of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attribute_type ForecastDataset#attribute_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#attribute_type | ForecastDataset#attribute_type}
 
 ---
 
@@ -1303,7 +1305,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#key ForecastDataset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#key | ForecastDataset#key}
 
 ---
 
@@ -1319,13 +1321,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#value ForecastDataset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/forecast_dataset#value | ForecastDataset#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ForecastDatasetEncryptionConfigOutputReference <a name="ForecastDatasetEncryptionConfigOutputReference" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetEncryptionConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetEncryptionConfigOutputReference.Initializer"></a>
 
@@ -1634,6 +1638,8 @@ public readonly internalValue: IResolvable | ForecastDatasetEncryptionConfig;
 
 ### ForecastDatasetSchemaAttributesList <a name="ForecastDatasetSchemaAttributesList" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaAttributesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaAttributesList.Initializer"></a>
 
 ```typescript
@@ -1793,6 +1799,8 @@ public readonly internalValue: IResolvable | ForecastDatasetSchemaAttributes[];
 
 
 ### ForecastDatasetSchemaAttributesOutputReference <a name="ForecastDatasetSchemaAttributesOutputReference" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaAttributesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaAttributesOutputReference.Initializer"></a>
 
@@ -2119,6 +2127,8 @@ public readonly internalValue: IResolvable | ForecastDatasetSchemaAttributes;
 
 ### ForecastDatasetSchemaOutputReference <a name="ForecastDatasetSchemaOutputReference" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetSchemaOutputReference.Initializer"></a>
 
 ```typescript
@@ -2410,6 +2420,8 @@ public readonly internalValue: IResolvable | ForecastDatasetSchema;
 
 ### ForecastDatasetTagsList <a name="ForecastDatasetTagsList" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetTagsList.Initializer"></a>
 
 ```typescript
@@ -2569,6 +2581,8 @@ public readonly internalValue: IResolvable | ForecastDatasetTags[];
 
 
 ### ForecastDatasetTagsOutputReference <a name="ForecastDatasetTagsOutputReference" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.forecastDataset.ForecastDatasetTagsOutputReference.Initializer"></a>
 

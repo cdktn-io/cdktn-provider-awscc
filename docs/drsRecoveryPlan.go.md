@@ -4,7 +4,9 @@
 
 ### DrsRecoveryPlan <a name="DrsRecoveryPlan" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlan"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan awscc_drs_recovery_plan}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan | awscc_drs_recovery_plan}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlan.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the DrsRecoveryPlan to import.
 
 The id of the existing DrsRecoveryPlan that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,7 +998,7 @@ Name *string
 
 The name of the Recovery Plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#name DrsRecoveryPlan#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#name | DrsRecoveryPlan#name}
 
 ---
 
@@ -1010,7 +1012,7 @@ Description *string
 
 The description of the Recovery Plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#description DrsRecoveryPlan#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#description | DrsRecoveryPlan#description}
 
 ---
 
@@ -1024,7 +1026,7 @@ Tags interface{}
 
 The tags associated with the Recovery Plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#tags DrsRecoveryPlan#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#tags | DrsRecoveryPlan#tags}
 
 ---
 
@@ -1045,8 +1047,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/drs/v3/drsrecoveryplan"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#key DrsRecoveryPlan#key}. |
-| <code><a href="#@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#value DrsRecoveryPlan#value}. |
+| <code><a href="#@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#key \| DrsRecoveryPlan#key}. |
+| <code><a href="#@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#value \| DrsRecoveryPlan#value}. |
 
 ---
 
@@ -1058,7 +1060,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#key DrsRecoveryPlan#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#key | DrsRecoveryPlan#key}.
 
 ---
 
@@ -1070,13 +1072,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#value DrsRecoveryPlan#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_recovery_plan#value | DrsRecoveryPlan#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DrsRecoveryPlanTagsList <a name="DrsRecoveryPlanTagsList" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTagsList.Initializer"></a>
 
@@ -1237,6 +1241,8 @@ func InternalValue() interface{}
 
 
 ### DrsRecoveryPlanTagsOutputReference <a name="DrsRecoveryPlanTagsOutputReference" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsRecoveryPlan.DrsRecoveryPlanTagsOutputReference.Initializer"></a>
 

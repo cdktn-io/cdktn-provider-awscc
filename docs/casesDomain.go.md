@@ -4,7 +4,9 @@
 
 ### CasesDomain <a name="CasesDomain" id="@cdktn/provider-awscc.casesDomain.CasesDomain"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain awscc_cases_domain}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain | awscc_cases_domain}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesDomain.CasesDomain.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the CasesDomain to import.
 
 The id of the existing CasesDomain that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -954,7 +956,7 @@ Name *string
 
 The name for your Cases domain. It must be unique for your AWS account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#name CasesDomain#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#name | CasesDomain#name}
 
 ---
 
@@ -968,7 +970,7 @@ Tags interface{}
 
 The tags that you attach to this domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#tags CasesDomain#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#tags | CasesDomain#tags}
 
 ---
 
@@ -1006,7 +1008,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#key CasesDomain#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#key | CasesDomain#key}
 
 ---
 
@@ -1022,13 +1024,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#value CasesDomain#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_domain#value | CasesDomain#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CasesDomainTagsList <a name="CasesDomainTagsList" id="@cdktn/provider-awscc.casesDomain.CasesDomainTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesDomain.CasesDomainTagsList.Initializer"></a>
 
@@ -1189,6 +1193,8 @@ func InternalValue() interface{}
 
 
 ### CasesDomainTagsOutputReference <a name="CasesDomainTagsOutputReference" id="@cdktn/provider-awscc.casesDomain.CasesDomainTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesDomain.CasesDomainTagsOutputReference.Initializer"></a>
 

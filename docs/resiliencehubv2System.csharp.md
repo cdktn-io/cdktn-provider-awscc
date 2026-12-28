@@ -4,7 +4,9 @@
 
 ### Resiliencehubv2System <a name="Resiliencehubv2System" id="@cdktn/provider-awscc.resiliencehubv2System.Resiliencehubv2System"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system awscc_resiliencehubv2_system}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system | awscc_resiliencehubv2_system}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubv2System.Resiliencehubv2System.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the Resiliencehubv2System to i
 
 The id of the existing Resiliencehubv2System that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1047,7 +1049,7 @@ public string Name { get; set; }
 
 The name of the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#name Resiliencehubv2System#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#name | Resiliencehubv2System#name}
 
 ---
 
@@ -1061,7 +1063,7 @@ public string Description { get; set; }
 
 The description of the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#description Resiliencehubv2System#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#description | Resiliencehubv2System#description}
 
 ---
 
@@ -1075,7 +1077,7 @@ public string KmsKeyId { get; set; }
 
 The KMS key ID for encrypting system data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#kms_key_id Resiliencehubv2System#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#kms_key_id | Resiliencehubv2System#kms_key_id}
 
 ---
 
@@ -1091,7 +1093,7 @@ Whether the system is enabled to be shared with other members of the Organizatio
 
 Only applicable if the system owner is a management account or delegated admin.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#sharing_enabled Resiliencehubv2System#sharing_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#sharing_enabled | Resiliencehubv2System#sharing_enabled}
 
 ---
 
@@ -1105,7 +1107,7 @@ public IResolvable|Resiliencehubv2SystemTags[] Tags { get; set; }
 
 Tags assigned to the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#tags Resiliencehubv2System#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#tags | Resiliencehubv2System#tags}
 
 ---
 
@@ -1141,7 +1143,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#key Resiliencehubv2System#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#key | Resiliencehubv2System#key}
 
 ---
 
@@ -1155,13 +1157,15 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#value Resiliencehubv2System#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resiliencehubv2_system#value | Resiliencehubv2System#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Resiliencehubv2SystemTagsList <a name="Resiliencehubv2SystemTagsList" id="@cdktn/provider-awscc.resiliencehubv2System.Resiliencehubv2SystemTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubv2System.Resiliencehubv2SystemTagsList.Initializer"></a>
 
@@ -1322,6 +1326,8 @@ public IResolvable|Resiliencehubv2SystemTags[] InternalValue { get; }
 
 
 ### Resiliencehubv2SystemTagsOutputReference <a name="Resiliencehubv2SystemTagsOutputReference" id="@cdktn/provider-awscc.resiliencehubv2System.Resiliencehubv2SystemTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resiliencehubv2System.Resiliencehubv2SystemTagsOutputReference.Initializer"></a>
 

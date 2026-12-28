@@ -4,7 +4,9 @@
 
 ### DataAwsccPersonalizeDatasets <a name="DataAwsccPersonalizeDatasets" id="@cdktn/provider-awscc.dataAwsccPersonalizeDatasets.DataAwsccPersonalizeDatasets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_datasets awscc_personalize_datasets}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_datasets | awscc_personalize_datasets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccPersonalizeDatasets.DataAwsccPersonalizeDatasets.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccPersonalizeDatase
 
 The id of the existing DataAwsccPersonalizeDatasets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_datasets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/personalize_datasets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DmsCertificate <a name="DmsCertificate" id="@cdktn/provider-awscc.dmsCertificate.DmsCertificate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate awscc_dms_certificate}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate | awscc_dms_certificate}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dmsCertificate.DmsCertificate.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The certificate Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_identifier DmsCertificate#certificate_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_identifier | DmsCertificate#certificate_identifier}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The certificate Pem.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_pem DmsCertificate#certificate_pem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_pem | DmsCertificate#certificate_pem}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The certificate Wallet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_wallet DmsCertificate#certificate_wallet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_wallet | DmsCertificate#certificate_wallet}
 
 ---
 
@@ -687,7 +689,7 @@ The construct id used in the generated config for the DmsCertificate to import.
 
 The id of the existing DmsCertificate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1088,7 +1090,7 @@ certificate_identifier: str
 
 The certificate Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_identifier DmsCertificate#certificate_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_identifier | DmsCertificate#certificate_identifier}
 
 ---
 
@@ -1102,7 +1104,7 @@ certificate_pem: str
 
 The certificate Pem.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_pem DmsCertificate#certificate_pem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_pem | DmsCertificate#certificate_pem}
 
 ---
 
@@ -1116,7 +1118,7 @@ certificate_wallet: str
 
 The certificate Wallet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_wallet DmsCertificate#certificate_wallet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/dms_certificate#certificate_wallet | DmsCertificate#certificate_wallet}
 
 ---
 

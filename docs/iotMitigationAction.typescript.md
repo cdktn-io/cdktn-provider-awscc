@@ -4,7 +4,9 @@
 
 ### IotMitigationAction <a name="IotMitigationAction" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationAction"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action awscc_iot_mitigation_action}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action | awscc_iot_mitigation_action}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationAction.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the IotMitigationAction to imp
 
 The id of the existing IotMitigationAction that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -913,7 +915,7 @@ public readonly addThingsToThingGroupParams: IotMitigationActionActionParamsAddT
 
 Parameters to define a mitigation action that moves devices associated with a certificate to one or more specified thing groups, typically for quarantine.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#add_things_to_thing_group_params IotMitigationAction#add_things_to_thing_group_params}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#add_things_to_thing_group_params | IotMitigationAction#add_things_to_thing_group_params}
 
 ---
 
@@ -927,7 +929,7 @@ public readonly enableIoTLoggingParams: IotMitigationActionActionParamsEnableIoT
 
 Parameters to define a mitigation action that enables AWS IoT logging at a specified level of detail.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#enable_io_t_logging_params IotMitigationAction#enable_io_t_logging_params}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#enable_io_t_logging_params | IotMitigationAction#enable_io_t_logging_params}
 
 ---
 
@@ -943,7 +945,7 @@ Parameters, to define a mitigation action that publishes findings to Amazon SNS.
 
 You can implement your own custom actions in response to the Amazon SNS messages.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#publish_finding_to_sns_params IotMitigationAction#publish_finding_to_sns_params}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#publish_finding_to_sns_params | IotMitigationAction#publish_finding_to_sns_params}
 
 ---
 
@@ -957,7 +959,7 @@ public readonly replaceDefaultPolicyVersionParams: IotMitigationActionActionPara
 
 Parameters to define a mitigation action that adds a blank policy to restrict permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#replace_default_policy_version_params IotMitigationAction#replace_default_policy_version_params}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#replace_default_policy_version_params | IotMitigationAction#replace_default_policy_version_params}
 
 ---
 
@@ -971,7 +973,7 @@ public readonly updateCaCertificateParams: IotMitigationActionActionParamsUpdate
 
 Parameters to define a mitigation action that changes the state of the CA certificate to inactive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#update_ca_certificate_params IotMitigationAction#update_ca_certificate_params}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#update_ca_certificate_params | IotMitigationAction#update_ca_certificate_params}
 
 ---
 
@@ -985,7 +987,7 @@ public readonly updateDeviceCertificateParams: IotMitigationActionActionParamsUp
 
 Parameters to define a mitigation action that changes the state of the device certificate to inactive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#update_device_certificate_params IotMitigationAction#update_device_certificate_params}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#update_device_certificate_params | IotMitigationAction#update_device_certificate_params}
 
 ---
 
@@ -1018,7 +1020,7 @@ public readonly overrideDynamicGroups: boolean | IResolvable;
 
 Specifies if this mitigation action can move the things that triggered the mitigation action out of one or more dynamic thing groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#override_dynamic_groups IotMitigationAction#override_dynamic_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#override_dynamic_groups | IotMitigationAction#override_dynamic_groups}
 
 ---
 
@@ -1032,7 +1034,7 @@ public readonly thingGroupNames: string[];
 
 The list of groups to which you want to add the things that triggered the mitigation action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#thing_group_names IotMitigationAction#thing_group_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#thing_group_names | IotMitigationAction#thing_group_names}
 
 ---
 
@@ -1065,7 +1067,7 @@ public readonly logLevel: string;
 
 Specifies which types of information are logged.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#log_level IotMitigationAction#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#log_level | IotMitigationAction#log_level}
 
 ---
 
@@ -1079,7 +1081,7 @@ public readonly roleArnForLogging: string;
 
 The ARN of the IAM role used for logging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#role_arn_for_logging IotMitigationAction#role_arn_for_logging}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#role_arn_for_logging | IotMitigationAction#role_arn_for_logging}
 
 ---
 
@@ -1111,7 +1113,7 @@ public readonly topicArn: string;
 
 The ARN of the topic to which you want to publish the findings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#topic_arn IotMitigationAction#topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#topic_arn | IotMitigationAction#topic_arn}
 
 ---
 
@@ -1129,7 +1131,7 @@ const iotMitigationActionActionParamsReplaceDefaultPolicyVersionParams: iotMitig
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsReplaceDefaultPolicyVersionParams.property.templateName">templateName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#template_name IotMitigationAction#template_name}. |
+| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsReplaceDefaultPolicyVersionParams.property.templateName">templateName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#template_name \| IotMitigationAction#template_name}. |
 
 ---
 
@@ -1141,7 +1143,7 @@ public readonly templateName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#template_name IotMitigationAction#template_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#template_name | IotMitigationAction#template_name}.
 
 ---
 
@@ -1159,7 +1161,7 @@ const iotMitigationActionActionParamsUpdateCaCertificateParams: iotMitigationAct
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsUpdateCaCertificateParams.property.action">action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action IotMitigationAction#action}. |
+| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsUpdateCaCertificateParams.property.action">action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action \| IotMitigationAction#action}. |
 
 ---
 
@@ -1171,7 +1173,7 @@ public readonly action: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action IotMitigationAction#action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action | IotMitigationAction#action}.
 
 ---
 
@@ -1189,7 +1191,7 @@ const iotMitigationActionActionParamsUpdateDeviceCertificateParams: iotMitigatio
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsUpdateDeviceCertificateParams.property.action">action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action IotMitigationAction#action}. |
+| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsUpdateDeviceCertificateParams.property.action">action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action \| IotMitigationAction#action}. |
 
 ---
 
@@ -1201,7 +1203,7 @@ public readonly action: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action IotMitigationAction#action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action | IotMitigationAction#action}.
 
 ---
 
@@ -1227,7 +1229,7 @@ const iotMitigationActionConfig: iotMitigationAction.IotMitigationActionConfig =
 | <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionConfig.property.actionParams">actionParams</a></code> | <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParams">IotMitigationActionActionParams</a></code> | The set of parameters for this mitigation action. |
-| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionConfig.property.roleArn">roleArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#role_arn IotMitigationAction#role_arn}. |
+| <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionConfig.property.roleArn">roleArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#role_arn \| IotMitigationAction#role_arn}. |
 | <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionConfig.property.actionName">actionName</a></code> | <code>string</code> | A unique identifier for the mitigation action. |
 | <code><a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionTags">IotMitigationActionTags</a>[]</code> | An array of key-value pairs to apply to this resource. |
 
@@ -1315,7 +1317,7 @@ The set of parameters for this mitigation action.
 
 You can specify only one type of parameter (in other words, you can apply only one action for each defined mitigation action).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action_params IotMitigationAction#action_params}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action_params | IotMitigationAction#action_params}
 
 ---
 
@@ -1327,7 +1329,7 @@ public readonly roleArn: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#role_arn IotMitigationAction#role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#role_arn | IotMitigationAction#role_arn}.
 
 ---
 
@@ -1341,7 +1343,7 @@ public readonly actionName: string;
 
 A unique identifier for the mitigation action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action_name IotMitigationAction#action_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#action_name | IotMitigationAction#action_name}
 
 ---
 
@@ -1355,7 +1357,7 @@ public readonly tags: IResolvable | IotMitigationActionTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#tags IotMitigationAction#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#tags | IotMitigationAction#tags}
 
 ---
 
@@ -1388,7 +1390,7 @@ public readonly key: string;
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#key IotMitigationAction#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#key | IotMitigationAction#key}
 
 ---
 
@@ -1402,13 +1404,15 @@ public readonly value: string;
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#value IotMitigationAction#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_mitigation_action#value | IotMitigationAction#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotMitigationActionActionParamsAddThingsToThingGroupParamsOutputReference <a name="IotMitigationActionActionParamsAddThingsToThingGroupParamsOutputReference" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsAddThingsToThingGroupParamsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsAddThingsToThingGroupParamsOutputReference.Initializer"></a>
 
@@ -1717,6 +1721,8 @@ public readonly internalValue: IResolvable | IotMitigationActionActionParamsAddT
 
 ### IotMitigationActionActionParamsEnableIoTLoggingParamsOutputReference <a name="IotMitigationActionActionParamsEnableIoTLoggingParamsOutputReference" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsEnableIoTLoggingParamsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsEnableIoTLoggingParamsOutputReference.Initializer"></a>
 
 ```typescript
@@ -2023,6 +2029,8 @@ public readonly internalValue: IResolvable | IotMitigationActionActionParamsEnab
 
 
 ### IotMitigationActionActionParamsOutputReference <a name="IotMitigationActionActionParamsOutputReference" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsOutputReference.Initializer"></a>
 
@@ -2525,6 +2533,8 @@ public readonly internalValue: IResolvable | IotMitigationActionActionParams;
 
 ### IotMitigationActionActionParamsPublishFindingToSnsParamsOutputReference <a name="IotMitigationActionActionParamsPublishFindingToSnsParamsOutputReference" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsPublishFindingToSnsParamsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsPublishFindingToSnsParamsOutputReference.Initializer"></a>
 
 ```typescript
@@ -2802,6 +2812,8 @@ public readonly internalValue: IResolvable | IotMitigationActionActionParamsPubl
 
 
 ### IotMitigationActionActionParamsReplaceDefaultPolicyVersionParamsOutputReference <a name="IotMitigationActionActionParamsReplaceDefaultPolicyVersionParamsOutputReference" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsReplaceDefaultPolicyVersionParamsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsReplaceDefaultPolicyVersionParamsOutputReference.Initializer"></a>
 
@@ -3081,6 +3093,8 @@ public readonly internalValue: IResolvable | IotMitigationActionActionParamsRepl
 
 ### IotMitigationActionActionParamsUpdateCaCertificateParamsOutputReference <a name="IotMitigationActionActionParamsUpdateCaCertificateParamsOutputReference" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsUpdateCaCertificateParamsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionActionParamsUpdateCaCertificateParamsOutputReference.Initializer"></a>
 
 ```typescript
@@ -3359,6 +3373,8 @@ public readonly internalValue: IResolvable | IotMitigationActionActionParamsUpda
 
 ### IotMitigationActionTagsList <a name="IotMitigationActionTagsList" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionTagsList.Initializer"></a>
 
 ```typescript
@@ -3518,6 +3534,8 @@ public readonly internalValue: IResolvable | IotMitigationActionTags[];
 
 
 ### IotMitigationActionTagsOutputReference <a name="IotMitigationActionTagsOutputReference" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotMitigationAction.IotMitigationActionTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccRoute53GlobalresolverCoreNetworkEndpoint <a name="DataAwsccRoute53GlobalresolverCoreNetworkEndpoint" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint awscc_route53globalresolver_core_network_endpoint}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint | awscc_route53globalresolver_core_network_endpoint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpoint.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint#id DataAwsccRoute53GlobalresolverCoreNetworkEndpoint#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint#id | DataAwsccRoute53GlobalresolverCoreNetworkEndpoint#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccRoute53Globalreso
 
 The id of the existing DataAwsccRoute53GlobalresolverCoreNetworkEndpoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -928,7 +930,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint#id DataAwsccRoute53GlobalresolverCoreNetworkEndpoint#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoint#id | DataAwsccRoute53GlobalresolverCoreNetworkEndpoint#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -962,6 +964,8 @@ DataAwsccRoute53GlobalresolverCoreNetworkEndpointTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesList <a name="DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesList" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesList.Initializer"></a>
 
@@ -1111,6 +1115,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesOutputReference <a name="DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesOutputReference" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddressesOutputReference.Initializer"></a>
 
@@ -1434,6 +1440,8 @@ public DataAwsccRoute53GlobalresolverCoreNetworkEndpointIpAddresses getInternalV
 
 ### DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsList <a name="DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsList" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsList.Initializer"></a>
 
 ```java
@@ -1582,6 +1590,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsOutputReference <a name="DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoint.DataAwsccRoute53GlobalresolverCoreNetworkEndpointTagsOutputReference.Initializer"></a>
 

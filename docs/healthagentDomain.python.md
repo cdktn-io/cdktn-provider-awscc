@@ -4,7 +4,9 @@
 
 ### HealthagentDomain <a name="HealthagentDomain" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain awscc_healthagent_domain}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain | awscc_healthagent_domain}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomain.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#name HealthagentDomain#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#name | HealthagentDomain#name}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tags associated with the Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#tags HealthagentDomain#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#tags | HealthagentDomain#tags}
 
 ---
 
@@ -676,7 +678,7 @@ The construct id used in the generated config for the HealthagentDomain to impor
 
 The id of the existing HealthagentDomain that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1097,7 +1099,7 @@ name: str
 
 The name of the Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#name HealthagentDomain#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#name | HealthagentDomain#name}
 
 ---
 
@@ -1111,7 +1113,7 @@ tags: IResolvable | typing.List[HealthagentDomainTags]
 
 Tags associated with the Domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#tags HealthagentDomain#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#tags | HealthagentDomain#tags}
 
 ---
 
@@ -1143,8 +1145,8 @@ healthagentDomain.HealthagentDomainTags(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key HealthagentDomain#key}. |
-| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value HealthagentDomain#value}. |
+| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key \| HealthagentDomain#key}. |
+| <code><a href="#@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value \| HealthagentDomain#value}. |
 
 ---
 
@@ -1156,7 +1158,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key HealthagentDomain#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#key | HealthagentDomain#key}.
 
 ---
 
@@ -1168,13 +1170,15 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value HealthagentDomain#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/healthagent_domain#value | HealthagentDomain#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### HealthagentDomainEncryptionContextOutputReference <a name="HealthagentDomainEncryptionContextOutputReference" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainEncryptionContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainEncryptionContextOutputReference.Initializer"></a>
 
@@ -1461,6 +1465,8 @@ internal_value: HealthagentDomainEncryptionContext
 
 ### HealthagentDomainTagsList <a name="HealthagentDomainTagsList" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsList.Initializer"></a>
 
 ```python
@@ -1630,6 +1636,8 @@ internal_value: IResolvable | typing.List[HealthagentDomainTags]
 
 
 ### HealthagentDomainTagsOutputReference <a name="HealthagentDomainTagsOutputReference" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.healthagentDomain.HealthagentDomainTagsOutputReference.Initializer"></a>
 

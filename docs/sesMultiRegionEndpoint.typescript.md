@@ -4,7 +4,9 @@
 
 ### SesMultiRegionEndpoint <a name="SesMultiRegionEndpoint" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint awscc_ses_multi_region_endpoint}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint | awscc_ses_multi_region_endpoint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpoint.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the SesMultiRegionEndpoint to 
 
 The id of the existing SesMultiRegionEndpoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -936,7 +938,7 @@ public readonly details: SesMultiRegionEndpointDetails;
 
 Contains details of a multi-region endpoint (global-endpoint) being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#details SesMultiRegionEndpoint#details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#details | SesMultiRegionEndpoint#details}
 
 ---
 
@@ -950,7 +952,7 @@ public readonly endpointName: string;
 
 The name of the multi-region endpoint (global-endpoint).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#endpoint_name SesMultiRegionEndpoint#endpoint_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#endpoint_name | SesMultiRegionEndpoint#endpoint_name}
 
 ---
 
@@ -964,7 +966,7 @@ public readonly tags: IResolvable | SesMultiRegionEndpointTags[];
 
 An Array of objects that define the tags (keys and values) to associate with the multi-region endpoint (global-endpoint).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#tags SesMultiRegionEndpoint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#tags | SesMultiRegionEndpoint#tags}
 
 ---
 
@@ -996,7 +998,7 @@ public readonly routeDetails: IResolvable | SesMultiRegionEndpointDetailsRouteDe
 
 A list of route configuration details. Must contain exactly one route configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#route_details SesMultiRegionEndpoint#route_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#route_details | SesMultiRegionEndpoint#route_details}
 
 ---
 
@@ -1028,7 +1030,7 @@ public readonly region: string;
 
 The name of an AWS-Region to be a secondary region for the multi-region endpoint (global-endpoint).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#region SesMultiRegionEndpoint#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#region | SesMultiRegionEndpoint#region}
 
 ---
 
@@ -1061,7 +1063,7 @@ public readonly key: string;
 
 One part of a key-value pair that defines a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#key SesMultiRegionEndpoint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#key | SesMultiRegionEndpoint#key}
 
 ---
 
@@ -1075,13 +1077,15 @@ public readonly value: string;
 
 The optional part of a key-value pair that defines a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#value SesMultiRegionEndpoint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_multi_region_endpoint#value | SesMultiRegionEndpoint#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SesMultiRegionEndpointDetailsOutputReference <a name="SesMultiRegionEndpointDetailsOutputReference" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointDetailsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointDetailsOutputReference.Initializer"></a>
 
@@ -1367,6 +1371,8 @@ public readonly internalValue: IResolvable | SesMultiRegionEndpointDetails;
 
 ### SesMultiRegionEndpointDetailsRouteDetailsList <a name="SesMultiRegionEndpointDetailsRouteDetailsList" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointDetailsRouteDetailsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointDetailsRouteDetailsList.Initializer"></a>
 
 ```typescript
@@ -1526,6 +1532,8 @@ public readonly internalValue: IResolvable | SesMultiRegionEndpointDetailsRouteD
 
 
 ### SesMultiRegionEndpointDetailsRouteDetailsOutputReference <a name="SesMultiRegionEndpointDetailsRouteDetailsOutputReference" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointDetailsRouteDetailsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointDetailsRouteDetailsOutputReference.Initializer"></a>
 
@@ -1816,6 +1824,8 @@ public readonly internalValue: IResolvable | SesMultiRegionEndpointDetailsRouteD
 
 ### SesMultiRegionEndpointTagsList <a name="SesMultiRegionEndpointTagsList" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointTagsList.Initializer"></a>
 
 ```typescript
@@ -1975,6 +1985,8 @@ public readonly internalValue: IResolvable | SesMultiRegionEndpointTags[];
 
 
 ### SesMultiRegionEndpointTagsOutputReference <a name="SesMultiRegionEndpointTagsOutputReference" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesMultiRegionEndpoint.SesMultiRegionEndpointTagsOutputReference.Initializer"></a>
 

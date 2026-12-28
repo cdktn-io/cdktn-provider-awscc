@@ -4,7 +4,9 @@
 
 ### SsmDocument <a name="SsmDocument" id="@cdktn/provider-awscc.ssmDocument.SsmDocument"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document awscc_ssm_document}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document | awscc_ssm_document}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocument.Initializer"></a>
 
@@ -122,7 +124,7 @@ Must be unique amongst siblings in the same scope
 
 The content for the Systems Manager document in JSON, YAML or String format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#content SsmDocument#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#content | SsmDocument#content}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of key and value pairs that describe attachments to a version of a document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#attachments SsmDocument#attachments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#attachments | SsmDocument#attachments}
 
 ---
 
@@ -144,7 +146,7 @@ Specify the document format for the request.
 
 The document format can be either JSON or YAML. JSON is the default format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_format SsmDocument#document_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_format | SsmDocument#document_format}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of document to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_type SsmDocument#document_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_type | SsmDocument#document_type}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A name for the Systems Manager document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name SsmDocument#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name | SsmDocument#name}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of SSM documents required by a document. For example, an ApplicationConfiguration document requires an ApplicationConfigurationSchema document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#requires SsmDocument#requires}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#requires | SsmDocument#requires}
 
 ---
 
@@ -186,7 +188,7 @@ Optional metadata that you assign to a resource.
 
 Tags enable you to categorize a resource in different ways, such as by purpose, owner, or environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#tags SsmDocument#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#tags | SsmDocument#tags}
 
 ---
 
@@ -196,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specify a target type to define the kinds of resources the document can run on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#target_type SsmDocument#target_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#target_type | SsmDocument#target_type}
 
 ---
 
@@ -208,7 +210,7 @@ Update method - when set to 'Replace', the update will replace the existing docu
 
 when set to 'NewVersion', the update will create a new version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#update_method SsmDocument#update_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#update_method | SsmDocument#update_method}
 
 ---
 
@@ -220,7 +222,7 @@ An optional field specifying the version of the artifact you are creating with t
 
 This value is unique across all versions of a document, and cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#version_name SsmDocument#version_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#version_name | SsmDocument#version_name}
 
 ---
 
@@ -806,7 +808,7 @@ The construct id used in the generated config for the SsmDocument to import.
 
 The id of the existing SsmDocument that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1266,7 +1268,7 @@ public java.lang.String getKey();
 
 The key of a key-value pair that identifies the location of an attachment to a document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#key SsmDocument#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#key | SsmDocument#key}
 
 ---
 
@@ -1280,7 +1282,7 @@ public java.lang.String getName();
 
 The name of the document attachment file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name SsmDocument#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name | SsmDocument#name}
 
 ---
 
@@ -1296,7 +1298,7 @@ The value of a key-value pair that identifies the location of an attachment to a
 
 The format for Value depends on the type of key you specify.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#values SsmDocument#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#values | SsmDocument#values}
 
 ---
 
@@ -1432,7 +1434,7 @@ public java.lang.String getContent();
 
 The content for the Systems Manager document in JSON, YAML or String format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#content SsmDocument#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#content | SsmDocument#content}
 
 ---
 
@@ -1446,7 +1448,7 @@ public IResolvable|java.util.List<SsmDocumentAttachments> getAttachments();
 
 A list of key and value pairs that describe attachments to a version of a document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#attachments SsmDocument#attachments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#attachments | SsmDocument#attachments}
 
 ---
 
@@ -1462,7 +1464,7 @@ Specify the document format for the request.
 
 The document format can be either JSON or YAML. JSON is the default format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_format SsmDocument#document_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_format | SsmDocument#document_format}
 
 ---
 
@@ -1476,7 +1478,7 @@ public java.lang.String getDocumentType();
 
 The type of document to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_type SsmDocument#document_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#document_type | SsmDocument#document_type}
 
 ---
 
@@ -1490,7 +1492,7 @@ public java.lang.String getName();
 
 A name for the Systems Manager document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name SsmDocument#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name | SsmDocument#name}
 
 ---
 
@@ -1504,7 +1506,7 @@ public IResolvable|java.util.List<SsmDocumentRequires> getRequires();
 
 A list of SSM documents required by a document. For example, an ApplicationConfiguration document requires an ApplicationConfigurationSchema document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#requires SsmDocument#requires}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#requires | SsmDocument#requires}
 
 ---
 
@@ -1520,7 +1522,7 @@ Optional metadata that you assign to a resource.
 
 Tags enable you to categorize a resource in different ways, such as by purpose, owner, or environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#tags SsmDocument#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#tags | SsmDocument#tags}
 
 ---
 
@@ -1534,7 +1536,7 @@ public java.lang.String getTargetType();
 
 Specify a target type to define the kinds of resources the document can run on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#target_type SsmDocument#target_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#target_type | SsmDocument#target_type}
 
 ---
 
@@ -1550,7 +1552,7 @@ Update method - when set to 'Replace', the update will replace the existing docu
 
 when set to 'NewVersion', the update will create a new version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#update_method SsmDocument#update_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#update_method | SsmDocument#update_method}
 
 ---
 
@@ -1566,7 +1568,7 @@ An optional field specifying the version of the artifact you are creating with t
 
 This value is unique across all versions of a document, and cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#version_name SsmDocument#version_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#version_name | SsmDocument#version_name}
 
 ---
 
@@ -1602,7 +1604,7 @@ public java.lang.String getName();
 
 The name of the required SSM document. The name can be an Amazon Resource Name (ARN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name SsmDocument#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#name | SsmDocument#name}
 
 ---
 
@@ -1616,7 +1618,7 @@ public java.lang.String getVersion();
 
 The document version required by the current document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#version SsmDocument#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#version | SsmDocument#version}
 
 ---
 
@@ -1652,7 +1654,7 @@ public java.lang.String getKey();
 
 The name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#key SsmDocument#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#key | SsmDocument#key}
 
 ---
 
@@ -1666,13 +1668,15 @@ public java.lang.String getValue();
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#value SsmDocument#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_document#value | SsmDocument#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SsmDocumentAttachmentsList <a name="SsmDocumentAttachmentsList" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentAttachmentsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentAttachmentsList.Initializer"></a>
 
@@ -1833,6 +1837,8 @@ public IResolvable|java.util.List<SsmDocumentAttachments> getInternalValue();
 
 
 ### SsmDocumentAttachmentsOutputReference <a name="SsmDocumentAttachmentsOutputReference" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentAttachmentsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentAttachmentsOutputReference.Initializer"></a>
 
@@ -2188,6 +2194,8 @@ public IResolvable|SsmDocumentAttachments getInternalValue();
 
 ### SsmDocumentRequiresList <a name="SsmDocumentRequiresList" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentRequiresList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentRequiresList.Initializer"></a>
 
 ```java
@@ -2347,6 +2355,8 @@ public IResolvable|java.util.List<SsmDocumentRequires> getInternalValue();
 
 
 ### SsmDocumentRequiresOutputReference <a name="SsmDocumentRequiresOutputReference" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentRequiresOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentRequiresOutputReference.Initializer"></a>
 
@@ -2673,6 +2683,8 @@ public IResolvable|SsmDocumentRequires getInternalValue();
 
 ### SsmDocumentTagsList <a name="SsmDocumentTagsList" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentTagsList.Initializer"></a>
 
 ```java
@@ -2832,6 +2844,8 @@ public IResolvable|java.util.List<SsmDocumentTags> getInternalValue();
 
 
 ### SsmDocumentTagsOutputReference <a name="SsmDocumentTagsOutputReference" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmDocument.SsmDocumentTagsOutputReference.Initializer"></a>
 

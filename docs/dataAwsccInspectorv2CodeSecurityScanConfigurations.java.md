@@ -4,7 +4,9 @@
 
 ### DataAwsccInspectorv2CodeSecurityScanConfigurations <a name="DataAwsccInspectorv2CodeSecurityScanConfigurations" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfigurations.DataAwsccInspectorv2CodeSecurityScanConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/inspectorv2_code_security_scan_configurations awscc_inspectorv2_code_security_scan_configurations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/inspectorv2_code_security_scan_configurations | awscc_inspectorv2_code_security_scan_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccInspectorv2CodeSecurityScanConfigurations.DataAwsccInspectorv2CodeSecurityScanConfigurations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccInspectorv2CodeSe
 
 The id of the existing DataAwsccInspectorv2CodeSecurityScanConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/inspectorv2_code_security_scan_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/inspectorv2_code_security_scan_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

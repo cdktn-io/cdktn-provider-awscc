@@ -4,7 +4,9 @@
 
 ### ServerlessrepoApplication <a name="ServerlessrepoApplication" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application awscc_serverlessrepo_application}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application | awscc_serverlessrepo_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.serverlessrepoApplication.ServerlessrepoApplication.Initializer"></a>
 
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the author publishing the app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#author ServerlessrepoApplication#author}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#author | ServerlessrepoApplication#author}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#description ServerlessrepoApplication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#description | ServerlessrepoApplication#description}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#name ServerlessrepoApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#name | ServerlessrepoApplication#name}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A URL with more information about the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#home_page_url ServerlessrepoApplication#home_page_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#home_page_url | ServerlessrepoApplication#home_page_url}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Labels to improve discovery of apps in search results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#labels ServerlessrepoApplication#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#labels | ServerlessrepoApplication#labels}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A local text file that contains the license of the app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#license_body ServerlessrepoApplication#license_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#license_body | ServerlessrepoApplication#license_body}
 
 ---
 
@@ -184,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A text readme file in Markdown language that contains a more detailed description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#readme_body ServerlessrepoApplication#readme_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#readme_body | ServerlessrepoApplication#readme_body}
 
 ---
 
@@ -194,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The semantic version of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#semantic_version ServerlessrepoApplication#semantic_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#semantic_version | ServerlessrepoApplication#semantic_version}
 
 ---
 
@@ -204,7 +206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A link to a public repository for the source code of your application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#source_code_url ServerlessrepoApplication#source_code_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#source_code_url | ServerlessrepoApplication#source_code_url}
 
 ---
 
@@ -214,7 +216,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A valid identifier from https://spdx.org/licenses/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#spdx_license_id ServerlessrepoApplication#spdx_license_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#spdx_license_id | ServerlessrepoApplication#spdx_license_id}
 
 ---
 
@@ -224,7 +226,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The local raw packaged AWS SAM template file of your application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#template_body ServerlessrepoApplication#template_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#template_body | ServerlessrepoApplication#template_body}
 
 ---
 
@@ -764,7 +766,7 @@ The construct id used in the generated config for the ServerlessrepoApplication 
 
 The id of the existing ServerlessrepoApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1379,7 +1381,7 @@ public java.lang.String getAuthor();
 
 The name of the author publishing the app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#author ServerlessrepoApplication#author}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#author | ServerlessrepoApplication#author}
 
 ---
 
@@ -1393,7 +1395,7 @@ public java.lang.String getDescription();
 
 The description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#description ServerlessrepoApplication#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#description | ServerlessrepoApplication#description}
 
 ---
 
@@ -1407,7 +1409,7 @@ public java.lang.String getName();
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#name ServerlessrepoApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#name | ServerlessrepoApplication#name}
 
 ---
 
@@ -1421,7 +1423,7 @@ public java.lang.String getHomePageUrl();
 
 A URL with more information about the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#home_page_url ServerlessrepoApplication#home_page_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#home_page_url | ServerlessrepoApplication#home_page_url}
 
 ---
 
@@ -1435,7 +1437,7 @@ public java.util.List<java.lang.String> getLabels();
 
 Labels to improve discovery of apps in search results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#labels ServerlessrepoApplication#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#labels | ServerlessrepoApplication#labels}
 
 ---
 
@@ -1449,7 +1451,7 @@ public java.lang.String getLicenseBody();
 
 A local text file that contains the license of the app.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#license_body ServerlessrepoApplication#license_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#license_body | ServerlessrepoApplication#license_body}
 
 ---
 
@@ -1463,7 +1465,7 @@ public java.lang.String getReadmeBody();
 
 A text readme file in Markdown language that contains a more detailed description of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#readme_body ServerlessrepoApplication#readme_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#readme_body | ServerlessrepoApplication#readme_body}
 
 ---
 
@@ -1477,7 +1479,7 @@ public java.lang.String getSemanticVersion();
 
 The semantic version of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#semantic_version ServerlessrepoApplication#semantic_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#semantic_version | ServerlessrepoApplication#semantic_version}
 
 ---
 
@@ -1491,7 +1493,7 @@ public java.lang.String getSourceCodeUrl();
 
 A link to a public repository for the source code of your application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#source_code_url ServerlessrepoApplication#source_code_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#source_code_url | ServerlessrepoApplication#source_code_url}
 
 ---
 
@@ -1505,7 +1507,7 @@ public java.lang.String getSpdxLicenseId();
 
 A valid identifier from https://spdx.org/licenses/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#spdx_license_id ServerlessrepoApplication#spdx_license_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#spdx_license_id | ServerlessrepoApplication#spdx_license_id}
 
 ---
 
@@ -1519,7 +1521,7 @@ public java.lang.String getTemplateBody();
 
 The local raw packaged AWS SAM template file of your application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#template_body ServerlessrepoApplication#template_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/serverlessrepo_application#template_body | ServerlessrepoApplication#template_body}
 
 ---
 

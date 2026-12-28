@@ -4,7 +4,9 @@
 
 ### AthenaSystemTables <a name="AthenaSystemTables" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTables"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables awscc_athena_system_tables}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables | awscc_athena_system_tables}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTables.Initializer"></a>
 
@@ -112,7 +114,7 @@ The reserved keyword identifying the account-level System Tables configuration.
 
 The only accepted value is ALL, which enables all system tables for the account. This is the resource's primary identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#table_name AthenaSystemTables#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#table_name | AthenaSystemTables#table_name}
 
 ---
 
@@ -124,7 +126,7 @@ The ARN of the customer managed AWS KMS key used to encrypt the system table dat
 
 Specify a key ARN (not an alias); the key must be in the same account and Region. The encryption choice is permanent for the account and Region: it cannot be changed or removed after creation, and it persists after this resource is deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#kms_key_arn AthenaSystemTables#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#kms_key_arn | AthenaSystemTables#kms_key_arn}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to the system tables configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#tags AthenaSystemTables#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#tags | AthenaSystemTables#tags}
 
 ---
 
@@ -699,7 +701,7 @@ The construct id used in the generated config for the AthenaSystemTables to impo
 
 The id of the existing AthenaSystemTables that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1113,7 +1115,7 @@ The reserved keyword identifying the account-level System Tables configuration.
 
 The only accepted value is ALL, which enables all system tables for the account. This is the resource's primary identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#table_name AthenaSystemTables#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#table_name | AthenaSystemTables#table_name}
 
 ---
 
@@ -1129,7 +1131,7 @@ The ARN of the customer managed AWS KMS key used to encrypt the system table dat
 
 Specify a key ARN (not an alias); the key must be in the same account and Region. The encryption choice is permanent for the account and Region: it cannot be changed or removed after creation, and it persists after this resource is deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#kms_key_arn AthenaSystemTables#kms_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#kms_key_arn | AthenaSystemTables#kms_key_arn}
 
 ---
 
@@ -1143,7 +1145,7 @@ tags: IResolvable | typing.List[AthenaSystemTablesTags]
 
 An array of key-value pairs to apply to the system tables configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#tags AthenaSystemTables#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#tags | AthenaSystemTables#tags}
 
 ---
 
@@ -1179,7 +1181,7 @@ key: str
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#key AthenaSystemTables#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#key | AthenaSystemTables#key}
 
 ---
 
@@ -1193,13 +1195,15 @@ value: str
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#value AthenaSystemTables#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/athena_system_tables#value | AthenaSystemTables#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AthenaSystemTablesTagsList <a name="AthenaSystemTablesTagsList" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesTagsList.Initializer"></a>
 
@@ -1370,6 +1374,8 @@ internal_value: IResolvable | typing.List[AthenaSystemTablesTags]
 
 
 ### AthenaSystemTablesTagsOutputReference <a name="AthenaSystemTablesTagsOutputReference" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.athenaSystemTables.AthenaSystemTablesTagsOutputReference.Initializer"></a>
 

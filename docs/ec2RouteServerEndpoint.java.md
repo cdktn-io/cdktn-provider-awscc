@@ -4,7 +4,9 @@
 
 ### Ec2RouteServerEndpoint <a name="Ec2RouteServerEndpoint" id="@cdktn/provider-awscc.ec2RouteServerEndpoint.Ec2RouteServerEndpoint"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint awscc_ec2_route_server_endpoint}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint | awscc_ec2_route_server_endpoint}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServerEndpoint.Ec2RouteServerEndpoint.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 Route Server ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#route_server_id Ec2RouteServerEndpoint#route_server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#route_server_id | Ec2RouteServerEndpoint#route_server_id}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Subnet ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#subnet_id Ec2RouteServerEndpoint#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#subnet_id | Ec2RouteServerEndpoint#subnet_id}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#tags Ec2RouteServerEndpoint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#tags | Ec2RouteServerEndpoint#tags}
 
 ---
 
@@ -632,7 +634,7 @@ The construct id used in the generated config for the Ec2RouteServerEndpoint to 
 
 The id of the existing Ec2RouteServerEndpoint that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1077,7 +1079,7 @@ public java.lang.String getRouteServerId();
 
 Route Server ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#route_server_id Ec2RouteServerEndpoint#route_server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#route_server_id | Ec2RouteServerEndpoint#route_server_id}
 
 ---
 
@@ -1091,7 +1093,7 @@ public java.lang.String getSubnetId();
 
 Subnet ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#subnet_id Ec2RouteServerEndpoint#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#subnet_id | Ec2RouteServerEndpoint#subnet_id}
 
 ---
 
@@ -1105,7 +1107,7 @@ public IResolvable|java.util.List<Ec2RouteServerEndpointTags> getTags();
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#tags Ec2RouteServerEndpoint#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#tags | Ec2RouteServerEndpoint#tags}
 
 ---
 
@@ -1143,7 +1145,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#key Ec2RouteServerEndpoint#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#key | Ec2RouteServerEndpoint#key}
 
 ---
 
@@ -1159,13 +1161,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#value Ec2RouteServerEndpoint#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_route_server_endpoint#value | Ec2RouteServerEndpoint#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2RouteServerEndpointTagsList <a name="Ec2RouteServerEndpointTagsList" id="@cdktn/provider-awscc.ec2RouteServerEndpoint.Ec2RouteServerEndpointTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServerEndpoint.Ec2RouteServerEndpointTagsList.Initializer"></a>
 
@@ -1326,6 +1330,8 @@ public IResolvable|java.util.List<Ec2RouteServerEndpointTags> getInternalValue()
 
 
 ### Ec2RouteServerEndpointTagsOutputReference <a name="Ec2RouteServerEndpointTagsOutputReference" id="@cdktn/provider-awscc.ec2RouteServerEndpoint.Ec2RouteServerEndpointTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2RouteServerEndpoint.Ec2RouteServerEndpointTagsOutputReference.Initializer"></a>
 

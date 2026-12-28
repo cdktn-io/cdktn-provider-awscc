@@ -4,7 +4,9 @@
 
 ### GlueSchema <a name="GlueSchema" id="@cdktn/provider-awscc.glueSchema.GlueSchema"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema awscc_glue_schema}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema | awscc_glue_schema}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSchema.GlueSchema.Initializer"></a>
 
@@ -598,7 +600,7 @@ The construct id used in the generated config for the GlueSchema to import.
 
 The id of the existing GlueSchema that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1034,7 +1036,7 @@ public bool|IResolvable IsLatest { get; set; }
 
 Indicates if the latest version needs to be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#is_latest GlueSchema#is_latest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#is_latest | GlueSchema#is_latest}
 
 ---
 
@@ -1048,7 +1050,7 @@ public double VersionNumber { get; set; }
 
 Indicates the version number in the schema to update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#version_number GlueSchema#version_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#version_number | GlueSchema#version_number}
 
 ---
 
@@ -1180,7 +1182,7 @@ public string Compatibility { get; set; }
 
 Compatibility setting for the schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#compatibility GlueSchema#compatibility}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#compatibility | GlueSchema#compatibility}
 
 ---
 
@@ -1194,7 +1196,7 @@ public string DataFormat { get; set; }
 
 Data format name to use for the schema. Accepted values: 'AVRO', 'JSON', 'PROTOBUF'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#data_format GlueSchema#data_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#data_format | GlueSchema#data_format}
 
 ---
 
@@ -1208,7 +1210,7 @@ public string Name { get; set; }
 
 Name of the schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#name GlueSchema#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#name | GlueSchema#name}
 
 ---
 
@@ -1222,7 +1224,7 @@ public GlueSchemaCheckpointVersion CheckpointVersion { get; set; }
 
 Specify checkpoint version for update. This is only required to update the Compatibility.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#checkpoint_version GlueSchema#checkpoint_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#checkpoint_version | GlueSchema#checkpoint_version}
 
 ---
 
@@ -1236,7 +1238,7 @@ public string Description { get; set; }
 
 A description of the schema. If description is not provided, there will not be any default value for this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#description GlueSchema#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#description | GlueSchema#description}
 
 ---
 
@@ -1250,7 +1252,7 @@ public GlueSchemaRegistry Registry { get; set; }
 
 Identifier for the registry which the schema is part of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#registry GlueSchema#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#registry | GlueSchema#registry}
 
 ---
 
@@ -1264,7 +1266,7 @@ public string SchemaDefinition { get; set; }
 
 Definition for the initial schema version in plain-text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#schema_definition GlueSchema#schema_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#schema_definition | GlueSchema#schema_definition}
 
 ---
 
@@ -1278,7 +1280,7 @@ public IResolvable|GlueSchemaTags[] Tags { get; set; }
 
 List of tags to tag the schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#tags GlueSchema#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#tags | GlueSchema#tags}
 
 ---
 
@@ -1314,7 +1316,7 @@ public string Arn { get; set; }
 
 Amazon Resource Name for the Registry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#arn GlueSchema#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#arn | GlueSchema#arn}
 
 ---
 
@@ -1328,7 +1330,7 @@ public string Name { get; set; }
 
 Name of the registry in which the schema will be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#name GlueSchema#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#name | GlueSchema#name}
 
 ---
 
@@ -1364,7 +1366,7 @@ public string Key { get; set; }
 
 A key to identify the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#key GlueSchema#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#key | GlueSchema#key}
 
 ---
 
@@ -1378,13 +1380,15 @@ public string Value { get; set; }
 
 Corresponding tag value for the key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#value GlueSchema#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema#value | GlueSchema#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueSchemaCheckpointVersionOutputReference <a name="GlueSchemaCheckpointVersionOutputReference" id="@cdktn/provider-awscc.glueSchema.GlueSchemaCheckpointVersionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSchema.GlueSchemaCheckpointVersionOutputReference.Initializer"></a>
 
@@ -1693,6 +1697,8 @@ public IResolvable|GlueSchemaCheckpointVersion InternalValue { get; }
 
 ### GlueSchemaRegistryOutputReference <a name="GlueSchemaRegistryOutputReference" id="@cdktn/provider-awscc.glueSchema.GlueSchemaRegistryOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSchema.GlueSchemaRegistryOutputReference.Initializer"></a>
 
 ```csharp
@@ -2000,6 +2006,8 @@ public IResolvable|GlueSchemaRegistry InternalValue { get; }
 
 ### GlueSchemaTagsList <a name="GlueSchemaTagsList" id="@cdktn/provider-awscc.glueSchema.GlueSchemaTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSchema.GlueSchemaTagsList.Initializer"></a>
 
 ```csharp
@@ -2159,6 +2167,8 @@ public IResolvable|GlueSchemaTags[] InternalValue { get; }
 
 
 ### GlueSchemaTagsOutputReference <a name="GlueSchemaTagsOutputReference" id="@cdktn/provider-awscc.glueSchema.GlueSchemaTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSchema.GlueSchemaTagsOutputReference.Initializer"></a>
 

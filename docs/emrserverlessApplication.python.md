@@ -4,7 +4,9 @@
 
 ### EmrserverlessApplication <a name="EmrserverlessApplication" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplication"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application awscc_emrserverless_application}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application | awscc_emrserverless_application}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplication.Initializer"></a>
 
@@ -128,7 +130,7 @@ Must be unique amongst siblings in the same scope
 
 EMR release label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#release_label EmrserverlessApplication#release_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#release_label | EmrserverlessApplication#release_label}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The type of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#type EmrserverlessApplication#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#type | EmrserverlessApplication#type}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The cpu architecture of an application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#architecture EmrserverlessApplication#architecture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#architecture | EmrserverlessApplication#architecture}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration for Auto Start of Application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_start_configuration EmrserverlessApplication#auto_start_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_start_configuration | EmrserverlessApplication#auto_start_configuration}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration for Auto Stop of Application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_stop_configuration EmrserverlessApplication#auto_stop_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_stop_configuration | EmrserverlessApplication#auto_stop_configuration}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The image configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_configuration EmrserverlessApplication#image_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_configuration | EmrserverlessApplication#image_configuration}
 
 ---
 
@@ -188,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Initial capacity initialized when an Application is started.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#initial_capacity EmrserverlessApplication#initial_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#initial_capacity | EmrserverlessApplication#initial_capacity}
 
 ---
 
@@ -198,7 +200,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Maximum allowed cumulative resources for an Application. No new resources will be created once the limit is hit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#maximum_capacity EmrserverlessApplication#maximum_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#maximum_capacity | EmrserverlessApplication#maximum_capacity}
 
 ---
 
@@ -208,7 +210,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 User friendly Application name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#name EmrserverlessApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#name | EmrserverlessApplication#name}
 
 ---
 
@@ -218,7 +220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Network Configuration for customer VPC connectivity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#network_configuration EmrserverlessApplication#network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#network_configuration | EmrserverlessApplication#network_configuration}
 
 ---
 
@@ -228,7 +230,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Tag map with key and value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#tags EmrserverlessApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#tags | EmrserverlessApplication#tags}
 
 ---
 
@@ -240,7 +242,7 @@ The key-value pairs that specify worker type to WorkerTypeSpecificationInput.
 
 This parameter must contain all valid worker types for a Spark or Hive application. Valid worker types include Driver and Executor for Spark applications and HiveDriver and TezTask for Hive applications. You can either set image details in this parameter for each worker type, or in imageConfiguration for all worker types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_type_specifications EmrserverlessApplication#worker_type_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_type_specifications | EmrserverlessApplication#worker_type_specifications}
 
 ---
 
@@ -694,7 +696,7 @@ def put_auto_start_configuration(
 
 If set to true, the Application will automatically start. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled EmrserverlessApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled | EmrserverlessApplication#enabled}
 
 ---
 
@@ -713,7 +715,7 @@ def put_auto_stop_configuration(
 
 If set to true, the Application will automatically stop after being idle. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled EmrserverlessApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled | EmrserverlessApplication#enabled}
 
 ---
 
@@ -723,7 +725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The amount of time [in minutes] to wait before auto stopping the Application when idle. Defaults to 15 minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#idle_timeout_minutes EmrserverlessApplication#idle_timeout_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#idle_timeout_minutes | EmrserverlessApplication#idle_timeout_minutes}
 
 ---
 
@@ -743,7 +745,7 @@ The URI of an image in the Amazon ECR registry.
 
 This field is required when you create a new application. If you leave this field blank in an update, Amazon EMR will remove the image configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri EmrserverlessApplication#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri | EmrserverlessApplication#image_uri}
 
 ---
 
@@ -777,7 +779,7 @@ def put_maximum_capacity(
 
 Per worker CPU resource. vCPU is the only supported unit and specifying vCPU is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu EmrserverlessApplication#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu | EmrserverlessApplication#cpu}
 
 ---
 
@@ -787,7 +789,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Per worker Disk resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk EmrserverlessApplication#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk | EmrserverlessApplication#disk}
 
 ---
 
@@ -797,7 +799,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Per worker memory resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory EmrserverlessApplication#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory | EmrserverlessApplication#memory}
 
 ---
 
@@ -816,7 +818,7 @@ def put_network_configuration(
 
 The ID of the security groups in the VPC to which you want to connect your job or application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#security_group_ids EmrserverlessApplication#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#security_group_ids | EmrserverlessApplication#security_group_ids}
 
 ---
 
@@ -826,7 +828,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the subnets in the VPC to which you want to connect your job or application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#subnet_ids EmrserverlessApplication#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#subnet_ids | EmrserverlessApplication#subnet_ids}
 
 ---
 
@@ -1032,7 +1034,7 @@ The construct id used in the generated config for the EmrserverlessApplication t
 
 The id of the existing EmrserverlessApplication that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1554,7 +1556,7 @@ enabled: bool | IResolvable
 
 If set to true, the Application will automatically start. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled EmrserverlessApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled | EmrserverlessApplication#enabled}
 
 ---
 
@@ -1590,7 +1592,7 @@ enabled: bool | IResolvable
 
 If set to true, the Application will automatically stop after being idle. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled EmrserverlessApplication#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#enabled | EmrserverlessApplication#enabled}
 
 ---
 
@@ -1604,7 +1606,7 @@ idle_timeout_minutes: typing.Union[int, float]
 
 The amount of time [in minutes] to wait before auto stopping the Application when idle. Defaults to 15 minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#idle_timeout_minutes EmrserverlessApplication#idle_timeout_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#idle_timeout_minutes | EmrserverlessApplication#idle_timeout_minutes}
 
 ---
 
@@ -1744,7 +1746,7 @@ release_label: str
 
 EMR release label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#release_label EmrserverlessApplication#release_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#release_label | EmrserverlessApplication#release_label}
 
 ---
 
@@ -1758,7 +1760,7 @@ type: str
 
 The type of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#type EmrserverlessApplication#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#type | EmrserverlessApplication#type}
 
 ---
 
@@ -1772,7 +1774,7 @@ architecture: str
 
 The cpu architecture of an application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#architecture EmrserverlessApplication#architecture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#architecture | EmrserverlessApplication#architecture}
 
 ---
 
@@ -1786,7 +1788,7 @@ auto_start_configuration: EmrserverlessApplicationAutoStartConfiguration
 
 Configuration for Auto Start of Application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_start_configuration EmrserverlessApplication#auto_start_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_start_configuration | EmrserverlessApplication#auto_start_configuration}
 
 ---
 
@@ -1800,7 +1802,7 @@ auto_stop_configuration: EmrserverlessApplicationAutoStopConfiguration
 
 Configuration for Auto Stop of Application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_stop_configuration EmrserverlessApplication#auto_stop_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#auto_stop_configuration | EmrserverlessApplication#auto_stop_configuration}
 
 ---
 
@@ -1814,7 +1816,7 @@ image_configuration: EmrserverlessApplicationImageConfiguration
 
 The image configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_configuration EmrserverlessApplication#image_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_configuration | EmrserverlessApplication#image_configuration}
 
 ---
 
@@ -1828,7 +1830,7 @@ initial_capacity: IResolvable | typing.List[EmrserverlessApplicationInitialCapac
 
 Initial capacity initialized when an Application is started.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#initial_capacity EmrserverlessApplication#initial_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#initial_capacity | EmrserverlessApplication#initial_capacity}
 
 ---
 
@@ -1842,7 +1844,7 @@ maximum_capacity: EmrserverlessApplicationMaximumCapacity
 
 Maximum allowed cumulative resources for an Application. No new resources will be created once the limit is hit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#maximum_capacity EmrserverlessApplication#maximum_capacity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#maximum_capacity | EmrserverlessApplication#maximum_capacity}
 
 ---
 
@@ -1856,7 +1858,7 @@ name: str
 
 User friendly Application name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#name EmrserverlessApplication#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#name | EmrserverlessApplication#name}
 
 ---
 
@@ -1870,7 +1872,7 @@ network_configuration: EmrserverlessApplicationNetworkConfiguration
 
 Network Configuration for customer VPC connectivity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#network_configuration EmrserverlessApplication#network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#network_configuration | EmrserverlessApplication#network_configuration}
 
 ---
 
@@ -1884,7 +1886,7 @@ tags: IResolvable | typing.List[EmrserverlessApplicationTags]
 
 Tag map with key and value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#tags EmrserverlessApplication#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#tags | EmrserverlessApplication#tags}
 
 ---
 
@@ -1900,7 +1902,7 @@ The key-value pairs that specify worker type to WorkerTypeSpecificationInput.
 
 This parameter must contain all valid worker types for a Spark or Hive application. Valid worker types include Driver and Executor for Spark applications and HiveDriver and TezTask for Hive applications. You can either set image details in this parameter for each worker type, or in imageConfiguration for all worker types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_type_specifications EmrserverlessApplication#worker_type_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_type_specifications | EmrserverlessApplication#worker_type_specifications}
 
 ---
 
@@ -1936,7 +1938,7 @@ The URI of an image in the Amazon ECR registry.
 
 This field is required when you create a new application. If you leave this field blank in an update, Amazon EMR will remove the image configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri EmrserverlessApplication#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri | EmrserverlessApplication#image_uri}
 
 ---
 
@@ -1958,7 +1960,7 @@ emrserverlessApplication.EmrserverlessApplicationInitialCapacity(
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacity.property.key">key</a></code> | <code>str</code> | Worker type for an analytics framework. |
-| <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacity.property.value">value</a></code> | <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValue">EmrserverlessApplicationInitialCapacityValue</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#value EmrserverlessApplication#value}. |
+| <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacity.property.value">value</a></code> | <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValue">EmrserverlessApplicationInitialCapacityValue</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#value \| EmrserverlessApplication#value}. |
 
 ---
 
@@ -1972,7 +1974,7 @@ key: str
 
 Worker type for an analytics framework.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#key EmrserverlessApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#key | EmrserverlessApplication#key}
 
 ---
 
@@ -1984,7 +1986,7 @@ value: EmrserverlessApplicationInitialCapacityValue
 
 - *Type:* <a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValue">EmrserverlessApplicationInitialCapacityValue</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#value EmrserverlessApplication#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#value | EmrserverlessApplication#value}.
 
 ---
 
@@ -2005,7 +2007,7 @@ emrserverlessApplication.EmrserverlessApplicationInitialCapacityValue(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValue.property.workerConfiguration">worker_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValueWorkerConfiguration">EmrserverlessApplicationInitialCapacityValueWorkerConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_configuration EmrserverlessApplication#worker_configuration}. |
+| <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValue.property.workerConfiguration">worker_configuration</a></code> | <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValueWorkerConfiguration">EmrserverlessApplicationInitialCapacityValueWorkerConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_configuration \| EmrserverlessApplication#worker_configuration}. |
 | <code><a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValue.property.workerCount">worker_count</a></code> | <code>typing.Union[int, float]</code> | Initial count of workers to be initialized when an Application is started. |
 
 ---
@@ -2018,7 +2020,7 @@ worker_configuration: EmrserverlessApplicationInitialCapacityValueWorkerConfigur
 
 - *Type:* <a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValueWorkerConfiguration">EmrserverlessApplicationInitialCapacityValueWorkerConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_configuration EmrserverlessApplication#worker_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_configuration | EmrserverlessApplication#worker_configuration}.
 
 ---
 
@@ -2034,7 +2036,7 @@ Initial count of workers to be initialized when an Application is started.
 
 This count will be continued to be maintained until the Application is stopped
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_count EmrserverlessApplication#worker_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_count | EmrserverlessApplication#worker_count}
 
 ---
 
@@ -2072,7 +2074,7 @@ cpu: str
 
 Per worker CPU resource. vCPU is the only supported unit and specifying vCPU is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu EmrserverlessApplication#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu | EmrserverlessApplication#cpu}
 
 ---
 
@@ -2086,7 +2088,7 @@ disk: str
 
 Per worker Disk resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk EmrserverlessApplication#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk | EmrserverlessApplication#disk}
 
 ---
 
@@ -2100,7 +2102,7 @@ memory: str
 
 Per worker memory resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory EmrserverlessApplication#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory | EmrserverlessApplication#memory}
 
 ---
 
@@ -2138,7 +2140,7 @@ cpu: str
 
 Per worker CPU resource. vCPU is the only supported unit and specifying vCPU is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu EmrserverlessApplication#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu | EmrserverlessApplication#cpu}
 
 ---
 
@@ -2152,7 +2154,7 @@ disk: str
 
 Per worker Disk resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk EmrserverlessApplication#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk | EmrserverlessApplication#disk}
 
 ---
 
@@ -2166,7 +2168,7 @@ memory: str
 
 Per worker memory resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory EmrserverlessApplication#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory | EmrserverlessApplication#memory}
 
 ---
 
@@ -2202,7 +2204,7 @@ security_group_ids: typing.List[str]
 
 The ID of the security groups in the VPC to which you want to connect your job or application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#security_group_ids EmrserverlessApplication#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#security_group_ids | EmrserverlessApplication#security_group_ids}
 
 ---
 
@@ -2216,7 +2218,7 @@ subnet_ids: typing.List[str]
 
 The ID of the subnets in the VPC to which you want to connect your job or application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#subnet_ids EmrserverlessApplication#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#subnet_ids | EmrserverlessApplication#subnet_ids}
 
 ---
 
@@ -2254,7 +2256,7 @@ The value for the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#key EmrserverlessApplication#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#key | EmrserverlessApplication#key}
 
 ---
 
@@ -2270,7 +2272,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#value EmrserverlessApplication#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#value | EmrserverlessApplication#value}
 
 ---
 
@@ -2304,7 +2306,7 @@ image_configuration: EmrserverlessApplicationWorkerTypeSpecificationsImageConfig
 
 The image configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_configuration EmrserverlessApplication#image_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_configuration | EmrserverlessApplication#image_configuration}
 
 ---
 
@@ -2340,13 +2342,15 @@ The URI of an image in the Amazon ECR registry.
 
 This field is required when you create a new application. If you leave this field blank in an update, Amazon EMR will remove the image configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri EmrserverlessApplication#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri | EmrserverlessApplication#image_uri}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EmrserverlessApplicationAutoStartConfigurationOutputReference <a name="EmrserverlessApplicationAutoStartConfigurationOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationAutoStartConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationAutoStartConfigurationOutputReference.Initializer"></a>
 
@@ -2650,6 +2654,8 @@ internal_value: IResolvable | EmrserverlessApplicationAutoStartConfiguration
 
 
 ### EmrserverlessApplicationAutoStopConfigurationOutputReference <a name="EmrserverlessApplicationAutoStopConfigurationOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationAutoStopConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationAutoStopConfigurationOutputReference.Initializer"></a>
 
@@ -2983,6 +2989,8 @@ internal_value: IResolvable | EmrserverlessApplicationAutoStopConfiguration
 
 ### EmrserverlessApplicationImageConfigurationOutputReference <a name="EmrserverlessApplicationImageConfigurationOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationImageConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationImageConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -3286,6 +3294,8 @@ internal_value: IResolvable | EmrserverlessApplicationImageConfiguration
 
 ### EmrserverlessApplicationInitialCapacityList <a name="EmrserverlessApplicationInitialCapacityList" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityList.Initializer"></a>
 
 ```python
@@ -3455,6 +3465,8 @@ internal_value: IResolvable | typing.List[EmrserverlessApplicationInitialCapacit
 
 
 ### EmrserverlessApplicationInitialCapacityOutputReference <a name="EmrserverlessApplicationInitialCapacityOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityOutputReference.Initializer"></a>
 
@@ -3718,7 +3730,7 @@ def put_value(
 
 - *Type:* <a href="#@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValueWorkerConfiguration">EmrserverlessApplicationInitialCapacityValueWorkerConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_configuration EmrserverlessApplication#worker_configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_configuration | EmrserverlessApplication#worker_configuration}.
 
 ---
 
@@ -3730,7 +3742,7 @@ Initial count of workers to be initialized when an Application is started.
 
 This count will be continued to be maintained until the Application is stopped
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_count EmrserverlessApplication#worker_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#worker_count | EmrserverlessApplication#worker_count}
 
 ---
 
@@ -3837,6 +3849,8 @@ internal_value: IResolvable | EmrserverlessApplicationInitialCapacity
 
 
 ### EmrserverlessApplicationInitialCapacityValueOutputReference <a name="EmrserverlessApplicationInitialCapacityValueOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValueOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationInitialCapacityValueOutputReference.Initializer"></a>
 
@@ -4083,7 +4097,7 @@ def put_worker_configuration(
 
 Per worker CPU resource. vCPU is the only supported unit and specifying vCPU is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu EmrserverlessApplication#cpu}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#cpu | EmrserverlessApplication#cpu}
 
 ---
 
@@ -4093,7 +4107,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Per worker Disk resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk EmrserverlessApplication#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#disk | EmrserverlessApplication#disk}
 
 ---
 
@@ -4103,7 +4117,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Per worker memory resource. GB is the only supported unit and specifying GB is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory EmrserverlessApplication#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#memory | EmrserverlessApplication#memory}
 
 ---
 
@@ -4210,6 +4224,8 @@ internal_value: IResolvable | EmrserverlessApplicationInitialCapacityValue
 
 
 ### EmrserverlessApplicationMaximumCapacityOutputReference <a name="EmrserverlessApplicationMaximumCapacityOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationMaximumCapacityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationMaximumCapacityOutputReference.Initializer"></a>
 
@@ -4572,6 +4588,8 @@ internal_value: IResolvable | EmrserverlessApplicationMaximumCapacity
 
 ### EmrserverlessApplicationNetworkConfigurationOutputReference <a name="EmrserverlessApplicationNetworkConfigurationOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationNetworkConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationNetworkConfigurationOutputReference.Initializer"></a>
 
 ```python
@@ -4904,6 +4922,8 @@ internal_value: IResolvable | EmrserverlessApplicationNetworkConfiguration
 
 ### EmrserverlessApplicationTagsList <a name="EmrserverlessApplicationTagsList" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationTagsList.Initializer"></a>
 
 ```python
@@ -5073,6 +5093,8 @@ internal_value: IResolvable | typing.List[EmrserverlessApplicationTags]
 
 
 ### EmrserverlessApplicationTagsOutputReference <a name="EmrserverlessApplicationTagsOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationTagsOutputReference.Initializer"></a>
 
@@ -5426,6 +5448,8 @@ internal_value: IResolvable | EmrserverlessApplicationTags
 
 ### EmrserverlessApplicationWorkerTypeSpecificationsMap <a name="EmrserverlessApplicationWorkerTypeSpecificationsMap" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationWorkerTypeSpecificationsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationWorkerTypeSpecificationsMap.Initializer"></a>
 
 ```python
@@ -5581,6 +5605,8 @@ internal_value: IResolvable | typing.Mapping[EmrserverlessApplicationWorkerTypeS
 
 
 ### EmrserverlessApplicationWorkerTypeSpecificationsOutputReference <a name="EmrserverlessApplicationWorkerTypeSpecificationsOutputReference" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationWorkerTypeSpecificationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrserverlessApplication.EmrserverlessApplicationWorkerTypeSpecificationsOutputReference.Initializer"></a>
 
@@ -5836,7 +5862,7 @@ The URI of an image in the Amazon ECR registry.
 
 This field is required when you create a new application. If you leave this field blank in an update, Amazon EMR will remove the image configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri EmrserverlessApplication#image_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emrserverless_application#image_uri | EmrserverlessApplication#image_uri}
 
 ---
 

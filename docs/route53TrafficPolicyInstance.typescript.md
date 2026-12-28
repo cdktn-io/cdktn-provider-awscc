@@ -4,7 +4,9 @@
 
 ### Route53TrafficPolicyInstance <a name="Route53TrafficPolicyInstance" id="@cdktn/provider-awscc.route53TrafficPolicyInstance.Route53TrafficPolicyInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance awscc_route53_traffic_policy_instance}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance | awscc_route53_traffic_policy_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53TrafficPolicyInstance.Route53TrafficPolicyInstance.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the Route53TrafficPolicyInstan
 
 The id of the existing Route53TrafficPolicyInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -995,7 +997,7 @@ The ID of the hosted zone that Amazon Route 53 creates the resource record sets 
 
 The bare ID as Route 53 returns it, without a /hostedzone/ prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#hosted_zone_id Route53TrafficPolicyInstance#hosted_zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#hosted_zone_id | Route53TrafficPolicyInstance#hosted_zone_id}
 
 ---
 
@@ -1011,7 +1013,7 @@ The domain name, or subdomain name, for which Amazon Route 53 answers DNS querie
 
 Must be lower-case and end with a trailing dot, which is the form Route 53 returns: Route 53 normalizes DNS names, so admitting another form would neither round-trip through Read nor guarantee that a change to this property changes the resource's identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#name Route53TrafficPolicyInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#name | Route53TrafficPolicyInstance#name}
 
 ---
 
@@ -1027,7 +1029,7 @@ The ID of the traffic policy that Amazon Route 53 uses to create resource record
 
 Lower-case, as Route 53 returns it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#traffic_policy_id Route53TrafficPolicyInstance#traffic_policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#traffic_policy_id | Route53TrafficPolicyInstance#traffic_policy_id}
 
 ---
 
@@ -1041,7 +1043,7 @@ public readonly trafficPolicyVersion: number;
 
 The version of the traffic policy that Amazon Route 53 uses to create resource record sets in the specified hosted zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#traffic_policy_version Route53TrafficPolicyInstance#traffic_policy_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#traffic_policy_version | Route53TrafficPolicyInstance#traffic_policy_version}
 
 ---
 
@@ -1055,7 +1057,7 @@ public readonly ttl: number;
 
 The TTL that Amazon Route 53 assigns to all of the resource record sets that it creates in the specified hosted zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#ttl Route53TrafficPolicyInstance#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53_traffic_policy_instance#ttl | Route53TrafficPolicyInstance#ttl}
 
 ---
 

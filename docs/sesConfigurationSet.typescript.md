@@ -4,7 +4,9 @@
 
 ### SesConfigurationSet <a name="SesConfigurationSet" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set awscc_ses_configuration_set}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set | awscc_ses_configuration_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSet.Initializer"></a>
 
@@ -691,7 +693,7 @@ The construct id used in the generated config for the SesConfigurationSet to imp
 
 The id of the existing SesConfigurationSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1123,7 +1125,7 @@ public readonly archiveArn: string;
 
 The ARN of the MailManager archive to associate with the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#archive_arn SesConfigurationSet#archive_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#archive_arn | SesConfigurationSet#archive_arn}
 
 ---
 
@@ -1240,7 +1242,7 @@ public readonly archivingOptions: SesConfigurationSetArchivingOptions;
 
 An object that defines a MailManager archive that is used to preserve emails that you send using the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#archiving_options SesConfigurationSet#archiving_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#archiving_options | SesConfigurationSet#archiving_options}
 
 ---
 
@@ -1254,7 +1256,7 @@ public readonly deliveryOptions: SesConfigurationSetDeliveryOptions;
 
 An object that defines the dedicated IP pool that is used to send emails that you send using the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#delivery_options SesConfigurationSet#delivery_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#delivery_options | SesConfigurationSet#delivery_options}
 
 ---
 
@@ -1268,7 +1270,7 @@ public readonly name: string;
 
 The name of the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#name SesConfigurationSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#name | SesConfigurationSet#name}
 
 ---
 
@@ -1282,7 +1284,7 @@ public readonly reputationOptions: SesConfigurationSetReputationOptions;
 
 An object that defines whether or not Amazon SES collects reputation metrics for the emails that you send that use the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#reputation_options SesConfigurationSet#reputation_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#reputation_options | SesConfigurationSet#reputation_options}
 
 ---
 
@@ -1296,7 +1298,7 @@ public readonly sendingOptions: SesConfigurationSetSendingOptions;
 
 An object that defines whether or not Amazon SES can send email that you send using the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_options SesConfigurationSet#sending_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_options | SesConfigurationSet#sending_options}
 
 ---
 
@@ -1310,7 +1312,7 @@ public readonly suppressionOptions: SesConfigurationSetSuppressionOptions;
 
 An object that contains information about the suppression list preferences for your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#suppression_options SesConfigurationSet#suppression_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#suppression_options | SesConfigurationSet#suppression_options}
 
 ---
 
@@ -1324,7 +1326,7 @@ public readonly tags: IResolvable | SesConfigurationSetTags[];
 
 The tags (keys and values) associated with the contact list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#tags SesConfigurationSet#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#tags | SesConfigurationSet#tags}
 
 ---
 
@@ -1338,7 +1340,7 @@ public readonly trackingOptions: SesConfigurationSetTrackingOptions;
 
 An object that defines the open and click tracking options for emails that you send using the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#tracking_options SesConfigurationSet#tracking_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#tracking_options | SesConfigurationSet#tracking_options}
 
 ---
 
@@ -1352,7 +1354,7 @@ public readonly vdmOptions: SesConfigurationSetVdmOptions;
 
 An object that contains Virtual Deliverability Manager (VDM) settings for this configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#vdm_options SesConfigurationSet#vdm_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#vdm_options | SesConfigurationSet#vdm_options}
 
 ---
 
@@ -1386,7 +1388,7 @@ public readonly maxDeliverySeconds: number;
 
 Specifies the maximum time until which SES will retry sending emails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#max_delivery_seconds SesConfigurationSet#max_delivery_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#max_delivery_seconds | SesConfigurationSet#max_delivery_seconds}
 
 ---
 
@@ -1400,7 +1402,7 @@ public readonly sendingPoolName: string;
 
 The name of the dedicated IP pool to associate with the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_pool_name SesConfigurationSet#sending_pool_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_pool_name | SesConfigurationSet#sending_pool_name}
 
 ---
 
@@ -1416,7 +1418,7 @@ Specifies whether messages that use the configuration set are required to use Tr
 
 If the value is Require , messages are only delivered if a TLS connection can be established. If the value is Optional , messages can be delivered in plain text if a TLS connection can't be established.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#tls_policy SesConfigurationSet#tls_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#tls_policy | SesConfigurationSet#tls_policy}
 
 ---
 
@@ -1450,7 +1452,7 @@ If true , tracking of reputation metrics is enabled for the configuration set.
 
 If false , tracking of reputation metrics is disabled for the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#reputation_metrics_enabled SesConfigurationSet#reputation_metrics_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#reputation_metrics_enabled | SesConfigurationSet#reputation_metrics_enabled}
 
 ---
 
@@ -1468,7 +1470,7 @@ const sesConfigurationSetSendingOptions: sesConfigurationSet.SesConfigurationSet
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSendingOptions.property.sendingEnabled">sendingEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_enabled SesConfigurationSet#sending_enabled}. |
+| <code><a href="#@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSendingOptions.property.sendingEnabled">sendingEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_enabled \| SesConfigurationSet#sending_enabled}. |
 
 ---
 
@@ -1480,7 +1482,7 @@ public readonly sendingEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_enabled SesConfigurationSet#sending_enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#sending_enabled | SesConfigurationSet#sending_enabled}.
 
 ---
 
@@ -1513,7 +1515,7 @@ public readonly suppressedReasons: string[];
 
 A list that contains the reasons that email addresses are automatically added to the suppression list for your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#suppressed_reasons SesConfigurationSet#suppressed_reasons}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#suppressed_reasons | SesConfigurationSet#suppressed_reasons}
 
 ---
 
@@ -1527,7 +1529,7 @@ public readonly validationOptions: SesConfigurationSetSuppressionOptionsValidati
 
 An object that contains information about the validation options for your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#validation_options SesConfigurationSet#validation_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#validation_options | SesConfigurationSet#validation_options}
 
 ---
 
@@ -1559,7 +1561,7 @@ public readonly conditionThreshold: SesConfigurationSetSuppressionOptionsValidat
 
 The condition threshold settings for suppression validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#condition_threshold SesConfigurationSet#condition_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#condition_threshold | SesConfigurationSet#condition_threshold}
 
 ---
 
@@ -1592,7 +1594,7 @@ public readonly conditionThresholdEnabled: string;
 
 Whether the condition threshold is enabled or disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#condition_threshold_enabled SesConfigurationSet#condition_threshold_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#condition_threshold_enabled | SesConfigurationSet#condition_threshold_enabled}
 
 ---
 
@@ -1606,7 +1608,7 @@ public readonly overallConfidenceThreshold: SesConfigurationSetSuppressionOption
 
 The overall confidence threshold settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#overall_confidence_threshold SesConfigurationSet#overall_confidence_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#overall_confidence_threshold | SesConfigurationSet#overall_confidence_threshold}
 
 ---
 
@@ -1638,7 +1640,7 @@ public readonly confidenceVerdictThreshold: string;
 
 The confidence verdict threshold level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#confidence_verdict_threshold SesConfigurationSet#confidence_verdict_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#confidence_verdict_threshold | SesConfigurationSet#confidence_verdict_threshold}
 
 ---
 
@@ -1656,8 +1658,8 @@ const sesConfigurationSetTags: sesConfigurationSet.SesConfigurationSetTags = { .
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#key SesConfigurationSet#key}. |
-| <code><a href="#@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#value SesConfigurationSet#value}. |
+| <code><a href="#@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#key \| SesConfigurationSet#key}. |
+| <code><a href="#@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#value \| SesConfigurationSet#value}. |
 
 ---
 
@@ -1669,7 +1671,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#key SesConfigurationSet#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#key | SesConfigurationSet#key}.
 
 ---
 
@@ -1681,7 +1683,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#value SesConfigurationSet#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#value | SesConfigurationSet#value}.
 
 ---
 
@@ -1714,7 +1716,7 @@ public readonly customRedirectDomain: string;
 
 The domain to use for tracking open and click events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#custom_redirect_domain SesConfigurationSet#custom_redirect_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#custom_redirect_domain | SesConfigurationSet#custom_redirect_domain}
 
 ---
 
@@ -1728,7 +1730,7 @@ public readonly httpsPolicy: string;
 
 The https policy to use for tracking open and click events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#https_policy SesConfigurationSet#https_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#https_policy | SesConfigurationSet#https_policy}
 
 ---
 
@@ -1761,7 +1763,7 @@ public readonly dashboardOptions: SesConfigurationSetVdmOptionsDashboardOptions;
 
 Preferences regarding the Dashboard feature.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#dashboard_options SesConfigurationSet#dashboard_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#dashboard_options | SesConfigurationSet#dashboard_options}
 
 ---
 
@@ -1775,7 +1777,7 @@ public readonly guardianOptions: SesConfigurationSetVdmOptionsGuardianOptions;
 
 Preferences regarding the Guardian feature.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#guardian_options SesConfigurationSet#guardian_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#guardian_options | SesConfigurationSet#guardian_options}
 
 ---
 
@@ -1807,7 +1809,7 @@ public readonly engagementMetrics: string;
 
 Whether emails sent with this configuration set have engagement tracking enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#engagement_metrics SesConfigurationSet#engagement_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#engagement_metrics | SesConfigurationSet#engagement_metrics}
 
 ---
 
@@ -1839,13 +1841,15 @@ public readonly optimizedSharedDelivery: string;
 
 Whether emails sent with this configuration set have optimized delivery algorithm enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#optimized_shared_delivery SesConfigurationSet#optimized_shared_delivery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_configuration_set#optimized_shared_delivery | SesConfigurationSet#optimized_shared_delivery}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SesConfigurationSetArchivingOptionsOutputReference <a name="SesConfigurationSetArchivingOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetArchivingOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetArchivingOptionsOutputReference.Initializer"></a>
 
@@ -2124,6 +2128,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetArchivingOptions
 
 
 ### SesConfigurationSetDeliveryOptionsOutputReference <a name="SesConfigurationSetDeliveryOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetDeliveryOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetDeliveryOptionsOutputReference.Initializer"></a>
 
@@ -2461,6 +2467,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetDeliveryOptions;
 
 ### SesConfigurationSetReputationOptionsOutputReference <a name="SesConfigurationSetReputationOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetReputationOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetReputationOptionsOutputReference.Initializer"></a>
 
 ```typescript
@@ -2739,6 +2747,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetReputationOption
 
 ### SesConfigurationSetSendingOptionsOutputReference <a name="SesConfigurationSetSendingOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSendingOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSendingOptionsOutputReference.Initializer"></a>
 
 ```typescript
@@ -3016,6 +3026,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetSendingOptions;
 
 
 ### SesConfigurationSetSuppressionOptionsOutputReference <a name="SesConfigurationSetSuppressionOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsOutputReference.Initializer"></a>
 
@@ -3337,6 +3349,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetSuppressionOptio
 
 ### SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference <a name="SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOutputReference.Initializer"></a>
 
 ```typescript
@@ -3657,6 +3671,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetSuppressionOptio
 
 ### SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference <a name="SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsConditionThresholdOverallConfidenceThresholdOutputReference.Initializer"></a>
 
 ```typescript
@@ -3934,6 +3950,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetSuppressionOptio
 
 
 ### SesConfigurationSetSuppressionOptionsValidationOptionsOutputReference <a name="SesConfigurationSetSuppressionOptionsValidationOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetSuppressionOptionsValidationOptionsOutputReference.Initializer"></a>
 
@@ -4226,6 +4244,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetSuppressionOptio
 
 ### SesConfigurationSetTagsList <a name="SesConfigurationSetTagsList" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTagsList.Initializer"></a>
 
 ```typescript
@@ -4385,6 +4405,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetTags[];
 
 
 ### SesConfigurationSetTagsOutputReference <a name="SesConfigurationSetTagsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTagsOutputReference.Initializer"></a>
 
@@ -4711,6 +4733,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetTags;
 
 ### SesConfigurationSetTrackingOptionsOutputReference <a name="SesConfigurationSetTrackingOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTrackingOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetTrackingOptionsOutputReference.Initializer"></a>
 
 ```typescript
@@ -5018,6 +5042,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetTrackingOptions;
 
 ### SesConfigurationSetVdmOptionsDashboardOptionsOutputReference <a name="SesConfigurationSetVdmOptionsDashboardOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsDashboardOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsDashboardOptionsOutputReference.Initializer"></a>
 
 ```typescript
@@ -5296,6 +5322,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetVdmOptionsDashbo
 
 ### SesConfigurationSetVdmOptionsGuardianOptionsOutputReference <a name="SesConfigurationSetVdmOptionsGuardianOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsGuardianOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsGuardianOptionsOutputReference.Initializer"></a>
 
 ```typescript
@@ -5573,6 +5601,8 @@ public readonly internalValue: IResolvable | SesConfigurationSetVdmOptionsGuardi
 
 
 ### SesConfigurationSetVdmOptionsOutputReference <a name="SesConfigurationSetVdmOptionsOutputReference" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesConfigurationSet.SesConfigurationSetVdmOptionsOutputReference.Initializer"></a>
 

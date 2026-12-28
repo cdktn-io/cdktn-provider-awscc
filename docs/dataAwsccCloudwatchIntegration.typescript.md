@@ -4,7 +4,9 @@
 
 ### DataAwsccCloudwatchIntegration <a name="DataAwsccCloudwatchIntegration" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_integration awscc_cloudwatch_integration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_integration | awscc_cloudwatch_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegration.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccCloudwatchIntegra
 
 The id of the existing DataAwsccCloudwatchIntegration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -843,7 +845,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_integration#id DataAwsccCloudwatchIntegration#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_integration#id | DataAwsccCloudwatchIntegration#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -886,6 +888,8 @@ const dataAwsccCloudwatchIntegrationTags: dataAwsccCloudwatchIntegration.DataAws
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccCloudwatchIntegrationCredentialApiKeyCredentialOutputReference <a name="DataAwsccCloudwatchIntegrationCredentialApiKeyCredentialOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationCredentialApiKeyCredentialOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationCredentialApiKeyCredentialOutputReference.Initializer"></a>
 
@@ -1147,6 +1151,8 @@ public readonly internalValue: DataAwsccCloudwatchIntegrationCredentialApiKeyCre
 
 ### DataAwsccCloudwatchIntegrationCredentialOutputReference <a name="DataAwsccCloudwatchIntegrationCredentialOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationCredentialOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationCredentialOutputReference.Initializer"></a>
 
 ```typescript
@@ -1407,6 +1413,8 @@ public readonly internalValue: DataAwsccCloudwatchIntegrationCredential;
 
 ### DataAwsccCloudwatchIntegrationTagsList <a name="DataAwsccCloudwatchIntegrationTagsList" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationTagsList.Initializer"></a>
 
 ```typescript
@@ -1555,6 +1563,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccCloudwatchIntegrationTagsOutputReference <a name="DataAwsccCloudwatchIntegrationTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudwatchIntegration.DataAwsccCloudwatchIntegrationTagsOutputReference.Initializer"></a>
 

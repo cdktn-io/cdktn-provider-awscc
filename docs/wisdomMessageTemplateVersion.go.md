@@ -4,7 +4,9 @@
 
 ### WisdomMessageTemplateVersion <a name="WisdomMessageTemplateVersion" id="@cdktn/provider-awscc.wisdomMessageTemplateVersion.WisdomMessageTemplateVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version awscc_wisdom_message_template_version}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version | awscc_wisdom_message_template_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomMessageTemplateVersion.WisdomMessageTemplateVersion.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the WisdomMessageTemplateVersi
 
 The id of the existing WisdomMessageTemplateVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -919,7 +921,7 @@ MessageTemplateArn *string
 
 The unqualified Amazon Resource Name (ARN) of the message template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version#message_template_arn WisdomMessageTemplateVersion#message_template_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version#message_template_arn | WisdomMessageTemplateVersion#message_template_arn}
 
 ---
 
@@ -933,7 +935,7 @@ MessageTemplateContentSha256 *string
 
 The content SHA256 of the message template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version#message_template_content_sha_256 WisdomMessageTemplateVersion#message_template_content_sha_256}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_message_template_version#message_template_content_sha_256 | WisdomMessageTemplateVersion#message_template_content_sha_256}
 
 ---
 

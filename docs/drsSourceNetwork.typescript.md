@@ -4,7 +4,9 @@
 
 ### DrsSourceNetwork <a name="DrsSourceNetwork" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetwork"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network awscc_drs_source_network}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network | awscc_drs_source_network}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetwork.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the DrsSourceNetwork to import
 
 The id of the existing DrsSourceNetwork that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -968,7 +970,7 @@ public readonly originAccountId: string;
 
 The account ID containing the VPC to protect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#origin_account_id DrsSourceNetwork#origin_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#origin_account_id | DrsSourceNetwork#origin_account_id}
 
 ---
 
@@ -982,7 +984,7 @@ public readonly originRegion: string;
 
 The region containing the VPC to protect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#origin_region DrsSourceNetwork#origin_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#origin_region | DrsSourceNetwork#origin_region}
 
 ---
 
@@ -996,7 +998,7 @@ public readonly vpcId: string;
 
 The VPC ID to protect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#vpc_id DrsSourceNetwork#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#vpc_id | DrsSourceNetwork#vpc_id}
 
 ---
 
@@ -1010,7 +1012,7 @@ public readonly tags: IResolvable | DrsSourceNetworkTags[];
 
 A set of tags associated with the Source Network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#tags DrsSourceNetwork#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#tags | DrsSourceNetwork#tags}
 
 ---
 
@@ -1028,8 +1030,8 @@ const drsSourceNetworkTags: drsSourceNetwork.DrsSourceNetworkTags = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#key DrsSourceNetwork#key}. |
-| <code><a href="#@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#value DrsSourceNetwork#value}. |
+| <code><a href="#@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#key \| DrsSourceNetwork#key}. |
+| <code><a href="#@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#value \| DrsSourceNetwork#value}. |
 
 ---
 
@@ -1041,7 +1043,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#key DrsSourceNetwork#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#key | DrsSourceNetwork#key}.
 
 ---
 
@@ -1053,13 +1055,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#value DrsSourceNetwork#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/drs_source_network#value | DrsSourceNetwork#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DrsSourceNetworkTagsList <a name="DrsSourceNetworkTagsList" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTagsList.Initializer"></a>
 
@@ -1220,6 +1224,8 @@ public readonly internalValue: IResolvable | DrsSourceNetworkTags[];
 
 
 ### DrsSourceNetworkTagsOutputReference <a name="DrsSourceNetworkTagsOutputReference" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.drsSourceNetwork.DrsSourceNetworkTagsOutputReference.Initializer"></a>
 

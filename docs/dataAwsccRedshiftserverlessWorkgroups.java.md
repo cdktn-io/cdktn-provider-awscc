@@ -4,7 +4,9 @@
 
 ### DataAwsccRedshiftserverlessWorkgroups <a name="DataAwsccRedshiftserverlessWorkgroups" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessWorkgroups.DataAwsccRedshiftserverlessWorkgroups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshiftserverless_workgroups awscc_redshiftserverless_workgroups}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshiftserverless_workgroups | awscc_redshiftserverless_workgroups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRedshiftserverlessWorkgroups.DataAwsccRedshiftserverlessWorkgroups.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccRedshiftserverles
 
 The id of the existing DataAwsccRedshiftserverlessWorkgroups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshiftserverless_workgroups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/redshiftserverless_workgroups#import | import section} in the documentation of this resource for the id to use
 
 ---
 

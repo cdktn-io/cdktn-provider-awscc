@@ -4,7 +4,9 @@
 
 ### DataAwsccDataexchangeDataSet <a name="DataAwsccDataexchangeDataSet" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set awscc_dataexchange_data_set}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set | awscc_dataexchange_data_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSet.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccDataexchangeDataS
 
 The id of the existing DataAwsccDataexchangeDataSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -830,7 +832,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#id DataAwsccDataexchangeDataSet#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#id | DataAwsccDataexchangeDataSet#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -853,6 +855,8 @@ new DataAwsccDataexchangeDataSetTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccDataexchangeDataSetTagsList <a name="DataAwsccDataexchangeDataSetTagsList" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsList.Initializer"></a>
 
@@ -1002,6 +1006,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccDataexchangeDataSetTagsOutputReference <a name="DataAwsccDataexchangeDataSetTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsOutputReference.Initializer"></a>
 

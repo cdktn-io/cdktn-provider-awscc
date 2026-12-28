@@ -4,7 +4,9 @@
 
 ### DataAwsccGuarddutyThreatIntelSets <a name="DataAwsccGuarddutyThreatIntelSets" id="@cdktn/provider-awscc.dataAwsccGuarddutyThreatIntelSets.DataAwsccGuarddutyThreatIntelSets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_threat_intel_sets awscc_guardduty_threat_intel_sets}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_threat_intel_sets | awscc_guardduty_threat_intel_sets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccGuarddutyThreatIntelSets.DataAwsccGuarddutyThreatIntelSets.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccGuarddutyThreatIn
 
 The id of the existing DataAwsccGuarddutyThreatIntelSets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_threat_intel_sets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/guardduty_threat_intel_sets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

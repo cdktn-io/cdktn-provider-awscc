@@ -4,7 +4,9 @@
 
 ### DatasyncAgent <a name="DatasyncAgent" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgent"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent awscc_datasync_agent}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent | awscc_datasync_agent}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgent.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the DatasyncAgent to import.
 
 The id of the existing DatasyncAgent that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1063,7 +1065,7 @@ public string ActivationKey { get; set; }
 
 Activation key of the Agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#activation_key DatasyncAgent#activation_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#activation_key | DatasyncAgent#activation_key}
 
 ---
 
@@ -1077,7 +1079,7 @@ public string AgentName { get; set; }
 
 The name configured for the agent. Text reference used to identify the agent in the console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#agent_name DatasyncAgent#agent_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#agent_name | DatasyncAgent#agent_name}
 
 ---
 
@@ -1091,7 +1093,7 @@ public string[] SecurityGroupArns { get; set; }
 
 The ARNs of the security group used to protect your data transfer task subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#security_group_arns DatasyncAgent#security_group_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#security_group_arns | DatasyncAgent#security_group_arns}
 
 ---
 
@@ -1105,7 +1107,7 @@ public string[] SubnetArns { get; set; }
 
 The ARNs of the subnets in which DataSync will create elastic network interfaces for each data transfer task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#subnet_arns DatasyncAgent#subnet_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#subnet_arns | DatasyncAgent#subnet_arns}
 
 ---
 
@@ -1119,7 +1121,7 @@ public IResolvable|DatasyncAgentTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#tags DatasyncAgent#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#tags | DatasyncAgent#tags}
 
 ---
 
@@ -1133,7 +1135,7 @@ public string VpcEndpointId { get; set; }
 
 The ID of the VPC endpoint that the agent has access to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#vpc_endpoint_id DatasyncAgent#vpc_endpoint_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#vpc_endpoint_id | DatasyncAgent#vpc_endpoint_id}
 
 ---
 
@@ -1169,7 +1171,7 @@ public string Key { get; set; }
 
 The key for an AWS resource tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#key DatasyncAgent#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#key | DatasyncAgent#key}
 
 ---
 
@@ -1183,13 +1185,15 @@ public string Value { get; set; }
 
 The value for an AWS resource tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#value DatasyncAgent#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_agent#value | DatasyncAgent#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatasyncAgentTagsList <a name="DatasyncAgentTagsList" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentTagsList.Initializer"></a>
 
@@ -1350,6 +1354,8 @@ public IResolvable|DatasyncAgentTags[] InternalValue { get; }
 
 
 ### DatasyncAgentTagsOutputReference <a name="DatasyncAgentTagsOutputReference" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncAgent.DatasyncAgentTagsOutputReference.Initializer"></a>
 

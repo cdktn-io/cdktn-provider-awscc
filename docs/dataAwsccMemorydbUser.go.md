@@ -4,7 +4,9 @@
 
 ### DataAwsccMemorydbUser <a name="DataAwsccMemorydbUser" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUser"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/memorydb_user awscc_memorydb_user}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/memorydb_user | awscc_memorydb_user}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUser.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccMemorydbUser to i
 
 The id of the existing DataAwsccMemorydbUser that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/memorydb_user#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/memorydb_user#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -810,7 +812,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/memorydb_user#id DataAwsccMemorydbUser#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/memorydb_user#id | DataAwsccMemorydbUser#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -833,6 +835,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/memorydb/v3/dataawsccmemoryd
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccMemorydbUserAuthenticationModeOutputReference <a name="DataAwsccMemorydbUserAuthenticationModeOutputReference" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUserAuthenticationModeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUserAuthenticationModeOutputReference.Initializer"></a>
 
@@ -1105,6 +1109,8 @@ func InternalValue() DataAwsccMemorydbUserAuthenticationMode
 
 ### DataAwsccMemorydbUserTagsList <a name="DataAwsccMemorydbUserTagsList" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUserTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUserTagsList.Initializer"></a>
 
 ```go
@@ -1253,6 +1259,8 @@ func Fqn() *string
 
 
 ### DataAwsccMemorydbUserTagsOutputReference <a name="DataAwsccMemorydbUserTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUserTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMemorydbUser.DataAwsccMemorydbUserTagsOutputReference.Initializer"></a>
 

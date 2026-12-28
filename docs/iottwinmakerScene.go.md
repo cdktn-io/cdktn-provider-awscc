@@ -4,7 +4,9 @@
 
 ### IottwinmakerScene <a name="IottwinmakerScene" id="@cdktn/provider-awscc.iottwinmakerScene.IottwinmakerScene"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene awscc_iottwinmaker_scene}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene | awscc_iottwinmaker_scene}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iottwinmakerScene.IottwinmakerScene.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the IottwinmakerScene to impor
 
 The id of the existing IottwinmakerScene that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1082,7 +1084,7 @@ ContentLocation *string
 
 The relative path that specifies the location of the content definition file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#content_location IottwinmakerScene#content_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#content_location | IottwinmakerScene#content_location}
 
 ---
 
@@ -1096,7 +1098,7 @@ SceneId *string
 
 The ID of the scene.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#scene_id IottwinmakerScene#scene_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#scene_id | IottwinmakerScene#scene_id}
 
 ---
 
@@ -1110,7 +1112,7 @@ WorkspaceId *string
 
 The ID of the scene.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#workspace_id IottwinmakerScene#workspace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#workspace_id | IottwinmakerScene#workspace_id}
 
 ---
 
@@ -1124,7 +1126,7 @@ Capabilities *[]*string
 
 A list of capabilities that the scene uses to render.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#capabilities IottwinmakerScene#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#capabilities | IottwinmakerScene#capabilities}
 
 ---
 
@@ -1138,7 +1140,7 @@ Description *string
 
 The description of the scene.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#description IottwinmakerScene#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#description | IottwinmakerScene#description}
 
 ---
 
@@ -1152,7 +1154,7 @@ SceneMetadata *map[string]*string
 
 A key-value pair of scene metadata for the scene.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#scene_metadata IottwinmakerScene#scene_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#scene_metadata | IottwinmakerScene#scene_metadata}
 
 ---
 
@@ -1166,7 +1168,7 @@ Tags *map[string]*string
 
 A key-value pair to associate with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#tags IottwinmakerScene#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iottwinmaker_scene#tags | IottwinmakerScene#tags}
 
 ---
 

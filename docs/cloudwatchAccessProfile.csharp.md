@@ -4,7 +4,9 @@
 
 ### CloudwatchAccessProfile <a name="CloudwatchAccessProfile" id="@cdktn/provider-awscc.cloudwatchAccessProfile.CloudwatchAccessProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile awscc_cloudwatch_access_profile}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile | awscc_cloudwatch_access_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAccessProfile.CloudwatchAccessProfile.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the CloudwatchAccessProfile to
 
 The id of the existing CloudwatchAccessProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1031,7 +1033,7 @@ public string Name { get; set; }
 
 The name of the access profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#name CloudwatchAccessProfile#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#name | CloudwatchAccessProfile#name}
 
 ---
 
@@ -1045,7 +1047,7 @@ public string SpaceId { get; set; }
 
 The unique identifier of the space the access profile belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#space_id CloudwatchAccessProfile#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#space_id | CloudwatchAccessProfile#space_id}
 
 ---
 
@@ -1059,7 +1061,7 @@ public string Description { get; set; }
 
 The description of the access profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#description CloudwatchAccessProfile#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#description | CloudwatchAccessProfile#description}
 
 ---
 
@@ -1073,7 +1075,7 @@ public IResolvable|CloudwatchAccessProfileTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#tags CloudwatchAccessProfile#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#tags | CloudwatchAccessProfile#tags}
 
 ---
 
@@ -1109,7 +1111,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#key CloudwatchAccessProfile#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#key | CloudwatchAccessProfile#key}
 
 ---
 
@@ -1123,13 +1125,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#value CloudwatchAccessProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_access_profile#value | CloudwatchAccessProfile#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudwatchAccessProfileTagsList <a name="CloudwatchAccessProfileTagsList" id="@cdktn/provider-awscc.cloudwatchAccessProfile.CloudwatchAccessProfileTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAccessProfile.CloudwatchAccessProfileTagsList.Initializer"></a>
 
@@ -1290,6 +1294,8 @@ public IResolvable|CloudwatchAccessProfileTags[] InternalValue { get; }
 
 
 ### CloudwatchAccessProfileTagsOutputReference <a name="CloudwatchAccessProfileTagsOutputReference" id="@cdktn/provider-awscc.cloudwatchAccessProfile.CloudwatchAccessProfileTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAccessProfile.CloudwatchAccessProfileTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccQuicksightVpcConnection <a name="DataAwsccQuicksightVpcConnection" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connection awscc_quicksight_vpc_connection}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connection | awscc_quicksight_vpc_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnection.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccQuicksightVpcConn
 
 The id of the existing DataAwsccQuicksightVpcConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -887,7 +889,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connection#id DataAwsccQuicksightVpcConnection#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/quicksight_vpc_connection#id | DataAwsccQuicksightVpcConnection#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -919,6 +921,8 @@ const dataAwsccQuicksightVpcConnectionTags: dataAwsccQuicksightVpcConnection.Dat
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccQuicksightVpcConnectionNetworkInterfacesList <a name="DataAwsccQuicksightVpcConnectionNetworkInterfacesList" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionNetworkInterfacesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionNetworkInterfacesList.Initializer"></a>
 
@@ -1068,6 +1072,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccQuicksightVpcConnectionNetworkInterfacesOutputReference <a name="DataAwsccQuicksightVpcConnectionNetworkInterfacesOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionNetworkInterfacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionNetworkInterfacesOutputReference.Initializer"></a>
 
@@ -1391,6 +1397,8 @@ public readonly internalValue: DataAwsccQuicksightVpcConnectionNetworkInterfaces
 
 ### DataAwsccQuicksightVpcConnectionTagsList <a name="DataAwsccQuicksightVpcConnectionTagsList" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionTagsList.Initializer"></a>
 
 ```typescript
@@ -1539,6 +1547,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccQuicksightVpcConnectionTagsOutputReference <a name="DataAwsccQuicksightVpcConnectionTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccQuicksightVpcConnection.DataAwsccQuicksightVpcConnectionTagsOutputReference.Initializer"></a>
 

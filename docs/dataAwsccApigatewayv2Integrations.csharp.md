@@ -4,7 +4,9 @@
 
 ### DataAwsccApigatewayv2Integrations <a name="DataAwsccApigatewayv2Integrations" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Integrations.DataAwsccApigatewayv2Integrations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_integrations awscc_apigatewayv2_integrations}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_integrations | awscc_apigatewayv2_integrations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApigatewayv2Integrations.DataAwsccApigatewayv2Integrations.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccApigatewayv2Integ
 
 The id of the existing DataAwsccApigatewayv2Integrations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_integrations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apigatewayv2_integrations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

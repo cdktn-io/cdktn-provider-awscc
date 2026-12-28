@@ -4,7 +4,9 @@
 
 ### IamServiceLinkedRole <a name="IamServiceLinkedRole" id="@cdktn/provider-awscc.iamServiceLinkedRole.IamServiceLinkedRole"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role awscc_iam_service_linked_role}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role | awscc_iam_service_linked_role}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamServiceLinkedRole.IamServiceLinkedRole.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the IamServiceLinkedRole to im
 
 The id of the existing IamServiceLinkedRole that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -946,7 +948,7 @@ public string AwsServiceName { get; set; }
 
 The service principal for the AWS service to which this role is attached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#aws_service_name IamServiceLinkedRole#aws_service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#aws_service_name | IamServiceLinkedRole#aws_service_name}
 
 ---
 
@@ -960,7 +962,7 @@ public string CustomSuffix { get; set; }
 
 A string that you provide, which is combined with the service-provided prefix to form the complete role name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#custom_suffix IamServiceLinkedRole#custom_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#custom_suffix | IamServiceLinkedRole#custom_suffix}
 
 ---
 
@@ -974,7 +976,7 @@ public string Description { get; set; }
 
 The description of the role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#description IamServiceLinkedRole#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_service_linked_role#description | IamServiceLinkedRole#description}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### FisTargetAccountConfiguration <a name="FisTargetAccountConfiguration" id="@cdktn/provider-awscc.fisTargetAccountConfiguration.FisTargetAccountConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration awscc_fis_target_account_configuration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration | awscc_fis_target_account_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fisTargetAccountConfiguration.FisTargetAccountConfiguration.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the FisTargetAccountConfigurat
 
 The id of the existing FisTargetAccountConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -933,7 +935,7 @@ public readonly accountId: string;
 
 The AWS account ID of the target account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#account_id FisTargetAccountConfiguration#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#account_id | FisTargetAccountConfiguration#account_id}
 
 ---
 
@@ -947,7 +949,7 @@ public readonly experimentTemplateId: string;
 
 The ID of the experiment template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#experiment_template_id FisTargetAccountConfiguration#experiment_template_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#experiment_template_id | FisTargetAccountConfiguration#experiment_template_id}
 
 ---
 
@@ -961,7 +963,7 @@ public readonly roleArn: string;
 
 The Amazon Resource Name (ARN) of an IAM role for the target account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#role_arn FisTargetAccountConfiguration#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#role_arn | FisTargetAccountConfiguration#role_arn}
 
 ---
 
@@ -975,7 +977,7 @@ public readonly description: string;
 
 The description of the target account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#description FisTargetAccountConfiguration#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fis_target_account_configuration#description | FisTargetAccountConfiguration#description}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccLightsailKeyPairs <a name="DataAwsccLightsailKeyPairs" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPairs.DataAwsccLightsailKeyPairs"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pairs awscc_lightsail_key_pairs}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pairs | awscc_lightsail_key_pairs}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLightsailKeyPairs.DataAwsccLightsailKeyPairs.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccLightsailKeyPairs
 
 The id of the existing DataAwsccLightsailKeyPairs that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pairs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lightsail_key_pairs#import | import section} in the documentation of this resource for the id to use
 
 ---
 

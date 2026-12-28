@@ -4,7 +4,9 @@
 
 ### IvsPlaybackKeyPair <a name="IvsPlaybackKeyPair" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPair"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair awscc_ivs_playback_key_pair}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair | awscc_ivs_playback_key_pair}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPair.Initializer"></a>
 
@@ -110,7 +112,7 @@ An arbitrary string (a nickname) assigned to a playback key pair that helps the 
 
 The value does not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#name IvsPlaybackKeyPair#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#name | IvsPlaybackKeyPair#name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The public portion of a customer-generated key pair. This field is required to create the AWS::IVS::PlaybackKeyPair resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#public_key_material IvsPlaybackKeyPair#public_key_material}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#public_key_material | IvsPlaybackKeyPair#public_key_material}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of key-value pairs that contain metadata for the asset model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#tags IvsPlaybackKeyPair#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#tags | IvsPlaybackKeyPair#tags}
 
 ---
 
@@ -648,7 +650,7 @@ The construct id used in the generated config for the IvsPlaybackKeyPair to impo
 
 The id of the existing IvsPlaybackKeyPair that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1062,7 +1064,7 @@ An arbitrary string (a nickname) assigned to a playback key pair that helps the 
 
 The value does not need to be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#name IvsPlaybackKeyPair#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#name | IvsPlaybackKeyPair#name}
 
 ---
 
@@ -1076,7 +1078,7 @@ public java.lang.String getPublicKeyMaterial();
 
 The public portion of a customer-generated key pair. This field is required to create the AWS::IVS::PlaybackKeyPair resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#public_key_material IvsPlaybackKeyPair#public_key_material}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#public_key_material | IvsPlaybackKeyPair#public_key_material}
 
 ---
 
@@ -1090,7 +1092,7 @@ public IResolvable|java.util.List<IvsPlaybackKeyPairTags> getTags();
 
 A list of key-value pairs that contain metadata for the asset model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#tags IvsPlaybackKeyPair#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#tags | IvsPlaybackKeyPair#tags}
 
 ---
 
@@ -1111,8 +1113,8 @@ IvsPlaybackKeyPairTags.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#key IvsPlaybackKeyPair#key}. |
-| <code><a href="#@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#value IvsPlaybackKeyPair#value}. |
+| <code><a href="#@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTags.property.key">key</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#key \| IvsPlaybackKeyPair#key}. |
+| <code><a href="#@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTags.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#value \| IvsPlaybackKeyPair#value}. |
 
 ---
 
@@ -1124,7 +1126,7 @@ public java.lang.String getKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#key IvsPlaybackKeyPair#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#key | IvsPlaybackKeyPair#key}.
 
 ---
 
@@ -1136,13 +1138,15 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#value IvsPlaybackKeyPair#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ivs_playback_key_pair#value | IvsPlaybackKeyPair#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IvsPlaybackKeyPairTagsList <a name="IvsPlaybackKeyPairTagsList" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTagsList.Initializer"></a>
 
@@ -1303,6 +1307,8 @@ public IResolvable|java.util.List<IvsPlaybackKeyPairTags> getInternalValue();
 
 
 ### IvsPlaybackKeyPairTagsOutputReference <a name="IvsPlaybackKeyPairTagsOutputReference" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ivsPlaybackKeyPair.IvsPlaybackKeyPairTagsOutputReference.Initializer"></a>
 

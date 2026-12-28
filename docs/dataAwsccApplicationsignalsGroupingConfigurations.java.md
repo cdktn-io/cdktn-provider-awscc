@@ -4,7 +4,9 @@
 
 ### DataAwsccApplicationsignalsGroupingConfigurations <a name="DataAwsccApplicationsignalsGroupingConfigurations" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/applicationsignals_grouping_configurations awscc_applicationsignals_grouping_configurations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/applicationsignals_grouping_configurations | awscc_applicationsignals_grouping_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApplicationsignalsGroupingConfigurations.DataAwsccApplicationsignalsGroupingConfigurations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccApplicationsignal
 
 The id of the existing DataAwsccApplicationsignalsGroupingConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/applicationsignals_grouping_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/applicationsignals_grouping_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### BatchConsumableResource <a name="BatchConsumableResource" id="@cdktn/provider-awscc.batchConsumableResource.BatchConsumableResource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource awscc_batch_consumable_resource}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource | awscc_batch_consumable_resource}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.batchConsumableResource.BatchConsumableResource.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the BatchConsumableResource to
 
 The id of the existing BatchConsumableResource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -984,7 +986,7 @@ public readonly resourceType: string;
 
 Type of Consumable Resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#resource_type BatchConsumableResource#resource_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#resource_type | BatchConsumableResource#resource_type}
 
 ---
 
@@ -998,7 +1000,7 @@ public readonly totalQuantity: number;
 
 Total Quantity of ConsumableResource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#total_quantity BatchConsumableResource#total_quantity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#total_quantity | BatchConsumableResource#total_quantity}
 
 ---
 
@@ -1012,7 +1014,7 @@ public readonly consumableResourceName: string;
 
 Name of ConsumableResource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#consumable_resource_name BatchConsumableResource#consumable_resource_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#consumable_resource_name | BatchConsumableResource#consumable_resource_name}
 
 ---
 
@@ -1026,7 +1028,7 @@ public readonly tags: {[ key: string ]: string};
 
 A key-value pair to associate with a resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#tags BatchConsumableResource#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/batch_consumable_resource#tags | BatchConsumableResource#tags}
 
 ---
 

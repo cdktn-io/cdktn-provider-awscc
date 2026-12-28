@@ -4,7 +4,9 @@
 
 ### DataAwsccIotMitigationActions <a name="DataAwsccIotMitigationActions" id="@cdktn/provider-awscc.dataAwsccIotMitigationActions.DataAwsccIotMitigationActions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_mitigation_actions awscc_iot_mitigation_actions}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_mitigation_actions | awscc_iot_mitigation_actions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotMitigationActions.DataAwsccIotMitigationActions.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccIotMitigationActi
 
 The id of the existing DataAwsccIotMitigationActions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_mitigation_actions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iot_mitigation_actions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

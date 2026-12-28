@@ -4,7 +4,9 @@
 
 ### DataAwsccCustomerprofilesRecommenders <a name="DataAwsccCustomerprofilesRecommenders" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesRecommenders.DataAwsccCustomerprofilesRecommenders"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/customerprofiles_recommenders awscc_customerprofiles_recommenders}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/customerprofiles_recommenders | awscc_customerprofiles_recommenders}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCustomerprofilesRecommenders.DataAwsccCustomerprofilesRecommenders.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccCustomerprofilesR
 
 The id of the existing DataAwsccCustomerprofilesRecommenders that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/customerprofiles_recommenders#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/customerprofiles_recommenders#import | import section} in the documentation of this resource for the id to use
 
 ---
 

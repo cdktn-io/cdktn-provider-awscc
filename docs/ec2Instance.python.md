@@ -4,7 +4,9 @@
 
 ### Ec2Instance <a name="Ec2Instance" id="@cdktn/provider-awscc.ec2Instance.Ec2Instance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance awscc_ec2_instance}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance | awscc_ec2_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2Instance.Initializer"></a>
 
@@ -188,7 +190,7 @@ This property is reserved for internal use.
 
 If you use it, the stack fails with this error: Bad property set: [Testing this property] (Service: AmazonEC2; Status Code: 400; Error Code: InvalidParameterCombination; Request ID: 0XXXXXX-49c7-4b40-8bcc-76885dcXXXXX).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#additional_info Ec2Instance#additional_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#additional_info | Ec2Instance#additional_info}
 
 ---
 
@@ -200,7 +202,7 @@ Indicates whether the instance is associated with a dedicated host.
 
 If you want the instance to always restart on the same host on which it was launched, specify host. If you want the instance to restart on any available host, but try to launch onto the last host it ran on (on a best-effort basis), specify default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#affinity Ec2Instance#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#affinity | Ec2Instance#affinity}
 
 ---
 
@@ -210,7 +212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Availability Zone of the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#availability_zone Ec2Instance#availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#availability_zone | Ec2Instance#availability_zone}
 
 ---
 
@@ -220,7 +222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The block device mapping entries that defines the block devices to attach to the instance at launch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#block_device_mappings Ec2Instance#block_device_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#block_device_mappings | Ec2Instance#block_device_mappings}
 
 ---
 
@@ -230,7 +232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The CPU options for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_options Ec2Instance#cpu_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_options | Ec2Instance#cpu_options}
 
 ---
 
@@ -240,7 +242,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The credit option for CPU usage of the burstable performance instance. Valid values are standard and unlimited.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#credit_specification Ec2Instance#credit_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#credit_specification | Ec2Instance#credit_specification}
 
 ---
 
@@ -252,7 +254,7 @@ If you set this parameter to true, you can't terminate the instance using the Am
 
 otherwise, you can.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#disable_api_termination Ec2Instance#disable_api_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#disable_api_termination | Ec2Instance#disable_api_termination}
 
 ---
 
@@ -262,7 +264,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether the instance is optimized for Amazon EBS I/O.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ebs_optimized Ec2Instance#ebs_optimized}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ebs_optimized | Ec2Instance#ebs_optimized}
 
 ---
 
@@ -272,7 +274,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An elastic GPU to associate with the instance. Amazon Elastic Graphics is no longer available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_gpu_specifications Ec2Instance#elastic_gpu_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_gpu_specifications | Ec2Instance#elastic_gpu_specifications}
 
 ---
 
@@ -282,7 +284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An elastic inference accelerator to associate with the instance. Amazon Elastic Inference is no longer available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_inference_accelerators Ec2Instance#elastic_inference_accelerators}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_inference_accelerators | Ec2Instance#elastic_inference_accelerators}
 
 ---
 
@@ -292,7 +294,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether the instance is enabled for AWS Nitro Enclaves.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enclave_options Ec2Instance#enclave_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enclave_options | Ec2Instance#enclave_options}
 
 ---
 
@@ -302,7 +304,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether an instance is enabled for hibernation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hibernation_options Ec2Instance#hibernation_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hibernation_options | Ec2Instance#hibernation_options}
 
 ---
 
@@ -314,7 +316,7 @@ If you specify host for the Affinity property, the ID of a dedicated host that t
 
 If you don't specify an ID, Amazon EC2 launches the instance onto any available, compatible dedicated host in your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_id Ec2Instance#host_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_id | Ec2Instance#host_id}
 
 ---
 
@@ -326,7 +328,7 @@ The ARN of the host resource group in which to launch the instances.
 
 If you specify a host resource group ARN, omit the Tenancy parameter or set it to host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_resource_group_arn Ec2Instance#host_resource_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_resource_group_arn | Ec2Instance#host_resource_group_arn}
 
 ---
 
@@ -336,7 +338,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The IAM instance profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iam_instance_profile Ec2Instance#iam_instance_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iam_instance_profile | Ec2Instance#iam_instance_profile}
 
 ---
 
@@ -348,7 +350,7 @@ The ID of the AMI.
 
 An AMI ID is required to launch an instance and must be specified here or in a launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#image_id Ec2Instance#image_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#image_id | Ec2Instance#image_id}
 
 ---
 
@@ -358,7 +360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether an instance stops or terminates when you initiate shutdown from the instance (using the operating system command for system shutdown).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_initiated_shutdown_behavior Ec2Instance#instance_initiated_shutdown_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_initiated_shutdown_behavior | Ec2Instance#instance_initiated_shutdown_behavior}
 
 ---
 
@@ -368,7 +370,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The instance type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_type Ec2Instance#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_type | Ec2Instance#instance_type}
 
 ---
 
@@ -380,7 +382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Amazon EC2 chooses the IPv6 addresses from the range of your subnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address_count Ec2Instance#ipv_6_address_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address_count | Ec2Instance#ipv_6_address_count}
 
 ---
 
@@ -390,7 +392,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 [EC2-VPC] The IPv6 addresses from the range of the subnet to associate with the primary network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_addresses Ec2Instance#ipv_6_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_addresses | Ec2Instance#ipv_6_addresses}
 
 ---
 
@@ -400,7 +402,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the kernel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kernel_id Ec2Instance#kernel_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kernel_id | Ec2Instance#kernel_id}
 
 ---
 
@@ -410,7 +412,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the key pair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key_name Ec2Instance#key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key_name | Ec2Instance#key_name}
 
 ---
 
@@ -420,7 +422,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The launch template to use to launch the instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template Ec2Instance#launch_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template | Ec2Instance#launch_template}
 
 ---
 
@@ -430,7 +432,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The license configurations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#license_specifications Ec2Instance#license_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#license_specifications | Ec2Instance#license_specifications}
 
 ---
 
@@ -440,7 +442,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The metadata options for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#metadata_options Ec2Instance#metadata_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#metadata_options | Ec2Instance#metadata_options}
 
 ---
 
@@ -450,7 +452,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether detailed monitoring is enabled for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#monitoring Ec2Instance#monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#monitoring | Ec2Instance#monitoring}
 
 ---
 
@@ -460,7 +462,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The network interfaces to associate with the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#network_interfaces Ec2Instance#network_interfaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#network_interfaces | Ec2Instance#network_interfaces}
 
 ---
 
@@ -470,7 +472,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of an existing placement group that you want to launch the instance into (cluster | partition | spread).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#placement_group_name Ec2Instance#placement_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#placement_group_name | Ec2Instance#placement_group_name}
 
 ---
 
@@ -480,7 +482,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The options for the instance hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_dns_name_options Ec2Instance#private_dns_name_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_dns_name_options | Ec2Instance#private_dns_name_options}
 
 ---
 
@@ -490,7 +492,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 [EC2-VPC] The primary IPv4 address. You must specify a value from the IPv4 address range of the subnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address Ec2Instance#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address | Ec2Instance#private_ip_address}
 
 ---
 
@@ -502,7 +504,7 @@ Indicates whether to assign the tags from the instance to all of the volumes att
 
 If you specify true and you assign tags to the instance, those tags are automatically assigned to all of the volumes that you attach to the instance at launch. If you specify false, those tags are not assigned to the attached volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#propagate_tags_to_volume_on_creation Ec2Instance#propagate_tags_to_volume_on_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#propagate_tags_to_volume_on_creation | Ec2Instance#propagate_tags_to_volume_on_creation}
 
 ---
 
@@ -512,7 +514,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the RAM disk to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ramdisk_id Ec2Instance#ramdisk_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ramdisk_id | Ec2Instance#ramdisk_id}
 
 ---
 
@@ -522,7 +524,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The IDs of the security groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_group_ids Ec2Instance#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_group_ids | Ec2Instance#security_group_ids}
 
 ---
 
@@ -532,7 +534,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 the names of the security groups. For a nondefault VPC, you must use security group IDs instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_groups Ec2Instance#security_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_groups | Ec2Instance#security_groups}
 
 ---
 
@@ -542,7 +544,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether to enable an instance launched in a VPC to perform NAT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#source_dest_check Ec2Instance#source_dest_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#source_dest_check | Ec2Instance#source_dest_check}
 
 ---
 
@@ -552,7 +554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The SSM document and parameter values in AWS Systems Manager to associate with this instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ssm_associations Ec2Instance#ssm_associations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ssm_associations | Ec2Instance#ssm_associations}
 
 ---
 
@@ -562,7 +564,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 [EC2-VPC] The ID of the subnet to launch the instance into.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#subnet_id Ec2Instance#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#subnet_id | Ec2Instance#subnet_id}
 
 ---
 
@@ -572,7 +574,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags to add to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tags Ec2Instance#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tags | Ec2Instance#tags}
 
 ---
 
@@ -584,7 +586,7 @@ The tenancy of the instance (if the instance is running in a VPC).
 
 An instance with a tenancy of dedicated runs on single-tenant hardware.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tenancy Ec2Instance#tenancy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tenancy | Ec2Instance#tenancy}
 
 ---
 
@@ -594,7 +596,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The user data to make available to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#user_data Ec2Instance#user_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#user_data | Ec2Instance#user_data}
 
 ---
 
@@ -604,7 +606,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The volumes to attach to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volumes Ec2Instance#volumes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volumes | Ec2Instance#volumes}
 
 ---
 
@@ -1110,7 +1112,7 @@ def put_cpu_options(
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#core_count Ec2Instance#core_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#core_count | Ec2Instance#core_count}.
 
 ---
 
@@ -1118,7 +1120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#threads_per_core Ec2Instance#threads_per_core}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#threads_per_core | Ec2Instance#threads_per_core}.
 
 ---
 
@@ -1134,7 +1136,7 @@ def put_credit_specification(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_credits Ec2Instance#cpu_credits}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_credits | Ec2Instance#cpu_credits}.
 
 ---
 
@@ -1182,7 +1184,7 @@ If this parameter is set to true, the instance is enabled for AWS Nitro Enclaves
 
 otherwise, it is not enabled for AWS Nitro Enclaves.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enabled Ec2Instance#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enabled | Ec2Instance#enabled}
 
 ---
 
@@ -1200,7 +1202,7 @@ def put_hibernation_options(
 
 If you set this parameter to true, your instance is enabled for hibernation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#configured Ec2Instance#configured}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#configured | Ec2Instance#configured}
 
 ---
 
@@ -1234,7 +1236,7 @@ def put_launch_template(
 
 The ID of the launch template. You must specify the LaunchTemplateName or the LaunchTemplateId, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_id Ec2Instance#launch_template_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_id | Ec2Instance#launch_template_id}
 
 ---
 
@@ -1244,7 +1246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the launch template. You must specify the LaunchTemplateName or the LaunchTemplateId, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_name Ec2Instance#launch_template_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_name | Ec2Instance#launch_template_name}
 
 ---
 
@@ -1254,7 +1256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The version number of the launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#version Ec2Instance#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#version | Ec2Instance#version}
 
 ---
 
@@ -1292,7 +1294,7 @@ Enables or disables the HTTP metadata endpoint on your instances.
 
 If you specify a value of disabled, you cannot access your instance metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_endpoint Ec2Instance#http_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_endpoint | Ec2Instance#http_endpoint}
 
 ---
 
@@ -1304,7 +1306,7 @@ Enables or disables the IPv6 endpoint for the instance metadata service.
 
 To use this option, the instance must be a Nitro-based instance launched in a subnet that supports IPv6.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_protocol_ipv_6 Ec2Instance#http_protocol_ipv_6}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_protocol_ipv_6 | Ec2Instance#http_protocol_ipv_6}
 
 ---
 
@@ -1314,7 +1316,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The number of network hops that the metadata token can travel. Maximum is 64.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_put_response_hop_limit Ec2Instance#http_put_response_hop_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_put_response_hop_limit | Ec2Instance#http_put_response_hop_limit}
 
 ---
 
@@ -1324,7 +1326,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether IMDSv2 is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_tokens Ec2Instance#http_tokens}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_tokens | Ec2Instance#http_tokens}
 
 ---
 
@@ -1334,7 +1336,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether tags from the instance are propagated to the EBS volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_metadata_tags Ec2Instance#instance_metadata_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_metadata_tags | Ec2Instance#instance_metadata_tags}
 
 ---
 
@@ -1370,7 +1372,7 @@ Indicates whether to respond to DNS queries for instance hostnames with DNS AAAA
 
 For more information, see Amazon EC2 instance hostname types in the Amazon Elastic Compute Cloud User Guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_aaaa_record Ec2Instance#enable_resource_name_dns_aaaa_record}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_aaaa_record | Ec2Instance#enable_resource_name_dns_aaaa_record}
 
 ---
 
@@ -1382,7 +1384,7 @@ Indicates whether to respond to DNS queries for instance hostnames with DNS A re
 
 For more information, see Amazon EC2 instance hostname types in the Amazon Elastic Compute Cloud User Guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_a_record Ec2Instance#enable_resource_name_dns_a_record}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_a_record | Ec2Instance#enable_resource_name_dns_a_record}
 
 ---
 
@@ -1394,7 +1396,7 @@ The type of hostnames to assign to instances in the subnet at launch.
 
 For IPv4 only subnets, an instance DNS name must be based on the instance IPv4 address. For IPv6 only subnets, an instance DNS name must be based on the instance ID. For dual-stack subnets, you can specify whether DNS names use the instance IPv4 address or the instance ID. For more information, see Amazon EC2 instance hostname types in the Amazon Elastic Compute Cloud User Guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hostname_type Ec2Instance#hostname_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hostname_type | Ec2Instance#hostname_type}
 
 ---
 
@@ -1800,7 +1802,7 @@ The construct id used in the generated config for the Ec2Instance to import.
 
 The id of the existing Ec2Instance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -3006,8 +3008,8 @@ ec2Instance.Ec2InstanceBlockDeviceMappings(
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappings.property.deviceName">device_name</a></code> | <code>str</code> | The device name (for example, /dev/sdh or xvdh). |
 | <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappings.property.ebs">ebs</a></code> | <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappingsEbs">Ec2InstanceBlockDeviceMappingsEbs</a></code> | Parameters used to automatically set up EBS volumes when the instance is launched. |
-| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappings.property.noDevice">no_device</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#no_device Ec2Instance#no_device}. |
-| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappings.property.virtualName">virtual_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#virtual_name Ec2Instance#virtual_name}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappings.property.noDevice">no_device</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#no_device \| Ec2Instance#no_device}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappings.property.virtualName">virtual_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#virtual_name \| Ec2Instance#virtual_name}. |
 
 ---
 
@@ -3021,7 +3023,7 @@ device_name: str
 
 The device name (for example, /dev/sdh or xvdh).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#device_name Ec2Instance#device_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#device_name | Ec2Instance#device_name}
 
 ---
 
@@ -3035,7 +3037,7 @@ ebs: Ec2InstanceBlockDeviceMappingsEbs
 
 Parameters used to automatically set up EBS volumes when the instance is launched.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ebs Ec2Instance#ebs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ebs | Ec2Instance#ebs}
 
 ---
 
@@ -3047,7 +3049,7 @@ no_device: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#no_device Ec2Instance#no_device}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#no_device | Ec2Instance#no_device}.
 
 ---
 
@@ -3059,7 +3061,7 @@ virtual_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#virtual_name Ec2Instance#virtual_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#virtual_name | Ec2Instance#virtual_name}.
 
 ---
 
@@ -3105,7 +3107,7 @@ delete_on_termination: bool | IResolvable
 
 Indicates whether the EBS volume is deleted on instance termination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#delete_on_termination Ec2Instance#delete_on_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#delete_on_termination | Ec2Instance#delete_on_termination}
 
 ---
 
@@ -3119,7 +3121,7 @@ encrypted: bool | IResolvable
 
 Indicates whether the volume should be encrypted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#encrypted Ec2Instance#encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#encrypted | Ec2Instance#encrypted}
 
 ---
 
@@ -3135,7 +3137,7 @@ The number of I/O operations per second (IOPS).
 
 For gp3, io1, and io2 volumes, this represents the number of IOPS that are provisioned for the volume. For gp2 volumes, this represents the baseline performance of the volume and the rate at which the volume accumulates I/O credits for bursting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iops Ec2Instance#iops}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iops | Ec2Instance#iops}
 
 ---
 
@@ -3151,7 +3153,7 @@ The identifier of the AWS Key Management Service (AWS KMS) customer managed CMK 
 
 If KmsKeyId is specified, the encrypted state must be true. If the encrypted state is true but you do not specify KmsKeyId, your AWS managed CMK for EBS is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kms_key_id Ec2Instance#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kms_key_id | Ec2Instance#kms_key_id}
 
 ---
 
@@ -3165,7 +3167,7 @@ snapshot_id: str
 
 The ID of the snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#snapshot_id Ec2Instance#snapshot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#snapshot_id | Ec2Instance#snapshot_id}
 
 ---
 
@@ -3181,7 +3183,7 @@ The size of the volume, in GiBs.
 
 You must specify either a snapshot ID or a volume size. If you specify a snapshot, the default is the snapshot size. You can specify a volume size that is equal to or larger than the snapshot size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_size Ec2Instance#volume_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_size | Ec2Instance#volume_size}
 
 ---
 
@@ -3195,7 +3197,7 @@ volume_type: str
 
 The volume type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_type Ec2Instance#volume_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_type | Ec2Instance#volume_type}
 
 ---
 
@@ -3395,7 +3397,7 @@ This property is reserved for internal use.
 
 If you use it, the stack fails with this error: Bad property set: [Testing this property] (Service: AmazonEC2; Status Code: 400; Error Code: InvalidParameterCombination; Request ID: 0XXXXXX-49c7-4b40-8bcc-76885dcXXXXX).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#additional_info Ec2Instance#additional_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#additional_info | Ec2Instance#additional_info}
 
 ---
 
@@ -3411,7 +3413,7 @@ Indicates whether the instance is associated with a dedicated host.
 
 If you want the instance to always restart on the same host on which it was launched, specify host. If you want the instance to restart on any available host, but try to launch onto the last host it ran on (on a best-effort basis), specify default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#affinity Ec2Instance#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#affinity | Ec2Instance#affinity}
 
 ---
 
@@ -3425,7 +3427,7 @@ availability_zone: str
 
 The Availability Zone of the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#availability_zone Ec2Instance#availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#availability_zone | Ec2Instance#availability_zone}
 
 ---
 
@@ -3439,7 +3441,7 @@ block_device_mappings: IResolvable | typing.List[Ec2InstanceBlockDeviceMappings]
 
 The block device mapping entries that defines the block devices to attach to the instance at launch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#block_device_mappings Ec2Instance#block_device_mappings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#block_device_mappings | Ec2Instance#block_device_mappings}
 
 ---
 
@@ -3453,7 +3455,7 @@ cpu_options: Ec2InstanceCpuOptions
 
 The CPU options for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_options Ec2Instance#cpu_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_options | Ec2Instance#cpu_options}
 
 ---
 
@@ -3467,7 +3469,7 @@ credit_specification: Ec2InstanceCreditSpecification
 
 The credit option for CPU usage of the burstable performance instance. Valid values are standard and unlimited.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#credit_specification Ec2Instance#credit_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#credit_specification | Ec2Instance#credit_specification}
 
 ---
 
@@ -3483,7 +3485,7 @@ If you set this parameter to true, you can't terminate the instance using the Am
 
 otherwise, you can.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#disable_api_termination Ec2Instance#disable_api_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#disable_api_termination | Ec2Instance#disable_api_termination}
 
 ---
 
@@ -3497,7 +3499,7 @@ ebs_optimized: bool | IResolvable
 
 Indicates whether the instance is optimized for Amazon EBS I/O.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ebs_optimized Ec2Instance#ebs_optimized}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ebs_optimized | Ec2Instance#ebs_optimized}
 
 ---
 
@@ -3511,7 +3513,7 @@ elastic_gpu_specifications: IResolvable | typing.List[Ec2InstanceElasticGpuSpeci
 
 An elastic GPU to associate with the instance. Amazon Elastic Graphics is no longer available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_gpu_specifications Ec2Instance#elastic_gpu_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_gpu_specifications | Ec2Instance#elastic_gpu_specifications}
 
 ---
 
@@ -3525,7 +3527,7 @@ elastic_inference_accelerators: IResolvable | typing.List[Ec2InstanceElasticInfe
 
 An elastic inference accelerator to associate with the instance. Amazon Elastic Inference is no longer available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_inference_accelerators Ec2Instance#elastic_inference_accelerators}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#elastic_inference_accelerators | Ec2Instance#elastic_inference_accelerators}
 
 ---
 
@@ -3539,7 +3541,7 @@ enclave_options: Ec2InstanceEnclaveOptions
 
 Indicates whether the instance is enabled for AWS Nitro Enclaves.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enclave_options Ec2Instance#enclave_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enclave_options | Ec2Instance#enclave_options}
 
 ---
 
@@ -3553,7 +3555,7 @@ hibernation_options: Ec2InstanceHibernationOptions
 
 Indicates whether an instance is enabled for hibernation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hibernation_options Ec2Instance#hibernation_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hibernation_options | Ec2Instance#hibernation_options}
 
 ---
 
@@ -3569,7 +3571,7 @@ If you specify host for the Affinity property, the ID of a dedicated host that t
 
 If you don't specify an ID, Amazon EC2 launches the instance onto any available, compatible dedicated host in your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_id Ec2Instance#host_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_id | Ec2Instance#host_id}
 
 ---
 
@@ -3585,7 +3587,7 @@ The ARN of the host resource group in which to launch the instances.
 
 If you specify a host resource group ARN, omit the Tenancy parameter or set it to host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_resource_group_arn Ec2Instance#host_resource_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#host_resource_group_arn | Ec2Instance#host_resource_group_arn}
 
 ---
 
@@ -3599,7 +3601,7 @@ iam_instance_profile: str
 
 The IAM instance profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iam_instance_profile Ec2Instance#iam_instance_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iam_instance_profile | Ec2Instance#iam_instance_profile}
 
 ---
 
@@ -3615,7 +3617,7 @@ The ID of the AMI.
 
 An AMI ID is required to launch an instance and must be specified here or in a launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#image_id Ec2Instance#image_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#image_id | Ec2Instance#image_id}
 
 ---
 
@@ -3629,7 +3631,7 @@ instance_initiated_shutdown_behavior: str
 
 Indicates whether an instance stops or terminates when you initiate shutdown from the instance (using the operating system command for system shutdown).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_initiated_shutdown_behavior Ec2Instance#instance_initiated_shutdown_behavior}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_initiated_shutdown_behavior | Ec2Instance#instance_initiated_shutdown_behavior}
 
 ---
 
@@ -3643,7 +3645,7 @@ instance_type: str
 
 The instance type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_type Ec2Instance#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_type | Ec2Instance#instance_type}
 
 ---
 
@@ -3659,7 +3661,7 @@ ipv6_address_count: typing.Union[int, float]
 
 Amazon EC2 chooses the IPv6 addresses from the range of your subnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address_count Ec2Instance#ipv_6_address_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address_count | Ec2Instance#ipv_6_address_count}
 
 ---
 
@@ -3673,7 +3675,7 @@ ipv6_addresses: IResolvable | typing.List[Ec2InstanceIpv6Addresses]
 
 [EC2-VPC] The IPv6 addresses from the range of the subnet to associate with the primary network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_addresses Ec2Instance#ipv_6_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_addresses | Ec2Instance#ipv_6_addresses}
 
 ---
 
@@ -3687,7 +3689,7 @@ kernel_id: str
 
 The ID of the kernel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kernel_id Ec2Instance#kernel_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kernel_id | Ec2Instance#kernel_id}
 
 ---
 
@@ -3701,7 +3703,7 @@ key_name: str
 
 The name of the key pair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key_name Ec2Instance#key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key_name | Ec2Instance#key_name}
 
 ---
 
@@ -3715,7 +3717,7 @@ launch_template: Ec2InstanceLaunchTemplate
 
 The launch template to use to launch the instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template Ec2Instance#launch_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template | Ec2Instance#launch_template}
 
 ---
 
@@ -3729,7 +3731,7 @@ license_specifications: IResolvable | typing.List[Ec2InstanceLicenseSpecificatio
 
 The license configurations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#license_specifications Ec2Instance#license_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#license_specifications | Ec2Instance#license_specifications}
 
 ---
 
@@ -3743,7 +3745,7 @@ metadata_options: Ec2InstanceMetadataOptions
 
 The metadata options for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#metadata_options Ec2Instance#metadata_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#metadata_options | Ec2Instance#metadata_options}
 
 ---
 
@@ -3757,7 +3759,7 @@ monitoring: bool | IResolvable
 
 Specifies whether detailed monitoring is enabled for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#monitoring Ec2Instance#monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#monitoring | Ec2Instance#monitoring}
 
 ---
 
@@ -3771,7 +3773,7 @@ network_interfaces: IResolvable | typing.List[Ec2InstanceNetworkInterfaces]
 
 The network interfaces to associate with the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#network_interfaces Ec2Instance#network_interfaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#network_interfaces | Ec2Instance#network_interfaces}
 
 ---
 
@@ -3785,7 +3787,7 @@ placement_group_name: str
 
 The name of an existing placement group that you want to launch the instance into (cluster | partition | spread).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#placement_group_name Ec2Instance#placement_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#placement_group_name | Ec2Instance#placement_group_name}
 
 ---
 
@@ -3799,7 +3801,7 @@ private_dns_name_options: Ec2InstancePrivateDnsNameOptions
 
 The options for the instance hostname.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_dns_name_options Ec2Instance#private_dns_name_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_dns_name_options | Ec2Instance#private_dns_name_options}
 
 ---
 
@@ -3813,7 +3815,7 @@ private_ip_address: str
 
 [EC2-VPC] The primary IPv4 address. You must specify a value from the IPv4 address range of the subnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address Ec2Instance#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address | Ec2Instance#private_ip_address}
 
 ---
 
@@ -3829,7 +3831,7 @@ Indicates whether to assign the tags from the instance to all of the volumes att
 
 If you specify true and you assign tags to the instance, those tags are automatically assigned to all of the volumes that you attach to the instance at launch. If you specify false, those tags are not assigned to the attached volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#propagate_tags_to_volume_on_creation Ec2Instance#propagate_tags_to_volume_on_creation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#propagate_tags_to_volume_on_creation | Ec2Instance#propagate_tags_to_volume_on_creation}
 
 ---
 
@@ -3843,7 +3845,7 @@ ramdisk_id: str
 
 The ID of the RAM disk to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ramdisk_id Ec2Instance#ramdisk_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ramdisk_id | Ec2Instance#ramdisk_id}
 
 ---
 
@@ -3857,7 +3859,7 @@ security_group_ids: typing.List[str]
 
 The IDs of the security groups.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_group_ids Ec2Instance#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_group_ids | Ec2Instance#security_group_ids}
 
 ---
 
@@ -3871,7 +3873,7 @@ security_groups: typing.List[str]
 
 the names of the security groups. For a nondefault VPC, you must use security group IDs instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_groups Ec2Instance#security_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#security_groups | Ec2Instance#security_groups}
 
 ---
 
@@ -3885,7 +3887,7 @@ source_dest_check: bool | IResolvable
 
 Specifies whether to enable an instance launched in a VPC to perform NAT.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#source_dest_check Ec2Instance#source_dest_check}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#source_dest_check | Ec2Instance#source_dest_check}
 
 ---
 
@@ -3899,7 +3901,7 @@ ssm_associations: IResolvable | typing.List[Ec2InstanceSsmAssociations]
 
 The SSM document and parameter values in AWS Systems Manager to associate with this instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ssm_associations Ec2Instance#ssm_associations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ssm_associations | Ec2Instance#ssm_associations}
 
 ---
 
@@ -3913,7 +3915,7 @@ subnet_id: str
 
 [EC2-VPC] The ID of the subnet to launch the instance into.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#subnet_id Ec2Instance#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#subnet_id | Ec2Instance#subnet_id}
 
 ---
 
@@ -3927,7 +3929,7 @@ tags: IResolvable | typing.List[Ec2InstanceTags]
 
 The tags to add to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tags Ec2Instance#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tags | Ec2Instance#tags}
 
 ---
 
@@ -3943,7 +3945,7 @@ The tenancy of the instance (if the instance is running in a VPC).
 
 An instance with a tenancy of dedicated runs on single-tenant hardware.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tenancy Ec2Instance#tenancy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#tenancy | Ec2Instance#tenancy}
 
 ---
 
@@ -3957,7 +3959,7 @@ user_data: str
 
 The user data to make available to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#user_data Ec2Instance#user_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#user_data | Ec2Instance#user_data}
 
 ---
 
@@ -3971,7 +3973,7 @@ volumes: IResolvable | typing.List[Ec2InstanceVolumes]
 
 The volumes to attach to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volumes Ec2Instance#volumes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volumes | Ec2Instance#volumes}
 
 ---
 
@@ -3992,8 +3994,8 @@ ec2Instance.Ec2InstanceCpuOptions(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceCpuOptions.property.coreCount">core_count</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#core_count Ec2Instance#core_count}. |
-| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceCpuOptions.property.threadsPerCore">threads_per_core</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#threads_per_core Ec2Instance#threads_per_core}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceCpuOptions.property.coreCount">core_count</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#core_count \| Ec2Instance#core_count}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceCpuOptions.property.threadsPerCore">threads_per_core</a></code> | <code>typing.Union[int, float]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#threads_per_core \| Ec2Instance#threads_per_core}. |
 
 ---
 
@@ -4005,7 +4007,7 @@ core_count: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#core_count Ec2Instance#core_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#core_count | Ec2Instance#core_count}.
 
 ---
 
@@ -4017,7 +4019,7 @@ threads_per_core: typing.Union[int, float]
 
 - *Type:* typing.Union[int, float]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#threads_per_core Ec2Instance#threads_per_core}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#threads_per_core | Ec2Instance#threads_per_core}.
 
 ---
 
@@ -4037,7 +4039,7 @@ ec2Instance.Ec2InstanceCreditSpecification(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceCreditSpecification.property.cpuCredits">cpu_credits</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_credits Ec2Instance#cpu_credits}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceCreditSpecification.property.cpuCredits">cpu_credits</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_credits \| Ec2Instance#cpu_credits}. |
 
 ---
 
@@ -4049,7 +4051,7 @@ cpu_credits: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_credits Ec2Instance#cpu_credits}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#cpu_credits | Ec2Instance#cpu_credits}.
 
 ---
 
@@ -4083,7 +4085,7 @@ type: str
 
 The type of Elastic Graphics accelerator. Amazon Elastic Graphics is no longer available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#type Ec2Instance#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#type | Ec2Instance#type}
 
 ---
 
@@ -4119,7 +4121,7 @@ count: typing.Union[int, float]
 
 The number of elastic inference accelerators to attach to the instance. Amazon Elastic Inference is no longer available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#count Ec2Instance#count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#count | Ec2Instance#count}
 
 ---
 
@@ -4133,7 +4135,7 @@ type: str
 
 The type of elastic inference accelerator. Amazon Elastic Inference is no longer available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#type Ec2Instance#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#type | Ec2Instance#type}
 
 ---
 
@@ -4169,7 +4171,7 @@ If this parameter is set to true, the instance is enabled for AWS Nitro Enclaves
 
 otherwise, it is not enabled for AWS Nitro Enclaves.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enabled Ec2Instance#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enabled | Ec2Instance#enabled}
 
 ---
 
@@ -4203,7 +4205,7 @@ configured: bool | IResolvable
 
 If you set this parameter to true, your instance is enabled for hibernation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#configured Ec2Instance#configured}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#configured | Ec2Instance#configured}
 
 ---
 
@@ -4237,7 +4239,7 @@ ipv6_address: str
 
 The IPv6 address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address Ec2Instance#ipv_6_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address | Ec2Instance#ipv_6_address}
 
 ---
 
@@ -4275,7 +4277,7 @@ launch_template_id: str
 
 The ID of the launch template. You must specify the LaunchTemplateName or the LaunchTemplateId, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_id Ec2Instance#launch_template_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_id | Ec2Instance#launch_template_id}
 
 ---
 
@@ -4289,7 +4291,7 @@ launch_template_name: str
 
 The name of the launch template. You must specify the LaunchTemplateName or the LaunchTemplateId, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_name Ec2Instance#launch_template_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#launch_template_name | Ec2Instance#launch_template_name}
 
 ---
 
@@ -4303,7 +4305,7 @@ version: str
 
 The version number of the launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#version Ec2Instance#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#version | Ec2Instance#version}
 
 ---
 
@@ -4337,7 +4339,7 @@ license_configuration_arn: str
 
 The Amazon Resource Name (ARN) of the license configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#license_configuration_arn Ec2Instance#license_configuration_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#license_configuration_arn | Ec2Instance#license_configuration_arn}
 
 ---
 
@@ -4381,7 +4383,7 @@ Enables or disables the HTTP metadata endpoint on your instances.
 
 If you specify a value of disabled, you cannot access your instance metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_endpoint Ec2Instance#http_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_endpoint | Ec2Instance#http_endpoint}
 
 ---
 
@@ -4397,7 +4399,7 @@ Enables or disables the IPv6 endpoint for the instance metadata service.
 
 To use this option, the instance must be a Nitro-based instance launched in a subnet that supports IPv6.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_protocol_ipv_6 Ec2Instance#http_protocol_ipv_6}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_protocol_ipv_6 | Ec2Instance#http_protocol_ipv_6}
 
 ---
 
@@ -4411,7 +4413,7 @@ http_put_response_hop_limit: typing.Union[int, float]
 
 The number of network hops that the metadata token can travel. Maximum is 64.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_put_response_hop_limit Ec2Instance#http_put_response_hop_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_put_response_hop_limit | Ec2Instance#http_put_response_hop_limit}
 
 ---
 
@@ -4425,7 +4427,7 @@ http_tokens: str
 
 Indicates whether IMDSv2 is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_tokens Ec2Instance#http_tokens}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#http_tokens | Ec2Instance#http_tokens}
 
 ---
 
@@ -4439,7 +4441,7 @@ instance_metadata_tags: str
 
 Indicates whether tags from the instance are propagated to the EBS volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_metadata_tags Ec2Instance#instance_metadata_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#instance_metadata_tags | Ec2Instance#instance_metadata_tags}
 
 ---
 
@@ -4499,7 +4501,7 @@ associate_carrier_ip_address: bool | IResolvable
 
 Not currently supported by AWS CloudFormation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#associate_carrier_ip_address Ec2Instance#associate_carrier_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#associate_carrier_ip_address | Ec2Instance#associate_carrier_ip_address}
 
 ---
 
@@ -4513,7 +4515,7 @@ associate_public_ip_address: bool | IResolvable
 
 Indicates whether to assign a public IPv4 address to an instance you launch in a VPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#associate_public_ip_address Ec2Instance#associate_public_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#associate_public_ip_address | Ec2Instance#associate_public_ip_address}
 
 ---
 
@@ -4527,7 +4529,7 @@ delete_on_termination: bool | IResolvable
 
 If set to true, the interface is deleted when the instance is terminated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#delete_on_termination Ec2Instance#delete_on_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#delete_on_termination | Ec2Instance#delete_on_termination}
 
 ---
 
@@ -4541,7 +4543,7 @@ description: str
 
 The description of the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#description Ec2Instance#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#description | Ec2Instance#description}
 
 ---
 
@@ -4557,7 +4559,7 @@ The position of the network interface in the attachment order.
 
 A primary network interface has a device index of 0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#device_index Ec2Instance#device_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#device_index | Ec2Instance#device_index}
 
 ---
 
@@ -4571,7 +4573,7 @@ ena_srd_specification: Ec2InstanceNetworkInterfacesEnaSrdSpecification
 
 Specifies the ENA Express settings for the network interface that's attached to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_specification Ec2Instance#ena_srd_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_specification | Ec2Instance#ena_srd_specification}
 
 ---
 
@@ -4585,7 +4587,7 @@ group_set: typing.List[str]
 
 The IDs of the security groups for the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#group_set Ec2Instance#group_set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#group_set | Ec2Instance#group_set}
 
 ---
 
@@ -4599,7 +4601,7 @@ ipv6_address_count: typing.Union[int, float]
 
 A number of IPv6 addresses to assign to the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address_count Ec2Instance#ipv_6_address_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address_count | Ec2Instance#ipv_6_address_count}
 
 ---
 
@@ -4613,7 +4615,7 @@ ipv6_addresses: IResolvable | typing.List[Ec2InstanceNetworkInterfacesIpv6Addres
 
 The IPv6 addresses associated with the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_addresses Ec2Instance#ipv_6_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_addresses | Ec2Instance#ipv_6_addresses}
 
 ---
 
@@ -4627,7 +4629,7 @@ network_interface_id: str
 
 The ID of the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#network_interface_id Ec2Instance#network_interface_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#network_interface_id | Ec2Instance#network_interface_id}
 
 ---
 
@@ -4641,7 +4643,7 @@ private_ip_address: str
 
 The private IPv4 address of the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address Ec2Instance#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address | Ec2Instance#private_ip_address}
 
 ---
 
@@ -4655,7 +4657,7 @@ private_ip_addresses: IResolvable | typing.List[Ec2InstanceNetworkInterfacesPriv
 
 One or more private IPv4 addresses to assign to the network interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_addresses Ec2Instance#private_ip_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_addresses | Ec2Instance#private_ip_addresses}
 
 ---
 
@@ -4669,7 +4671,7 @@ secondary_private_ip_address_count: typing.Union[int, float]
 
 The number of secondary private IPv4 addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#secondary_private_ip_address_count Ec2Instance#secondary_private_ip_address_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#secondary_private_ip_address_count | Ec2Instance#secondary_private_ip_address_count}
 
 ---
 
@@ -4683,7 +4685,7 @@ subnet_id: str
 
 The ID of the subnet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#subnet_id Ec2Instance#subnet_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#subnet_id | Ec2Instance#subnet_id}
 
 ---
 
@@ -4719,7 +4721,7 @@ ena_srd_enabled: bool | IResolvable
 
 Specifies whether ENA Express is enabled for the network interface when you launch an instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_enabled Ec2Instance#ena_srd_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_enabled | Ec2Instance#ena_srd_enabled}
 
 ---
 
@@ -4733,7 +4735,7 @@ ena_srd_udp_specification: Ec2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrd
 
 Contains ENA Express settings for UDP network traffic for the network interface that's attached to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_specification Ec2Instance#ena_srd_udp_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_specification | Ec2Instance#ena_srd_udp_specification}
 
 ---
 
@@ -4767,7 +4769,7 @@ ena_srd_udp_enabled: bool | IResolvable
 
 Indicates whether UDP traffic uses ENA Express for your instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_enabled Ec2Instance#ena_srd_udp_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_enabled | Ec2Instance#ena_srd_udp_enabled}
 
 ---
 
@@ -4801,7 +4803,7 @@ ipv6_address: str
 
 The IPv6 address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address Ec2Instance#ipv_6_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ipv_6_address | Ec2Instance#ipv_6_address}
 
 ---
 
@@ -4839,7 +4841,7 @@ Indicates whether the private IPv4 address is the primary private IPv4 address.
 
 Only one IPv4 address can be designated as primary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#primary Ec2Instance#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#primary | Ec2Instance#primary}
 
 ---
 
@@ -4853,7 +4855,7 @@ private_ip_address: str
 
 The private IPv4 addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address Ec2Instance#private_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#private_ip_address | Ec2Instance#private_ip_address}
 
 ---
 
@@ -4893,7 +4895,7 @@ Indicates whether to respond to DNS queries for instance hostnames with DNS AAAA
 
 For more information, see Amazon EC2 instance hostname types in the Amazon Elastic Compute Cloud User Guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_aaaa_record Ec2Instance#enable_resource_name_dns_aaaa_record}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_aaaa_record | Ec2Instance#enable_resource_name_dns_aaaa_record}
 
 ---
 
@@ -4909,7 +4911,7 @@ Indicates whether to respond to DNS queries for instance hostnames with DNS A re
 
 For more information, see Amazon EC2 instance hostname types in the Amazon Elastic Compute Cloud User Guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_a_record Ec2Instance#enable_resource_name_dns_a_record}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#enable_resource_name_dns_a_record | Ec2Instance#enable_resource_name_dns_a_record}
 
 ---
 
@@ -4925,7 +4927,7 @@ The type of hostnames to assign to instances in the subnet at launch.
 
 For IPv4 only subnets, an instance DNS name must be based on the instance IPv4 address. For IPv6 only subnets, an instance DNS name must be based on the instance ID. For dual-stack subnets, you can specify whether DNS names use the instance IPv4 address or the instance ID. For more information, see Amazon EC2 instance hostname types in the Amazon Elastic Compute Cloud User Guide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hostname_type Ec2Instance#hostname_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#hostname_type | Ec2Instance#hostname_type}
 
 ---
 
@@ -4961,7 +4963,7 @@ association_parameters: IResolvable | typing.List[Ec2InstanceSsmAssociationsAsso
 
 The input parameter values to use with the associated SSM document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#association_parameters Ec2Instance#association_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#association_parameters | Ec2Instance#association_parameters}
 
 ---
 
@@ -4975,7 +4977,7 @@ document_name: str
 
 The name of an SSM document to associate with the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#document_name Ec2Instance#document_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#document_name | Ec2Instance#document_name}
 
 ---
 
@@ -5011,7 +5013,7 @@ key: str
 
 The name of an input parameter that is in the associated SSM document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key Ec2Instance#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key | Ec2Instance#key}
 
 ---
 
@@ -5025,7 +5027,7 @@ value: typing.List[str]
 
 The value of an input parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#value Ec2Instance#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#value | Ec2Instance#value}
 
 ---
 
@@ -5057,8 +5059,8 @@ ec2Instance.Ec2InstanceTags(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key Ec2Instance#key}. |
-| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#value Ec2Instance#value}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key \| Ec2Instance#key}. |
+| <code><a href="#@cdktn/provider-awscc.ec2Instance.Ec2InstanceTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#value \| Ec2Instance#value}. |
 
 ---
 
@@ -5070,7 +5072,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key Ec2Instance#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#key | Ec2Instance#key}.
 
 ---
 
@@ -5082,7 +5084,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#value Ec2Instance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#value | Ec2Instance#value}.
 
 ---
 
@@ -5118,7 +5120,7 @@ device: str
 
 The device name (for example, /dev/sdh or xvdh).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#device Ec2Instance#device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#device | Ec2Instance#device}
 
 ---
 
@@ -5132,13 +5134,15 @@ volume_id: str
 
 The ID of the EBS volume. The volume and instance must be within the same Availability Zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_id Ec2Instance#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_id | Ec2Instance#volume_id}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Ec2InstanceBlockDeviceMappingsEbsOutputReference <a name="Ec2InstanceBlockDeviceMappingsEbsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappingsEbsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappingsEbsOutputReference.Initializer"></a>
 
@@ -5617,6 +5621,8 @@ internal_value: IResolvable | Ec2InstanceBlockDeviceMappingsEbs
 
 ### Ec2InstanceBlockDeviceMappingsList <a name="Ec2InstanceBlockDeviceMappingsList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappingsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappingsList.Initializer"></a>
 
 ```python
@@ -5786,6 +5792,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceBlockDeviceMappings]
 
 
 ### Ec2InstanceBlockDeviceMappingsOutputReference <a name="Ec2InstanceBlockDeviceMappingsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceBlockDeviceMappingsOutputReference.Initializer"></a>
 
@@ -6058,7 +6066,7 @@ def put_ebs(
 
 Indicates whether the EBS volume is deleted on instance termination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#delete_on_termination Ec2Instance#delete_on_termination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#delete_on_termination | Ec2Instance#delete_on_termination}
 
 ---
 
@@ -6068,7 +6076,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates whether the volume should be encrypted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#encrypted Ec2Instance#encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#encrypted | Ec2Instance#encrypted}
 
 ---
 
@@ -6080,7 +6088,7 @@ The number of I/O operations per second (IOPS).
 
 For gp3, io1, and io2 volumes, this represents the number of IOPS that are provisioned for the volume. For gp2 volumes, this represents the baseline performance of the volume and the rate at which the volume accumulates I/O credits for bursting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iops Ec2Instance#iops}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#iops | Ec2Instance#iops}
 
 ---
 
@@ -6092,7 +6100,7 @@ The identifier of the AWS Key Management Service (AWS KMS) customer managed CMK 
 
 If KmsKeyId is specified, the encrypted state must be true. If the encrypted state is true but you do not specify KmsKeyId, your AWS managed CMK for EBS is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kms_key_id Ec2Instance#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#kms_key_id | Ec2Instance#kms_key_id}
 
 ---
 
@@ -6102,7 +6110,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the snapshot.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#snapshot_id Ec2Instance#snapshot_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#snapshot_id | Ec2Instance#snapshot_id}
 
 ---
 
@@ -6114,7 +6122,7 @@ The size of the volume, in GiBs.
 
 You must specify either a snapshot ID or a volume size. If you specify a snapshot, the default is the snapshot size. You can specify a volume size that is equal to or larger than the snapshot size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_size Ec2Instance#volume_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_size | Ec2Instance#volume_size}
 
 ---
 
@@ -6124,7 +6132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The volume type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_type Ec2Instance#volume_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#volume_type | Ec2Instance#volume_type}
 
 ---
 
@@ -6287,6 +6295,8 @@ internal_value: IResolvable | Ec2InstanceBlockDeviceMappings
 
 
 ### Ec2InstanceCpuOptionsOutputReference <a name="Ec2InstanceCpuOptionsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceCpuOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceCpuOptionsOutputReference.Initializer"></a>
 
@@ -6620,6 +6630,8 @@ internal_value: IResolvable | Ec2InstanceCpuOptions
 
 ### Ec2InstanceCreditSpecificationOutputReference <a name="Ec2InstanceCreditSpecificationOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceCreditSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceCreditSpecificationOutputReference.Initializer"></a>
 
 ```python
@@ -6923,6 +6935,8 @@ internal_value: IResolvable | Ec2InstanceCreditSpecification
 
 ### Ec2InstanceElasticGpuSpecificationsList <a name="Ec2InstanceElasticGpuSpecificationsList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticGpuSpecificationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticGpuSpecificationsList.Initializer"></a>
 
 ```python
@@ -7092,6 +7106,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceElasticGpuSpecifications]
 
 
 ### Ec2InstanceElasticGpuSpecificationsOutputReference <a name="Ec2InstanceElasticGpuSpecificationsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticGpuSpecificationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticGpuSpecificationsOutputReference.Initializer"></a>
 
@@ -7416,6 +7432,8 @@ internal_value: IResolvable | Ec2InstanceElasticGpuSpecifications
 
 ### Ec2InstanceElasticInferenceAcceleratorsList <a name="Ec2InstanceElasticInferenceAcceleratorsList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticInferenceAcceleratorsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticInferenceAcceleratorsList.Initializer"></a>
 
 ```python
@@ -7585,6 +7603,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceElasticInferenceAccelerator
 
 
 ### Ec2InstanceElasticInferenceAcceleratorsOutputReference <a name="Ec2InstanceElasticInferenceAcceleratorsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticInferenceAcceleratorsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceElasticInferenceAcceleratorsOutputReference.Initializer"></a>
 
@@ -7938,6 +7958,8 @@ internal_value: IResolvable | Ec2InstanceElasticInferenceAccelerators
 
 ### Ec2InstanceEnclaveOptionsOutputReference <a name="Ec2InstanceEnclaveOptionsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceEnclaveOptionsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceEnclaveOptionsOutputReference.Initializer"></a>
 
 ```python
@@ -8240,6 +8262,8 @@ internal_value: IResolvable | Ec2InstanceEnclaveOptions
 
 
 ### Ec2InstanceHibernationOptionsOutputReference <a name="Ec2InstanceHibernationOptionsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceHibernationOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceHibernationOptionsOutputReference.Initializer"></a>
 
@@ -8544,6 +8568,8 @@ internal_value: IResolvable | Ec2InstanceHibernationOptions
 
 ### Ec2InstanceIpv6AddressesList <a name="Ec2InstanceIpv6AddressesList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceIpv6AddressesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceIpv6AddressesList.Initializer"></a>
 
 ```python
@@ -8713,6 +8739,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceIpv6Addresses]
 
 
 ### Ec2InstanceIpv6AddressesOutputReference <a name="Ec2InstanceIpv6AddressesOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceIpv6AddressesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceIpv6AddressesOutputReference.Initializer"></a>
 
@@ -9036,6 +9064,8 @@ internal_value: IResolvable | Ec2InstanceIpv6Addresses
 
 
 ### Ec2InstanceLaunchTemplateOutputReference <a name="Ec2InstanceLaunchTemplateOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceLaunchTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceLaunchTemplateOutputReference.Initializer"></a>
 
@@ -9398,6 +9428,8 @@ internal_value: IResolvable | Ec2InstanceLaunchTemplate
 
 ### Ec2InstanceLicenseSpecificationsList <a name="Ec2InstanceLicenseSpecificationsList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceLicenseSpecificationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceLicenseSpecificationsList.Initializer"></a>
 
 ```python
@@ -9567,6 +9599,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceLicenseSpecifications]
 
 
 ### Ec2InstanceLicenseSpecificationsOutputReference <a name="Ec2InstanceLicenseSpecificationsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceLicenseSpecificationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceLicenseSpecificationsOutputReference.Initializer"></a>
 
@@ -9890,6 +9924,8 @@ internal_value: IResolvable | Ec2InstanceLicenseSpecifications
 
 
 ### Ec2InstanceMetadataOptionsOutputReference <a name="Ec2InstanceMetadataOptionsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceMetadataOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceMetadataOptionsOutputReference.Initializer"></a>
 
@@ -10310,6 +10346,8 @@ internal_value: IResolvable | Ec2InstanceMetadataOptions
 
 ### Ec2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference <a name="Ec2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesEnaSrdSpecificationEnaSrdUdpSpecificationOutputReference.Initializer"></a>
 
 ```python
@@ -10613,6 +10651,8 @@ internal_value: IResolvable | Ec2InstanceNetworkInterfacesEnaSrdSpecificationEna
 
 ### Ec2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference <a name="Ec2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesEnaSrdSpecificationOutputReference.Initializer"></a>
 
 ```python
@@ -10856,7 +10896,7 @@ def put_ena_srd_udp_specification(
 
 Indicates whether UDP traffic uses ENA Express for your instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_enabled Ec2Instance#ena_srd_udp_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_enabled | Ec2Instance#ena_srd_udp_enabled}
 
 ---
 
@@ -10963,6 +11003,8 @@ internal_value: IResolvable | Ec2InstanceNetworkInterfacesEnaSrdSpecification
 
 
 ### Ec2InstanceNetworkInterfacesList <a name="Ec2InstanceNetworkInterfacesList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesList.Initializer"></a>
 
@@ -11133,6 +11175,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceNetworkInterfaces]
 
 
 ### Ec2InstanceNetworkInterfacesOutputReference <a name="Ec2InstanceNetworkInterfacesOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesOutputReference.Initializer"></a>
 
@@ -11412,7 +11456,7 @@ def put_ena_srd_specification(
 
 Specifies whether ENA Express is enabled for the network interface when you launch an instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_enabled Ec2Instance#ena_srd_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_enabled | Ec2Instance#ena_srd_enabled}
 
 ---
 
@@ -11422,7 +11466,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Contains ENA Express settings for UDP network traffic for the network interface that's attached to the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_specification Ec2Instance#ena_srd_udp_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ec2_instance#ena_srd_udp_specification | Ec2Instance#ena_srd_udp_specification}
 
 ---
 
@@ -11894,6 +11938,8 @@ internal_value: IResolvable | Ec2InstanceNetworkInterfaces
 
 ### Ec2InstanceNetworkInterfacesPrivateIpAddressesList <a name="Ec2InstanceNetworkInterfacesPrivateIpAddressesList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesPrivateIpAddressesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesPrivateIpAddressesList.Initializer"></a>
 
 ```python
@@ -12063,6 +12109,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceNetworkInterfacesPrivateIpA
 
 
 ### Ec2InstanceNetworkInterfacesPrivateIpAddressesOutputReference <a name="Ec2InstanceNetworkInterfacesPrivateIpAddressesOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesPrivateIpAddressesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceNetworkInterfacesPrivateIpAddressesOutputReference.Initializer"></a>
 
@@ -12415,6 +12463,8 @@ internal_value: IResolvable | Ec2InstanceNetworkInterfacesPrivateIpAddresses
 
 
 ### Ec2InstancePrivateDnsNameOptionsOutputReference <a name="Ec2InstancePrivateDnsNameOptionsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstancePrivateDnsNameOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstancePrivateDnsNameOptionsOutputReference.Initializer"></a>
 
@@ -12777,6 +12827,8 @@ internal_value: IResolvable | Ec2InstancePrivateDnsNameOptions
 
 ### Ec2InstanceSsmAssociationsAssociationParametersList <a name="Ec2InstanceSsmAssociationsAssociationParametersList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsAssociationParametersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsAssociationParametersList.Initializer"></a>
 
 ```python
@@ -12946,6 +12998,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceSsmAssociationsAssociationP
 
 
 ### Ec2InstanceSsmAssociationsAssociationParametersOutputReference <a name="Ec2InstanceSsmAssociationsAssociationParametersOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsAssociationParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsAssociationParametersOutputReference.Initializer"></a>
 
@@ -13299,6 +13353,8 @@ internal_value: IResolvable | Ec2InstanceSsmAssociationsAssociationParameters
 
 ### Ec2InstanceSsmAssociationsList <a name="Ec2InstanceSsmAssociationsList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsList.Initializer"></a>
 
 ```python
@@ -13468,6 +13524,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceSsmAssociations]
 
 
 ### Ec2InstanceSsmAssociationsOutputReference <a name="Ec2InstanceSsmAssociationsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceSsmAssociationsOutputReference.Initializer"></a>
 
@@ -13836,6 +13894,8 @@ internal_value: IResolvable | Ec2InstanceSsmAssociations
 
 ### Ec2InstanceStateOutputReference <a name="Ec2InstanceStateOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceStateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceStateOutputReference.Initializer"></a>
 
 ```python
@@ -14132,6 +14192,8 @@ internal_value: Ec2InstanceState
 
 ### Ec2InstanceTagsList <a name="Ec2InstanceTagsList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceTagsList.Initializer"></a>
 
 ```python
@@ -14301,6 +14363,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceTags]
 
 
 ### Ec2InstanceTagsOutputReference <a name="Ec2InstanceTagsOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceTagsOutputReference.Initializer"></a>
 
@@ -14654,6 +14718,8 @@ internal_value: IResolvable | Ec2InstanceTags
 
 ### Ec2InstanceVolumesList <a name="Ec2InstanceVolumesList" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceVolumesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceVolumesList.Initializer"></a>
 
 ```python
@@ -14823,6 +14889,8 @@ internal_value: IResolvable | typing.List[Ec2InstanceVolumes]
 
 
 ### Ec2InstanceVolumesOutputReference <a name="Ec2InstanceVolumesOutputReference" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceVolumesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ec2Instance.Ec2InstanceVolumesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### PollyLexicon <a name="PollyLexicon" id="@cdktn/provider-awscc.pollyLexicon.PollyLexicon"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon awscc_polly_lexicon}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon | awscc_polly_lexicon}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pollyLexicon.PollyLexicon.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The content of the PLS lexicon in string format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#content PollyLexicon#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#content | PollyLexicon#content}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the lexicon. Must be an alphanumeric string up to 20 characters long.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#name PollyLexicon#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#name | PollyLexicon#name}
 
 ---
 
@@ -600,7 +602,7 @@ The construct id used in the generated config for the PollyLexicon to import.
 
 The id of the existing PollyLexicon that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1032,7 +1034,7 @@ public java.lang.String getContent();
 
 The content of the PLS lexicon in string format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#content PollyLexicon#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#content | PollyLexicon#content}
 
 ---
 
@@ -1046,7 +1048,7 @@ public java.lang.String getName();
 
 The name of the lexicon. Must be an alphanumeric string up to 20 characters long.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#name PollyLexicon#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/polly_lexicon#name | PollyLexicon#name}
 
 ---
 

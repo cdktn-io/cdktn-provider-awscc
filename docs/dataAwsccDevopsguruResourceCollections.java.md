@@ -4,7 +4,9 @@
 
 ### DataAwsccDevopsguruResourceCollections <a name="DataAwsccDevopsguruResourceCollections" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollections"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/devopsguru_resource_collections awscc_devopsguru_resource_collections}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/devopsguru_resource_collections | awscc_devopsguru_resource_collections}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDevopsguruResourceCollections.DataAwsccDevopsguruResourceCollections.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccDevopsguruResourc
 
 The id of the existing DataAwsccDevopsguruResourceCollections that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/devopsguru_resource_collections#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/devopsguru_resource_collections#import | import section} in the documentation of this resource for the id to use
 
 ---
 

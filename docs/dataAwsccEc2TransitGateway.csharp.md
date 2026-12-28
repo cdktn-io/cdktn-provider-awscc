@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2TransitGateway <a name="DataAwsccEc2TransitGateway" id="@cdktn/provider-awscc.dataAwsccEc2TransitGateway.DataAwsccEc2TransitGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway awscc_ec2_transit_gateway}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway | awscc_ec2_transit_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGateway.DataAwsccEc2TransitGateway.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2TransitGateway
 
 The id of the existing DataAwsccEc2TransitGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -918,7 +920,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway#id DataAwsccEc2TransitGateway#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway#id | DataAwsccEc2TransitGateway#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -941,6 +943,8 @@ new DataAwsccEc2TransitGatewayTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEc2TransitGatewayTagsList <a name="DataAwsccEc2TransitGatewayTagsList" id="@cdktn/provider-awscc.dataAwsccEc2TransitGateway.DataAwsccEc2TransitGatewayTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGateway.DataAwsccEc2TransitGatewayTagsList.Initializer"></a>
 
@@ -1090,6 +1094,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2TransitGatewayTagsOutputReference <a name="DataAwsccEc2TransitGatewayTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2TransitGateway.DataAwsccEc2TransitGatewayTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGateway.DataAwsccEc2TransitGatewayTagsOutputReference.Initializer"></a>
 

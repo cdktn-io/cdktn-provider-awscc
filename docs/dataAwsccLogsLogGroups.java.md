@@ -4,7 +4,9 @@
 
 ### DataAwsccLogsLogGroups <a name="DataAwsccLogsLogGroups" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/logs_log_groups awscc_logs_log_groups}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/logs_log_groups | awscc_logs_log_groups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLogsLogGroups.DataAwsccLogsLogGroups.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccLogsLogGroups to 
 
 The id of the existing DataAwsccLogsLogGroups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/logs_log_groups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/logs_log_groups#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccRdsCustomDbEngineVersions <a name="DataAwsccRdsCustomDbEngineVersions" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersions.DataAwsccRdsCustomDbEngineVersions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_custom_db_engine_versions awscc_rds_custom_db_engine_versions}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_custom_db_engine_versions | awscc_rds_custom_db_engine_versions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRdsCustomDbEngineVersions.DataAwsccRdsCustomDbEngineVersions.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRdsCustomDbEngine
 
 The id of the existing DataAwsccRdsCustomDbEngineVersions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_custom_db_engine_versions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/rds_custom_db_engine_versions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

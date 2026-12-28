@@ -4,7 +4,9 @@
 
 ### DataAwsccBedrockPrompts <a name="DataAwsccBedrockPrompts" id="@cdktn/provider-awscc.dataAwsccBedrockPrompts.DataAwsccBedrockPrompts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_prompts awscc_bedrock_prompts}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_prompts | awscc_bedrock_prompts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccBedrockPrompts.DataAwsccBedrockPrompts.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccBedrockPrompts to
 
 The id of the existing DataAwsccBedrockPrompts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_prompts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrock_prompts#import | import section} in the documentation of this resource for the id to use
 
 ---
 

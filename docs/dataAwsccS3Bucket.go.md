@@ -4,7 +4,9 @@
 
 ### DataAwsccS3Bucket <a name="DataAwsccS3Bucket" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3Bucket"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket awscc_s3_bucket}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket | awscc_s3_bucket}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3Bucket.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccS3Bucket to impor
 
 The id of the existing DataAwsccS3Bucket that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1202,7 +1204,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#id DataAwsccS3Bucket#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#id | DataAwsccS3Bucket#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2214,6 +2216,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/s3/v3/dataawsccs3bucket"
 
 ### DataAwsccS3BucketAccelerateConfigurationOutputReference <a name="DataAwsccS3BucketAccelerateConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAccelerateConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAccelerateConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -2474,6 +2478,8 @@ func InternalValue() DataAwsccS3BucketAccelerateConfiguration
 
 ### DataAwsccS3BucketAnalyticsConfigurationsList <a name="DataAwsccS3BucketAnalyticsConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsList.Initializer"></a>
 
 ```go
@@ -2622,6 +2628,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketAnalyticsConfigurationsOutputReference <a name="DataAwsccS3BucketAnalyticsConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsOutputReference.Initializer"></a>
 
@@ -2934,6 +2942,8 @@ func InternalValue() DataAwsccS3BucketAnalyticsConfigurations
 
 ### DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference <a name="DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.Initializer"></a>
 
 ```go
@@ -3205,6 +3215,8 @@ func InternalValue() DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysi
 
 ### DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference <a name="DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference.Initializer"></a>
 
 ```go
@@ -3464,6 +3476,8 @@ func InternalValue() DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysi
 
 
 ### DataAwsccS3BucketBucketEncryptionOutputReference <a name="DataAwsccS3BucketBucketEncryptionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionOutputReference.Initializer"></a>
 
@@ -3725,6 +3739,8 @@ func InternalValue() DataAwsccS3BucketBucketEncryption
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference.Initializer"></a>
 
 ```go
@@ -3985,6 +4001,8 @@ func InternalValue() DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfig
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList.Initializer"></a>
 
 ```go
@@ -4133,6 +4151,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -4434,6 +4454,8 @@ func InternalValue() DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfig
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference.Initializer"></a>
 
 ```go
@@ -4705,6 +4727,8 @@ func InternalValue() DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfig
 
 ### DataAwsccS3BucketCorsConfigurationCorsRulesList <a name="DataAwsccS3BucketCorsConfigurationCorsRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesList.Initializer"></a>
 
 ```go
@@ -4853,6 +4877,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference <a name="DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference.Initializer"></a>
 
@@ -5187,6 +5213,8 @@ func InternalValue() DataAwsccS3BucketCorsConfigurationCorsRules
 
 ### DataAwsccS3BucketCorsConfigurationOutputReference <a name="DataAwsccS3BucketCorsConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -5447,6 +5475,8 @@ func InternalValue() DataAwsccS3BucketCorsConfiguration
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsList <a name="DataAwsccS3BucketIntelligentTieringConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsList.Initializer"></a>
 
 ```go
@@ -5595,6 +5625,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference <a name="DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference.Initializer"></a>
 
@@ -5918,6 +5950,8 @@ func InternalValue() DataAwsccS3BucketIntelligentTieringConfigurations
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList <a name="DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList.Initializer"></a>
 
 ```go
@@ -6066,6 +6100,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference <a name="DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference.Initializer"></a>
 
@@ -6355,6 +6391,8 @@ func InternalValue() DataAwsccS3BucketIntelligentTieringConfigurationsTierings
 
 
 ### DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference <a name="DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference.Initializer"></a>
 
@@ -6649,6 +6687,8 @@ func InternalValue() DataAwsccS3BucketInventoryConfigurationsDestination
 
 ### DataAwsccS3BucketInventoryConfigurationsList <a name="DataAwsccS3BucketInventoryConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsList.Initializer"></a>
 
 ```go
@@ -6797,6 +6837,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketInventoryConfigurationsOutputReference <a name="DataAwsccS3BucketInventoryConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsOutputReference.Initializer"></a>
 
@@ -7142,6 +7184,8 @@ func InternalValue() DataAwsccS3BucketInventoryConfigurations
 
 ### DataAwsccS3BucketLifecycleConfigurationOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -7413,6 +7457,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfiguration
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference.Initializer"></a>
 
 ```go
@@ -7673,6 +7719,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfigurationRulesAbortIncomplete
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesList <a name="DataAwsccS3BucketLifecycleConfigurationRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesList.Initializer"></a>
 
 ```go
@@ -7821,6 +7869,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference.Initializer"></a>
 
@@ -8092,6 +8142,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersi
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference.Initializer"></a>
 
@@ -8375,6 +8427,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersi
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList.Initializer"></a>
 
 ```go
@@ -8523,6 +8577,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference.Initializer"></a>
 
@@ -8823,6 +8879,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersi
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesOutputReference.Initializer"></a>
 
@@ -9267,6 +9325,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfigurationRules
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference.Initializer"></a>
 
 ```go
@@ -9549,6 +9609,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfigurationRulesTransition
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList <a name="DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList.Initializer"></a>
 
 ```go
@@ -9697,6 +9759,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference.Initializer"></a>
 
@@ -9998,6 +10062,8 @@ func InternalValue() DataAwsccS3BucketLifecycleConfigurationRulesTransitions
 
 ### DataAwsccS3BucketLoggingConfigurationOutputReference <a name="DataAwsccS3BucketLoggingConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -10280,6 +10346,8 @@ func InternalValue() DataAwsccS3BucketLoggingConfiguration
 
 ### DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference <a name="DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference.Initializer"></a>
 
 ```go
@@ -10551,6 +10619,8 @@ func InternalValue() DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormat
 
 ### DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference <a name="DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference.Initializer"></a>
 
 ```go
@@ -10810,6 +10880,8 @@ func InternalValue() DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatP
 
 
 ### DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.Initializer"></a>
 
@@ -11115,6 +11187,8 @@ func InternalValue() DataAwsccS3BucketMetadataConfigurationAnnotationTableConfig
 
 ### DataAwsccS3BucketMetadataConfigurationDestinationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationDestinationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationDestinationOutputReference.Initializer"></a>
 
 ```go
@@ -11396,6 +11470,8 @@ func InternalValue() DataAwsccS3BucketMetadataConfigurationDestination
 
 
 ### DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.Initializer"></a>
 
@@ -11690,6 +11766,8 @@ func InternalValue() DataAwsccS3BucketMetadataConfigurationInventoryTableConfigu
 
 ### DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -11960,6 +12038,8 @@ func InternalValue() DataAwsccS3BucketMetadataConfigurationJournalTableConfigura
 
 
 ### DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference.Initializer"></a>
 
@@ -12254,6 +12334,8 @@ func InternalValue() DataAwsccS3BucketMetadataConfigurationJournalTableConfigura
 
 ### DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference.Initializer"></a>
 
 ```go
@@ -12524,6 +12606,8 @@ func InternalValue() DataAwsccS3BucketMetadataConfigurationJournalTableConfigura
 
 
 ### DataAwsccS3BucketMetadataConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationOutputReference.Initializer"></a>
 
@@ -12818,6 +12902,8 @@ func InternalValue() DataAwsccS3BucketMetadataConfiguration
 
 ### DataAwsccS3BucketMetadataTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -13077,6 +13163,8 @@ func InternalValue() DataAwsccS3BucketMetadataTableConfiguration
 
 
 ### DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference <a name="DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference.Initializer"></a>
 
@@ -13371,6 +13459,8 @@ func InternalValue() DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinat
 
 ### DataAwsccS3BucketMetricsConfigurationsList <a name="DataAwsccS3BucketMetricsConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsList.Initializer"></a>
 
 ```go
@@ -13519,6 +13609,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketMetricsConfigurationsOutputReference <a name="DataAwsccS3BucketMetricsConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsOutputReference.Initializer"></a>
 
@@ -13831,6 +13923,8 @@ func InternalValue() DataAwsccS3BucketMetricsConfigurations
 
 ### DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference <a name="DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -14091,6 +14185,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfigurationEventBridgeConfig
 
 ### DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList <a name="DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList.Initializer"></a>
 
 ```go
@@ -14239,6 +14335,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference <a name="DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference.Initializer"></a>
 
@@ -14540,6 +14638,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfigurationLambdaConfigurati
 
 ### DataAwsccS3BucketNotificationConfigurationOutputReference <a name="DataAwsccS3BucketNotificationConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -14833,6 +14933,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfiguration
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference.Initializer"></a>
 
 ```go
@@ -15092,6 +15194,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfigurationQueueConfiguratio
 
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference.Initializer"></a>
 
@@ -15353,6 +15457,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfigurationQueueConfiguratio
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList.Initializer"></a>
 
 ```go
@@ -15501,6 +15607,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference.Initializer"></a>
 
@@ -15791,6 +15899,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfigurationQueueConfiguratio
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList.Initializer"></a>
 
 ```go
@@ -15939,6 +16049,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference.Initializer"></a>
 
@@ -16240,6 +16352,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfigurationQueueConfiguratio
 
 ### DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList <a name="DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList.Initializer"></a>
 
 ```go
@@ -16388,6 +16502,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference <a name="DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference.Initializer"></a>
 
@@ -16689,6 +16805,8 @@ func InternalValue() DataAwsccS3BucketNotificationConfigurationTopicConfiguratio
 
 ### DataAwsccS3BucketObjectLockConfigurationOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -16960,6 +17078,8 @@ func InternalValue() DataAwsccS3BucketObjectLockConfiguration
 
 ### DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference.Initializer"></a>
 
 ```go
@@ -17230,6 +17350,8 @@ func InternalValue() DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentio
 
 
 ### DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference.Initializer"></a>
 
@@ -17524,6 +17646,8 @@ func InternalValue() DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentio
 
 ### DataAwsccS3BucketObjectLockConfigurationRuleOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationRuleOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleOutputReference.Initializer"></a>
 
 ```go
@@ -17783,6 +17907,8 @@ func InternalValue() DataAwsccS3BucketObjectLockConfigurationRule
 
 
 ### DataAwsccS3BucketOwnershipControlsOutputReference <a name="DataAwsccS3BucketOwnershipControlsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsOutputReference.Initializer"></a>
 
@@ -18044,6 +18170,8 @@ func InternalValue() DataAwsccS3BucketOwnershipControls
 
 ### DataAwsccS3BucketOwnershipControlsRulesList <a name="DataAwsccS3BucketOwnershipControlsRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesList.Initializer"></a>
 
 ```go
@@ -18192,6 +18320,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketOwnershipControlsRulesOutputReference <a name="DataAwsccS3BucketOwnershipControlsRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesOutputReference.Initializer"></a>
 
@@ -18470,6 +18600,8 @@ func InternalValue() DataAwsccS3BucketOwnershipControlsRules
 
 
 ### DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference <a name="DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference.Initializer"></a>
 
@@ -18764,6 +18896,8 @@ func InternalValue() DataAwsccS3BucketPublicAccessBlockConfiguration
 
 ### DataAwsccS3BucketReplicationConfigurationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -19035,6 +19169,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfiguration
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference.Initializer"></a>
 
 ```go
@@ -19295,6 +19431,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesDestinationAc
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -19554,6 +19692,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesDestinationEn
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.Initializer"></a>
 
@@ -19825,6 +19965,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesDestinationMe
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference.Initializer"></a>
 
@@ -20152,6 +20294,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesDestination
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference.Initializer"></a>
 
 ```go
@@ -20423,6 +20567,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesDestinationRe
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference.Initializer"></a>
 
 ```go
@@ -20682,6 +20828,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesDestinationRe
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference.Initializer"></a>
 
@@ -20953,6 +21101,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesFilterAnd
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference.Initializer"></a>
 
@@ -21236,6 +21386,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesFilter
 
 ### DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference.Initializer"></a>
 
 ```go
@@ -21507,6 +21659,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilt
 
 ### DataAwsccS3BucketReplicationConfigurationRulesList <a name="DataAwsccS3BucketReplicationConfigurationRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesList.Initializer"></a>
 
 ```go
@@ -21655,6 +21809,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesOutputReference.Initializer"></a>
 
@@ -22011,6 +22167,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRules
 
 ### DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.Initializer"></a>
 
 ```go
@@ -22282,6 +22440,8 @@ func InternalValue() DataAwsccS3BucketReplicationConfigurationRulesSourceSelecti
 
 ### DataAwsccS3BucketTagsList <a name="DataAwsccS3BucketTagsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsList.Initializer"></a>
 
 ```go
@@ -22430,6 +22590,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketTagsOutputReference <a name="DataAwsccS3BucketTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsOutputReference.Initializer"></a>
 
@@ -22720,6 +22882,8 @@ func InternalValue() DataAwsccS3BucketTags
 
 ### DataAwsccS3BucketVersioningConfigurationOutputReference <a name="DataAwsccS3BucketVersioningConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketVersioningConfigurationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketVersioningConfigurationOutputReference.Initializer"></a>
 
 ```go
@@ -22979,6 +23143,8 @@ func InternalValue() DataAwsccS3BucketVersioningConfiguration
 
 
 ### DataAwsccS3BucketWebsiteConfigurationOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationOutputReference.Initializer"></a>
 
@@ -23273,6 +23439,8 @@ func InternalValue() DataAwsccS3BucketWebsiteConfiguration
 
 ### DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference.Initializer"></a>
 
 ```go
@@ -23544,6 +23712,8 @@ func InternalValue() DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsTo
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesList <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesList.Initializer"></a>
 
 ```go
@@ -23692,6 +23862,8 @@ func Fqn() *string
 
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference.Initializer"></a>
 
@@ -23981,6 +24153,8 @@ func InternalValue() DataAwsccS3BucketWebsiteConfigurationRoutingRules
 
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference.Initializer"></a>
 
@@ -24285,6 +24459,8 @@ func InternalValue() DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRu
 
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### CloudtrailChannel <a name="CloudtrailChannel" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel awscc_cloudtrail_channel}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel | awscc_cloudtrail_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannel.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 One or more resources to which events arriving through a channel are logged and stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#destinations CloudtrailChannel#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#destinations | CloudtrailChannel#destinations}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#name CloudtrailChannel#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#name | CloudtrailChannel#name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of an on-premises storage solution or application, or a partner event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#source CloudtrailChannel#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#source | CloudtrailChannel#source}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#tags CloudtrailChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#tags | CloudtrailChannel#tags}
 
 ---
 
@@ -678,7 +680,7 @@ The construct id used in the generated config for the CloudtrailChannel to impor
 
 The id of the existing CloudtrailChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1103,7 +1105,7 @@ public IResolvable|java.util.List<CloudtrailChannelDestinations> getDestinations
 
 One or more resources to which events arriving through a channel are logged and stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#destinations CloudtrailChannel#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#destinations | CloudtrailChannel#destinations}
 
 ---
 
@@ -1117,7 +1119,7 @@ public java.lang.String getName();
 
 The name of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#name CloudtrailChannel#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#name | CloudtrailChannel#name}
 
 ---
 
@@ -1131,7 +1133,7 @@ public java.lang.String getSource();
 
 The ARN of an on-premises storage solution or application, or a partner event source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#source CloudtrailChannel#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#source | CloudtrailChannel#source}
 
 ---
 
@@ -1145,7 +1147,7 @@ public IResolvable|java.util.List<CloudtrailChannelTags> getTags();
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#tags CloudtrailChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#tags | CloudtrailChannel#tags}
 
 ---
 
@@ -1181,7 +1183,7 @@ public java.lang.String getLocation();
 
 The ARN of a resource that receives events from a channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#location CloudtrailChannel#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#location | CloudtrailChannel#location}
 
 ---
 
@@ -1195,7 +1197,7 @@ public java.lang.String getType();
 
 The type of destination for events arriving from a channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#type CloudtrailChannel#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#type | CloudtrailChannel#type}
 
 ---
 
@@ -1233,7 +1235,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#key CloudtrailChannel#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#key | CloudtrailChannel#key}
 
 ---
 
@@ -1249,13 +1251,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#value CloudtrailChannel#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudtrail_channel#value | CloudtrailChannel#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CloudtrailChannelDestinationsList <a name="CloudtrailChannelDestinationsList" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelDestinationsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelDestinationsList.Initializer"></a>
 
@@ -1416,6 +1420,8 @@ public IResolvable|java.util.List<CloudtrailChannelDestinations> getInternalValu
 
 
 ### CloudtrailChannelDestinationsOutputReference <a name="CloudtrailChannelDestinationsOutputReference" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelDestinationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelDestinationsOutputReference.Initializer"></a>
 
@@ -1742,6 +1748,8 @@ public IResolvable|CloudtrailChannelDestinations getInternalValue();
 
 ### CloudtrailChannelTagsList <a name="CloudtrailChannelTagsList" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelTagsList.Initializer"></a>
 
 ```java
@@ -1901,6 +1909,8 @@ public IResolvable|java.util.List<CloudtrailChannelTags> getInternalValue();
 
 
 ### CloudtrailChannelTagsOutputReference <a name="CloudtrailChannelTagsOutputReference" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudtrailChannel.CloudtrailChannelTagsOutputReference.Initializer"></a>
 

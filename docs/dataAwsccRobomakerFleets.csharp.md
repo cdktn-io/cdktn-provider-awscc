@@ -4,7 +4,9 @@
 
 ### DataAwsccRobomakerFleets <a name="DataAwsccRobomakerFleets" id="@cdktn/provider-awscc.dataAwsccRobomakerFleets.DataAwsccRobomakerFleets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/robomaker_fleets awscc_robomaker_fleets}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/robomaker_fleets | awscc_robomaker_fleets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRobomakerFleets.DataAwsccRobomakerFleets.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccRobomakerFleets t
 
 The id of the existing DataAwsccRobomakerFleets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/robomaker_fleets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/robomaker_fleets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

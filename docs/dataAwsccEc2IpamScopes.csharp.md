@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2IpamScopes <a name="DataAwsccEc2IpamScopes" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scopes awscc_ec2_ipam_scopes}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scopes | awscc_ec2_ipam_scopes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2IpamScopes.DataAwsccEc2IpamScopes.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2IpamScopes to 
 
 The id of the existing DataAwsccEc2IpamScopes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scopes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_ipam_scopes#import | import section} in the documentation of this resource for the id to use
 
 ---
 

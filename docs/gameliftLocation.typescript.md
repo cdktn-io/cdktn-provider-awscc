@@ -4,7 +4,9 @@
 
 ### GameliftLocation <a name="GameliftLocation" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location awscc_gamelift_location}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location | awscc_gamelift_location}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocation.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the GameliftLocation to import
 
 The id of the existing GameliftLocation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -826,7 +828,7 @@ const gameliftLocationConfig: gameliftLocation.GameliftLocationConfig = { ... }
 | <code><a href="#@cdktn/provider-awscc.gameliftLocation.GameliftLocationConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.gameliftLocation.GameliftLocationConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.gameliftLocation.GameliftLocationConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.gameliftLocation.GameliftLocationConfig.property.locationName">locationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#location_name GameliftLocation#location_name}. |
+| <code><a href="#@cdktn/provider-awscc.gameliftLocation.GameliftLocationConfig.property.locationName">locationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#location_name \| GameliftLocation#location_name}. |
 | <code><a href="#@cdktn/provider-awscc.gameliftLocation.GameliftLocationConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.gameliftLocation.GameliftLocationTags">GameliftLocationTags</a>[]</code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -909,7 +911,7 @@ public readonly locationName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#location_name GameliftLocation#location_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#location_name | GameliftLocation#location_name}.
 
 ---
 
@@ -923,7 +925,7 @@ public readonly tags: IResolvable | GameliftLocationTags[];
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#tags GameliftLocation#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#tags | GameliftLocation#tags}
 
 ---
 
@@ -958,7 +960,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#key GameliftLocation#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#key | GameliftLocation#key}
 
 ---
 
@@ -972,13 +974,15 @@ public readonly value: string;
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#value GameliftLocation#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/gamelift_location#value | GameliftLocation#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GameliftLocationTagsList <a name="GameliftLocationTagsList" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationTagsList.Initializer"></a>
 
@@ -1139,6 +1143,8 @@ public readonly internalValue: IResolvable | GameliftLocationTags[];
 
 
 ### GameliftLocationTagsOutputReference <a name="GameliftLocationTagsOutputReference" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.gameliftLocation.GameliftLocationTagsOutputReference.Initializer"></a>
 

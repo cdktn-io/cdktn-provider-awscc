@@ -4,7 +4,9 @@
 
 ### DataAwsccDirectconnectLags <a name="DataAwsccDirectconnectLags" id="@cdktn/provider-awscc.dataAwsccDirectconnectLags.DataAwsccDirectconnectLags"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/directconnect_lags awscc_directconnect_lags}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/directconnect_lags | awscc_directconnect_lags}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDirectconnectLags.DataAwsccDirectconnectLags.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccDirectconnectLags
 
 The id of the existing DataAwsccDirectconnectLags that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/directconnect_lags#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/directconnect_lags#import | import section} in the documentation of this resource for the id to use
 
 ---
 

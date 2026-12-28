@@ -4,7 +4,9 @@
 
 ### SmsvoiceRegistration <a name="SmsvoiceRegistration" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration awscc_smsvoice_registration}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration | awscc_smsvoice_registration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistration.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the SmsvoiceRegistration to im
 
 The id of the existing SmsvoiceRegistration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -965,7 +967,7 @@ public string RegistrationType { get; set; }
 
 The type of registration form to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#registration_type SmsvoiceRegistration#registration_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#registration_type | SmsvoiceRegistration#registration_type}
 
 ---
 
@@ -979,7 +981,7 @@ public IResolvable|SmsvoiceRegistrationTags[] Tags { get; set; }
 
 An array of tags (key and value pairs) to associate with the registration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#tags SmsvoiceRegistration#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#tags | SmsvoiceRegistration#tags}
 
 ---
 
@@ -1015,7 +1017,7 @@ public string Key { get; set; }
 
 The key identifier, or name, of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#key SmsvoiceRegistration#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#key | SmsvoiceRegistration#key}
 
 ---
 
@@ -1029,13 +1031,15 @@ public string Value { get; set; }
 
 The string value associated with the key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#value SmsvoiceRegistration#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration#value | SmsvoiceRegistration#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SmsvoiceRegistrationTagsList <a name="SmsvoiceRegistrationTagsList" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsList.Initializer"></a>
 
@@ -1196,6 +1200,8 @@ public IResolvable|SmsvoiceRegistrationTags[] InternalValue { get; }
 
 
 ### SmsvoiceRegistrationTagsOutputReference <a name="SmsvoiceRegistrationTagsOutputReference" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistration.SmsvoiceRegistrationTagsOutputReference.Initializer"></a>
 

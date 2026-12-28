@@ -4,7 +4,9 @@
 
 ### WisdomQuickResponse <a name="WisdomQuickResponse" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponse"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response awscc_wisdom_quick_response}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response | awscc_wisdom_quick_response}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponse.Initializer"></a>
 
@@ -619,7 +621,7 @@ The construct id used in the generated config for the WisdomQuickResponse to imp
 
 The id of the existing WisdomQuickResponse that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1245,7 +1247,7 @@ public WisdomQuickResponseContent Content { get; set; }
 
 The container of quick response content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#content WisdomQuickResponse#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#content | WisdomQuickResponse#content}
 
 ---
 
@@ -1259,7 +1261,7 @@ public string KnowledgeBaseArn { get; set; }
 
 The Amazon Resource Name (ARN) of the knowledge base.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#knowledge_base_arn WisdomQuickResponse#knowledge_base_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#knowledge_base_arn | WisdomQuickResponse#knowledge_base_arn}
 
 ---
 
@@ -1273,7 +1275,7 @@ public string Name { get; set; }
 
 The name of the quick response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#name WisdomQuickResponse#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#name | WisdomQuickResponse#name}
 
 ---
 
@@ -1287,7 +1289,7 @@ public string[] Channels { get; set; }
 
 The Amazon Connect contact channels this quick response applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#channels WisdomQuickResponse#channels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#channels | WisdomQuickResponse#channels}
 
 ---
 
@@ -1304,7 +1306,7 @@ The media type of the quick response content.
 * Use application/x.quickresponse;format=plain for quick response written in plain text.
 * Use application/x.quickresponse;format=markdown for quick response written in richtext.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#content_type WisdomQuickResponse#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#content_type | WisdomQuickResponse#content_type}
 
 ---
 
@@ -1318,7 +1320,7 @@ public string Description { get; set; }
 
 The description of the quick response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#description WisdomQuickResponse#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#description | WisdomQuickResponse#description}
 
 ---
 
@@ -1332,7 +1334,7 @@ public WisdomQuickResponseGroupingConfiguration GroupingConfiguration { get; set
 
 The configuration information of the user groups that the quick response is accessible to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#grouping_configuration WisdomQuickResponse#grouping_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#grouping_configuration | WisdomQuickResponse#grouping_configuration}
 
 ---
 
@@ -1346,7 +1348,7 @@ public bool|IResolvable IsActive { get; set; }
 
 Whether the quick response is active.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#is_active WisdomQuickResponse#is_active}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#is_active | WisdomQuickResponse#is_active}
 
 ---
 
@@ -1362,7 +1364,7 @@ The language code value for the language in which the quick response is written.
 
 The supported language codes include de_DE, en_US, es_ES, fr_FR, id_ID, it_IT, ja_JP, ko_KR, pt_BR, zh_CN, zh_TW
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#language WisdomQuickResponse#language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#language | WisdomQuickResponse#language}
 
 ---
 
@@ -1376,7 +1378,7 @@ public string ShortcutKey { get; set; }
 
 The shortcut key of the quick response. The value should be unique across the knowledge base.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#shortcut_key WisdomQuickResponse#shortcut_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#shortcut_key | WisdomQuickResponse#shortcut_key}
 
 ---
 
@@ -1390,7 +1392,7 @@ public IResolvable|WisdomQuickResponseTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#tags WisdomQuickResponse#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#tags | WisdomQuickResponse#tags}
 
 ---
 
@@ -1424,7 +1426,7 @@ public string Content { get; set; }
 
 The content of the quick response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#content WisdomQuickResponse#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#content | WisdomQuickResponse#content}
 
 ---
 
@@ -1499,7 +1501,7 @@ public string Criteria { get; set; }
 
 The criteria used for grouping Amazon Q in Connect users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#criteria WisdomQuickResponse#criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#criteria | WisdomQuickResponse#criteria}
 
 ---
 
@@ -1513,7 +1515,7 @@ public string[] Values { get; set; }
 
 The list of values that define different groups of Amazon Q in Connect users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#values WisdomQuickResponse#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#values | WisdomQuickResponse#values}
 
 ---
 
@@ -1551,7 +1553,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#key WisdomQuickResponse#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#key | WisdomQuickResponse#key}
 
 ---
 
@@ -1567,13 +1569,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#value WisdomQuickResponse#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_quick_response#value | WisdomQuickResponse#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WisdomQuickResponseContentOutputReference <a name="WisdomQuickResponseContentOutputReference" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseContentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseContentOutputReference.Initializer"></a>
 
@@ -1853,6 +1857,8 @@ public IResolvable|WisdomQuickResponseContent InternalValue { get; }
 
 ### WisdomQuickResponseContentsMarkdownOutputReference <a name="WisdomQuickResponseContentsMarkdownOutputReference" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseContentsMarkdownOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseContentsMarkdownOutputReference.Initializer"></a>
 
 ```csharp
@@ -2112,6 +2118,8 @@ public WisdomQuickResponseContentsMarkdown InternalValue { get; }
 
 
 ### WisdomQuickResponseContentsOutputReference <a name="WisdomQuickResponseContentsOutputReference" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseContentsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseContentsOutputReference.Initializer"></a>
 
@@ -2383,6 +2391,8 @@ public WisdomQuickResponseContents InternalValue { get; }
 
 
 ### WisdomQuickResponseGroupingConfigurationOutputReference <a name="WisdomQuickResponseGroupingConfigurationOutputReference" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseGroupingConfigurationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseGroupingConfigurationOutputReference.Initializer"></a>
 
@@ -2691,6 +2701,8 @@ public IResolvable|WisdomQuickResponseGroupingConfiguration InternalValue { get;
 
 ### WisdomQuickResponseTagsList <a name="WisdomQuickResponseTagsList" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseTagsList.Initializer"></a>
 
 ```csharp
@@ -2850,6 +2862,8 @@ public IResolvable|WisdomQuickResponseTags[] InternalValue { get; }
 
 
 ### WisdomQuickResponseTagsOutputReference <a name="WisdomQuickResponseTagsOutputReference" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomQuickResponse.WisdomQuickResponseTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2TrafficMirrorTargets <a name="DataAwsccEc2TrafficMirrorTargets" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTargets.DataAwsccEc2TrafficMirrorTargets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_traffic_mirror_targets awscc_ec2_traffic_mirror_targets}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_traffic_mirror_targets | awscc_ec2_traffic_mirror_targets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TrafficMirrorTargets.DataAwsccEc2TrafficMirrorTargets.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccEc2TrafficMirrorT
 
 The id of the existing DataAwsccEc2TrafficMirrorTargets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_traffic_mirror_targets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_traffic_mirror_targets#import | import section} in the documentation of this resource for the id to use
 
 ---
 

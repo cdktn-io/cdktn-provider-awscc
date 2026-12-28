@@ -4,7 +4,9 @@
 
 ### FsxStorageVirtualMachine <a name="FsxStorageVirtualMachine" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachine"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine awscc_fsx_storage_virtual_machine}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine | awscc_fsx_storage_virtual_machine}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachine.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the FsxStorageVirtualMachine t
 
 The id of the existing FsxStorageVirtualMachine that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -980,7 +982,7 @@ The NetBIOS name of the Active Directory computer object that will be created fo
 
 Minimum values: 1. Maximum values: 15. Pattern: `^[^\u0000\u0085\u2028\u2029\r\n]{1,255}$`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#net_bios_name FsxStorageVirtualMachine#net_bios_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#net_bios_name | FsxStorageVirtualMachine#net_bios_name}
 
 ---
 
@@ -994,7 +996,7 @@ public readonly selfManagedActiveDirectoryConfiguration: FsxStorageVirtualMachin
 
 The configuration that Amazon FSx uses to join the ONTAP storage virtual machine (SVM) to your self-managed (including on-premises) Microsoft Active Directory directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#self_managed_active_directory_configuration FsxStorageVirtualMachine#self_managed_active_directory_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#self_managed_active_directory_configuration | FsxStorageVirtualMachine#self_managed_active_directory_configuration}
 
 ---
 
@@ -1034,7 +1036,7 @@ A list of IP addresses of DNS servers or domain controllers in the self-managed 
 
 Minimum: 1. Maximum: 3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#dns_ips FsxStorageVirtualMachine#dns_ips}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#dns_ips | FsxStorageVirtualMachine#dns_ips}
 
 ---
 
@@ -1050,7 +1052,7 @@ The Amazon Resource Name (ARN) of the AWS Secrets Manager secret containing the 
 
 Minimum: 64. Maximum: 1024.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#domain_join_service_account_secret FsxStorageVirtualMachine#domain_join_service_account_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#domain_join_service_account_secret | FsxStorageVirtualMachine#domain_join_service_account_secret}
 
 ---
 
@@ -1064,7 +1066,7 @@ public readonly domainName: string;
 
 The fully qualified domain name of the self-managed AD directory, such as corp.example.com. Minimum: 1. Maximum: 255. Pattern: `^[^\u0000\u0085\u2028\u2029\r\n]{1,255}$`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#domain_name FsxStorageVirtualMachine#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#domain_name | FsxStorageVirtualMachine#domain_name}
 
 ---
 
@@ -1080,7 +1082,7 @@ The name of the domain group whose members are granted administrative privileges
 
 Minimum: 1. Maximum: 256. Pattern: `^[^\u0000\u0085\u2028\u2029\r\n]{1,256}$`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#file_system_administrators_group FsxStorageVirtualMachine#file_system_administrators_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#file_system_administrators_group | FsxStorageVirtualMachine#file_system_administrators_group}
 
 ---
 
@@ -1096,7 +1098,7 @@ The fully qualified distinguished name of the organizational unit within your se
 
 Minimum: 1. Maximum: 2000. Pattern: `^[^\u0000\u0085\u2028\u2029\r\n]{1,2000}$`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#organizational_unit_distinguished_name FsxStorageVirtualMachine#organizational_unit_distinguished_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#organizational_unit_distinguished_name | FsxStorageVirtualMachine#organizational_unit_distinguished_name}
 
 ---
 
@@ -1112,7 +1114,7 @@ The password for the service account on your self-managed AD domain that Amazon 
 
 Minimum: 1. Maximum: 256. Pattern: `^.{1,256}$`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#password FsxStorageVirtualMachine#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#password | FsxStorageVirtualMachine#password}
 
 ---
 
@@ -1128,7 +1130,7 @@ The user name for the service account on your self-managed AD domain that Amazon
 
 Minimum: 1. Maximum: 256. Pattern: `^[^\u0000\u0085\u2028\u2029\r\n]{1,256}$`
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#user_name FsxStorageVirtualMachine#user_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#user_name | FsxStorageVirtualMachine#user_name}
 
 ---
 
@@ -1242,7 +1244,7 @@ public readonly fileSystemId: string;
 
 Specifies the FSx for ONTAP file system on which to create the SVM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#file_system_id FsxStorageVirtualMachine#file_system_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#file_system_id | FsxStorageVirtualMachine#file_system_id}
 
 ---
 
@@ -1256,7 +1258,7 @@ public readonly name: string;
 
 The name of the SVM. Pattern: `^[^\u0000\u0085\u2028\u2029\r\n]{1,47}$`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#name FsxStorageVirtualMachine#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#name | FsxStorageVirtualMachine#name}
 
 ---
 
@@ -1270,7 +1272,7 @@ public readonly activeDirectoryConfiguration: FsxStorageVirtualMachineActiveDire
 
 Describes the Microsoft Active Directory configuration to which the SVM is joined, if applicable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#active_directory_configuration FsxStorageVirtualMachine#active_directory_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#active_directory_configuration | FsxStorageVirtualMachine#active_directory_configuration}
 
 ---
 
@@ -1284,7 +1286,7 @@ public readonly rootVolumeSecurityStyle: string;
 
 The security style of the root volume of the SVM. Allowed values: UNIX | NTFS | MIXED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#root_volume_security_style FsxStorageVirtualMachine#root_volume_security_style}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#root_volume_security_style | FsxStorageVirtualMachine#root_volume_security_style}
 
 ---
 
@@ -1298,7 +1300,7 @@ public readonly svmAdminPassword: string;
 
 Specifies the password to use when logging on to the SVM using a secure shell (SSH) connection to the SVM's management endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#svm_admin_password FsxStorageVirtualMachine#svm_admin_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#svm_admin_password | FsxStorageVirtualMachine#svm_admin_password}
 
 ---
 
@@ -1312,7 +1314,7 @@ public readonly tags: IResolvable | FsxStorageVirtualMachineTags[];
 
 A list of Tag values, with a maximum of 50 elements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#tags FsxStorageVirtualMachine#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#tags | FsxStorageVirtualMachine#tags}
 
 ---
 
@@ -1330,8 +1332,8 @@ const fsxStorageVirtualMachineTags: fsxStorageVirtualMachine.FsxStorageVirtualMa
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#key FsxStorageVirtualMachine#key}. |
-| <code><a href="#@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#value FsxStorageVirtualMachine#value}. |
+| <code><a href="#@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#key \| FsxStorageVirtualMachine#key}. |
+| <code><a href="#@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#value \| FsxStorageVirtualMachine#value}. |
 
 ---
 
@@ -1343,7 +1345,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#key FsxStorageVirtualMachine#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#key | FsxStorageVirtualMachine#key}.
 
 ---
 
@@ -1355,13 +1357,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#value FsxStorageVirtualMachine#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/fsx_storage_virtual_machine#value | FsxStorageVirtualMachine#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference <a name="FsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationOutputReference.Initializer"></a>
 
@@ -1682,6 +1686,8 @@ public readonly internalValue: IResolvable | FsxStorageVirtualMachineActiveDirec
 
 
 ### FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference <a name="FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineActiveDirectoryConfigurationSelfManagedActiveDirectoryConfigurationOutputReference.Initializer"></a>
 
@@ -2135,6 +2141,8 @@ public readonly internalValue: IResolvable | FsxStorageVirtualMachineActiveDirec
 
 ### FsxStorageVirtualMachineTagsList <a name="FsxStorageVirtualMachineTagsList" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTagsList.Initializer"></a>
 
 ```typescript
@@ -2294,6 +2302,8 @@ public readonly internalValue: IResolvable | FsxStorageVirtualMachineTags[];
 
 
 ### FsxStorageVirtualMachineTagsOutputReference <a name="FsxStorageVirtualMachineTagsOutputReference" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.fsxStorageVirtualMachine.FsxStorageVirtualMachineTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### S3StorageLensGroup <a name="S3StorageLensGroup" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group awscc_s3_storage_lens_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group | awscc_s3_storage_lens_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroup.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Sets the Storage Lens Group filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#filter S3StorageLensGroup#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#filter | S3StorageLensGroup#filter}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name that identifies the Amazon S3 Storage Lens Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#name S3StorageLensGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#name | S3StorageLensGroup#name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A set of tags (key-value pairs) for this Amazon S3 Storage Lens Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#tags S3StorageLensGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#tags | S3StorageLensGroup#tags}
 
 ---
 
@@ -575,7 +577,7 @@ def put_filter(
 
 The Storage Lens group will include objects that match all of the specified filter values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#and S3StorageLensGroup#and}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#and | S3StorageLensGroup#and}
 
 ---
 
@@ -585,7 +587,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match any of the specified prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix S3StorageLensGroup#match_any_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix | S3StorageLensGroup#match_any_prefix}
 
 ---
 
@@ -595,7 +597,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match any of the specified suffixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix S3StorageLensGroup#match_any_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix | S3StorageLensGroup#match_any_suffix}
 
 ---
 
@@ -605,7 +607,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match any of the specified object tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag S3StorageLensGroup#match_any_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag | S3StorageLensGroup#match_any_tag}
 
 ---
 
@@ -615,7 +617,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match all of the specified values for the minimum and maximum object age.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age S3StorageLensGroup#match_object_age}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age | S3StorageLensGroup#match_object_age}
 
 ---
 
@@ -625,7 +627,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match all of the specified values for the minimum and maximum object size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size S3StorageLensGroup#match_object_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size | S3StorageLensGroup#match_object_size}
 
 ---
 
@@ -635,7 +637,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Storage Lens group will include objects that match any of the specified filter values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#or S3StorageLensGroup#or}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#or | S3StorageLensGroup#or}
 
 ---
 
@@ -773,7 +775,7 @@ The construct id used in the generated config for the S3StorageLensGroup to impo
 
 The id of the existing S3StorageLensGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1174,7 +1176,7 @@ filter: S3StorageLensGroupFilter
 
 Sets the Storage Lens Group filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#filter S3StorageLensGroup#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#filter | S3StorageLensGroup#filter}
 
 ---
 
@@ -1188,7 +1190,7 @@ name: str
 
 The name that identifies the Amazon S3 Storage Lens Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#name S3StorageLensGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#name | S3StorageLensGroup#name}
 
 ---
 
@@ -1202,7 +1204,7 @@ tags: IResolvable | typing.List[S3StorageLensGroupTags]
 
 A set of tags (key-value pairs) for this Amazon S3 Storage Lens Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#tags S3StorageLensGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#tags | S3StorageLensGroup#tags}
 
 ---
 
@@ -1248,7 +1250,7 @@ and: S3StorageLensGroupFilterAnd
 
 The Storage Lens group will include objects that match all of the specified filter values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#and S3StorageLensGroup#and}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#and | S3StorageLensGroup#and}
 
 ---
 
@@ -1262,7 +1264,7 @@ match_any_prefix: typing.List[str]
 
 Filter to match any of the specified prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix S3StorageLensGroup#match_any_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix | S3StorageLensGroup#match_any_prefix}
 
 ---
 
@@ -1276,7 +1278,7 @@ match_any_suffix: typing.List[str]
 
 Filter to match any of the specified suffixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix S3StorageLensGroup#match_any_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix | S3StorageLensGroup#match_any_suffix}
 
 ---
 
@@ -1290,7 +1292,7 @@ match_any_tag: IResolvable | typing.List[S3StorageLensGroupFilterMatchAnyTag]
 
 Filter to match any of the specified object tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag S3StorageLensGroup#match_any_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag | S3StorageLensGroup#match_any_tag}
 
 ---
 
@@ -1304,7 +1306,7 @@ match_object_age: S3StorageLensGroupFilterMatchObjectAge
 
 Filter to match all of the specified values for the minimum and maximum object age.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age S3StorageLensGroup#match_object_age}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age | S3StorageLensGroup#match_object_age}
 
 ---
 
@@ -1318,7 +1320,7 @@ match_object_size: S3StorageLensGroupFilterMatchObjectSize
 
 Filter to match all of the specified values for the minimum and maximum object size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size S3StorageLensGroup#match_object_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size | S3StorageLensGroup#match_object_size}
 
 ---
 
@@ -1332,7 +1334,7 @@ or: S3StorageLensGroupFilterOr
 
 The Storage Lens group will include objects that match any of the specified filter values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#or S3StorageLensGroup#or}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#or | S3StorageLensGroup#or}
 
 ---
 
@@ -1374,7 +1376,7 @@ match_any_prefix: typing.List[str]
 
 Filter to match any of the specified prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix S3StorageLensGroup#match_any_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix | S3StorageLensGroup#match_any_prefix}
 
 ---
 
@@ -1388,7 +1390,7 @@ match_any_suffix: typing.List[str]
 
 Filter to match any of the specified suffixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix S3StorageLensGroup#match_any_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix | S3StorageLensGroup#match_any_suffix}
 
 ---
 
@@ -1402,7 +1404,7 @@ match_any_tag: IResolvable | typing.List[S3StorageLensGroupFilterAndMatchAnyTag]
 
 Filter to match any of the specified object tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag S3StorageLensGroup#match_any_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag | S3StorageLensGroup#match_any_tag}
 
 ---
 
@@ -1416,7 +1418,7 @@ match_object_age: S3StorageLensGroupFilterAndMatchObjectAge
 
 Filter to match all of the specified values for the minimum and maximum object age.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age S3StorageLensGroup#match_object_age}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age | S3StorageLensGroup#match_object_age}
 
 ---
 
@@ -1430,7 +1432,7 @@ match_object_size: S3StorageLensGroupFilterAndMatchObjectSize
 
 Filter to match all of the specified values for the minimum and maximum object size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size S3StorageLensGroup#match_object_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size | S3StorageLensGroup#match_object_size}
 
 ---
 
@@ -1451,8 +1453,8 @@ s3StorageLensGroup.S3StorageLensGroupFilterAndMatchAnyTag(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterAndMatchAnyTag.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}. |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterAndMatchAnyTag.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterAndMatchAnyTag.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key \| S3StorageLensGroup#key}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterAndMatchAnyTag.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value \| S3StorageLensGroup#value}. |
 
 ---
 
@@ -1464,7 +1466,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key | S3StorageLensGroup#key}.
 
 ---
 
@@ -1476,7 +1478,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value | S3StorageLensGroup#value}.
 
 ---
 
@@ -1512,7 +1514,7 @@ days_greater_than: typing.Union[int, float]
 
 Minimum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than S3StorageLensGroup#days_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than | S3StorageLensGroup#days_greater_than}
 
 ---
 
@@ -1526,7 +1528,7 @@ days_less_than: typing.Union[int, float]
 
 Maximum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than S3StorageLensGroup#days_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than | S3StorageLensGroup#days_less_than}
 
 ---
 
@@ -1562,7 +1564,7 @@ bytes_greater_than: typing.Union[int, float]
 
 Minimum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than S3StorageLensGroup#bytes_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than | S3StorageLensGroup#bytes_greater_than}
 
 ---
 
@@ -1576,7 +1578,7 @@ bytes_less_than: typing.Union[int, float]
 
 Maximum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than S3StorageLensGroup#bytes_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than | S3StorageLensGroup#bytes_less_than}
 
 ---
 
@@ -1597,8 +1599,8 @@ s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTag(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTag.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}. |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTag.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTag.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key \| S3StorageLensGroup#key}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTag.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value \| S3StorageLensGroup#value}. |
 
 ---
 
@@ -1610,7 +1612,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key | S3StorageLensGroup#key}.
 
 ---
 
@@ -1622,7 +1624,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value | S3StorageLensGroup#value}.
 
 ---
 
@@ -1658,7 +1660,7 @@ days_greater_than: typing.Union[int, float]
 
 Minimum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than S3StorageLensGroup#days_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than | S3StorageLensGroup#days_greater_than}
 
 ---
 
@@ -1672,7 +1674,7 @@ days_less_than: typing.Union[int, float]
 
 Maximum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than S3StorageLensGroup#days_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than | S3StorageLensGroup#days_less_than}
 
 ---
 
@@ -1708,7 +1710,7 @@ bytes_greater_than: typing.Union[int, float]
 
 Minimum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than S3StorageLensGroup#bytes_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than | S3StorageLensGroup#bytes_greater_than}
 
 ---
 
@@ -1722,7 +1724,7 @@ bytes_less_than: typing.Union[int, float]
 
 Maximum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than S3StorageLensGroup#bytes_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than | S3StorageLensGroup#bytes_less_than}
 
 ---
 
@@ -1764,7 +1766,7 @@ match_any_prefix: typing.List[str]
 
 Filter to match any of the specified prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix S3StorageLensGroup#match_any_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix | S3StorageLensGroup#match_any_prefix}
 
 ---
 
@@ -1778,7 +1780,7 @@ match_any_suffix: typing.List[str]
 
 Filter to match any of the specified suffixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix S3StorageLensGroup#match_any_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix | S3StorageLensGroup#match_any_suffix}
 
 ---
 
@@ -1792,7 +1794,7 @@ match_any_tag: IResolvable | typing.List[S3StorageLensGroupFilterOrMatchAnyTag]
 
 Filter to match any of the specified object tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag S3StorageLensGroup#match_any_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag | S3StorageLensGroup#match_any_tag}
 
 ---
 
@@ -1806,7 +1808,7 @@ match_object_age: S3StorageLensGroupFilterOrMatchObjectAge
 
 Filter to match all of the specified values for the minimum and maximum object age.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age S3StorageLensGroup#match_object_age}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age | S3StorageLensGroup#match_object_age}
 
 ---
 
@@ -1820,7 +1822,7 @@ match_object_size: S3StorageLensGroupFilterOrMatchObjectSize
 
 Filter to match all of the specified values for the minimum and maximum object size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size S3StorageLensGroup#match_object_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size | S3StorageLensGroup#match_object_size}
 
 ---
 
@@ -1841,8 +1843,8 @@ s3StorageLensGroup.S3StorageLensGroupFilterOrMatchAnyTag(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOrMatchAnyTag.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}. |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOrMatchAnyTag.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOrMatchAnyTag.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key \| S3StorageLensGroup#key}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOrMatchAnyTag.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value \| S3StorageLensGroup#value}. |
 
 ---
 
@@ -1854,7 +1856,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key | S3StorageLensGroup#key}.
 
 ---
 
@@ -1866,7 +1868,7 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value | S3StorageLensGroup#value}.
 
 ---
 
@@ -1902,7 +1904,7 @@ days_greater_than: typing.Union[int, float]
 
 Minimum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than S3StorageLensGroup#days_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than | S3StorageLensGroup#days_greater_than}
 
 ---
 
@@ -1916,7 +1918,7 @@ days_less_than: typing.Union[int, float]
 
 Maximum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than S3StorageLensGroup#days_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than | S3StorageLensGroup#days_less_than}
 
 ---
 
@@ -1952,7 +1954,7 @@ bytes_greater_than: typing.Union[int, float]
 
 Minimum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than S3StorageLensGroup#bytes_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than | S3StorageLensGroup#bytes_greater_than}
 
 ---
 
@@ -1966,7 +1968,7 @@ bytes_less_than: typing.Union[int, float]
 
 Maximum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than S3StorageLensGroup#bytes_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than | S3StorageLensGroup#bytes_less_than}
 
 ---
 
@@ -1987,8 +1989,8 @@ s3StorageLensGroup.S3StorageLensGroupTags(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}. |
-| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTags.property.key">key</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key \| S3StorageLensGroup#key}. |
+| <code><a href="#@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTags.property.value">value</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value \| S3StorageLensGroup#value}. |
 
 ---
 
@@ -2000,7 +2002,7 @@ key: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key S3StorageLensGroup#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#key | S3StorageLensGroup#key}.
 
 ---
 
@@ -2012,13 +2014,15 @@ value: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value S3StorageLensGroup#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#value | S3StorageLensGroup#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### S3StorageLensGroupFilterMatchAnyTagList <a name="S3StorageLensGroupFilterMatchAnyTagList" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTagList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTagList.Initializer"></a>
 
@@ -2189,6 +2193,8 @@ internal_value: IResolvable | typing.List[S3StorageLensGroupFilterMatchAnyTag]
 
 
 ### S3StorageLensGroupFilterMatchAnyTagOutputReference <a name="S3StorageLensGroupFilterMatchAnyTagOutputReference" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchAnyTagOutputReference.Initializer"></a>
 
@@ -2542,6 +2548,8 @@ internal_value: IResolvable | S3StorageLensGroupFilterMatchAnyTag
 
 ### S3StorageLensGroupFilterMatchObjectAgeOutputReference <a name="S3StorageLensGroupFilterMatchObjectAgeOutputReference" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchObjectAgeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchObjectAgeOutputReference.Initializer"></a>
 
 ```python
@@ -2873,6 +2881,8 @@ internal_value: IResolvable | S3StorageLensGroupFilterMatchObjectAge
 
 
 ### S3StorageLensGroupFilterMatchObjectSizeOutputReference <a name="S3StorageLensGroupFilterMatchObjectSizeOutputReference" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchObjectSizeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterMatchObjectSizeOutputReference.Initializer"></a>
 
@@ -3206,6 +3216,8 @@ internal_value: IResolvable | S3StorageLensGroupFilterMatchObjectSize
 
 ### S3StorageLensGroupFilterOrOutputReference <a name="S3StorageLensGroupFilterOrOutputReference" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOrOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOrOutputReference.Initializer"></a>
 
 ```python
@@ -3469,7 +3481,7 @@ def put_match_object_age(
 
 Minimum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than S3StorageLensGroup#days_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than | S3StorageLensGroup#days_greater_than}
 
 ---
 
@@ -3479,7 +3491,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Maximum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than S3StorageLensGroup#days_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than | S3StorageLensGroup#days_less_than}
 
 ---
 
@@ -3498,7 +3510,7 @@ def put_match_object_size(
 
 Minimum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than S3StorageLensGroup#bytes_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than | S3StorageLensGroup#bytes_greater_than}
 
 ---
 
@@ -3508,7 +3520,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Maximum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than S3StorageLensGroup#bytes_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than | S3StorageLensGroup#bytes_less_than}
 
 ---
 
@@ -3699,6 +3711,8 @@ internal_value: IResolvable | S3StorageLensGroupFilterOr
 
 
 ### S3StorageLensGroupFilterOutputReference <a name="S3StorageLensGroupFilterOutputReference" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupFilterOutputReference.Initializer"></a>
 
@@ -3956,7 +3970,7 @@ def put_and(
 
 Filter to match any of the specified prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix S3StorageLensGroup#match_any_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix | S3StorageLensGroup#match_any_prefix}
 
 ---
 
@@ -3966,7 +3980,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match any of the specified suffixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix S3StorageLensGroup#match_any_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix | S3StorageLensGroup#match_any_suffix}
 
 ---
 
@@ -3976,7 +3990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match any of the specified object tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag S3StorageLensGroup#match_any_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag | S3StorageLensGroup#match_any_tag}
 
 ---
 
@@ -3986,7 +4000,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match all of the specified values for the minimum and maximum object age.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age S3StorageLensGroup#match_object_age}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age | S3StorageLensGroup#match_object_age}
 
 ---
 
@@ -3996,7 +4010,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match all of the specified values for the minimum and maximum object size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size S3StorageLensGroup#match_object_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size | S3StorageLensGroup#match_object_size}
 
 ---
 
@@ -4029,7 +4043,7 @@ def put_match_object_age(
 
 Minimum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than S3StorageLensGroup#days_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_greater_than | S3StorageLensGroup#days_greater_than}
 
 ---
 
@@ -4039,7 +4053,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Maximum object age to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than S3StorageLensGroup#days_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#days_less_than | S3StorageLensGroup#days_less_than}
 
 ---
 
@@ -4058,7 +4072,7 @@ def put_match_object_size(
 
 Minimum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than S3StorageLensGroup#bytes_greater_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_greater_than | S3StorageLensGroup#bytes_greater_than}
 
 ---
 
@@ -4068,7 +4082,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Maximum object size to which the rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than S3StorageLensGroup#bytes_less_than}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#bytes_less_than | S3StorageLensGroup#bytes_less_than}
 
 ---
 
@@ -4090,7 +4104,7 @@ def put_or(
 
 Filter to match any of the specified prefixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix S3StorageLensGroup#match_any_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_prefix | S3StorageLensGroup#match_any_prefix}
 
 ---
 
@@ -4100,7 +4114,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match any of the specified suffixes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix S3StorageLensGroup#match_any_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_suffix | S3StorageLensGroup#match_any_suffix}
 
 ---
 
@@ -4110,7 +4124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match any of the specified object tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag S3StorageLensGroup#match_any_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_any_tag | S3StorageLensGroup#match_any_tag}
 
 ---
 
@@ -4120,7 +4134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match all of the specified values for the minimum and maximum object age.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age S3StorageLensGroup#match_object_age}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_age | S3StorageLensGroup#match_object_age}
 
 ---
 
@@ -4130,7 +4144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Filter to match all of the specified values for the minimum and maximum object size.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size S3StorageLensGroup#match_object_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3_storage_lens_group#match_object_size | S3StorageLensGroup#match_object_size}
 
 ---
 
@@ -4378,6 +4392,8 @@ internal_value: IResolvable | S3StorageLensGroupFilter
 
 ### S3StorageLensGroupTagsList <a name="S3StorageLensGroupTagsList" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTagsList.Initializer"></a>
 
 ```python
@@ -4547,6 +4563,8 @@ internal_value: IResolvable | typing.List[S3StorageLensGroupTags]
 
 
 ### S3StorageLensGroupTagsOutputReference <a name="S3StorageLensGroupTagsOutputReference" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3StorageLensGroup.S3StorageLensGroupTagsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2RouteTables <a name="DataAwsccEc2RouteTables" id="@cdktn/provider-awscc.dataAwsccEc2RouteTables.DataAwsccEc2RouteTables"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_route_tables awscc_ec2_route_tables}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_route_tables | awscc_ec2_route_tables}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2RouteTables.DataAwsccEc2RouteTables.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2RouteTables to
 
 The id of the existing DataAwsccEc2RouteTables that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_route_tables#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_route_tables#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### ConfigConfigurationRecorder <a name="ConfigConfigurationRecorder" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorder"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder awscc_config_configuration_recorder}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder | awscc_config_configuration_recorder}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorder.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the ConfigConfigurationRecorde
 
 The id of the existing ConfigConfigurationRecorder that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1027,7 +1029,7 @@ public string RoleArn { get; set; }
 
 The Amazon Resource Name (ARN) of the role that allows AWS Config to read S3 objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#role_arn ConfigConfigurationRecorder#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#role_arn | ConfigConfigurationRecorder#role_arn}
 
 ---
 
@@ -1043,7 +1045,7 @@ The name of the configuration recorder.
 
 By default, AWS Config assigns the name "default" when creating the configuration recorder. To change the configuration recorder name, you must use the DeleteConfigurationRecorder action to delete your current configuration recorder, and then you must use the PutConfigurationRecorder command to create a configuration recorder that has the desired name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#name ConfigConfigurationRecorder#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#name | ConfigConfigurationRecorder#name}
 
 ---
 
@@ -1057,7 +1059,7 @@ public ConfigConfigurationRecorderRecordingGroup RecordingGroup { get; set; }
 
 Specifies which resource types are in scope for the configuration recorder to record.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_group ConfigConfigurationRecorder#recording_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_group | ConfigConfigurationRecorder#recording_group}
 
 ---
 
@@ -1071,7 +1073,7 @@ public ConfigConfigurationRecorderRecordingMode RecordingMode { get; set; }
 
 Specifies the default recording frequency for the configuration recorder.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_mode ConfigConfigurationRecorder#recording_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_mode | ConfigConfigurationRecorder#recording_mode}
 
 ---
 
@@ -1087,7 +1089,7 @@ Defaults to 'true'.
 
 Controls whether the recorder starts recording after the create operation. Set this to 'false' for development and testing purposes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#started_on_create ConfigConfigurationRecorder#started_on_create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#started_on_create | ConfigConfigurationRecorder#started_on_create}
 
 ---
 
@@ -1129,7 +1131,7 @@ public bool|IResolvable AllSupported { get; set; }
 
 Specifies whether AWS Config records configuration changes for all supported resource types, excluding the global IAM resource types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#all_supported ConfigConfigurationRecorder#all_supported}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#all_supported | ConfigConfigurationRecorder#all_supported}
 
 ---
 
@@ -1143,7 +1145,7 @@ public ConfigConfigurationRecorderRecordingGroupExclusionByResourceTypes Exclusi
 
 An object that specifies how AWS Config excludes resource types from being recorded by the configuration recorder.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#exclusion_by_resource_types ConfigConfigurationRecorder#exclusion_by_resource_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#exclusion_by_resource_types | ConfigConfigurationRecorder#exclusion_by_resource_types}
 
 ---
 
@@ -1157,7 +1159,7 @@ public bool|IResolvable IncludeGlobalResourceTypes { get; set; }
 
 This option is a bundle which only applies to the global IAM resource types: IAM users, groups, roles, and customer managed policies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#include_global_resource_types ConfigConfigurationRecorder#include_global_resource_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#include_global_resource_types | ConfigConfigurationRecorder#include_global_resource_types}
 
 ---
 
@@ -1171,7 +1173,7 @@ public ConfigConfigurationRecorderRecordingGroupRecordingStrategy RecordingStrat
 
 An object that specifies the recording strategy for the configuration recorder.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_strategy ConfigConfigurationRecorder#recording_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_strategy | ConfigConfigurationRecorder#recording_strategy}
 
 ---
 
@@ -1185,7 +1187,7 @@ public string[] ResourceTypes { get; set; }
 
 A comma-separated list that specifies which resource types AWS Config records.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#resource_types ConfigConfigurationRecorder#resource_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#resource_types | ConfigConfigurationRecorder#resource_types}
 
 ---
 
@@ -1219,7 +1221,7 @@ public string[] ResourceTypes { get; set; }
 
 A comma-separated list of resource types to exclude from recording by the configuration recorder.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#resource_types ConfigConfigurationRecorder#resource_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#resource_types | ConfigConfigurationRecorder#resource_types}
 
 ---
 
@@ -1239,7 +1241,7 @@ new ConfigConfigurationRecorderRecordingGroupRecordingStrategy {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupRecordingStrategy.property.useOnly">UseOnly</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#use_only ConfigConfigurationRecorder#use_only}. |
+| <code><a href="#@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupRecordingStrategy.property.useOnly">UseOnly</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#use_only \| ConfigConfigurationRecorder#use_only}. |
 
 ---
 
@@ -1251,7 +1253,7 @@ public string UseOnly { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#use_only ConfigConfigurationRecorder#use_only}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#use_only | ConfigConfigurationRecorder#use_only}.
 
 ---
 
@@ -1287,7 +1289,7 @@ public string RecordingFrequency { get; set; }
 
 The default recording frequency that AWS Config uses to record configuration changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_frequency ConfigConfigurationRecorder#recording_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_frequency | ConfigConfigurationRecorder#recording_frequency}
 
 ---
 
@@ -1301,7 +1303,7 @@ public IResolvable|ConfigConfigurationRecorderRecordingModeRecordingModeOverride
 
 An array of 'RecordingModeOverride' objects for you to specify your overrides for the recording mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_mode_overrides ConfigConfigurationRecorder#recording_mode_overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_mode_overrides | ConfigConfigurationRecorder#recording_mode_overrides}
 
 ---
 
@@ -1339,7 +1341,7 @@ public string Description { get; set; }
 
 A description that you provide for the override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#description ConfigConfigurationRecorder#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#description | ConfigConfigurationRecorder#description}
 
 ---
 
@@ -1353,7 +1355,7 @@ public string RecordingFrequency { get; set; }
 
 The recording frequency that will be applied to all the resource types specified in the override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_frequency ConfigConfigurationRecorder#recording_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#recording_frequency | ConfigConfigurationRecorder#recording_frequency}
 
 ---
 
@@ -1367,13 +1369,15 @@ public string[] ResourceTypes { get; set; }
 
 A comma-separated list that specifies which resource types AWS Config includes in the override.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#resource_types ConfigConfigurationRecorder#resource_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/config_configuration_recorder#resource_types | ConfigConfigurationRecorder#resource_types}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConfigConfigurationRecorderRecordingGroupExclusionByResourceTypesOutputReference <a name="ConfigConfigurationRecorderRecordingGroupExclusionByResourceTypesOutputReference" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupExclusionByResourceTypesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupExclusionByResourceTypesOutputReference.Initializer"></a>
 
@@ -1652,6 +1656,8 @@ public IResolvable|ConfigConfigurationRecorderRecordingGroupExclusionByResourceT
 
 
 ### ConfigConfigurationRecorderRecordingGroupOutputReference <a name="ConfigConfigurationRecorderRecordingGroupOutputReference" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupOutputReference.Initializer"></a>
 
@@ -2073,6 +2079,8 @@ public IResolvable|ConfigConfigurationRecorderRecordingGroup InternalValue { get
 
 ### ConfigConfigurationRecorderRecordingGroupRecordingStrategyOutputReference <a name="ConfigConfigurationRecorderRecordingGroupRecordingStrategyOutputReference" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupRecordingStrategyOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingGroupRecordingStrategyOutputReference.Initializer"></a>
 
 ```csharp
@@ -2350,6 +2358,8 @@ public IResolvable|ConfigConfigurationRecorderRecordingGroupRecordingStrategy In
 
 
 ### ConfigConfigurationRecorderRecordingModeOutputReference <a name="ConfigConfigurationRecorderRecordingModeOutputReference" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingModeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingModeOutputReference.Initializer"></a>
 
@@ -2671,6 +2681,8 @@ public IResolvable|ConfigConfigurationRecorderRecordingMode InternalValue { get;
 
 ### ConfigConfigurationRecorderRecordingModeRecordingModeOverridesList <a name="ConfigConfigurationRecorderRecordingModeRecordingModeOverridesList" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingModeRecordingModeOverridesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingModeRecordingModeOverridesList.Initializer"></a>
 
 ```csharp
@@ -2830,6 +2842,8 @@ public IResolvable|ConfigConfigurationRecorderRecordingModeRecordingModeOverride
 
 
 ### ConfigConfigurationRecorderRecordingModeRecordingModeOverridesOutputReference <a name="ConfigConfigurationRecorderRecordingModeRecordingModeOverridesOutputReference" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingModeRecordingModeOverridesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.configConfigurationRecorder.ConfigConfigurationRecorderRecordingModeRecordingModeOverridesOutputReference.Initializer"></a>
 

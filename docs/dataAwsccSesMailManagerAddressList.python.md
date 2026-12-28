@@ -4,7 +4,9 @@
 
 ### DataAwsccSesMailManagerAddressList <a name="DataAwsccSesMailManagerAddressList" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddressList.DataAwsccSesMailManagerAddressList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list awscc_ses_mail_manager_address_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list | awscc_ses_mail_manager_address_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddressList.DataAwsccSesMailManagerAddressList.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list#id DataAwsccSesMailManagerAddressList#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list#id | DataAwsccSesMailManagerAddressList#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +533,7 @@ The construct id used in the generated config for the DataAwsccSesMailManagerAdd
 
 The id of the existing DataAwsccSesMailManagerAddressList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -884,7 +886,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list#id DataAwsccSesMailManagerAddressList#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ses_mail_manager_address_list#id | DataAwsccSesMailManagerAddressList#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -905,6 +907,8 @@ dataAwsccSesMailManagerAddressList.DataAwsccSesMailManagerAddressListTags()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSesMailManagerAddressListTagsList <a name="DataAwsccSesMailManagerAddressListTagsList" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddressList.DataAwsccSesMailManagerAddressListTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddressList.DataAwsccSesMailManagerAddressListTagsList.Initializer"></a>
 
@@ -1064,6 +1068,8 @@ fqn: str
 
 
 ### DataAwsccSesMailManagerAddressListTagsOutputReference <a name="DataAwsccSesMailManagerAddressListTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddressList.DataAwsccSesMailManagerAddressListTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSesMailManagerAddressList.DataAwsccSesMailManagerAddressListTagsOutputReference.Initializer"></a>
 

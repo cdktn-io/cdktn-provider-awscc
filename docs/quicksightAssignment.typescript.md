@@ -4,7 +4,9 @@
 
 ### QuicksightAssignment <a name="QuicksightAssignment" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment awscc_quicksight_assignment}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment | awscc_quicksight_assignment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightAssignment.QuicksightAssignment.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the QuicksightAssignment to im
 
 The id of the existing QuicksightAssignment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -985,7 +987,7 @@ public readonly assignmentName: string;
 
 The name of the assignment, also called a rule. The name must be unique within the AWS account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#assignment_name QuicksightAssignment#assignment_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#assignment_name | QuicksightAssignment#assignment_name}
 
 ---
 
@@ -999,7 +1001,7 @@ public readonly assignmentStatus: string;
 
 The status of the assignment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#assignment_status QuicksightAssignment#assignment_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#assignment_status | QuicksightAssignment#assignment_status}
 
 ---
 
@@ -1013,7 +1015,7 @@ public readonly namespace: string;
 
 The namespace that contains the assignment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#namespace QuicksightAssignment#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#namespace | QuicksightAssignment#namespace}
 
 ---
 
@@ -1029,7 +1031,7 @@ The QuickSight users, groups, or both that you want to assign the policy to.
 
 This maps identity type to a list of identity names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#identities QuicksightAssignment#identities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#identities | QuicksightAssignment#identities}
 
 ---
 
@@ -1043,7 +1045,7 @@ public readonly policyArn: string;
 
 The ARN for the IAM policy to apply to the QuickSight users and groups specified in this assignment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#policy_arn QuicksightAssignment#policy_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_assignment#policy_arn | QuicksightAssignment#policy_arn}
 
 ---
 

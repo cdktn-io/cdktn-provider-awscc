@@ -4,7 +4,9 @@
 
 ### SqsQueueInlinePolicy <a name="SqsQueueInlinePolicy" id="@cdktn/provider-awscc.sqsQueueInlinePolicy.SqsQueueInlinePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy awscc_sqs_queue_inline_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy | awscc_sqs_queue_inline_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sqsQueueInlinePolicy.SqsQueueInlinePolicy.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the SqsQueueInlinePolicy to im
 
 The id of the existing SqsQueueInlinePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ public string PolicyDocument { get; set; }
 
 A policy document that contains permissions to add to the specified SQS queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy#policy_document SqsQueueInlinePolicy#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy#policy_document | SqsQueueInlinePolicy#policy_document}
 
 ---
 
@@ -904,7 +906,7 @@ public string Queue { get; set; }
 
 The URL of the SQS queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy#queue SqsQueueInlinePolicy#queue}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sqs_queue_inline_policy#queue | SqsQueueInlinePolicy#queue}
 
 ---
 

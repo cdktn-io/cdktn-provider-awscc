@@ -4,7 +4,9 @@
 
 ### PanoramaPackageVersion <a name="PanoramaPackageVersion" id="@cdktn/provider-awscc.panoramaPackageVersion.PanoramaPackageVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version awscc_panorama_package_version}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version | awscc_panorama_package_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaPackageVersion.PanoramaPackageVersion.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the PanoramaPackageVersion to 
 
 The id of the existing PanoramaPackageVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1073,7 +1075,7 @@ PackageId *string
 
 A package ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#package_id PanoramaPackageVersion#package_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#package_id | PanoramaPackageVersion#package_id}
 
 ---
 
@@ -1087,7 +1089,7 @@ PackageVersion *string
 
 A package version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#package_version PanoramaPackageVersion#package_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#package_version | PanoramaPackageVersion#package_version}
 
 ---
 
@@ -1101,7 +1103,7 @@ PatchVersion *string
 
 A patch version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#patch_version PanoramaPackageVersion#patch_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#patch_version | PanoramaPackageVersion#patch_version}
 
 ---
 
@@ -1115,7 +1117,7 @@ MarkLatest interface{}
 
 Whether to mark the new version as the latest version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#mark_latest PanoramaPackageVersion#mark_latest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#mark_latest | PanoramaPackageVersion#mark_latest}
 
 ---
 
@@ -1129,7 +1131,7 @@ OwnerAccount *string
 
 An owner account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#owner_account PanoramaPackageVersion#owner_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#owner_account | PanoramaPackageVersion#owner_account}
 
 ---
 
@@ -1143,7 +1145,7 @@ UpdatedLatestPatchVersion *string
 
 If the version was marked latest, the new version to maker as latest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#updated_latest_patch_version PanoramaPackageVersion#updated_latest_patch_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_package_version#updated_latest_patch_version | PanoramaPackageVersion#updated_latest_patch_version}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccFrauddetectorOutcomes <a name="DataAwsccFrauddetectorOutcomes" id="@cdktn/provider-awscc.dataAwsccFrauddetectorOutcomes.DataAwsccFrauddetectorOutcomes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_outcomes awscc_frauddetector_outcomes}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_outcomes | awscc_frauddetector_outcomes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFrauddetectorOutcomes.DataAwsccFrauddetectorOutcomes.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccFrauddetectorOutc
 
 The id of the existing DataAwsccFrauddetectorOutcomes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_outcomes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/frauddetector_outcomes#import | import section} in the documentation of this resource for the id to use
 
 ---
 

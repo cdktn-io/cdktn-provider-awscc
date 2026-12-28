@@ -4,7 +4,9 @@
 
 ### DataAwsccEventschemasDiscoverer <a name="DataAwsccEventschemasDiscoverer" id="@cdktn/provider-awscc.dataAwsccEventschemasDiscoverer.DataAwsccEventschemasDiscoverer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventschemas_discoverer awscc_eventschemas_discoverer}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventschemas_discoverer | awscc_eventschemas_discoverer}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventschemasDiscoverer.DataAwsccEventschemasDiscoverer.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEventschemasDisco
 
 The id of the existing DataAwsccEventschemasDiscoverer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventschemas_discoverer#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventschemas_discoverer#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -799,7 +801,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventschemas_discoverer#id DataAwsccEventschemasDiscoverer#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/eventschemas_discoverer#id | DataAwsccEventschemasDiscoverer#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -820,6 +822,8 @@ const dataAwsccEventschemasDiscovererTags: dataAwsccEventschemasDiscoverer.DataA
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEventschemasDiscovererTagsList <a name="DataAwsccEventschemasDiscovererTagsList" id="@cdktn/provider-awscc.dataAwsccEventschemasDiscoverer.DataAwsccEventschemasDiscovererTagsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventschemasDiscoverer.DataAwsccEventschemasDiscovererTagsList.Initializer"></a>
 
@@ -969,6 +973,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccEventschemasDiscovererTagsOutputReference <a name="DataAwsccEventschemasDiscovererTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEventschemasDiscoverer.DataAwsccEventschemasDiscovererTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEventschemasDiscoverer.DataAwsccEventschemasDiscovererTagsOutputReference.Initializer"></a>
 

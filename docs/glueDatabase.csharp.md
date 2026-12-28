@@ -4,7 +4,9 @@
 
 ### GlueDatabase <a name="GlueDatabase" id="@cdktn/provider-awscc.glueDatabase.GlueDatabase"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database awscc_glue_database}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database | awscc_glue_database}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueDatabase.GlueDatabase.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the GlueDatabase to import.
 
 The id of the existing GlueDatabase that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -934,7 +936,7 @@ public string CatalogId { get; set; }
 
 The AWS account ID for the account in which to create the catalog object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#catalog_id GlueDatabase#catalog_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#catalog_id | GlueDatabase#catalog_id}
 
 ---
 
@@ -948,7 +950,7 @@ public GlueDatabaseDatabaseInput DatabaseInput { get; set; }
 
 The metadata for the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#database_input GlueDatabase#database_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#database_input | GlueDatabase#database_input}
 
 ---
 
@@ -962,7 +964,7 @@ public string DatabaseName { get; set; }
 
 The name of the database. For hive compatibility, this is folded to lowercase when it is store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#database_name GlueDatabase#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#database_name | GlueDatabase#database_name}
 
 ---
 
@@ -1010,7 +1012,7 @@ Creates a set of default permissions on the table for principals.
 
 Used by AWS Lake Formation. Not used in the normal course of AWS Glue operations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#create_table_default_permissions GlueDatabase#create_table_default_permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#create_table_default_permissions | GlueDatabase#create_table_default_permissions}
 
 ---
 
@@ -1024,7 +1026,7 @@ public string Description { get; set; }
 
 A description of the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#description GlueDatabase#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#description | GlueDatabase#description}
 
 ---
 
@@ -1038,7 +1040,7 @@ public GlueDatabaseDatabaseInputFederatedDatabase FederatedDatabase { get; set; 
 
 A FederatedDatabase structure that references an entity outside the AWS Glue Data Catalog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#federated_database GlueDatabase#federated_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#federated_database | GlueDatabase#federated_database}
 
 ---
 
@@ -1052,7 +1054,7 @@ public string LocationUri { get; set; }
 
 The location of the database (for example, an HDFS path).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#location_uri GlueDatabase#location_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#location_uri | GlueDatabase#location_uri}
 
 ---
 
@@ -1066,7 +1068,7 @@ public string Name { get; set; }
 
 The name of the database. For hive compatibility, this is folded to lowercase when it is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#name GlueDatabase#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#name | GlueDatabase#name}
 
 ---
 
@@ -1080,7 +1082,7 @@ public string Parameters { get; set; }
 
 These key-value pairs define parameters and properties of the database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#parameters GlueDatabase#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#parameters | GlueDatabase#parameters}
 
 ---
 
@@ -1094,7 +1096,7 @@ public GlueDatabaseDatabaseInputTargetDatabase TargetDatabase { get; set; }
 
 A DatabaseIdentifier structure that describes a target database for resource linking.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#target_database GlueDatabase#target_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#target_database | GlueDatabase#target_database}
 
 ---
 
@@ -1130,7 +1132,7 @@ public string[] Permissions { get; set; }
 
 The permissions that are granted to the principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#permissions GlueDatabase#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#permissions | GlueDatabase#permissions}
 
 ---
 
@@ -1144,7 +1146,7 @@ public GlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipal Principal
 
 The principal who is granted permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#principal GlueDatabase#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#principal | GlueDatabase#principal}
 
 ---
 
@@ -1178,7 +1180,7 @@ public string DataLakePrincipalIdentifier { get; set; }
 
 An identifier for the AWS Lake Formation principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#data_lake_principal_identifier GlueDatabase#data_lake_principal_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#data_lake_principal_identifier | GlueDatabase#data_lake_principal_identifier}
 
 ---
 
@@ -1214,7 +1216,7 @@ public string ConnectionName { get; set; }
 
 The name of the connection to the external metastore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#connection_name GlueDatabase#connection_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#connection_name | GlueDatabase#connection_name}
 
 ---
 
@@ -1228,7 +1230,7 @@ public string Identifier { get; set; }
 
 A unique identifier for the federated database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#identifier GlueDatabase#identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#identifier | GlueDatabase#identifier}
 
 ---
 
@@ -1266,7 +1268,7 @@ public string CatalogId { get; set; }
 
 The ID of the Data Catalog in which the database resides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#catalog_id GlueDatabase#catalog_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#catalog_id | GlueDatabase#catalog_id}
 
 ---
 
@@ -1280,7 +1282,7 @@ public string DatabaseName { get; set; }
 
 The name of the catalog database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#database_name GlueDatabase#database_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#database_name | GlueDatabase#database_name}
 
 ---
 
@@ -1294,13 +1296,15 @@ public string Region { get; set; }
 
 Region of the target database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#region GlueDatabase#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_database#region | GlueDatabase#region}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GlueDatabaseDatabaseInputCreateTableDefaultPermissionsList <a name="GlueDatabaseDatabaseInputCreateTableDefaultPermissionsList" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputCreateTableDefaultPermissionsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputCreateTableDefaultPermissionsList.Initializer"></a>
 
@@ -1461,6 +1465,8 @@ public IResolvable|GlueDatabaseDatabaseInputCreateTableDefaultPermissions[] Inte
 
 
 ### GlueDatabaseDatabaseInputCreateTableDefaultPermissionsOutputReference <a name="GlueDatabaseDatabaseInputCreateTableDefaultPermissionsOutputReference" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputCreateTableDefaultPermissionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputCreateTableDefaultPermissionsOutputReference.Initializer"></a>
 
@@ -1800,6 +1806,8 @@ public IResolvable|GlueDatabaseDatabaseInputCreateTableDefaultPermissions Intern
 
 ### GlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipalOutputReference <a name="GlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipalOutputReference" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipalOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincipalOutputReference.Initializer"></a>
 
 ```csharp
@@ -2077,6 +2085,8 @@ public IResolvable|GlueDatabaseDatabaseInputCreateTableDefaultPermissionsPrincip
 
 
 ### GlueDatabaseDatabaseInputFederatedDatabaseOutputReference <a name="GlueDatabaseDatabaseInputFederatedDatabaseOutputReference" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputFederatedDatabaseOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputFederatedDatabaseOutputReference.Initializer"></a>
 
@@ -2384,6 +2394,8 @@ public IResolvable|GlueDatabaseDatabaseInputFederatedDatabase InternalValue { ge
 
 
 ### GlueDatabaseDatabaseInputOutputReference <a name="GlueDatabaseDatabaseInputOutputReference" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputOutputReference.Initializer"></a>
 
@@ -2875,6 +2887,8 @@ public IResolvable|GlueDatabaseDatabaseInput InternalValue { get; }
 
 
 ### GlueDatabaseDatabaseInputTargetDatabaseOutputReference <a name="GlueDatabaseDatabaseInputTargetDatabaseOutputReference" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputTargetDatabaseOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueDatabase.GlueDatabaseDatabaseInputTargetDatabaseOutputReference.Initializer"></a>
 

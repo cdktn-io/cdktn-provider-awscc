@@ -4,7 +4,9 @@
 
 ### IamInstanceProfile <a name="IamInstanceProfile" id="@cdktn/provider-awscc.iamInstanceProfile.IamInstanceProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile awscc_iam_instance_profile}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile | awscc_iam_instance_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iamInstanceProfile.IamInstanceProfile.Initializer"></a>
 
@@ -110,7 +112,7 @@ The name of the role to associate with the instance profile.
 
 Only one role can be assigned to an EC2 instance at a time, and all applications on the instance share the same role and permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#roles IamInstanceProfile#roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#roles | IamInstanceProfile#roles}
 
 ---
 
@@ -122,7 +124,7 @@ The name of the instance profile to create.
 
 This parameter allows (through its [regex pattern](https://docs.aws.amazon.com/http://wikipedia.org/wiki/regex)) a string of characters consisting of upper and lowercase alphanumeric characters with no spaces. You can also include any of the following characters: _+=,.@-
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#instance_profile_name IamInstanceProfile#instance_profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#instance_profile_name | IamInstanceProfile#instance_profile_name}
 
 ---
 
@@ -136,7 +138,7 @@ For more information about paths, see [IAM Identifiers](https://docs.aws.amazon.
 This parameter is optional. If it is not included, it defaults to a slash (/).
 This parameter allows (through its [regex pattern](https://docs.aws.amazon.com/http://wikipedia.org/wiki/regex)) a string of characters consisting of either a forward slash (/) by itself or a string that must begin and end with forward slashes. In addition, it can contain any ASCII character from the ! (`\u0021`) through the DEL character (`\u007F`), including most punctuation characters, digits, and upper and lowercased letters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#path IamInstanceProfile#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#path | IamInstanceProfile#path}
 
 ---
 
@@ -634,7 +636,7 @@ The construct id used in the generated config for the IamInstanceProfile to impo
 
 The id of the existing IamInstanceProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1037,7 +1039,7 @@ The name of the role to associate with the instance profile.
 
 Only one role can be assigned to an EC2 instance at a time, and all applications on the instance share the same role and permissions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#roles IamInstanceProfile#roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#roles | IamInstanceProfile#roles}
 
 ---
 
@@ -1053,7 +1055,7 @@ The name of the instance profile to create.
 
 This parameter allows (through its [regex pattern](https://docs.aws.amazon.com/http://wikipedia.org/wiki/regex)) a string of characters consisting of upper and lowercase alphanumeric characters with no spaces. You can also include any of the following characters: _+=,.@-
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#instance_profile_name IamInstanceProfile#instance_profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#instance_profile_name | IamInstanceProfile#instance_profile_name}
 
 ---
 
@@ -1071,7 +1073,7 @@ For more information about paths, see [IAM Identifiers](https://docs.aws.amazon.
 This parameter is optional. If it is not included, it defaults to a slash (/).
 This parameter allows (through its [regex pattern](https://docs.aws.amazon.com/http://wikipedia.org/wiki/regex)) a string of characters consisting of either a forward slash (/) by itself or a string that must begin and end with forward slashes. In addition, it can contain any ASCII character from the ! (`\u0021`) through the DEL character (`\u007F`), including most punctuation characters, digits, and upper and lowercased letters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#path IamInstanceProfile#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iam_instance_profile#path | IamInstanceProfile#path}
 
 ---
 

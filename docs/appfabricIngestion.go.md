@@ -4,7 +4,9 @@
 
 ### AppfabricIngestion <a name="AppfabricIngestion" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion awscc_appfabric_ingestion}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion | awscc_appfabric_ingestion}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestion.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the AppfabricIngestion to impo
 
 The id of the existing AppfabricIngestion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1026,7 +1028,7 @@ App *string
 
 The name of the application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app AppfabricIngestion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app | AppfabricIngestion#app}
 
 ---
 
@@ -1040,7 +1042,7 @@ AppBundleArn *string
 
 The Amazon Resource Name (ARN) of the app bundle for the ingestion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app_bundle_arn AppfabricIngestion#app_bundle_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#app_bundle_arn | AppfabricIngestion#app_bundle_arn}
 
 ---
 
@@ -1054,7 +1056,7 @@ IngestionType *string
 
 The type of the ingestion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#ingestion_type AppfabricIngestion#ingestion_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#ingestion_type | AppfabricIngestion#ingestion_type}
 
 ---
 
@@ -1068,7 +1070,7 @@ TenantId *string
 
 The ID of the application tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tenant_id AppfabricIngestion#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tenant_id | AppfabricIngestion#tenant_id}
 
 ---
 
@@ -1082,7 +1084,7 @@ Tags interface{}
 
 A map of the key-value pairs of the tag or tags to assign to the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tags AppfabricIngestion#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#tags | AppfabricIngestion#tags}
 
 ---
 
@@ -1118,7 +1120,7 @@ Key *string
 
 Tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#key AppfabricIngestion#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#key | AppfabricIngestion#key}
 
 ---
 
@@ -1132,13 +1134,15 @@ Value *string
 
 Tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#value AppfabricIngestion#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/appfabric_ingestion#value | AppfabricIngestion#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppfabricIngestionTagsList <a name="AppfabricIngestionTagsList" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsList.Initializer"></a>
 
@@ -1299,6 +1303,8 @@ func InternalValue() interface{}
 
 
 ### AppfabricIngestionTagsOutputReference <a name="AppfabricIngestionTagsOutputReference" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.appfabricIngestion.AppfabricIngestionTagsOutputReference.Initializer"></a>
 

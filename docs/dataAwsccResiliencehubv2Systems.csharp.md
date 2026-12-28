@@ -4,7 +4,9 @@
 
 ### DataAwsccResiliencehubv2Systems <a name="DataAwsccResiliencehubv2Systems" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2Systems"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_systems awscc_resiliencehubv2_systems}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_systems | awscc_resiliencehubv2_systems}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccResiliencehubv2Systems.DataAwsccResiliencehubv2Systems.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccResiliencehubv2Sy
 
 The id of the existing DataAwsccResiliencehubv2Systems that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_systems#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/resiliencehubv2_systems#import | import section} in the documentation of this resource for the id to use
 
 ---
 

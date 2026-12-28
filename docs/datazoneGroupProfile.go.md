@@ -4,7 +4,9 @@
 
 ### DatazoneGroupProfile <a name="DatazoneGroupProfile" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile awscc_datazone_group_profile}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile | awscc_datazone_group_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datazoneGroupProfile.DatazoneGroupProfile.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the DatazoneGroupProfile to im
 
 The id of the existing DatazoneGroupProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1034,7 +1036,7 @@ DomainIdentifier *string
 
 The identifier of the Amazon DataZone domain in which the group profile would be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#domain_identifier DatazoneGroupProfile#domain_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#domain_identifier | DatazoneGroupProfile#domain_identifier}
 
 ---
 
@@ -1048,7 +1050,7 @@ GroupIdentifier *string
 
 The ID of the group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#group_identifier DatazoneGroupProfile#group_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#group_identifier | DatazoneGroupProfile#group_identifier}
 
 ---
 
@@ -1062,7 +1064,7 @@ GroupType *string
 
 The type of the group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#group_type DatazoneGroupProfile#group_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#group_type | DatazoneGroupProfile#group_type}
 
 ---
 
@@ -1076,7 +1078,7 @@ RolePrincipalArn *string
 
 The ARN of the role principal for the group profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#role_principal_arn DatazoneGroupProfile#role_principal_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#role_principal_arn | DatazoneGroupProfile#role_principal_arn}
 
 ---
 
@@ -1090,7 +1092,7 @@ Status *string
 
 The status of the group profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#status DatazoneGroupProfile#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datazone_group_profile#status | DatazoneGroupProfile#status}
 
 ---
 

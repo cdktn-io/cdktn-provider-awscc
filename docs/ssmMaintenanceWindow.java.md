@@ -4,7 +4,9 @@
 
 ### SsmMaintenanceWindow <a name="SsmMaintenanceWindow" id="@cdktn/provider-awscc.ssmMaintenanceWindow.SsmMaintenanceWindow"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window awscc_ssm_maintenance_window}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window | awscc_ssm_maintenance_window}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmMaintenanceWindow.SsmMaintenanceWindow.Initializer"></a>
 
@@ -126,7 +128,7 @@ Enables a maintenance window task to run on managed instances, even if you have 
 
 If enabled, then you must specify the unregistered instances (by instance ID) when you register a task with the maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#allow_unassociated_targets SsmMaintenanceWindow#allow_unassociated_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#allow_unassociated_targets | SsmMaintenanceWindow#allow_unassociated_targets}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The number of hours before the end of the maintenance window that AWS Systems Manager stops scheduling new tasks for execution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#cutoff SsmMaintenanceWindow#cutoff}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#cutoff | SsmMaintenanceWindow#cutoff}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The duration of the maintenance window in hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#duration SsmMaintenanceWindow#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#duration | SsmMaintenanceWindow#duration}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#name SsmMaintenanceWindow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#name | SsmMaintenanceWindow#name}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The schedule of the maintenance window in the form of a cron or rate expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule SsmMaintenanceWindow#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule | SsmMaintenanceWindow#schedule}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#description SsmMaintenanceWindow#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#description | SsmMaintenanceWindow#description}
 
 ---
 
@@ -186,7 +188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The date and time, in ISO-8601 Extended format, for when the maintenance window is scheduled to become inactive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#end_date SsmMaintenanceWindow#end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#end_date | SsmMaintenanceWindow#end_date}
 
 ---
 
@@ -196,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The number of days to wait to run a maintenance window after the scheduled cron expression date and time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_offset SsmMaintenanceWindow#schedule_offset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_offset | SsmMaintenanceWindow#schedule_offset}
 
 ---
 
@@ -206,7 +208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The time zone that the scheduled maintenance window executions are based on, in Internet Assigned Numbers Authority (IANA) format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_timezone SsmMaintenanceWindow#schedule_timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_timezone | SsmMaintenanceWindow#schedule_timezone}
 
 ---
 
@@ -218,7 +220,7 @@ The date and time, in ISO-8601 Extended format, for when the maintenance window 
 
 StartDate allows you to delay activation of the maintenance window until the specified future date.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#start_date SsmMaintenanceWindow#start_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#start_date | SsmMaintenanceWindow#start_date}
 
 ---
 
@@ -230,7 +232,7 @@ Optional metadata that you assign to a resource in the form of an arbitrary set 
 
 Tags enable you to categorize a resource in different ways, such as by purpose, owner, or environment. For example, you might want to tag a maintenance window to identify the type of tasks it will run, the types of targets, and the environment it will run in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#tags SsmMaintenanceWindow#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#tags | SsmMaintenanceWindow#tags}
 
 ---
 
@@ -769,7 +771,7 @@ The construct id used in the generated config for the SsmMaintenanceWindow to im
 
 The id of the existing SsmMaintenanceWindow that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1364,7 +1366,7 @@ Enables a maintenance window task to run on managed instances, even if you have 
 
 If enabled, then you must specify the unregistered instances (by instance ID) when you register a task with the maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#allow_unassociated_targets SsmMaintenanceWindow#allow_unassociated_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#allow_unassociated_targets | SsmMaintenanceWindow#allow_unassociated_targets}
 
 ---
 
@@ -1378,7 +1380,7 @@ public java.lang.Number getCutoff();
 
 The number of hours before the end of the maintenance window that AWS Systems Manager stops scheduling new tasks for execution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#cutoff SsmMaintenanceWindow#cutoff}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#cutoff | SsmMaintenanceWindow#cutoff}
 
 ---
 
@@ -1392,7 +1394,7 @@ public java.lang.Number getDuration();
 
 The duration of the maintenance window in hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#duration SsmMaintenanceWindow#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#duration | SsmMaintenanceWindow#duration}
 
 ---
 
@@ -1406,7 +1408,7 @@ public java.lang.String getName();
 
 The name of the maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#name SsmMaintenanceWindow#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#name | SsmMaintenanceWindow#name}
 
 ---
 
@@ -1420,7 +1422,7 @@ public java.lang.String getSchedule();
 
 The schedule of the maintenance window in the form of a cron or rate expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule SsmMaintenanceWindow#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule | SsmMaintenanceWindow#schedule}
 
 ---
 
@@ -1434,7 +1436,7 @@ public java.lang.String getDescription();
 
 A description of the maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#description SsmMaintenanceWindow#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#description | SsmMaintenanceWindow#description}
 
 ---
 
@@ -1448,7 +1450,7 @@ public java.lang.String getEndDate();
 
 The date and time, in ISO-8601 Extended format, for when the maintenance window is scheduled to become inactive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#end_date SsmMaintenanceWindow#end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#end_date | SsmMaintenanceWindow#end_date}
 
 ---
 
@@ -1462,7 +1464,7 @@ public java.lang.Number getScheduleOffset();
 
 The number of days to wait to run a maintenance window after the scheduled cron expression date and time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_offset SsmMaintenanceWindow#schedule_offset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_offset | SsmMaintenanceWindow#schedule_offset}
 
 ---
 
@@ -1476,7 +1478,7 @@ public java.lang.String getScheduleTimezone();
 
 The time zone that the scheduled maintenance window executions are based on, in Internet Assigned Numbers Authority (IANA) format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_timezone SsmMaintenanceWindow#schedule_timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#schedule_timezone | SsmMaintenanceWindow#schedule_timezone}
 
 ---
 
@@ -1492,7 +1494,7 @@ The date and time, in ISO-8601 Extended format, for when the maintenance window 
 
 StartDate allows you to delay activation of the maintenance window until the specified future date.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#start_date SsmMaintenanceWindow#start_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#start_date | SsmMaintenanceWindow#start_date}
 
 ---
 
@@ -1508,7 +1510,7 @@ Optional metadata that you assign to a resource in the form of an arbitrary set 
 
 Tags enable you to categorize a resource in different ways, such as by purpose, owner, or environment. For example, you might want to tag a maintenance window to identify the type of tasks it will run, the types of targets, and the environment it will run in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#tags SsmMaintenanceWindow#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#tags | SsmMaintenanceWindow#tags}
 
 ---
 
@@ -1544,7 +1546,7 @@ public java.lang.String getKey();
 
 The name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#key SsmMaintenanceWindow#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#key | SsmMaintenanceWindow#key}
 
 ---
 
@@ -1558,13 +1560,15 @@ public java.lang.String getValue();
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#value SsmMaintenanceWindow#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ssm_maintenance_window#value | SsmMaintenanceWindow#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SsmMaintenanceWindowTagsList <a name="SsmMaintenanceWindowTagsList" id="@cdktn/provider-awscc.ssmMaintenanceWindow.SsmMaintenanceWindowTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmMaintenanceWindow.SsmMaintenanceWindowTagsList.Initializer"></a>
 
@@ -1725,6 +1729,8 @@ public IResolvable|java.util.List<SsmMaintenanceWindowTags> getInternalValue();
 
 
 ### SsmMaintenanceWindowTagsOutputReference <a name="SsmMaintenanceWindowTagsOutputReference" id="@cdktn/provider-awscc.ssmMaintenanceWindow.SsmMaintenanceWindowTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ssmMaintenanceWindow.SsmMaintenanceWindowTagsOutputReference.Initializer"></a>
 

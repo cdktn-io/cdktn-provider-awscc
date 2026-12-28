@@ -4,7 +4,9 @@
 
 ### BraketSpendingLimit <a name="BraketSpendingLimit" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit awscc_braket_spending_limit}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit | awscc_braket_spending_limit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimit.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the BraketSpendingLimit to imp
 
 The id of the existing BraketSpendingLimit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1033,7 +1035,7 @@ DeviceArn *string
 
 The Amazon Resource Name (ARN) of the quantum device to apply the spending limit to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#device_arn BraketSpendingLimit#device_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#device_arn | BraketSpendingLimit#device_arn}
 
 ---
 
@@ -1047,7 +1049,7 @@ SpendingLimit *string
 
 The maximum amount that can be spent on the specified device, in USD.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#spending_limit BraketSpendingLimit#spending_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#spending_limit | BraketSpendingLimit#spending_limit}
 
 ---
 
@@ -1061,7 +1063,7 @@ Tags interface{}
 
 The tags to apply to the spending limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#tags BraketSpendingLimit#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#tags | BraketSpendingLimit#tags}
 
 ---
 
@@ -1075,7 +1077,7 @@ TimePeriod BraketSpendingLimitTimePeriod
 
 Defines a time range for spending limits, specifying when the limit is active.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#time_period BraketSpendingLimit#time_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#time_period | BraketSpendingLimit#time_period}
 
 ---
 
@@ -1111,7 +1113,7 @@ Key *string
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#key BraketSpendingLimit#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#key | BraketSpendingLimit#key}
 
 ---
 
@@ -1125,7 +1127,7 @@ Value *string
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#value BraketSpendingLimit#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#value | BraketSpendingLimit#value}
 
 ---
 
@@ -1161,7 +1163,7 @@ EndAt *string
 
 The end date and time for the spending limit period, in ISO 8601 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#end_at BraketSpendingLimit#end_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#end_at | BraketSpendingLimit#end_at}
 
 ---
 
@@ -1175,13 +1177,15 @@ StartAt *string
 
 The start date and time for the spending limit period, in ISO 8601 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#start_at BraketSpendingLimit#start_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/braket_spending_limit#start_at | BraketSpendingLimit#start_at}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BraketSpendingLimitTagsList <a name="BraketSpendingLimitTagsList" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTagsList.Initializer"></a>
 
@@ -1342,6 +1346,8 @@ func InternalValue() interface{}
 
 
 ### BraketSpendingLimitTagsOutputReference <a name="BraketSpendingLimitTagsOutputReference" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTagsOutputReference.Initializer"></a>
 
@@ -1667,6 +1673,8 @@ func InternalValue() interface{}
 
 
 ### BraketSpendingLimitTimePeriodOutputReference <a name="BraketSpendingLimitTimePeriodOutputReference" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTimePeriodOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.braketSpendingLimit.BraketSpendingLimitTimePeriodOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccConnectPrompt <a name="DataAwsccConnectPrompt" id="@cdktn/provider-awscc.dataAwsccConnectPrompt.DataAwsccConnectPrompt"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_prompt awscc_connect_prompt}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_prompt | awscc_connect_prompt}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPrompt.DataAwsccConnectPrompt.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccConnectPrompt to 
 
 The id of the existing DataAwsccConnectPrompt that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_prompt#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_prompt#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -797,7 +799,7 @@ Id *string
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_prompt#id DataAwsccConnectPrompt#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/connect_prompt#id | DataAwsccConnectPrompt#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -820,6 +822,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/connect/v3/dataawsccconnectp
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccConnectPromptTagsList <a name="DataAwsccConnectPromptTagsList" id="@cdktn/provider-awscc.dataAwsccConnectPrompt.DataAwsccConnectPromptTagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPrompt.DataAwsccConnectPromptTagsList.Initializer"></a>
 
@@ -969,6 +973,8 @@ func Fqn() *string
 
 
 ### DataAwsccConnectPromptTagsOutputReference <a name="DataAwsccConnectPromptTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccConnectPrompt.DataAwsccConnectPromptTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConnectPrompt.DataAwsccConnectPromptTagsOutputReference.Initializer"></a>
 

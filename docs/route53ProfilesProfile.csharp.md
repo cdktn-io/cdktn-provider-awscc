@@ -4,7 +4,9 @@
 
 ### Route53ProfilesProfile <a name="Route53ProfilesProfile" id="@cdktn/provider-awscc.route53ProfilesProfile.Route53ProfilesProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile awscc_route53profiles_profile}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile | awscc_route53profiles_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ProfilesProfile.Route53ProfilesProfile.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the Route53ProfilesProfile to 
 
 The id of the existing Route53ProfilesProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -954,7 +956,7 @@ public string Name { get; set; }
 
 The name of the profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#name Route53ProfilesProfile#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#name | Route53ProfilesProfile#name}
 
 ---
 
@@ -968,7 +970,7 @@ public IResolvable|Route53ProfilesProfileTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#tags Route53ProfilesProfile#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#tags | Route53ProfilesProfile#tags}
 
 ---
 
@@ -1006,7 +1008,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#key Route53ProfilesProfile#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#key | Route53ProfilesProfile#key}
 
 ---
 
@@ -1022,13 +1024,15 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#value Route53ProfilesProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/route53profiles_profile#value | Route53ProfilesProfile#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Route53ProfilesProfileTagsList <a name="Route53ProfilesProfileTagsList" id="@cdktn/provider-awscc.route53ProfilesProfile.Route53ProfilesProfileTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ProfilesProfile.Route53ProfilesProfileTagsList.Initializer"></a>
 
@@ -1189,6 +1193,8 @@ public IResolvable|Route53ProfilesProfileTags[] InternalValue { get; }
 
 
 ### Route53ProfilesProfileTagsOutputReference <a name="Route53ProfilesProfileTagsOutputReference" id="@cdktn/provider-awscc.route53ProfilesProfile.Route53ProfilesProfileTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.route53ProfilesProfile.Route53ProfilesProfileTagsOutputReference.Initializer"></a>
 

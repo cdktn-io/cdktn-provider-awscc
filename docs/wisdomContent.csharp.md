@@ -4,7 +4,9 @@
 
 ### WisdomContent <a name="WisdomContent" id="@cdktn/provider-awscc.wisdomContent.WisdomContent"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content awscc_wisdom_content}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content | awscc_wisdom_content}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContent.WisdomContent.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the WisdomContent to import.
 
 The id of the existing WisdomContent that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1135,7 +1137,7 @@ public string KnowledgeBaseId { get; set; }
 
 The identifier of the knowledge base.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#knowledge_base_id WisdomContent#knowledge_base_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#knowledge_base_id | WisdomContent#knowledge_base_id}
 
 ---
 
@@ -1149,7 +1151,7 @@ public string Name { get; set; }
 
 The name of the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#name WisdomContent#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#name | WisdomContent#name}
 
 ---
 
@@ -1163,7 +1165,7 @@ public System.Collections.Generic.IDictionary<string, string> Metadata { get; se
 
 A key/value map to store attributes without affecting tagging or recommendations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#metadata WisdomContent#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#metadata | WisdomContent#metadata}
 
 ---
 
@@ -1177,7 +1179,7 @@ public string OverrideLinkOutUri { get; set; }
 
 The URI you want to use for the article.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#override_link_out_uri WisdomContent#override_link_out_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#override_link_out_uri | WisdomContent#override_link_out_uri}
 
 ---
 
@@ -1191,7 +1193,7 @@ public IResolvable|WisdomContentTags[] Tags { get; set; }
 
 The tags used to organize, track, or control access for this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#tags WisdomContent#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#tags | WisdomContent#tags}
 
 ---
 
@@ -1205,7 +1207,7 @@ public string Title { get; set; }
 
 The title of the content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#title WisdomContent#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#title | WisdomContent#title}
 
 ---
 
@@ -1219,7 +1221,7 @@ public string UploadId { get; set; }
 
 A pointer to the uploaded asset. This value is returned by StartContentUpload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#upload_id WisdomContent#upload_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#upload_id | WisdomContent#upload_id}
 
 ---
 
@@ -1240,8 +1242,8 @@ new WisdomContentTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.wisdomContent.WisdomContentTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#key WisdomContent#key}. |
-| <code><a href="#@cdktn/provider-awscc.wisdomContent.WisdomContentTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#value WisdomContent#value}. |
+| <code><a href="#@cdktn/provider-awscc.wisdomContent.WisdomContentTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#key \| WisdomContent#key}. |
+| <code><a href="#@cdktn/provider-awscc.wisdomContent.WisdomContentTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#value \| WisdomContent#value}. |
 
 ---
 
@@ -1253,7 +1255,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#key WisdomContent#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#key | WisdomContent#key}.
 
 ---
 
@@ -1265,13 +1267,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#value WisdomContent#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wisdom_content#value | WisdomContent#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WisdomContentTagsList <a name="WisdomContentTagsList" id="@cdktn/provider-awscc.wisdomContent.WisdomContentTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContent.WisdomContentTagsList.Initializer"></a>
 
@@ -1432,6 +1436,8 @@ public IResolvable|WisdomContentTags[] InternalValue { get; }
 
 
 ### WisdomContentTagsOutputReference <a name="WisdomContentTagsOutputReference" id="@cdktn/provider-awscc.wisdomContent.WisdomContentTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wisdomContent.WisdomContentTagsOutputReference.Initializer"></a>
 

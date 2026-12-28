@@ -4,7 +4,9 @@
 
 ### IotPolicyPrincipalAttachment <a name="IotPolicyPrincipalAttachment" id="@cdktn/provider-awscc.iotPolicyPrincipalAttachment.IotPolicyPrincipalAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment awscc_iot_policy_principal_attachment}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment | awscc_iot_policy_principal_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotPolicyPrincipalAttachment.IotPolicyPrincipalAttachment.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the IotPolicyPrincipalAttachme
 
 The id of the existing IotPolicyPrincipalAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -880,7 +882,7 @@ public readonly policyName: string;
 
 The name of the AWS IoT policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment#policy_name IotPolicyPrincipalAttachment#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment#policy_name | IotPolicyPrincipalAttachment#policy_name}
 
 ---
 
@@ -894,7 +896,7 @@ public readonly principal: string;
 
 The principal, which can be a certificate ARN (as returned from the CreateCertificate operation) or an Amazon Cognito ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment#principal IotPolicyPrincipalAttachment#principal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_policy_principal_attachment#principal | IotPolicyPrincipalAttachment#principal}
 
 ---
 

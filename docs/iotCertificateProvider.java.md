@@ -4,7 +4,9 @@
 
 ### IotCertificateProvider <a name="IotCertificateProvider" id="@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider awscc_iot_certificate_provider}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider | awscc_iot_certificate_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer"></a>
 
@@ -37,9 +39,9 @@ IotCertificateProvider.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.accountDefaultForOperations">accountDefaultForOperations</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations IotCertificateProvider#account_default_for_operations}. |
-| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.lambdaFunctionArn">lambdaFunctionArn</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn IotCertificateProvider#lambda_function_arn}. |
-| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.certificateProviderName">certificateProviderName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name IotCertificateProvider#certificate_provider_name}. |
+| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.accountDefaultForOperations">accountDefaultForOperations</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations \| IotCertificateProvider#account_default_for_operations}. |
+| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.lambdaFunctionArn">lambdaFunctionArn</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn \| IotCertificateProvider#lambda_function_arn}. |
+| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.certificateProviderName">certificateProviderName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name \| IotCertificateProvider#certificate_provider_name}. |
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProvider.Initializer.parameter.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderTags">IotCertificateProviderTags</a>></code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations IotCertificateProvider#account_default_for_operations}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations | IotCertificateProvider#account_default_for_operations}.
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn IotCertificateProvider#lambda_function_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn | IotCertificateProvider#lambda_function_arn}.
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name IotCertificateProvider#certificate_provider_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name | IotCertificateProvider#certificate_provider_name}.
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#tags IotCertificateProvider#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#tags | IotCertificateProvider#tags}
 
 ---
 
@@ -645,7 +647,7 @@ The construct id used in the generated config for the IotCertificateProvider to 
 
 The id of the existing IotCertificateProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -983,9 +985,9 @@ IotCertificateProviderConfig.builder()
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.accountDefaultForOperations">accountDefaultForOperations</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations IotCertificateProvider#account_default_for_operations}. |
-| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.lambdaFunctionArn">lambdaFunctionArn</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn IotCertificateProvider#lambda_function_arn}. |
-| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.certificateProviderName">certificateProviderName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name IotCertificateProvider#certificate_provider_name}. |
+| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.accountDefaultForOperations">accountDefaultForOperations</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations \| IotCertificateProvider#account_default_for_operations}. |
+| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.lambdaFunctionArn">lambdaFunctionArn</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn \| IotCertificateProvider#lambda_function_arn}. |
+| <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.certificateProviderName">certificateProviderName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name \| IotCertificateProvider#certificate_provider_name}. |
 | <code><a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderConfig.property.tags">tags</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderTags">IotCertificateProviderTags</a>></code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -1068,7 +1070,7 @@ public java.util.List<java.lang.String> getAccountDefaultForOperations();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations IotCertificateProvider#account_default_for_operations}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#account_default_for_operations | IotCertificateProvider#account_default_for_operations}.
 
 ---
 
@@ -1080,7 +1082,7 @@ public java.lang.String getLambdaFunctionArn();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn IotCertificateProvider#lambda_function_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#lambda_function_arn | IotCertificateProvider#lambda_function_arn}.
 
 ---
 
@@ -1092,7 +1094,7 @@ public java.lang.String getCertificateProviderName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name IotCertificateProvider#certificate_provider_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#certificate_provider_name | IotCertificateProvider#certificate_provider_name}.
 
 ---
 
@@ -1106,7 +1108,7 @@ public IResolvable|java.util.List<IotCertificateProviderTags> getTags();
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#tags IotCertificateProvider#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#tags | IotCertificateProvider#tags}
 
 ---
 
@@ -1144,7 +1146,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 127 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#key IotCertificateProvider#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#key | IotCertificateProvider#key}
 
 ---
 
@@ -1160,13 +1162,15 @@ The value for the tag.
 
 You can specify a value that is 1 to 255 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#value IotCertificateProvider#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_certificate_provider#value | IotCertificateProvider#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IotCertificateProviderTagsList <a name="IotCertificateProviderTagsList" id="@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderTagsList.Initializer"></a>
 
@@ -1327,6 +1331,8 @@ public IResolvable|java.util.List<IotCertificateProviderTags> getInternalValue()
 
 
 ### IotCertificateProviderTagsOutputReference <a name="IotCertificateProviderTagsOutputReference" id="@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotCertificateProvider.IotCertificateProviderTagsOutputReference.Initializer"></a>
 

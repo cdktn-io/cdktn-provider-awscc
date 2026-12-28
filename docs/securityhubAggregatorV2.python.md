@@ -4,7 +4,9 @@
 
 ### SecurityhubAggregatorV2 <a name="SecurityhubAggregatorV2" id="@cdktn/provider-awscc.securityhubAggregatorV2.SecurityhubAggregatorV2"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2 awscc_securityhub_aggregator_v2}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2 | awscc_securityhub_aggregator_v2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.securityhubAggregatorV2.SecurityhubAggregatorV2.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The list of included Regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#linked_regions SecurityhubAggregatorV2#linked_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#linked_regions | SecurityhubAggregatorV2#linked_regions}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Indicates to link a list of included Regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#region_linking_mode SecurityhubAggregatorV2#region_linking_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#region_linking_mode | SecurityhubAggregatorV2#region_linking_mode}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A key-value pair to associate with the Security Hub V2 resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#tags SecurityhubAggregatorV2#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#tags | SecurityhubAggregatorV2#tags}
 
 ---
 
@@ -673,7 +675,7 @@ The construct id used in the generated config for the SecurityhubAggregatorV2 to
 
 The id of the existing SecurityhubAggregatorV2 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1085,7 +1087,7 @@ linked_regions: typing.List[str]
 
 The list of included Regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#linked_regions SecurityhubAggregatorV2#linked_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#linked_regions | SecurityhubAggregatorV2#linked_regions}
 
 ---
 
@@ -1099,7 +1101,7 @@ region_linking_mode: str
 
 Indicates to link a list of included Regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#region_linking_mode SecurityhubAggregatorV2#region_linking_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#region_linking_mode | SecurityhubAggregatorV2#region_linking_mode}
 
 ---
 
@@ -1113,7 +1115,7 @@ tags: typing.Mapping[str]
 
 A key-value pair to associate with the Security Hub V2 resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#tags SecurityhubAggregatorV2#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/securityhub_aggregator_v2#tags | SecurityhubAggregatorV2#tags}
 
 ---
 

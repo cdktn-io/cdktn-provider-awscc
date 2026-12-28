@@ -4,7 +4,9 @@
 
 ### DataAwsccAppstreamAppBlockBuilders <a name="DataAwsccAppstreamAppBlockBuilders" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilders.DataAwsccAppstreamAppBlockBuilders"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_app_block_builders awscc_appstream_app_block_builders}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_app_block_builders | awscc_appstream_app_block_builders}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppstreamAppBlockBuilders.DataAwsccAppstreamAppBlockBuilders.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccAppstreamAppBlock
 
 The id of the existing DataAwsccAppstreamAppBlockBuilders that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_app_block_builders#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appstream_app_block_builders#import | import section} in the documentation of this resource for the id to use
 
 ---
 

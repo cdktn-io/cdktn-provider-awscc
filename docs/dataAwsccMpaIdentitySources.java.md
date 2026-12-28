@@ -4,7 +4,9 @@
 
 ### DataAwsccMpaIdentitySources <a name="DataAwsccMpaIdentitySources" id="@cdktn/provider-awscc.dataAwsccMpaIdentitySources.DataAwsccMpaIdentitySources"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mpa_identity_sources awscc_mpa_identity_sources}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mpa_identity_sources | awscc_mpa_identity_sources}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccMpaIdentitySources.DataAwsccMpaIdentitySources.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccMpaIdentitySource
 
 The id of the existing DataAwsccMpaIdentitySources that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mpa_identity_sources#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mpa_identity_sources#import | import section} in the documentation of this resource for the id to use
 
 ---
 

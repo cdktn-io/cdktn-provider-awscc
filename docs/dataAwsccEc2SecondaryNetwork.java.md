@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2SecondaryNetwork <a name="DataAwsccEc2SecondaryNetwork" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetwork"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network awscc_ec2_secondary_network}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network | awscc_ec2_secondary_network}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetwork.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network#id DataAwsccEc2SecondaryNetwork#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network#id | DataAwsccEc2SecondaryNetwork#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccEc2SecondaryNetwo
 
 The id of the existing DataAwsccEc2SecondaryNetwork that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -873,7 +875,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network#id DataAwsccEc2SecondaryNetwork#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_secondary_network#id | DataAwsccEc2SecondaryNetwork#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -907,6 +909,8 @@ DataAwsccEc2SecondaryNetworkTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsList <a name="DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsList" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsList.Initializer"></a>
 
@@ -1056,6 +1060,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsOutputReference <a name="DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociationsOutputReference.Initializer"></a>
 
@@ -1357,6 +1363,8 @@ public DataAwsccEc2SecondaryNetworkIpv4CidrBlockAssociations getInternalValue();
 
 ### DataAwsccEc2SecondaryNetworkTagsList <a name="DataAwsccEc2SecondaryNetworkTagsList" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkTagsList.Initializer"></a>
 
 ```java
@@ -1505,6 +1513,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccEc2SecondaryNetworkTagsOutputReference <a name="DataAwsccEc2SecondaryNetworkTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SecondaryNetwork.DataAwsccEc2SecondaryNetworkTagsOutputReference.Initializer"></a>
 

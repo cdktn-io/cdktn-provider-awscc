@@ -4,7 +4,9 @@
 
 ### SagemakerEndpointPolicy <a name="SagemakerEndpointPolicy" id="@cdktn/provider-awscc.sagemakerEndpointPolicy.SagemakerEndpointPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy awscc_sagemaker_endpoint_policy}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy | awscc_sagemaker_endpoint_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sagemakerEndpointPolicy.SagemakerEndpointPolicy.Initializer"></a>
 
@@ -108,7 +110,7 @@ The Amazon Resource Name (ARN) of the endpoint the policy is attached to.
 
 The endpoint must be in the same account and Region as the stack.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#endpoint_arn SagemakerEndpointPolicy#endpoint_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#endpoint_arn | SagemakerEndpointPolicy#endpoint_arn}
 
 ---
 
@@ -120,7 +122,7 @@ The resource policy document, as a JSON object.
 
 The service returns the document in its canonical form, so specify principals as full ARNs (for example arn:aws:iam::111122223333:root) and keep the form the service returns, to avoid drift.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#policy_document SagemakerEndpointPolicy#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#policy_document | SagemakerEndpointPolicy#policy_document}
 
 ---
 
@@ -604,7 +606,7 @@ The construct id used in the generated config for the SagemakerEndpointPolicy to
 
 The id of the existing SagemakerEndpointPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -983,7 +985,7 @@ The Amazon Resource Name (ARN) of the endpoint the policy is attached to.
 
 The endpoint must be in the same account and Region as the stack.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#endpoint_arn SagemakerEndpointPolicy#endpoint_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#endpoint_arn | SagemakerEndpointPolicy#endpoint_arn}
 
 ---
 
@@ -999,7 +1001,7 @@ The resource policy document, as a JSON object.
 
 The service returns the document in its canonical form, so specify principals as full ARNs (for example arn:aws:iam::111122223333:root) and keep the form the service returns, to avoid drift.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#policy_document SagemakerEndpointPolicy#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sagemaker_endpoint_policy#policy_document | SagemakerEndpointPolicy#policy_document}
 
 ---
 

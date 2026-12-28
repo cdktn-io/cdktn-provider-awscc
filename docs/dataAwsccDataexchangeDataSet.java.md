@@ -4,7 +4,9 @@
 
 ### DataAwsccDataexchangeDataSet <a name="DataAwsccDataexchangeDataSet" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set awscc_dataexchange_data_set}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set | awscc_dataexchange_data_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSet.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#id DataAwsccDataexchangeDataSet#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#id | DataAwsccDataexchangeDataSet#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccDataexchangeDataS
 
 The id of the existing DataAwsccDataexchangeDataSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -895,7 +897,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#id DataAwsccDataexchangeDataSet#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dataexchange_data_set#id | DataAwsccDataexchangeDataSet#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -917,6 +919,8 @@ DataAwsccDataexchangeDataSetTags.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccDataexchangeDataSetTagsList <a name="DataAwsccDataexchangeDataSetTagsList" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsList.Initializer"></a>
 
@@ -1066,6 +1070,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccDataexchangeDataSetTagsOutputReference <a name="DataAwsccDataexchangeDataSetTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDataexchangeDataSet.DataAwsccDataexchangeDataSetTagsOutputReference.Initializer"></a>
 

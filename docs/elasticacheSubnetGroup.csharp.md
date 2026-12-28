@@ -4,7 +4,9 @@
 
 ### ElasticacheSubnetGroup <a name="ElasticacheSubnetGroup" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group awscc_elasticache_subnet_group}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group | awscc_elasticache_subnet_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroup.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the ElasticacheSubnetGroup to 
 
 The id of the existing ElasticacheSubnetGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -881,7 +883,7 @@ new ElasticacheSubnetGroupConfig {
 | <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupConfig.property.description">Description</a></code> | <code>string</code> | The description for the cache subnet group. |
 | <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupConfig.property.subnetIds">SubnetIds</a></code> | <code>string[]</code> | The EC2 subnet IDs for the cache subnet group. |
 | <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupConfig.property.cacheSubnetGroupName">CacheSubnetGroupName</a></code> | <code>string</code> | The name for the cache subnet group. This value is stored as a lowercase string. |
-| <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags">ElasticacheSubnetGroupTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#tags ElasticacheSubnetGroup#tags}. |
+| <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags">ElasticacheSubnetGroupTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#tags \| ElasticacheSubnetGroup#tags}. |
 
 ---
 
@@ -965,7 +967,7 @@ public string Description { get; set; }
 
 The description for the cache subnet group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#description ElasticacheSubnetGroup#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#description | ElasticacheSubnetGroup#description}
 
 ---
 
@@ -979,7 +981,7 @@ public string[] SubnetIds { get; set; }
 
 The EC2 subnet IDs for the cache subnet group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#subnet_ids ElasticacheSubnetGroup#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#subnet_ids | ElasticacheSubnetGroup#subnet_ids}
 
 ---
 
@@ -993,7 +995,7 @@ public string CacheSubnetGroupName { get; set; }
 
 The name for the cache subnet group. This value is stored as a lowercase string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#cache_subnet_group_name ElasticacheSubnetGroup#cache_subnet_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#cache_subnet_group_name | ElasticacheSubnetGroup#cache_subnet_group_name}
 
 ---
 
@@ -1005,7 +1007,7 @@ public IResolvable|ElasticacheSubnetGroupTags[] Tags { get; set; }
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags">ElasticacheSubnetGroupTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#tags ElasticacheSubnetGroup#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#tags | ElasticacheSubnetGroup#tags}.
 
 ---
 
@@ -1026,8 +1028,8 @@ new ElasticacheSubnetGroupTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#key ElasticacheSubnetGroup#key}. |
-| <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#value ElasticacheSubnetGroup#value}. |
+| <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#key \| ElasticacheSubnetGroup#key}. |
+| <code><a href="#@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#value \| ElasticacheSubnetGroup#value}. |
 
 ---
 
@@ -1039,7 +1041,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#key ElasticacheSubnetGroup#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#key | ElasticacheSubnetGroup#key}.
 
 ---
 
@@ -1051,13 +1053,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#value ElasticacheSubnetGroup#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_subnet_group#value | ElasticacheSubnetGroup#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ElasticacheSubnetGroupTagsList <a name="ElasticacheSubnetGroupTagsList" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTagsList.Initializer"></a>
 
@@ -1218,6 +1222,8 @@ public IResolvable|ElasticacheSubnetGroupTags[] InternalValue { get; }
 
 
 ### ElasticacheSubnetGroupTagsOutputReference <a name="ElasticacheSubnetGroupTagsOutputReference" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheSubnetGroup.ElasticacheSubnetGroupTagsOutputReference.Initializer"></a>
 

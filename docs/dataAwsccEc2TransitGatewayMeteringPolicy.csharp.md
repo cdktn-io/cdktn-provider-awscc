@@ -4,7 +4,9 @@
 
 ### DataAwsccEc2TransitGatewayMeteringPolicy <a name="DataAwsccEc2TransitGatewayMeteringPolicy" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMeteringPolicy.DataAwsccEc2TransitGatewayMeteringPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_metering_policy awscc_ec2_transit_gateway_metering_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_metering_policy | awscc_ec2_transit_gateway_metering_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMeteringPolicy.DataAwsccEc2TransitGatewayMeteringPolicy.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEc2TransitGateway
 
 The id of the existing DataAwsccEc2TransitGatewayMeteringPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_metering_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_metering_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -797,7 +799,7 @@ public string Id { get; set; }
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_metering_policy#id DataAwsccEc2TransitGatewayMeteringPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_transit_gateway_metering_policy#id | DataAwsccEc2TransitGatewayMeteringPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -820,6 +822,8 @@ new DataAwsccEc2TransitGatewayMeteringPolicyTags {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccEc2TransitGatewayMeteringPolicyTagsList <a name="DataAwsccEc2TransitGatewayMeteringPolicyTagsList" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMeteringPolicy.DataAwsccEc2TransitGatewayMeteringPolicyTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMeteringPolicy.DataAwsccEc2TransitGatewayMeteringPolicyTagsList.Initializer"></a>
 
@@ -969,6 +973,8 @@ public string Fqn { get; }
 
 
 ### DataAwsccEc2TransitGatewayMeteringPolicyTagsOutputReference <a name="DataAwsccEc2TransitGatewayMeteringPolicyTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMeteringPolicy.DataAwsccEc2TransitGatewayMeteringPolicyTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2TransitGatewayMeteringPolicy.DataAwsccEc2TransitGatewayMeteringPolicyTagsOutputReference.Initializer"></a>
 

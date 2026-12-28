@@ -4,7 +4,9 @@
 
 ### DataAwsccChatbotMicrosoftTeamsChannelConfigurations <a name="DataAwsccChatbotMicrosoftTeamsChannelConfigurations" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/chatbot_microsoft_teams_channel_configurations awscc_chatbot_microsoft_teams_channel_configurations}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/chatbot_microsoft_teams_channel_configurations | awscc_chatbot_microsoft_teams_channel_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccChatbotMicrosoftTeamsChannelConfigurations.DataAwsccChatbotMicrosoftTeamsChannelConfigurations.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccChatbotMicrosoftT
 
 The id of the existing DataAwsccChatbotMicrosoftTeamsChannelConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/chatbot_microsoft_teams_channel_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/chatbot_microsoft_teams_channel_configurations#import | import section} in the documentation of this resource for the id to use
 
 ---
 

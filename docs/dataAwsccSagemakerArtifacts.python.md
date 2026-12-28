@@ -4,7 +4,9 @@
 
 ### DataAwsccSagemakerArtifacts <a name="DataAwsccSagemakerArtifacts" id="@cdktn/provider-awscc.dataAwsccSagemakerArtifacts.DataAwsccSagemakerArtifacts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_artifacts awscc_sagemaker_artifacts}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_artifacts | awscc_sagemaker_artifacts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerArtifacts.DataAwsccSagemakerArtifacts.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataAwsccSagemakerArtifact
 
 The id of the existing DataAwsccSagemakerArtifacts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_artifacts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_artifacts#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccDmsInstanceProfiles <a name="DataAwsccDmsInstanceProfiles" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfiles.DataAwsccDmsInstanceProfiles"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dms_instance_profiles awscc_dms_instance_profiles}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dms_instance_profiles | awscc_dms_instance_profiles}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDmsInstanceProfiles.DataAwsccDmsInstanceProfiles.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccDmsInstanceProfil
 
 The id of the existing DataAwsccDmsInstanceProfiles that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dms_instance_profiles#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/dms_instance_profiles#import | import section} in the documentation of this resource for the id to use
 
 ---
 

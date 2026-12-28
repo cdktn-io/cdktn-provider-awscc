@@ -4,7 +4,9 @@
 
 ### DataAwsccWorkspaceswebUserAccessLoggingSettingsPlural <a name="DataAwsccWorkspaceswebUserAccessLoggingSettingsPlural" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettingsPlural.DataAwsccWorkspaceswebUserAccessLoggingSettingsPlural"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/workspacesweb_user_access_logging_settings_plural awscc_workspacesweb_user_access_logging_settings_plural}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/workspacesweb_user_access_logging_settings_plural | awscc_workspacesweb_user_access_logging_settings_plural}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWorkspaceswebUserAccessLoggingSettingsPlural.DataAwsccWorkspaceswebUserAccessLoggingSettingsPlural.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccWorkspaceswebUser
 
 The id of the existing DataAwsccWorkspaceswebUserAccessLoggingSettingsPlural that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/workspacesweb_user_access_logging_settings_plural#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/workspacesweb_user_access_logging_settings_plural#import | import section} in the documentation of this resource for the id to use
 
 ---
 

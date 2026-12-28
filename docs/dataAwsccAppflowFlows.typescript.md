@@ -4,7 +4,9 @@
 
 ### DataAwsccAppflowFlows <a name="DataAwsccAppflowFlows" id="@cdktn/provider-awscc.dataAwsccAppflowFlows.DataAwsccAppflowFlows"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appflow_flows awscc_appflow_flows}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appflow_flows | awscc_appflow_flows}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAppflowFlows.DataAwsccAppflowFlows.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccAppflowFlows to i
 
 The id of the existing DataAwsccAppflowFlows that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appflow_flows#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/appflow_flows#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataAwsccConfigConfigurationRecorders <a name="DataAwsccConfigConfigurationRecorders" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorders.DataAwsccConfigConfigurationRecorders"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_recorders awscc_config_configuration_recorders}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_recorders | awscc_config_configuration_recorders}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccConfigConfigurationRecorders.DataAwsccConfigConfigurationRecorders.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccConfigConfigurati
 
 The id of the existing DataAwsccConfigConfigurationRecorders that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_recorders#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/config_configuration_recorders#import | import section} in the documentation of this resource for the id to use
 
 ---
 

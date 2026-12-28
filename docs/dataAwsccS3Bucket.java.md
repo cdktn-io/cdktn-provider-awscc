@@ -4,7 +4,9 @@
 
 ### DataAwsccS3Bucket <a name="DataAwsccS3Bucket" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3Bucket"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket awscc_s3_bucket}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket | awscc_s3_bucket}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3Bucket.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#id DataAwsccS3Bucket#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#id | DataAwsccS3Bucket#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -487,7 +489,7 @@ The construct id used in the generated config for the DataAwsccS3Bucket to impor
 
 The id of the existing DataAwsccS3Bucket that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1257,7 +1259,7 @@ public java.lang.String getId();
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#id DataAwsccS3Bucket#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/s3_bucket#id | DataAwsccS3Bucket#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2192,6 +2194,8 @@ DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleCondition.builder()
 
 ### DataAwsccS3BucketAccelerateConfigurationOutputReference <a name="DataAwsccS3BucketAccelerateConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAccelerateConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAccelerateConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -2452,6 +2456,8 @@ public DataAwsccS3BucketAccelerateConfiguration getInternalValue();
 
 ### DataAwsccS3BucketAnalyticsConfigurationsList <a name="DataAwsccS3BucketAnalyticsConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsList.Initializer"></a>
 
 ```java
@@ -2600,6 +2606,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketAnalyticsConfigurationsOutputReference <a name="DataAwsccS3BucketAnalyticsConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsOutputReference.Initializer"></a>
 
@@ -2912,6 +2920,8 @@ public DataAwsccS3BucketAnalyticsConfigurations getInternalValue();
 
 ### DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference <a name="DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExportOutputReference.Initializer"></a>
 
 ```java
@@ -3183,6 +3193,8 @@ public DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisDataExport ge
 
 ### DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference <a name="DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysisOutputReference.Initializer"></a>
 
 ```java
@@ -3442,6 +3454,8 @@ public DataAwsccS3BucketAnalyticsConfigurationsStorageClassAnalysis getInternalV
 
 
 ### DataAwsccS3BucketBucketEncryptionOutputReference <a name="DataAwsccS3BucketBucketEncryptionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionOutputReference.Initializer"></a>
 
@@ -3703,6 +3717,8 @@ public DataAwsccS3BucketBucketEncryption getInternalValue();
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlockedEncryptionTypesOutputReference.Initializer"></a>
 
 ```java
@@ -3963,6 +3979,8 @@ public DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationBlocked
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationList.Initializer"></a>
 
 ```java
@@ -4111,6 +4129,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationOutputReference.Initializer"></a>
 
@@ -4412,6 +4432,8 @@ public DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfiguration getInt
 
 ### DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference <a name="DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerSideEncryptionByDefaultOutputReference.Initializer"></a>
 
 ```java
@@ -4683,6 +4705,8 @@ public DataAwsccS3BucketBucketEncryptionServerSideEncryptionConfigurationServerS
 
 ### DataAwsccS3BucketCorsConfigurationCorsRulesList <a name="DataAwsccS3BucketCorsConfigurationCorsRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesList.Initializer"></a>
 
 ```java
@@ -4831,6 +4855,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference <a name="DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationCorsRulesOutputReference.Initializer"></a>
 
@@ -5165,6 +5191,8 @@ public DataAwsccS3BucketCorsConfigurationCorsRules getInternalValue();
 
 ### DataAwsccS3BucketCorsConfigurationOutputReference <a name="DataAwsccS3BucketCorsConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketCorsConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -5425,6 +5453,8 @@ public DataAwsccS3BucketCorsConfiguration getInternalValue();
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsList <a name="DataAwsccS3BucketIntelligentTieringConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsList.Initializer"></a>
 
 ```java
@@ -5573,6 +5603,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference <a name="DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsOutputReference.Initializer"></a>
 
@@ -5896,6 +5928,8 @@ public DataAwsccS3BucketIntelligentTieringConfigurations getInternalValue();
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList <a name="DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsList.Initializer"></a>
 
 ```java
@@ -6044,6 +6078,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference <a name="DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketIntelligentTieringConfigurationsTieringsOutputReference.Initializer"></a>
 
@@ -6333,6 +6369,8 @@ public DataAwsccS3BucketIntelligentTieringConfigurationsTierings getInternalValu
 
 
 ### DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference <a name="DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsDestinationOutputReference.Initializer"></a>
 
@@ -6627,6 +6665,8 @@ public DataAwsccS3BucketInventoryConfigurationsDestination getInternalValue();
 
 ### DataAwsccS3BucketInventoryConfigurationsList <a name="DataAwsccS3BucketInventoryConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsList.Initializer"></a>
 
 ```java
@@ -6775,6 +6815,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketInventoryConfigurationsOutputReference <a name="DataAwsccS3BucketInventoryConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketInventoryConfigurationsOutputReference.Initializer"></a>
 
@@ -7120,6 +7162,8 @@ public DataAwsccS3BucketInventoryConfigurations getInternalValue();
 
 ### DataAwsccS3BucketLifecycleConfigurationOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -7391,6 +7435,8 @@ public DataAwsccS3BucketLifecycleConfiguration getInternalValue();
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploadOutputReference.Initializer"></a>
 
 ```java
@@ -7651,6 +7697,8 @@ public DataAwsccS3BucketLifecycleConfigurationRulesAbortIncompleteMultipartUploa
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesList <a name="DataAwsccS3BucketLifecycleConfigurationRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesList.Initializer"></a>
 
 ```java
@@ -7799,6 +7847,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpirationOutputReference.Initializer"></a>
 
@@ -8070,6 +8120,8 @@ public DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionExpiration g
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionOutputReference.Initializer"></a>
 
@@ -8353,6 +8405,8 @@ public DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransition g
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsList.Initializer"></a>
 
 ```java
@@ -8501,6 +8555,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitionsOutputReference.Initializer"></a>
 
@@ -8801,6 +8857,8 @@ public DataAwsccS3BucketLifecycleConfigurationRulesNoncurrentVersionTransitions 
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesOutputReference.Initializer"></a>
 
@@ -9245,6 +9303,8 @@ public DataAwsccS3BucketLifecycleConfigurationRules getInternalValue();
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionOutputReference.Initializer"></a>
 
 ```java
@@ -9527,6 +9587,8 @@ public DataAwsccS3BucketLifecycleConfigurationRulesTransition getInternalValue()
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList <a name="DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsList.Initializer"></a>
 
 ```java
@@ -9675,6 +9737,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference <a name="DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLifecycleConfigurationRulesTransitionsOutputReference.Initializer"></a>
 
@@ -9976,6 +10040,8 @@ public DataAwsccS3BucketLifecycleConfigurationRulesTransitions getInternalValue(
 
 ### DataAwsccS3BucketLoggingConfigurationOutputReference <a name="DataAwsccS3BucketLoggingConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -10258,6 +10324,8 @@ public DataAwsccS3BucketLoggingConfiguration getInternalValue();
 
 ### DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference <a name="DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatOutputReference.Initializer"></a>
 
 ```java
@@ -10529,6 +10597,8 @@ public DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormat getInternalVal
 
 ### DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference <a name="DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPrefixOutputReference.Initializer"></a>
 
 ```java
@@ -10788,6 +10858,8 @@ public DataAwsccS3BucketLoggingConfigurationTargetObjectKeyFormatPartitionedPref
 
 
 ### DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationAnnotationTableConfigurationOutputReference.Initializer"></a>
 
@@ -11093,6 +11165,8 @@ public DataAwsccS3BucketMetadataConfigurationAnnotationTableConfiguration getInt
 
 ### DataAwsccS3BucketMetadataConfigurationDestinationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationDestinationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationDestinationOutputReference.Initializer"></a>
 
 ```java
@@ -11374,6 +11448,8 @@ public DataAwsccS3BucketMetadataConfigurationDestination getInternalValue();
 
 
 ### DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationInventoryTableConfigurationOutputReference.Initializer"></a>
 
@@ -11668,6 +11744,8 @@ public DataAwsccS3BucketMetadataConfigurationInventoryTableConfiguration getInte
 
 ### DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -11938,6 +12016,8 @@ public DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationEncryption
 
 
 ### DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationOutputReference.Initializer"></a>
 
@@ -12232,6 +12312,8 @@ public DataAwsccS3BucketMetadataConfigurationJournalTableConfiguration getIntern
 
 ### DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpirationOutputReference.Initializer"></a>
 
 ```java
@@ -12502,6 +12584,8 @@ public DataAwsccS3BucketMetadataConfigurationJournalTableConfigurationRecordExpi
 
 
 ### DataAwsccS3BucketMetadataConfigurationOutputReference <a name="DataAwsccS3BucketMetadataConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataConfigurationOutputReference.Initializer"></a>
 
@@ -12796,6 +12880,8 @@ public DataAwsccS3BucketMetadataConfiguration getInternalValue();
 
 ### DataAwsccS3BucketMetadataTableConfigurationOutputReference <a name="DataAwsccS3BucketMetadataTableConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -13055,6 +13141,8 @@ public DataAwsccS3BucketMetadataTableConfiguration getInternalValue();
 
 
 ### DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference <a name="DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetadataTableConfigurationS3TablesDestinationOutputReference.Initializer"></a>
 
@@ -13349,6 +13437,8 @@ public DataAwsccS3BucketMetadataTableConfigurationS3TablesDestination getInterna
 
 ### DataAwsccS3BucketMetricsConfigurationsList <a name="DataAwsccS3BucketMetricsConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsList.Initializer"></a>
 
 ```java
@@ -13497,6 +13587,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketMetricsConfigurationsOutputReference <a name="DataAwsccS3BucketMetricsConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketMetricsConfigurationsOutputReference.Initializer"></a>
 
@@ -13809,6 +13901,8 @@ public DataAwsccS3BucketMetricsConfigurations getInternalValue();
 
 ### DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference <a name="DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationEventBridgeConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -14069,6 +14163,8 @@ public DataAwsccS3BucketNotificationConfigurationEventBridgeConfiguration getInt
 
 ### DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList <a name="DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsList.Initializer"></a>
 
 ```java
@@ -14217,6 +14313,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference <a name="DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationLambdaConfigurationsOutputReference.Initializer"></a>
 
@@ -14518,6 +14616,8 @@ public DataAwsccS3BucketNotificationConfigurationLambdaConfigurations getInterna
 
 ### DataAwsccS3BucketNotificationConfigurationOutputReference <a name="DataAwsccS3BucketNotificationConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -14811,6 +14911,8 @@ public DataAwsccS3BucketNotificationConfiguration getInternalValue();
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterOutputReference.Initializer"></a>
 
 ```java
@@ -15070,6 +15172,8 @@ public DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilter getIn
 
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyOutputReference.Initializer"></a>
 
@@ -15331,6 +15435,8 @@ public DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3Key 
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesList.Initializer"></a>
 
 ```java
@@ -15479,6 +15585,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyRulesOutputReference.Initializer"></a>
 
@@ -15769,6 +15877,8 @@ public DataAwsccS3BucketNotificationConfigurationQueueConfigurationsFilterS3KeyR
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsList.Initializer"></a>
 
 ```java
@@ -15917,6 +16027,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference <a name="DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationQueueConfigurationsOutputReference.Initializer"></a>
 
@@ -16218,6 +16330,8 @@ public DataAwsccS3BucketNotificationConfigurationQueueConfigurations getInternal
 
 ### DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList <a name="DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsList.Initializer"></a>
 
 ```java
@@ -16366,6 +16480,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference <a name="DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketNotificationConfigurationTopicConfigurationsOutputReference.Initializer"></a>
 
@@ -16667,6 +16783,8 @@ public DataAwsccS3BucketNotificationConfigurationTopicConfigurations getInternal
 
 ### DataAwsccS3BucketObjectLockConfigurationOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -16938,6 +17056,8 @@ public DataAwsccS3BucketObjectLockConfiguration getInternalValue();
 
 ### DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventHoldOutputReference.Initializer"></a>
 
 ```java
@@ -17208,6 +17328,8 @@ public DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionDefaultEventH
 
 
 ### DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetentionOutputReference.Initializer"></a>
 
@@ -17502,6 +17624,8 @@ public DataAwsccS3BucketObjectLockConfigurationRuleDefaultRetention getInternalV
 
 ### DataAwsccS3BucketObjectLockConfigurationRuleOutputReference <a name="DataAwsccS3BucketObjectLockConfigurationRuleOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketObjectLockConfigurationRuleOutputReference.Initializer"></a>
 
 ```java
@@ -17761,6 +17885,8 @@ public DataAwsccS3BucketObjectLockConfigurationRule getInternalValue();
 
 
 ### DataAwsccS3BucketOwnershipControlsOutputReference <a name="DataAwsccS3BucketOwnershipControlsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsOutputReference.Initializer"></a>
 
@@ -18022,6 +18148,8 @@ public DataAwsccS3BucketOwnershipControls getInternalValue();
 
 ### DataAwsccS3BucketOwnershipControlsRulesList <a name="DataAwsccS3BucketOwnershipControlsRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesList.Initializer"></a>
 
 ```java
@@ -18170,6 +18298,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketOwnershipControlsRulesOutputReference <a name="DataAwsccS3BucketOwnershipControlsRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketOwnershipControlsRulesOutputReference.Initializer"></a>
 
@@ -18448,6 +18578,8 @@ public DataAwsccS3BucketOwnershipControlsRules getInternalValue();
 
 
 ### DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference <a name="DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketPublicAccessBlockConfigurationOutputReference.Initializer"></a>
 
@@ -18742,6 +18874,8 @@ public DataAwsccS3BucketPublicAccessBlockConfiguration getInternalValue();
 
 ### DataAwsccS3BucketReplicationConfigurationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -19013,6 +19147,8 @@ public DataAwsccS3BucketReplicationConfiguration getInternalValue();
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTranslationOutputReference.Initializer"></a>
 
 ```java
@@ -19273,6 +19409,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesDestinationAccessControlTra
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -19532,6 +19670,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesDestinationEncryptionConfig
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationMetricsOutputReference.Initializer"></a>
 
@@ -19803,6 +19943,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesDestinationMetrics getInter
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationOutputReference.Initializer"></a>
 
@@ -20130,6 +20272,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesDestination getInternalValu
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeOutputReference.Initializer"></a>
 
 ```java
@@ -20401,6 +20545,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTime 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeTimeOutputReference.Initializer"></a>
 
 ```java
@@ -20660,6 +20806,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesDestinationReplicationTimeT
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterAndOutputReference.Initializer"></a>
 
@@ -20931,6 +21079,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesFilterAnd getInternalValue(
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterOutputReference.Initializer"></a>
 
@@ -21214,6 +21364,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesFilter getInternalValue();
 
 ### DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilterOutputReference.Initializer"></a>
 
 ```java
@@ -21485,6 +21637,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesFilterTagFilter getInternal
 
 ### DataAwsccS3BucketReplicationConfigurationRulesList <a name="DataAwsccS3BucketReplicationConfigurationRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesList.Initializer"></a>
 
 ```java
@@ -21633,6 +21787,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketReplicationConfigurationRulesOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesOutputReference.Initializer"></a>
 
@@ -21989,6 +22145,8 @@ public DataAwsccS3BucketReplicationConfigurationRules getInternalValue();
 
 ### DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference <a name="DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteriaOutputReference.Initializer"></a>
 
 ```java
@@ -22260,6 +22418,8 @@ public DataAwsccS3BucketReplicationConfigurationRulesSourceSelectionCriteria get
 
 ### DataAwsccS3BucketTagsList <a name="DataAwsccS3BucketTagsList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsList.Initializer"></a>
 
 ```java
@@ -22408,6 +22568,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketTagsOutputReference <a name="DataAwsccS3BucketTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketTagsOutputReference.Initializer"></a>
 
@@ -22698,6 +22860,8 @@ public DataAwsccS3BucketTags getInternalValue();
 
 ### DataAwsccS3BucketVersioningConfigurationOutputReference <a name="DataAwsccS3BucketVersioningConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketVersioningConfigurationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketVersioningConfigurationOutputReference.Initializer"></a>
 
 ```java
@@ -22957,6 +23121,8 @@ public DataAwsccS3BucketVersioningConfiguration getInternalValue();
 
 
 ### DataAwsccS3BucketWebsiteConfigurationOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationOutputReference.Initializer"></a>
 
@@ -23251,6 +23417,8 @@ public DataAwsccS3BucketWebsiteConfiguration getInternalValue();
 
 ### DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsToOutputReference.Initializer"></a>
 
 ```java
@@ -23522,6 +23690,8 @@ public DataAwsccS3BucketWebsiteConfigurationRedirectAllRequestsTo getInternalVal
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesList <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesList" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesList.Initializer"></a>
 
 ```java
@@ -23670,6 +23840,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesOutputReference.Initializer"></a>
 
@@ -23959,6 +24131,8 @@ public DataAwsccS3BucketWebsiteConfigurationRoutingRules getInternalValue();
 
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRuleOutputReference.Initializer"></a>
 
@@ -24263,6 +24437,8 @@ public DataAwsccS3BucketWebsiteConfigurationRoutingRulesRedirectRule getInternal
 
 
 ### DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference <a name="DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccS3Bucket.DataAwsccS3BucketWebsiteConfigurationRoutingRulesRoutingRuleConditionOutputReference.Initializer"></a>
 

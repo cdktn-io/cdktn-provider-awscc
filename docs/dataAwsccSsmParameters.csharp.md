@@ -4,7 +4,9 @@
 
 ### DataAwsccSsmParameters <a name="DataAwsccSsmParameters" id="@cdktn/provider-awscc.dataAwsccSsmParameters.DataAwsccSsmParameters"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ssm_parameters awscc_ssm_parameters}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ssm_parameters | awscc_ssm_parameters}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSsmParameters.DataAwsccSsmParameters.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSsmParameters to 
 
 The id of the existing DataAwsccSsmParameters that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ssm_parameters#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ssm_parameters#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### ChimeChannel <a name="ChimeChannel" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel awscc_chime_channel}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel | awscc_chime_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.Initializer"></a>
 
@@ -128,7 +130,7 @@ Must be unique amongst siblings in the same scope
 
 The ARN of the AppInstance that contains the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#app_instance_arn ChimeChannel#app_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#app_instance_arn | ChimeChannel#app_instance_arn}
 
 ---
 
@@ -140,7 +142,7 @@ The ARN of the AppInstanceUser or AppInstanceBot that performs every operation o
 
 Whichever of the two creates a channel automatically becomes one of its moderators, so the same ARN can subsequently read, update and delete the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#chime_bearer ChimeChannel#chime_bearer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#chime_bearer | ChimeChannel#chime_bearer}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#name ChimeChannel#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#name | ChimeChannel#name}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the channel. When omitted, the service generates a UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#channel_id ChimeChannel#channel_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#channel_id | ChimeChannel#channel_id}
 
 ---
 
@@ -172,7 +174,7 @@ The attributes required to configure and create an elastic channel.
 
 An elastic channel must use RESTRICTED mode, cannot be created with MemberArns, and is available only in some regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#elastic_channel_configuration ChimeChannel#elastic_channel_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#elastic_channel_configuration | ChimeChannel#elastic_channel_configuration}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Settings that control the interval after which the channel is automatically deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_settings ChimeChannel#expiration_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_settings | ChimeChannel#expiration_settings}
 
 ---
 
@@ -194,7 +196,7 @@ The ARNs of the AppInstanceUsers to add to the channel as members when it is cre
 
 Cannot be combined with ElasticChannelConfiguration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#member_arns ChimeChannel#member_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#member_arns | ChimeChannel#member_arns}
 
 ---
 
@@ -204,7 +206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The metadata of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#metadata ChimeChannel#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#metadata | ChimeChannel#metadata}
 
 ---
 
@@ -216,7 +218,7 @@ The channel mode.
 
 In an UNRESTRICTED channel, members can add themselves and other members; in a RESTRICTED channel, only administrators and moderators can add members. An elastic channel must be RESTRICTED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#mode ChimeChannel#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#mode | ChimeChannel#mode}
 
 ---
 
@@ -226,7 +228,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARNs of the AppInstanceUsers to add to the channel as moderators when it is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#moderator_arns ChimeChannel#moderator_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#moderator_arns | ChimeChannel#moderator_arns}
 
 ---
 
@@ -238,7 +240,7 @@ The channel's privacy level.
 
 A PUBLIC channel is discoverable by anyone in the AppInstance; a PRIVATE channel is not. Privacy cannot be changed after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#privacy ChimeChannel#privacy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#privacy | ChimeChannel#privacy}
 
 ---
 
@@ -248,7 +250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags for the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#tags ChimeChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#tags | ChimeChannel#tags}
 
 ---
 
@@ -698,7 +700,7 @@ def put_elastic_channel_configuration(
 
 The maximum number of SubChannels allowed in the elastic channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#maximum_sub_channels ChimeChannel#maximum_sub_channels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#maximum_sub_channels | ChimeChannel#maximum_sub_channels}
 
 ---
 
@@ -708,7 +710,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The minimum allowed percentage of TargetMembershipsPerSubChannel users, used to balance members across SubChannels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#minimum_membership_percentage ChimeChannel#minimum_membership_percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#minimum_membership_percentage | ChimeChannel#minimum_membership_percentage}
 
 ---
 
@@ -718,7 +720,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The maximum number of members allowed in a SubChannel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#target_memberships_per_sub_channel ChimeChannel#target_memberships_per_sub_channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#target_memberships_per_sub_channel | ChimeChannel#target_memberships_per_sub_channel}
 
 ---
 
@@ -737,7 +739,7 @@ def put_expiration_settings(
 
 The condition the expiration period is measured from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_criterion ChimeChannel#expiration_criterion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_criterion | ChimeChannel#expiration_criterion}
 
 ---
 
@@ -747,7 +749,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The period in days after which the system automatically deletes the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_days ChimeChannel#expiration_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_days | ChimeChannel#expiration_days}
 
 ---
 
@@ -933,7 +935,7 @@ The construct id used in the generated config for the ChimeChannel to import.
 
 The id of the existing ChimeChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1605,7 +1607,7 @@ app_instance_arn: str
 
 The ARN of the AppInstance that contains the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#app_instance_arn ChimeChannel#app_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#app_instance_arn | ChimeChannel#app_instance_arn}
 
 ---
 
@@ -1621,7 +1623,7 @@ The ARN of the AppInstanceUser or AppInstanceBot that performs every operation o
 
 Whichever of the two creates a channel automatically becomes one of its moderators, so the same ARN can subsequently read, update and delete the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#chime_bearer ChimeChannel#chime_bearer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#chime_bearer | ChimeChannel#chime_bearer}
 
 ---
 
@@ -1635,7 +1637,7 @@ name: str
 
 The name of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#name ChimeChannel#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#name | ChimeChannel#name}
 
 ---
 
@@ -1649,7 +1651,7 @@ channel_id: str
 
 The ID of the channel. When omitted, the service generates a UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#channel_id ChimeChannel#channel_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#channel_id | ChimeChannel#channel_id}
 
 ---
 
@@ -1665,7 +1667,7 @@ The attributes required to configure and create an elastic channel.
 
 An elastic channel must use RESTRICTED mode, cannot be created with MemberArns, and is available only in some regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#elastic_channel_configuration ChimeChannel#elastic_channel_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#elastic_channel_configuration | ChimeChannel#elastic_channel_configuration}
 
 ---
 
@@ -1679,7 +1681,7 @@ expiration_settings: ChimeChannelExpirationSettings
 
 Settings that control the interval after which the channel is automatically deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_settings ChimeChannel#expiration_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_settings | ChimeChannel#expiration_settings}
 
 ---
 
@@ -1695,7 +1697,7 @@ The ARNs of the AppInstanceUsers to add to the channel as members when it is cre
 
 Cannot be combined with ElasticChannelConfiguration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#member_arns ChimeChannel#member_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#member_arns | ChimeChannel#member_arns}
 
 ---
 
@@ -1709,7 +1711,7 @@ metadata: str
 
 The metadata of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#metadata ChimeChannel#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#metadata | ChimeChannel#metadata}
 
 ---
 
@@ -1725,7 +1727,7 @@ The channel mode.
 
 In an UNRESTRICTED channel, members can add themselves and other members; in a RESTRICTED channel, only administrators and moderators can add members. An elastic channel must be RESTRICTED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#mode ChimeChannel#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#mode | ChimeChannel#mode}
 
 ---
 
@@ -1739,7 +1741,7 @@ moderator_arns: typing.List[str]
 
 The ARNs of the AppInstanceUsers to add to the channel as moderators when it is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#moderator_arns ChimeChannel#moderator_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#moderator_arns | ChimeChannel#moderator_arns}
 
 ---
 
@@ -1755,7 +1757,7 @@ The channel's privacy level.
 
 A PUBLIC channel is discoverable by anyone in the AppInstance; a PRIVATE channel is not. Privacy cannot be changed after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#privacy ChimeChannel#privacy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#privacy | ChimeChannel#privacy}
 
 ---
 
@@ -1769,7 +1771,7 @@ tags: IResolvable | typing.List[ChimeChannelTags]
 
 The tags for the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#tags ChimeChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#tags | ChimeChannel#tags}
 
 ---
 
@@ -1818,7 +1820,7 @@ maximum_sub_channels: typing.Union[int, float]
 
 The maximum number of SubChannels allowed in the elastic channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#maximum_sub_channels ChimeChannel#maximum_sub_channels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#maximum_sub_channels | ChimeChannel#maximum_sub_channels}
 
 ---
 
@@ -1832,7 +1834,7 @@ minimum_membership_percentage: typing.Union[int, float]
 
 The minimum allowed percentage of TargetMembershipsPerSubChannel users, used to balance members across SubChannels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#minimum_membership_percentage ChimeChannel#minimum_membership_percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#minimum_membership_percentage | ChimeChannel#minimum_membership_percentage}
 
 ---
 
@@ -1846,7 +1848,7 @@ target_memberships_per_sub_channel: typing.Union[int, float]
 
 The maximum number of members allowed in a SubChannel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#target_memberships_per_sub_channel ChimeChannel#target_memberships_per_sub_channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#target_memberships_per_sub_channel | ChimeChannel#target_memberships_per_sub_channel}
 
 ---
 
@@ -1882,7 +1884,7 @@ expiration_criterion: str
 
 The condition the expiration period is measured from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_criterion ChimeChannel#expiration_criterion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_criterion | ChimeChannel#expiration_criterion}
 
 ---
 
@@ -1896,7 +1898,7 @@ expiration_days: typing.Union[int, float]
 
 The period in days after which the system automatically deletes the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_days ChimeChannel#expiration_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_days | ChimeChannel#expiration_days}
 
 ---
 
@@ -1932,7 +1934,7 @@ key: str
 
 The key in a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#key ChimeChannel#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#key | ChimeChannel#key}
 
 ---
 
@@ -1946,13 +1948,15 @@ value: str
 
 The value in a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#value ChimeChannel#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#value | ChimeChannel#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChimeChannelCreatedByOutputReference <a name="ChimeChannelCreatedByOutputReference" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelCreatedByOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelCreatedByOutputReference.Initializer"></a>
 
@@ -2249,6 +2253,8 @@ internal_value: ChimeChannelCreatedBy
 
 
 ### ChimeChannelElasticChannelConfigurationOutputReference <a name="ChimeChannelElasticChannelConfigurationOutputReference" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelElasticChannelConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelElasticChannelConfigurationOutputReference.Initializer"></a>
 
@@ -2611,6 +2617,8 @@ internal_value: IResolvable | ChimeChannelElasticChannelConfiguration
 
 ### ChimeChannelExpirationSettingsOutputReference <a name="ChimeChannelExpirationSettingsOutputReference" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelExpirationSettingsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelExpirationSettingsOutputReference.Initializer"></a>
 
 ```python
@@ -2943,6 +2951,8 @@ internal_value: IResolvable | ChimeChannelExpirationSettings
 
 ### ChimeChannelTagsList <a name="ChimeChannelTagsList" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelTagsList.Initializer"></a>
 
 ```python
@@ -3112,6 +3122,8 @@ internal_value: IResolvable | typing.List[ChimeChannelTags]
 
 
 ### ChimeChannelTagsOutputReference <a name="ChimeChannelTagsOutputReference" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannel.ChimeChannelTagsOutputReference.Initializer"></a>
 

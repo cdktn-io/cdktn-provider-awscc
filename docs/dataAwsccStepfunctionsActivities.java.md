@@ -4,7 +4,9 @@
 
 ### DataAwsccStepfunctionsActivities <a name="DataAwsccStepfunctionsActivities" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivities.DataAwsccStepfunctionsActivities"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/stepfunctions_activities awscc_stepfunctions_activities}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/stepfunctions_activities | awscc_stepfunctions_activities}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccStepfunctionsActivities.DataAwsccStepfunctionsActivities.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataAwsccStepfunctionsActi
 
 The id of the existing DataAwsccStepfunctionsActivities that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/stepfunctions_activities#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/stepfunctions_activities#import | import section} in the documentation of this resource for the id to use
 
 ---
 

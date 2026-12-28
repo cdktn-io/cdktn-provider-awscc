@@ -4,7 +4,9 @@
 
 ### RedshiftCluster <a name="RedshiftCluster" id="@cdktn/provider-awscc.redshiftCluster.RedshiftCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster awscc_redshift_cluster}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster | awscc_redshift_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftCluster.Initializer"></a>
 
@@ -899,7 +901,7 @@ The construct id used in the generated config for the RedshiftCluster to import.
 
 The id of the existing RedshiftCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2386,13 +2388,13 @@ new RedshiftClusterConfig {
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.destinationRegion">DestinationRegion</a></code> | <code>string</code> | The destination AWS Region that you want to copy snapshots to. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.elasticIp">ElasticIp</a></code> | <code>string</code> | The Elastic IP (EIP) address for the cluster. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.encrypted">Encrypted</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | If true, the data in the cluster is encrypted at rest. |
-| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.endpoint">Endpoint</a></code> | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterEndpoint">RedshiftClusterEndpoint</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#endpoint RedshiftCluster#endpoint}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.endpoint">Endpoint</a></code> | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterEndpoint">RedshiftClusterEndpoint</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#endpoint \| RedshiftCluster#endpoint}. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.enhancedVpcRouting">EnhancedVpcRouting</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | An option that specifies whether to create the cluster with enhanced VPC routing enabled. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.hsmClientCertificateIdentifier">HsmClientCertificateIdentifier</a></code> | <code>string</code> | Specifies the name of the HSM client certificate the Amazon Redshift cluster uses to retrieve the data encryption keys stored in an HSM. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.hsmConfigurationIdentifier">HsmConfigurationIdentifier</a></code> | <code>string</code> | Specifies the name of the HSM configuration that contains the information the Amazon Redshift cluster can use to retrieve and store keys in an HSM. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.iamRoles">IamRoles</a></code> | <code>string[]</code> | A list of AWS Identity and Access Management (IAM) roles that can be used by the cluster to access other AWS services. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.kmsKeyId">KmsKeyId</a></code> | <code>string</code> | The AWS Key Management Service (KMS) key ID of the encryption key that you want to use to encrypt data in the cluster. |
-| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.loggingProperties">LoggingProperties</a></code> | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties">RedshiftClusterLoggingProperties</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#logging_properties RedshiftCluster#logging_properties}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.loggingProperties">LoggingProperties</a></code> | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties">RedshiftClusterLoggingProperties</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#logging_properties \| RedshiftCluster#logging_properties}. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.maintenanceTrackName">MaintenanceTrackName</a></code> | <code>string</code> | The name for the maintenance track that you want to assign for the cluster. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.manageMasterPassword">ManageMasterPassword</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | A boolean indicating if the redshift cluster's admin user credentials is managed by Redshift or not. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.manualSnapshotRetentionPeriod">ManualSnapshotRetentionPeriod</a></code> | <code>double</code> | The number of days to retain newly copied snapshots in the destination AWS Region after they are copied from the source AWS Region. |
@@ -2401,7 +2403,7 @@ new RedshiftClusterConfig {
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.multiAz">MultiAz</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | A boolean indicating if the redshift cluster is multi-az or not. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.namespaceResourcePolicy">NamespaceResourcePolicy</a></code> | <code>string</code> | The namespace resource policy document that will be attached to a Redshift cluster. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.numberOfNodes">NumberOfNodes</a></code> | <code>double</code> | The number of compute nodes in the cluster. |
-| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.ownerAccount">OwnerAccount</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#owner_account RedshiftCluster#owner_account}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.ownerAccount">OwnerAccount</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#owner_account \| RedshiftCluster#owner_account}. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.port">Port</a></code> | <code>double</code> | The port number on which the cluster accepts incoming connections. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.preferredMaintenanceWindow">PreferredMaintenanceWindow</a></code> | <code>string</code> | The weekly time range (in UTC) during which automated cluster maintenance can occur. |
 | <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterConfig.property.publiclyAccessible">PubliclyAccessible</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | If true, the cluster can be accessed from a public network. |
@@ -2500,7 +2502,7 @@ The type of the cluster.
 
 When cluster type is specified as single-node, the NumberOfNodes parameter is not required and if multi-node, the NumberOfNodes parameter is required
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_type RedshiftCluster#cluster_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_type | RedshiftCluster#cluster_type}
 
 ---
 
@@ -2516,7 +2518,7 @@ The name of the first database to be created when the cluster is created.
 
 To create additional databases after the cluster is created, connect to the cluster with a SQL client and use SQL commands to create a database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#db_name RedshiftCluster#db_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#db_name | RedshiftCluster#db_name}
 
 ---
 
@@ -2532,7 +2534,7 @@ The user name associated with the master user account for the cluster that is be
 
 The user name can't be PUBLIC and first character must be a letter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#master_username RedshiftCluster#master_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#master_username | RedshiftCluster#master_username}
 
 ---
 
@@ -2546,7 +2548,7 @@ public string NodeType { get; set; }
 
 The node type to be provisioned for the cluster.Valid Values: ds2.xlarge | ds2.8xlarge | dc1.large | dc1.8xlarge | dc2.large | dc2.8xlarge | ra3.large | ra3.4xlarge | ra3.16xlarge | rg.large | rg.xlarge | rg.4xlarge | rg.12xlarge.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#node_type RedshiftCluster#node_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#node_type | RedshiftCluster#node_type}
 
 ---
 
@@ -2562,7 +2564,7 @@ Major version upgrades can be applied during the maintenance window to the Amazo
 
 Default value is True
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#allow_version_upgrade RedshiftCluster#allow_version_upgrade}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#allow_version_upgrade | RedshiftCluster#allow_version_upgrade}
 
 ---
 
@@ -2582,7 +2584,7 @@ enabled - Use AQUA if it is available for the current Region and Amazon Redshift
 disabled - Don't use AQUA.
 auto - Amazon Redshift determines whether to use AQUA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#aqua_configuration_status RedshiftCluster#aqua_configuration_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#aqua_configuration_status | RedshiftCluster#aqua_configuration_status}
 
 ---
 
@@ -2598,7 +2600,7 @@ The number of days that automated snapshots are retained.
 
 If the value is 0, automated snapshots are disabled. Default value is 1
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#automated_snapshot_retention_period RedshiftCluster#automated_snapshot_retention_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#automated_snapshot_retention_period | RedshiftCluster#automated_snapshot_retention_period}
 
 ---
 
@@ -2614,7 +2616,7 @@ The EC2 Availability Zone (AZ) in which you want Amazon Redshift to provision th
 
 Default: A random, system-chosen Availability Zone in the region that is specified by the endpoint
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#availability_zone RedshiftCluster#availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#availability_zone | RedshiftCluster#availability_zone}
 
 ---
 
@@ -2628,7 +2630,7 @@ public bool|IResolvable AvailabilityZoneRelocation { get; set; }
 
 The option to enable relocation for an Amazon Redshift cluster between Availability Zones after the cluster modification is complete.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#availability_zone_relocation RedshiftCluster#availability_zone_relocation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#availability_zone_relocation | RedshiftCluster#availability_zone_relocation}
 
 ---
 
@@ -2642,7 +2644,7 @@ public string AvailabilityZoneRelocationStatus { get; set; }
 
 The availability zone relocation status of the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#availability_zone_relocation_status RedshiftCluster#availability_zone_relocation_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#availability_zone_relocation_status | RedshiftCluster#availability_zone_relocation_status}
 
 ---
 
@@ -2658,7 +2660,7 @@ A boolean value indicating whether the resize operation is using the classic res
 
 If you don't provide this parameter or set the value to false , the resize type is elastic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#classic RedshiftCluster#classic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#classic | RedshiftCluster#classic}
 
 ---
 
@@ -2674,7 +2676,7 @@ A unique identifier for the cluster.
 
 You use this identifier to refer to the cluster for any subsequent cluster operations such as deleting or modifying. All alphabetical characters must be lower case, no hypens at the end, no two consecutive hyphens. Cluster name should be unique for all clusters within an AWS account
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_identifier RedshiftCluster#cluster_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_identifier | RedshiftCluster#cluster_identifier}
 
 ---
 
@@ -2688,7 +2690,7 @@ public string ClusterParameterGroupName { get; set; }
 
 The name of the parameter group to be associated with this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_parameter_group_name RedshiftCluster#cluster_parameter_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_parameter_group_name | RedshiftCluster#cluster_parameter_group_name}
 
 ---
 
@@ -2702,7 +2704,7 @@ public string[] ClusterSecurityGroups { get; set; }
 
 A list of security groups to be associated with this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_security_groups RedshiftCluster#cluster_security_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_security_groups | RedshiftCluster#cluster_security_groups}
 
 ---
 
@@ -2716,7 +2718,7 @@ public string ClusterSubnetGroupName { get; set; }
 
 The name of a cluster subnet group to be associated with this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_subnet_group_name RedshiftCluster#cluster_subnet_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_subnet_group_name | RedshiftCluster#cluster_subnet_group_name}
 
 ---
 
@@ -2730,7 +2732,7 @@ public string ClusterVersion { get; set; }
 
 The version of the Amazon Redshift engine software that you want to deploy on the cluster.The version selected runs on all the nodes in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_version RedshiftCluster#cluster_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#cluster_version | RedshiftCluster#cluster_version}
 
 ---
 
@@ -2744,7 +2746,7 @@ public bool|IResolvable DeferMaintenance { get; set; }
 
 A boolean indicating whether to enable the deferred maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance RedshiftCluster#defer_maintenance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance | RedshiftCluster#defer_maintenance}
 
 ---
 
@@ -2760,7 +2762,7 @@ An integer indicating the duration of the maintenance window in days.
 
 If you specify a duration, you can't specify an end time. The duration must be 60 days or less.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance_duration RedshiftCluster#defer_maintenance_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance_duration | RedshiftCluster#defer_maintenance_duration}
 
 ---
 
@@ -2776,7 +2778,7 @@ A timestamp indicating end time for the deferred maintenance window.
 
 If you specify an end time, you can't specify a duration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance_end_time RedshiftCluster#defer_maintenance_end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance_end_time | RedshiftCluster#defer_maintenance_end_time}
 
 ---
 
@@ -2790,7 +2792,7 @@ public string DeferMaintenanceStartTime { get; set; }
 
 A timestamp indicating the start time for the deferred maintenance window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance_start_time RedshiftCluster#defer_maintenance_start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#defer_maintenance_start_time | RedshiftCluster#defer_maintenance_start_time}
 
 ---
 
@@ -2806,7 +2808,7 @@ The destination AWS Region that you want to copy snapshots to.
 
 Constraints: Must be the name of a valid AWS Region. For more information, see Regions and Endpoints in the Amazon Web Services [https://docs.aws.amazon.com/general/latest/gr/rande.html#redshift_region] General Reference
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#destination_region RedshiftCluster#destination_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#destination_region | RedshiftCluster#destination_region}
 
 ---
 
@@ -2820,7 +2822,7 @@ public string ElasticIp { get; set; }
 
 The Elastic IP (EIP) address for the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#elastic_ip RedshiftCluster#elastic_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#elastic_ip | RedshiftCluster#elastic_ip}
 
 ---
 
@@ -2834,7 +2836,7 @@ public bool|IResolvable Encrypted { get; set; }
 
 If true, the data in the cluster is encrypted at rest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#encrypted RedshiftCluster#encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#encrypted | RedshiftCluster#encrypted}
 
 ---
 
@@ -2846,7 +2848,7 @@ public RedshiftClusterEndpoint Endpoint { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterEndpoint">RedshiftClusterEndpoint</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#endpoint RedshiftCluster#endpoint}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#endpoint | RedshiftCluster#endpoint}.
 
 ---
 
@@ -2866,7 +2868,7 @@ If this option is true , enhanced VPC routing is enabled.
 
 Default: false
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#enhanced_vpc_routing RedshiftCluster#enhanced_vpc_routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#enhanced_vpc_routing | RedshiftCluster#enhanced_vpc_routing}
 
 ---
 
@@ -2880,7 +2882,7 @@ public string HsmClientCertificateIdentifier { get; set; }
 
 Specifies the name of the HSM client certificate the Amazon Redshift cluster uses to retrieve the data encryption keys stored in an HSM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#hsm_client_certificate_identifier RedshiftCluster#hsm_client_certificate_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#hsm_client_certificate_identifier | RedshiftCluster#hsm_client_certificate_identifier}
 
 ---
 
@@ -2894,7 +2896,7 @@ public string HsmConfigurationIdentifier { get; set; }
 
 Specifies the name of the HSM configuration that contains the information the Amazon Redshift cluster can use to retrieve and store keys in an HSM.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#hsm_configuration_identifier RedshiftCluster#hsm_configuration_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#hsm_configuration_identifier | RedshiftCluster#hsm_configuration_identifier}
 
 ---
 
@@ -2910,7 +2912,7 @@ A list of AWS Identity and Access Management (IAM) roles that can be used by the
 
 You must supply the IAM roles in their Amazon Resource Name (ARN) format. You can supply up to 50 IAM roles in a single request
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#iam_roles RedshiftCluster#iam_roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#iam_roles | RedshiftCluster#iam_roles}
 
 ---
 
@@ -2924,7 +2926,7 @@ public string KmsKeyId { get; set; }
 
 The AWS Key Management Service (KMS) key ID of the encryption key that you want to use to encrypt data in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#kms_key_id RedshiftCluster#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#kms_key_id | RedshiftCluster#kms_key_id}
 
 ---
 
@@ -2936,7 +2938,7 @@ public RedshiftClusterLoggingProperties LoggingProperties { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties">RedshiftClusterLoggingProperties</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#logging_properties RedshiftCluster#logging_properties}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#logging_properties | RedshiftCluster#logging_properties}.
 
 ---
 
@@ -2952,7 +2954,7 @@ The name for the maintenance track that you want to assign for the cluster.
 
 This name change is asynchronous. The new track name stays in the PendingModifiedValues for the cluster until the next maintenance window. When the maintenance track changes, the cluster is switched to the latest cluster release available for the maintenance track. At this point, the maintenance track name is applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#maintenance_track_name RedshiftCluster#maintenance_track_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#maintenance_track_name | RedshiftCluster#maintenance_track_name}
 
 ---
 
@@ -2968,7 +2970,7 @@ A boolean indicating if the redshift cluster's admin user credentials is managed
 
 You can't use MasterUserPassword if ManageMasterPassword is true. If ManageMasterPassword is false or not set, Amazon Redshift uses MasterUserPassword for the admin user account's password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#manage_master_password RedshiftCluster#manage_master_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#manage_master_password | RedshiftCluster#manage_master_password}
 
 ---
 
@@ -2986,7 +2988,7 @@ If the value is -1, the manual snapshot is retained indefinitely.
 
 The value must be either -1 or an integer between 1 and 3,653.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#manual_snapshot_retention_period RedshiftCluster#manual_snapshot_retention_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#manual_snapshot_retention_period | RedshiftCluster#manual_snapshot_retention_period}
 
 ---
 
@@ -3000,7 +3002,7 @@ public string MasterPasswordSecretKmsKeyId { get; set; }
 
 The ID of the Key Management Service (KMS) key used to encrypt and store the cluster's admin user credentials secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#master_password_secret_kms_key_id RedshiftCluster#master_password_secret_kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#master_password_secret_kms_key_id | RedshiftCluster#master_password_secret_kms_key_id}
 
 ---
 
@@ -3016,7 +3018,7 @@ The password associated with the master user account for the cluster that is bei
 
 You can't use MasterUserPassword if ManageMasterPassword is true. Password must be between 8 and 64 characters in length, should have at least one uppercase letter.Must contain at least one lowercase letter.Must contain one number.Can be any printable ASCII character.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#master_user_password RedshiftCluster#master_user_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#master_user_password | RedshiftCluster#master_user_password}
 
 ---
 
@@ -3032,7 +3034,7 @@ A boolean indicating if the redshift cluster is multi-az or not.
 
 If you don't provide this parameter or set the value to false, the redshift cluster will be single-az.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#multi_az RedshiftCluster#multi_az}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#multi_az | RedshiftCluster#multi_az}
 
 ---
 
@@ -3046,7 +3048,7 @@ public string NamespaceResourcePolicy { get; set; }
 
 The namespace resource policy document that will be attached to a Redshift cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#namespace_resource_policy RedshiftCluster#namespace_resource_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#namespace_resource_policy | RedshiftCluster#namespace_resource_policy}
 
 ---
 
@@ -3062,7 +3064,7 @@ The number of compute nodes in the cluster.
 
 This parameter is required when the ClusterType parameter is specified as multi-node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#number_of_nodes RedshiftCluster#number_of_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#number_of_nodes | RedshiftCluster#number_of_nodes}
 
 ---
 
@@ -3074,7 +3076,7 @@ public string OwnerAccount { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#owner_account RedshiftCluster#owner_account}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#owner_account | RedshiftCluster#owner_account}.
 
 ---
 
@@ -3090,7 +3092,7 @@ The port number on which the cluster accepts incoming connections.
 
 The cluster is accessible only via the JDBC and ODBC connection strings
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#port RedshiftCluster#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#port | RedshiftCluster#port}
 
 ---
 
@@ -3104,7 +3106,7 @@ public string PreferredMaintenanceWindow { get; set; }
 
 The weekly time range (in UTC) during which automated cluster maintenance can occur.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#preferred_maintenance_window RedshiftCluster#preferred_maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#preferred_maintenance_window | RedshiftCluster#preferred_maintenance_window}
 
 ---
 
@@ -3118,7 +3120,7 @@ public bool|IResolvable PubliclyAccessible { get; set; }
 
 If true, the cluster can be accessed from a public network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#publicly_accessible RedshiftCluster#publicly_accessible}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#publicly_accessible | RedshiftCluster#publicly_accessible}
 
 ---
 
@@ -3132,7 +3134,7 @@ public string ResourceAction { get; set; }
 
 The Redshift operation to be performed. Resource Action supports pause-cluster, resume-cluster, failover-primary-compute APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#resource_action RedshiftCluster#resource_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#resource_action | RedshiftCluster#resource_action}
 
 ---
 
@@ -3146,7 +3148,7 @@ public string RevisionTarget { get; set; }
 
 The identifier of the database revision. You can retrieve this value from the response to the DescribeClusterDbRevisions request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#revision_target RedshiftCluster#revision_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#revision_target | RedshiftCluster#revision_target}
 
 ---
 
@@ -3160,7 +3162,7 @@ public bool|IResolvable RotateEncryptionKey { get; set; }
 
 A boolean indicating if we want to rotate Encryption Keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#rotate_encryption_key RedshiftCluster#rotate_encryption_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#rotate_encryption_key | RedshiftCluster#rotate_encryption_key}
 
 ---
 
@@ -3176,7 +3178,7 @@ The name of the cluster the source snapshot was created from.
 
 This parameter is required if your IAM user has a policy containing a snapshot resource element that specifies anything other than * for the cluster name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_cluster_identifier RedshiftCluster#snapshot_cluster_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_cluster_identifier | RedshiftCluster#snapshot_cluster_identifier}
 
 ---
 
@@ -3190,7 +3192,7 @@ public string SnapshotCopyGrantName { get; set; }
 
 The name of the snapshot copy grant to use when snapshots of an AWS KMS-encrypted cluster are copied to the destination region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_copy_grant_name RedshiftCluster#snapshot_copy_grant_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_copy_grant_name | RedshiftCluster#snapshot_copy_grant_name}
 
 ---
 
@@ -3204,7 +3206,7 @@ public bool|IResolvable SnapshotCopyManual { get; set; }
 
 Indicates whether to apply the snapshot retention period to newly copied manual snapshots instead of automated snapshots.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_copy_manual RedshiftCluster#snapshot_copy_manual}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_copy_manual | RedshiftCluster#snapshot_copy_manual}
 
 ---
 
@@ -3222,7 +3224,7 @@ Default is 7.
 
 Constraints: Must be at least 1 and no more than 35.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_copy_retention_period RedshiftCluster#snapshot_copy_retention_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_copy_retention_period | RedshiftCluster#snapshot_copy_retention_period}
 
 ---
 
@@ -3236,7 +3238,7 @@ public string SnapshotIdentifier { get; set; }
 
 The name of the snapshot from which to create the new cluster. This parameter isn't case sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_identifier RedshiftCluster#snapshot_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#snapshot_identifier | RedshiftCluster#snapshot_identifier}
 
 ---
 
@@ -3250,7 +3252,7 @@ public IResolvable|RedshiftClusterTags[] Tags { get; set; }
 
 The list of tags for the cluster parameter group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#tags RedshiftCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#tags | RedshiftCluster#tags}
 
 ---
 
@@ -3264,7 +3266,7 @@ public string[] VpcSecurityGroupIds { get; set; }
 
 A list of Virtual Private Cloud (VPC) security groups to be associated with the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#vpc_security_group_ids RedshiftCluster#vpc_security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#vpc_security_group_ids | RedshiftCluster#vpc_security_group_ids}
 
 ---
 
@@ -3300,10 +3302,10 @@ new RedshiftClusterLoggingProperties {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.bucketName">BucketName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#bucket_name RedshiftCluster#bucket_name}. |
-| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.logDestinationType">LogDestinationType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_destination_type RedshiftCluster#log_destination_type}. |
-| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.logExports">LogExports</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_exports RedshiftCluster#log_exports}. |
-| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.s3KeyPrefix">S3KeyPrefix</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#s3_key_prefix RedshiftCluster#s3_key_prefix}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.bucketName">BucketName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#bucket_name \| RedshiftCluster#bucket_name}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.logDestinationType">LogDestinationType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_destination_type \| RedshiftCluster#log_destination_type}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.logExports">LogExports</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_exports \| RedshiftCluster#log_exports}. |
+| <code><a href="#@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingProperties.property.s3KeyPrefix">S3KeyPrefix</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#s3_key_prefix \| RedshiftCluster#s3_key_prefix}. |
 
 ---
 
@@ -3315,7 +3317,7 @@ public string BucketName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#bucket_name RedshiftCluster#bucket_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#bucket_name | RedshiftCluster#bucket_name}.
 
 ---
 
@@ -3327,7 +3329,7 @@ public string LogDestinationType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_destination_type RedshiftCluster#log_destination_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_destination_type | RedshiftCluster#log_destination_type}.
 
 ---
 
@@ -3339,7 +3341,7 @@ public string[] LogExports { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_exports RedshiftCluster#log_exports}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#log_exports | RedshiftCluster#log_exports}.
 
 ---
 
@@ -3351,7 +3353,7 @@ public string S3KeyPrefix { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#s3_key_prefix RedshiftCluster#s3_key_prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#s3_key_prefix | RedshiftCluster#s3_key_prefix}.
 
 ---
 
@@ -3389,7 +3391,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 127 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#key RedshiftCluster#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#key | RedshiftCluster#key}
 
 ---
 
@@ -3405,13 +3407,15 @@ The value for the tag.
 
 You can specify a value that is 1 to 255 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#value RedshiftCluster#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/redshift_cluster#value | RedshiftCluster#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RedshiftClusterEndpointOutputReference <a name="RedshiftClusterEndpointOutputReference" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterEndpointOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterEndpointOutputReference.Initializer"></a>
 
@@ -3683,6 +3687,8 @@ public IResolvable|RedshiftClusterEndpoint InternalValue { get; }
 
 
 ### RedshiftClusterLoggingPropertiesOutputReference <a name="RedshiftClusterLoggingPropertiesOutputReference" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingPropertiesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterLoggingPropertiesOutputReference.Initializer"></a>
 
@@ -4049,6 +4055,8 @@ public IResolvable|RedshiftClusterLoggingProperties InternalValue { get; }
 
 ### RedshiftClusterTagsList <a name="RedshiftClusterTagsList" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterTagsList.Initializer"></a>
 
 ```csharp
@@ -4208,6 +4216,8 @@ public IResolvable|RedshiftClusterTags[] InternalValue { get; }
 
 
 ### RedshiftClusterTagsOutputReference <a name="RedshiftClusterTagsOutputReference" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.redshiftCluster.RedshiftClusterTagsOutputReference.Initializer"></a>
 

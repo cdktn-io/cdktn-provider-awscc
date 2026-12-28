@@ -4,7 +4,9 @@
 
 ### ElasticacheCacheCluster <a name="ElasticacheCacheCluster" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster awscc_elasticache_cache_cluster}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster | awscc_elasticache_cache_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheCluster.Initializer"></a>
 
@@ -704,7 +706,7 @@ The construct id used in the generated config for the ElasticacheCacheCluster to
 
 The id of the existing ElasticacheCacheCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1644,7 +1646,7 @@ CacheNodeType *string
 
 The compute and memory capacity of the nodes in the node group (shard).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_node_type ElasticacheCacheCluster#cache_node_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_node_type | ElasticacheCacheCluster#cache_node_type}
 
 ---
 
@@ -1658,7 +1660,7 @@ Engine *string
 
 The name of the cache engine to be used for this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#engine ElasticacheCacheCluster#engine}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#engine | ElasticacheCacheCluster#engine}
 
 ---
 
@@ -1672,7 +1674,7 @@ NumCacheNodes *f64
 
 The number of cache nodes that the cache cluster should have.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#num_cache_nodes ElasticacheCacheCluster#num_cache_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#num_cache_nodes | ElasticacheCacheCluster#num_cache_nodes}
 
 ---
 
@@ -1686,7 +1688,7 @@ AutoMinorVersionUpgrade interface{}
 
 If you are running Redis engine version 6.0 or later, set this parameter to yes if you want to opt-in to the next minor version upgrade campaign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#auto_minor_version_upgrade ElasticacheCacheCluster#auto_minor_version_upgrade}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#auto_minor_version_upgrade | ElasticacheCacheCluster#auto_minor_version_upgrade}
 
 ---
 
@@ -1700,7 +1702,7 @@ AzMode *string
 
 Specifies whether the nodes in this Memcached cluster are created in a single Availability Zone or created across multiple Availability Zones in the cluster's region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#az_mode ElasticacheCacheCluster#az_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#az_mode | ElasticacheCacheCluster#az_mode}
 
 ---
 
@@ -1714,7 +1716,7 @@ CacheParameterGroupName *string
 
 The name of the parameter group to associate with this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_parameter_group_name ElasticacheCacheCluster#cache_parameter_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_parameter_group_name | ElasticacheCacheCluster#cache_parameter_group_name}
 
 ---
 
@@ -1728,7 +1730,7 @@ CacheSecurityGroupNames *[]*string
 
 A list of security group names to associate with this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_security_group_names ElasticacheCacheCluster#cache_security_group_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_security_group_names | ElasticacheCacheCluster#cache_security_group_names}
 
 ---
 
@@ -1742,7 +1744,7 @@ CacheSubnetGroupName *string
 
 The name of the subnet group to be used for the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_subnet_group_name ElasticacheCacheCluster#cache_subnet_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cache_subnet_group_name | ElasticacheCacheCluster#cache_subnet_group_name}
 
 ---
 
@@ -1756,7 +1758,7 @@ ClusterName *string
 
 A name for the cache cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cluster_name ElasticacheCacheCluster#cluster_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cluster_name | ElasticacheCacheCluster#cluster_name}
 
 ---
 
@@ -1770,7 +1772,7 @@ EngineVersion *string
 
 The version number of the cache engine to be used for this cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#engine_version ElasticacheCacheCluster#engine_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#engine_version | ElasticacheCacheCluster#engine_version}
 
 ---
 
@@ -1784,7 +1786,7 @@ IpDiscovery *string
 
 The Ip Discovery parameter for cachecluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#ip_discovery ElasticacheCacheCluster#ip_discovery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#ip_discovery | ElasticacheCacheCluster#ip_discovery}
 
 ---
 
@@ -1798,7 +1800,7 @@ LogDeliveryConfigurations interface{}
 
 Specifies the destination, format and type of the logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_delivery_configurations ElasticacheCacheCluster#log_delivery_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_delivery_configurations | ElasticacheCacheCluster#log_delivery_configurations}
 
 ---
 
@@ -1812,7 +1814,7 @@ NetworkType *string
 
 The network type parameter for cachecluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#network_type ElasticacheCacheCluster#network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#network_type | ElasticacheCacheCluster#network_type}
 
 ---
 
@@ -1826,7 +1828,7 @@ NotificationTopicArn *string
 
 The Amazon Resource Name (ARN) of the Amazon Simple Notification Service (SNS) topic to which notifications are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#notification_topic_arn ElasticacheCacheCluster#notification_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#notification_topic_arn | ElasticacheCacheCluster#notification_topic_arn}
 
 ---
 
@@ -1840,7 +1842,7 @@ Port *f64
 
 The port number on which each of the cache nodes accepts connections.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#port ElasticacheCacheCluster#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#port | ElasticacheCacheCluster#port}
 
 ---
 
@@ -1854,7 +1856,7 @@ PreferredAvailabilityZone *string
 
 The EC2 Availability Zone in which the cluster is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#preferred_availability_zone ElasticacheCacheCluster#preferred_availability_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#preferred_availability_zone | ElasticacheCacheCluster#preferred_availability_zone}
 
 ---
 
@@ -1870,7 +1872,7 @@ A list of the Availability Zones in which cache nodes are created.
 
 The order of the zones in the list is not important.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#preferred_availability_zones ElasticacheCacheCluster#preferred_availability_zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#preferred_availability_zones | ElasticacheCacheCluster#preferred_availability_zones}
 
 ---
 
@@ -1884,7 +1886,7 @@ PreferredMaintenanceWindow *string
 
 Specifies the weekly time range during which maintenance on the cluster is performed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#preferred_maintenance_window ElasticacheCacheCluster#preferred_maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#preferred_maintenance_window | ElasticacheCacheCluster#preferred_maintenance_window}
 
 ---
 
@@ -1898,7 +1900,7 @@ SnapshotArns *[]*string
 
 A single-element string list containing an Amazon Resource Name (ARN) that uniquely identifies a Redis RDB snapshot file stored in Amazon S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_arns ElasticacheCacheCluster#snapshot_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_arns | ElasticacheCacheCluster#snapshot_arns}
 
 ---
 
@@ -1912,7 +1914,7 @@ SnapshotName *string
 
 The name of a Redis snapshot from which to restore data into the new node group (shard).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_name ElasticacheCacheCluster#snapshot_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_name | ElasticacheCacheCluster#snapshot_name}
 
 ---
 
@@ -1926,7 +1928,7 @@ SnapshotRetentionLimit *f64
 
 The number of days for which ElastiCache retains automatic snapshots before deleting them.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_retention_limit ElasticacheCacheCluster#snapshot_retention_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_retention_limit | ElasticacheCacheCluster#snapshot_retention_limit}
 
 ---
 
@@ -1940,7 +1942,7 @@ SnapshotWindow *string
 
 The daily time range (in UTC) during which ElastiCache begins taking a daily snapshot of your node group (shard).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_window ElasticacheCacheCluster#snapshot_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#snapshot_window | ElasticacheCacheCluster#snapshot_window}
 
 ---
 
@@ -1954,7 +1956,7 @@ Tags interface{}
 
 A list of tags to be added to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#tags ElasticacheCacheCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#tags | ElasticacheCacheCluster#tags}
 
 ---
 
@@ -1970,7 +1972,7 @@ A flag that enables in-transit encryption when set to true.
 
 You cannot modify the value of TransitEncryptionEnabled after the cluster is created
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#transit_encryption_enabled ElasticacheCacheCluster#transit_encryption_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#transit_encryption_enabled | ElasticacheCacheCluster#transit_encryption_enabled}
 
 ---
 
@@ -1984,7 +1986,7 @@ VpcSecurityGroupIds *[]*string
 
 One or more VPC security groups associated with the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#vpc_security_group_ids ElasticacheCacheCluster#vpc_security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#vpc_security_group_ids | ElasticacheCacheCluster#vpc_security_group_ids}
 
 ---
 
@@ -2037,7 +2039,7 @@ DestinationDetails ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDe
 
 Configuration details of either a CloudWatch Logs destination or Kinesis Data Firehose destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#destination_details ElasticacheCacheCluster#destination_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#destination_details | ElasticacheCacheCluster#destination_details}
 
 ---
 
@@ -2051,7 +2053,7 @@ DestinationType *string
 
 Specify either CloudWatch Logs or Kinesis Data Firehose as the destination type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#destination_type ElasticacheCacheCluster#destination_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#destination_type | ElasticacheCacheCluster#destination_type}
 
 ---
 
@@ -2065,7 +2067,7 @@ LogFormat *string
 
 Valid values are either json or text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_format ElasticacheCacheCluster#log_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_format | ElasticacheCacheCluster#log_format}
 
 ---
 
@@ -2079,7 +2081,7 @@ LogType *string
 
 Valid value is either slow-log, which refers to slow-log or engine-log.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_type ElasticacheCacheCluster#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_type | ElasticacheCacheCluster#log_type}
 
 ---
 
@@ -2115,7 +2117,7 @@ CloudwatchLogsDetails ElasticacheCacheClusterLogDeliveryConfigurationsDestinatio
 
 The configuration details of the CloudWatch Logs destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cloudwatch_logs_details ElasticacheCacheCluster#cloudwatch_logs_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#cloudwatch_logs_details | ElasticacheCacheCluster#cloudwatch_logs_details}
 
 ---
 
@@ -2129,7 +2131,7 @@ KinesisFirehoseDetails ElasticacheCacheClusterLogDeliveryConfigurationsDestinati
 
 The configuration details of the Kinesis Data Firehose destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#kinesis_firehose_details ElasticacheCacheCluster#kinesis_firehose_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#kinesis_firehose_details | ElasticacheCacheCluster#kinesis_firehose_details}
 
 ---
 
@@ -2163,7 +2165,7 @@ LogGroup *string
 
 The name of the CloudWatch Logs log group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_group ElasticacheCacheCluster#log_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#log_group | ElasticacheCacheCluster#log_group}
 
 ---
 
@@ -2197,7 +2199,7 @@ DeliveryStream *string
 
 The name of the Kinesis Data Firehose delivery stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#delivery_stream ElasticacheCacheCluster#delivery_stream}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#delivery_stream | ElasticacheCacheCluster#delivery_stream}
 
 ---
 
@@ -2231,8 +2233,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/elasticache/v3/elasticacheca
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#key ElasticacheCacheCluster#key}. |
-| <code><a href="#@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#value ElasticacheCacheCluster#value}. |
+| <code><a href="#@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#key \| ElasticacheCacheCluster#key}. |
+| <code><a href="#@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#value \| ElasticacheCacheCluster#value}. |
 
 ---
 
@@ -2244,7 +2246,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#key ElasticacheCacheCluster#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#key | ElasticacheCacheCluster#key}.
 
 ---
 
@@ -2256,13 +2258,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#value ElasticacheCacheCluster#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/elasticache_cache_cluster#value | ElasticacheCacheCluster#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsCloudwatchLogsDetailsOutputReference <a name="ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsCloudwatchLogsDetailsOutputReference" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsCloudwatchLogsDetailsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsCloudwatchLogsDetailsOutputReference.Initializer"></a>
 
@@ -2542,6 +2546,8 @@ func InternalValue() interface{}
 
 ### ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsKinesisFirehoseDetailsOutputReference <a name="ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsKinesisFirehoseDetailsOutputReference" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsKinesisFirehoseDetailsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsKinesisFirehoseDetailsOutputReference.Initializer"></a>
 
 ```go
@@ -2819,6 +2825,8 @@ func InternalValue() interface{}
 
 
 ### ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsOutputReference <a name="ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsOutputReference" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsDestinationDetailsOutputReference.Initializer"></a>
 
@@ -3153,6 +3161,8 @@ func InternalValue() interface{}
 
 ### ElasticacheCacheClusterLogDeliveryConfigurationsList <a name="ElasticacheCacheClusterLogDeliveryConfigurationsList" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsList.Initializer"></a>
 
 ```go
@@ -3312,6 +3322,8 @@ func InternalValue() interface{}
 
 
 ### ElasticacheCacheClusterLogDeliveryConfigurationsOutputReference <a name="ElasticacheCacheClusterLogDeliveryConfigurationsOutputReference" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterLogDeliveryConfigurationsOutputReference.Initializer"></a>
 
@@ -3709,6 +3721,8 @@ func InternalValue() interface{}
 
 ### ElasticacheCacheClusterRedisEndpointOutputReference <a name="ElasticacheCacheClusterRedisEndpointOutputReference" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterRedisEndpointOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterRedisEndpointOutputReference.Initializer"></a>
 
 ```go
@@ -3980,6 +3994,8 @@ func InternalValue() ElasticacheCacheClusterRedisEndpoint
 
 ### ElasticacheCacheClusterTagsList <a name="ElasticacheCacheClusterTagsList" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTagsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTagsList.Initializer"></a>
 
 ```go
@@ -4139,6 +4155,8 @@ func InternalValue() interface{}
 
 
 ### ElasticacheCacheClusterTagsOutputReference <a name="ElasticacheCacheClusterTagsOutputReference" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.elasticacheCacheCluster.ElasticacheCacheClusterTagsOutputReference.Initializer"></a>
 

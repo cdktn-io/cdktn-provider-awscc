@@ -4,7 +4,9 @@
 
 ### S3TablesTable <a name="S3TablesTable" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table awscc_s3tables_table}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table | awscc_s3tables_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTable.Initializer"></a>
 
@@ -631,7 +633,7 @@ The construct id used in the generated config for the S3TablesTable to import.
 
 The id of the existing S3TablesTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1122,7 +1124,7 @@ public string Status { get; set; }
 
 Indicates whether the Compaction maintenance action is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#status S3TablesTable#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#status | S3TablesTable#status}
 
 ---
 
@@ -1136,7 +1138,7 @@ public double TargetFileSizeMb { get; set; }
 
 The target file size for the table in MB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#target_file_size_mb S3TablesTable#target_file_size_mb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#target_file_size_mb | S3TablesTable#target_file_size_mb}
 
 ---
 
@@ -1272,7 +1274,7 @@ public string Namespace { get; set; }
 
 The namespace that the table belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#namespace S3TablesTable#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#namespace | S3TablesTable#namespace}
 
 ---
 
@@ -1286,7 +1288,7 @@ public string OpenTableFormat { get; set; }
 
 Format of the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#open_table_format S3TablesTable#open_table_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#open_table_format | S3TablesTable#open_table_format}
 
 ---
 
@@ -1300,7 +1302,7 @@ public string TableBucketArn { get; set; }
 
 The Amazon Resource Name (ARN) of the specified table bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#table_bucket_arn S3TablesTable#table_bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#table_bucket_arn | S3TablesTable#table_bucket_arn}
 
 ---
 
@@ -1314,7 +1316,7 @@ public string TableName { get; set; }
 
 The name for the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#table_name S3TablesTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#table_name | S3TablesTable#table_name}
 
 ---
 
@@ -1328,7 +1330,7 @@ public S3TablesTableCompaction Compaction { get; set; }
 
 Settings governing the Compaction maintenance action. Contains details about the compaction settings for an Iceberg table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#compaction S3TablesTable#compaction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#compaction | S3TablesTable#compaction}
 
 ---
 
@@ -1344,7 +1346,7 @@ Contains details about the metadata for an Iceberg table.
 
 Specify either IcebergSchema (for simple flat schemas with primitive types only) or IcebergSchemaV2 (for schemas with nested types like struct, list, map), but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_metadata S3TablesTable#iceberg_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_metadata | S3TablesTable#iceberg_metadata}
 
 ---
 
@@ -1360,7 +1362,7 @@ Contains details about the snapshot management settings for an Iceberg table.
 
 A snapshot is expired when it exceeds MinSnapshotsToKeep and MaxSnapshotAgeHours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#snapshot_management S3TablesTable#snapshot_management}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#snapshot_management | S3TablesTable#snapshot_management}
 
 ---
 
@@ -1374,7 +1376,7 @@ public S3TablesTableStorageClassConfiguration StorageClassConfiguration { get; s
 
 Specifies storage class settings for the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#storage_class_configuration S3TablesTable#storage_class_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#storage_class_configuration | S3TablesTable#storage_class_configuration}
 
 ---
 
@@ -1388,7 +1390,7 @@ public IResolvable|S3TablesTableTags[] Tags { get; set; }
 
 User tags (key-value pairs) to associate with the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#tags S3TablesTable#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#tags | S3TablesTable#tags}
 
 ---
 
@@ -1404,7 +1406,7 @@ Indicates that you don't want to specify a schema for the table.
 
 This property is mutually exclusive to 'IcebergMetadata', and its only possible value is 'Yes'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#without_metadata S3TablesTable#without_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#without_metadata | S3TablesTable#without_metadata}
 
 ---
 
@@ -1446,7 +1448,7 @@ public S3TablesTableIcebergMetadataIcebergPartitionSpec IcebergPartitionSpec { g
 
 Partition specification for an Iceberg table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_partition_spec S3TablesTable#iceberg_partition_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_partition_spec | S3TablesTable#iceberg_partition_spec}
 
 ---
 
@@ -1460,7 +1462,7 @@ public S3TablesTableIcebergMetadataIcebergSchema IcebergSchema { get; set; }
 
 Schema definition for flat tables with primitive types only. Mutually exclusive with IcebergSchemaV2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_schema S3TablesTable#iceberg_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_schema | S3TablesTable#iceberg_schema}
 
 ---
 
@@ -1474,7 +1476,7 @@ public S3TablesTableIcebergMetadataIcebergSchemaV2 IcebergSchemaV2 { get; set; }
 
 Schema definition that supports Apache Iceberg nested types (struct, list, map) and primitive types. Mutually exclusive with IcebergSchema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_schema_v2 S3TablesTable#iceberg_schema_v2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_schema_v2 | S3TablesTable#iceberg_schema_v2}
 
 ---
 
@@ -1488,7 +1490,7 @@ public S3TablesTableIcebergMetadataIcebergSortOrder IcebergSortOrder { get; set;
 
 Sort order specification for an Iceberg table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_sort_order S3TablesTable#iceberg_sort_order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#iceberg_sort_order | S3TablesTable#iceberg_sort_order}
 
 ---
 
@@ -1502,7 +1504,7 @@ public System.Collections.Generic.IDictionary<string, string> TableProperties { 
 
 Iceberg table properties (e.g., format-version, write.parquet.compression-codec).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#table_properties S3TablesTable#table_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#table_properties | S3TablesTable#table_properties}
 
 ---
 
@@ -1538,7 +1540,7 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergPartitionSpecFields[] Fiel
 
 List of partition fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#fields S3TablesTable#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#fields | S3TablesTable#fields}
 
 ---
 
@@ -1552,7 +1554,7 @@ public double SpecId { get; set; }
 
 The partition spec ID (defaults to 0 if not specified).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#spec_id S3TablesTable#spec_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#spec_id | S3TablesTable#spec_id}
 
 ---
 
@@ -1592,7 +1594,7 @@ public double FieldId { get; set; }
 
 The partition field ID (auto-assigned starting from 1000 if not specified).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#field_id S3TablesTable#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#field_id | S3TablesTable#field_id}
 
 ---
 
@@ -1606,7 +1608,7 @@ public string Name { get; set; }
 
 The name of the partition field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#name S3TablesTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#name | S3TablesTable#name}
 
 ---
 
@@ -1620,7 +1622,7 @@ public double SourceId { get; set; }
 
 The source column ID to partition on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#source_id S3TablesTable#source_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#source_id | S3TablesTable#source_id}
 
 ---
 
@@ -1634,7 +1636,7 @@ public string Transform { get; set; }
 
 The partition transform function (identity, bucket[N], truncate[N], year, month, day, hour).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#transform S3TablesTable#transform}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#transform | S3TablesTable#transform}
 
 ---
 
@@ -1668,7 +1670,7 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStruc
 
 Contains details about the schema for an Iceberg table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_field_list S3TablesTable#schema_field_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_field_list | S3TablesTable#schema_field_list}
 
 ---
 
@@ -1708,7 +1710,7 @@ public double Id { get; set; }
 
 The unique identifier for the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#id S3TablesTable#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#id | S3TablesTable#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1725,7 +1727,7 @@ public string Name { get; set; }
 
 The name of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#name S3TablesTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#name | S3TablesTable#name}
 
 ---
 
@@ -1739,7 +1741,7 @@ public bool|IResolvable Required { get; set; }
 
 A Boolean value that specifies whether values are required for each row in this field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#required S3TablesTable#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#required | S3TablesTable#required}
 
 ---
 
@@ -1753,7 +1755,7 @@ public string Type { get; set; }
 
 The field type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#type S3TablesTable#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#type | S3TablesTable#type}
 
 ---
 
@@ -1795,7 +1797,7 @@ A list of field IDs that are used as the identifier fields for the table.
 
 Identifier fields uniquely identify a row in the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#identifier_field_ids S3TablesTable#identifier_field_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#identifier_field_ids | S3TablesTable#identifier_field_ids}
 
 ---
 
@@ -1809,7 +1811,7 @@ public double SchemaId { get; set; }
 
 An optional unique identifier for the schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_id S3TablesTable#schema_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_id | S3TablesTable#schema_id}
 
 ---
 
@@ -1823,7 +1825,7 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListS
 
 The schema fields for the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_v2_field_list S3TablesTable#schema_v2_field_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_v2_field_list | S3TablesTable#schema_v2_field_list}
 
 ---
 
@@ -1837,7 +1839,7 @@ public string SchemaV2FieldType { get; set; }
 
 The type of the top-level schema, which is always 'struct'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_v2_field_type S3TablesTable#schema_v2_field_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#schema_v2_field_type | S3TablesTable#schema_v2_field_type}
 
 ---
 
@@ -1879,7 +1881,7 @@ public string Doc { get; set; }
 
 Optional documentation for the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#doc S3TablesTable#doc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#doc | S3TablesTable#doc}
 
 ---
 
@@ -1893,7 +1895,7 @@ public double Id { get; set; }
 
 The unique identifier for the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#id S3TablesTable#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#id | S3TablesTable#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1910,7 +1912,7 @@ public string Name { get; set; }
 
 The name of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#name S3TablesTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#name | S3TablesTable#name}
 
 ---
 
@@ -1924,7 +1926,7 @@ public bool|IResolvable Required { get; set; }
 
 A Boolean value that specifies whether values are required for each row in this field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#required S3TablesTable#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#required | S3TablesTable#required}
 
 ---
 
@@ -1940,7 +1942,7 @@ The field type.
 
 For primitive types, use a string (e.g., 'int', 'string', 'long'). For nested types, use an object (e.g., {'type': 'struct', 'fields': [...]} for struct, {'type': 'list', 'element-id': N, 'element': 'type'} for list, {'type': 'map', 'key-id': N, 'key': 'type', 'value-id': N, 'value': 'type'} for map).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#type S3TablesTable#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#type | S3TablesTable#type}
 
 ---
 
@@ -1976,7 +1978,7 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSortOrderFields[] Fields {
 
 List of sort fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#fields S3TablesTable#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#fields | S3TablesTable#fields}
 
 ---
 
@@ -1990,7 +1992,7 @@ public double OrderId { get; set; }
 
 The sort order ID (defaults to 1 if not specified, 0 is reserved for unsorted).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#order_id S3TablesTable#order_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#order_id | S3TablesTable#order_id}
 
 ---
 
@@ -2030,7 +2032,7 @@ public string Direction { get; set; }
 
 Sort direction (asc or desc).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#direction S3TablesTable#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#direction | S3TablesTable#direction}
 
 ---
 
@@ -2044,7 +2046,7 @@ public string NullOrder { get; set; }
 
 Null value ordering (nulls-first or nulls-last).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#null_order S3TablesTable#null_order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#null_order | S3TablesTable#null_order}
 
 ---
 
@@ -2058,7 +2060,7 @@ public double SourceId { get; set; }
 
 The source column ID to sort on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#source_id S3TablesTable#source_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#source_id | S3TablesTable#source_id}
 
 ---
 
@@ -2072,7 +2074,7 @@ public string Transform { get; set; }
 
 The sort transform function.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#transform S3TablesTable#transform}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#transform | S3TablesTable#transform}
 
 ---
 
@@ -2110,7 +2112,7 @@ public double MaxSnapshotAgeHours { get; set; }
 
 The maximum age of a snapshot before it can be expired.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#max_snapshot_age_hours S3TablesTable#max_snapshot_age_hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#max_snapshot_age_hours | S3TablesTable#max_snapshot_age_hours}
 
 ---
 
@@ -2124,7 +2126,7 @@ public double MinSnapshotsToKeep { get; set; }
 
 The minimum number of snapshots to keep.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#min_snapshots_to_keep S3TablesTable#min_snapshots_to_keep}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#min_snapshots_to_keep | S3TablesTable#min_snapshots_to_keep}
 
 ---
 
@@ -2138,7 +2140,7 @@ public string Status { get; set; }
 
 Indicates whether the SnapshotManagement maintenance action is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#status S3TablesTable#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#status | S3TablesTable#status}
 
 ---
 
@@ -2172,7 +2174,7 @@ public string StorageClass { get; set; }
 
 The storage class for the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#storage_class S3TablesTable#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#storage_class | S3TablesTable#storage_class}
 
 ---
 
@@ -2208,7 +2210,9 @@ public string Key { get; set; }
 
 Tag key must be between 1 to 128 characters in length.
 
-Tag key cannot start with 'aws:' and can only contain alphanumeric characters, spaces, _, ., /, =, +, -, and
+Tag key cannot start with 'aws:' and can only contain alphanumeric characters, spaces, _, ., /, =, +, -, and @.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#key | S3TablesTable#key}
 
 ---
 
@@ -2222,13 +2226,17 @@ public string Value { get; set; }
 
 Tag value must be between 0 to 256 characters in length.
 
-Tag value can only contain alphanumeric characters, spaces, _, ., /, =, +, -, and
+Tag value can only contain alphanumeric characters, spaces, _, ., /, =, +, -, and @.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/s3tables_table#value | S3TablesTable#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### S3TablesTableCompactionOutputReference <a name="S3TablesTableCompactionOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableCompactionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableCompactionOutputReference.Initializer"></a>
 
@@ -2537,6 +2545,8 @@ public IResolvable|S3TablesTableCompaction InternalValue { get; }
 
 ### S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsList <a name="S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsList" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsList.Initializer"></a>
 
 ```csharp
@@ -2696,6 +2706,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergPartitionSpecFields[] Inte
 
 
 ### S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsOutputReference <a name="S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecFieldsOutputReference.Initializer"></a>
 
@@ -3080,6 +3092,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergPartitionSpecFields Intern
 
 ### S3TablesTableIcebergMetadataIcebergPartitionSpecOutputReference <a name="S3TablesTableIcebergMetadataIcebergPartitionSpecOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergPartitionSpecOutputReference.Initializer"></a>
 
 ```csharp
@@ -3400,6 +3414,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergPartitionSpec InternalValu
 
 ### S3TablesTableIcebergMetadataIcebergSchemaOutputReference <a name="S3TablesTableIcebergMetadataIcebergSchemaOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaOutputReference.Initializer"></a>
 
 ```csharp
@@ -3691,6 +3707,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchema InternalValue { get
 
 ### S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructList <a name="S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructList" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructList.Initializer"></a>
 
 ```csharp
@@ -3850,6 +3868,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStruc
 
 
 ### S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructOutputReference <a name="S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStructOutputReference.Initializer"></a>
 
@@ -4234,6 +4254,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchemaSchemaFieldListStruc
 
 ### S3TablesTableIcebergMetadataIcebergSchemaV2OutputReference <a name="S3TablesTableIcebergMetadataIcebergSchemaV2OutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2OutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2OutputReference.Initializer"></a>
 
 ```csharp
@@ -4612,6 +4634,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchemaV2 InternalValue { g
 
 ### S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructList <a name="S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructList" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructList.Initializer"></a>
 
 ```csharp
@@ -4771,6 +4795,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListS
 
 
 ### S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructOutputReference <a name="S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListStructOutputReference.Initializer"></a>
 
@@ -5184,6 +5210,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSchemaV2SchemaV2FieldListS
 
 ### S3TablesTableIcebergMetadataIcebergSortOrderFieldsList <a name="S3TablesTableIcebergMetadataIcebergSortOrderFieldsList" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderFieldsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderFieldsList.Initializer"></a>
 
 ```csharp
@@ -5343,6 +5371,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSortOrderFields[] Internal
 
 
 ### S3TablesTableIcebergMetadataIcebergSortOrderFieldsOutputReference <a name="S3TablesTableIcebergMetadataIcebergSortOrderFieldsOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderFieldsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderFieldsOutputReference.Initializer"></a>
 
@@ -5727,6 +5757,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSortOrderFields InternalVa
 
 ### S3TablesTableIcebergMetadataIcebergSortOrderOutputReference <a name="S3TablesTableIcebergMetadataIcebergSortOrderOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataIcebergSortOrderOutputReference.Initializer"></a>
 
 ```csharp
@@ -6046,6 +6078,8 @@ public IResolvable|S3TablesTableIcebergMetadataIcebergSortOrder InternalValue { 
 
 
 ### S3TablesTableIcebergMetadataOutputReference <a name="S3TablesTableIcebergMetadataOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableIcebergMetadataOutputReference.Initializer"></a>
 
@@ -6493,6 +6527,8 @@ public IResolvable|S3TablesTableIcebergMetadata InternalValue { get; }
 
 ### S3TablesTableSnapshotManagementOutputReference <a name="S3TablesTableSnapshotManagementOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableSnapshotManagementOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableSnapshotManagementOutputReference.Initializer"></a>
 
 ```csharp
@@ -6829,6 +6865,8 @@ public IResolvable|S3TablesTableSnapshotManagement InternalValue { get; }
 
 ### S3TablesTableStorageClassConfigurationOutputReference <a name="S3TablesTableStorageClassConfigurationOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableStorageClassConfigurationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableStorageClassConfigurationOutputReference.Initializer"></a>
 
 ```csharp
@@ -7107,6 +7145,8 @@ public IResolvable|S3TablesTableStorageClassConfiguration InternalValue { get; }
 
 ### S3TablesTableTagsList <a name="S3TablesTableTagsList" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableTagsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableTagsList.Initializer"></a>
 
 ```csharp
@@ -7266,6 +7306,8 @@ public IResolvable|S3TablesTableTags[] InternalValue { get; }
 
 
 ### S3TablesTableTagsOutputReference <a name="S3TablesTableTagsOutputReference" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.s3TablesTable.S3TablesTableTagsOutputReference.Initializer"></a>
 

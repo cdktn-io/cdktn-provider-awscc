@@ -4,7 +4,9 @@
 
 ### DataAwsccSagemakerApp <a name="DataAwsccSagemakerApp" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerApp"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_app awscc_sagemaker_app}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_app | awscc_sagemaker_app}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerApp.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccSagemakerApp to i
 
 The id of the existing DataAwsccSagemakerApp that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_app#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_app#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -821,7 +823,7 @@ public readonly id: string;
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_app#id DataAwsccSagemakerApp#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/sagemaker_app#id | DataAwsccSagemakerApp#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -853,6 +855,8 @@ const dataAwsccSagemakerAppTags: dataAwsccSagemakerApp.DataAwsccSagemakerAppTags
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsccSagemakerAppResourceSpecOutputReference <a name="DataAwsccSagemakerAppResourceSpecOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerAppResourceSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerAppResourceSpecOutputReference.Initializer"></a>
 
@@ -1147,6 +1151,8 @@ public readonly internalValue: DataAwsccSagemakerAppResourceSpec;
 
 ### DataAwsccSagemakerAppTagsList <a name="DataAwsccSagemakerAppTagsList" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerAppTagsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerAppTagsList.Initializer"></a>
 
 ```typescript
@@ -1295,6 +1301,8 @@ public readonly fqn: string;
 
 
 ### DataAwsccSagemakerAppTagsOutputReference <a name="DataAwsccSagemakerAppTagsOutputReference" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerAppTagsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccSagemakerApp.DataAwsccSagemakerAppTagsOutputReference.Initializer"></a>
 

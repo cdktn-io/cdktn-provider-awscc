@@ -4,7 +4,9 @@
 
 ### CloudformationPublicTypeVersion <a name="CloudformationPublicTypeVersion" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version awscc_cloudformation_public_type_version}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version | awscc_cloudformation_public_type_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudformationPublicTypeVersion.CloudformationPublicTypeVersion.Initializer"></a>
 
@@ -559,7 +561,7 @@ The construct id used in the generated config for the CloudformationPublicTypeVe
 
 The id of the existing CloudformationPublicTypeVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1017,7 +1019,7 @@ public readonly arn: string;
 
 The Amazon Resource Number (ARN) of the extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#arn CloudformationPublicTypeVersion#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#arn | CloudformationPublicTypeVersion#arn}
 
 ---
 
@@ -1031,7 +1033,7 @@ public readonly logDeliveryBucket: string;
 
 A url to the S3 bucket where logs for the testType run will be available.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#log_delivery_bucket CloudformationPublicTypeVersion#log_delivery_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#log_delivery_bucket | CloudformationPublicTypeVersion#log_delivery_bucket}
 
 ---
 
@@ -1045,7 +1047,7 @@ public readonly publicVersionNumber: string;
 
 The version number of a public third-party extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#public_version_number CloudformationPublicTypeVersion#public_version_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#public_version_number | CloudformationPublicTypeVersion#public_version_number}
 
 ---
 
@@ -1059,7 +1061,7 @@ public readonly type: string;
 
 The kind of extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#type CloudformationPublicTypeVersion#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#type | CloudformationPublicTypeVersion#type}
 
 ---
 
@@ -1075,7 +1077,7 @@ The name of the type being registered.
 
 We recommend that type names adhere to the following pattern: company_or_organization::service::type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#type_name CloudformationPublicTypeVersion#type_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudformation_public_type_version#type_name | CloudformationPublicTypeVersion#type_name}
 
 ---
 

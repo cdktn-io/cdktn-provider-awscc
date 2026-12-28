@@ -4,7 +4,9 @@
 
 ### DataAwsccEmrcontainersVirtualClusters <a name="DataAwsccEmrcontainersVirtualClusters" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClusters"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/emrcontainers_virtual_clusters awscc_emrcontainers_virtual_clusters}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/emrcontainers_virtual_clusters | awscc_emrcontainers_virtual_clusters}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEmrcontainersVirtualClusters.DataAwsccEmrcontainersVirtualClusters.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccEmrcontainersVirt
 
 The id of the existing DataAwsccEmrcontainersVirtualClusters that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/emrcontainers_virtual_clusters#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/emrcontainers_virtual_clusters#import | import section} in the documentation of this resource for the id to use
 
 ---
 

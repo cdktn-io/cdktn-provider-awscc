@@ -4,7 +4,9 @@
 
 ### DataAwsccAthenaSystemTablesPlural <a name="DataAwsccAthenaSystemTablesPlural" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPlural"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural awscc_athena_system_tables_plural}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural | awscc_athena_system_tables_plural}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccAthenaSystemTablesPlural.DataAwsccAthenaSystemTablesPlural.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataAwsccAthenaSystemTable
 
 The id of the existing DataAwsccAthenaSystemTablesPlural that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural#import | import section} in the documentation of this resource for the id to use
 
 ---
 

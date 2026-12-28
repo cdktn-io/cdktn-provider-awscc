@@ -4,7 +4,9 @@
 
 ### CasesCase <a name="CasesCase" id="@cdktn/provider-awscc.casesCase.CasesCase"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case awscc_cases_case}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case | awscc_cases_case}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesCase.CasesCase.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the CasesCase to import.
 
 The id of the existing CasesCase that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1004,7 +1006,7 @@ public string CustomerId { get; set; }
 
 The full customer profile ARN for the case.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#customer_id CasesCase#customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#customer_id | CasesCase#customer_id}
 
 ---
 
@@ -1018,7 +1020,7 @@ public string DomainId { get; set; }
 
 The unique identifier of the Cases domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#domain_id CasesCase#domain_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#domain_id | CasesCase#domain_id}
 
 ---
 
@@ -1032,7 +1034,7 @@ public string TemplateId { get; set; }
 
 A unique identifier of a template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#template_id CasesCase#template_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#template_id | CasesCase#template_id}
 
 ---
 
@@ -1046,7 +1048,7 @@ public string Title { get; set; }
 
 The title of the case.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#title CasesCase#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#title | CasesCase#title}
 
 ---
 
@@ -1060,7 +1062,7 @@ public IResolvable|CasesCaseTags[] Tags { get; set; }
 
 A list of tags for the case.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#tags CasesCase#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#tags | CasesCase#tags}
 
 ---
 
@@ -1096,7 +1098,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#key CasesCase#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#key | CasesCase#key}
 
 ---
 
@@ -1110,13 +1112,15 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#value CasesCase#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case#value | CasesCase#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CasesCaseTagsList <a name="CasesCaseTagsList" id="@cdktn/provider-awscc.casesCase.CasesCaseTagsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesCase.CasesCaseTagsList.Initializer"></a>
 
@@ -1277,6 +1281,8 @@ public IResolvable|CasesCaseTags[] InternalValue { get; }
 
 
 ### CasesCaseTagsOutputReference <a name="CasesCaseTagsOutputReference" id="@cdktn/provider-awscc.casesCase.CasesCaseTagsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesCase.CasesCaseTagsOutputReference.Initializer"></a>
 
